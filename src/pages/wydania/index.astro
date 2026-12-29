@@ -1,13 +1,13 @@
 ---
 import Base from '../../layouts/Base.astro';
 import ReleaseCard from '../../components/ReleaseCard.astro';
-import { releases, mainReleases } from '../../lib/data';
+import { releases, mainReleases, datePl } from '../../lib/data';
 const years = [...new Set(releases.map((r) => r.date.slice(0, 4)))].reverse();
 const opts: [string, string][] = [['main', 'Wszystkie'], ['albumy', 'Albumy i EP-ki'], ['single', 'Single i ścieżki dźwiękowe'], ['kompilacje', 'Kompilacje'], ['jp', 'Japońskie'], ['wersje', 'Wersje i remiksy'], ['fav', 'Ulubione']];
 ---
 <Base title="Wydania">
   <div class="wrap" data-filter="releases">
-    <header class="title"><h1>Wydania</h1><p class="sub">Od przeddebiutanckiego singla po grudzień 2026. Osobno zebrane są remiksy i wersje językowe.</p></header>
+    <header class="title"><h1>Wydania</h1><p class="sub">Od przeddebiutanckiego singla po {datePl(mainReleases.map((r) => r.date).sort().at(-1)!.slice(0, 7))}. Osobno zebrane są remiksy i wersje językowe.</p></header>
     <div class="tools">
       <label class="search"><span class="vh">Szukaj wydania</span><input type="search" placeholder="Tytuł płyty albo piosenki z niej" data-q /></label>
       <div class="chips" role="group" aria-label="Rodzaj wydania">{opts.map(([k, l], i) => <button type="button" data-g={k} aria-pressed={i === 0 ? 'true' : 'false'}>{l}</button>)}</div>

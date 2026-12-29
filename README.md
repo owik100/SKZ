@@ -40,8 +40,9 @@ Strona będzie dostępna pod adresem <http://localhost:4380/>. W systemie Window
 | `npm run check` | sprawdza typy |
 | `npm test` | sprawdza zbudowaną stronę, w tym odnośniki wewnętrzne |
 | `npm run data` | składa `src/data/` z `content/` i `research/`; brakujące okładki pobiera z internetu |
+| `npm run news` | szuka nowych wydań i piosenek w Apple Music i Wikipedii; niczego nie zmienia |
 
-Po zmianach w `content/` uruchom najpierw `npm run data`, a potem `npm run build`.
+Po zmianach w `content/` uruchom najpierw `npm run data`, a potem `npm run build`. Jak dopisać nowe wydanie, opisuje [docs/aktualizacja.md](docs/aktualizacja.md).
 
 ## Publikacja
 
@@ -57,6 +58,7 @@ Adres i podfolder ustawiają zmienne `SITE_URL` i `BASE_PATH` w tym pliku. Bez n
 | `src/` | strony, komponenty, wygląd, zdjęcia i gotowe dane |
 | `public/` | ikony i manifest aplikacji |
 | `scripts/` | składanie danych, tryb offline, serwer lokalny i testy |
+| `docs/` | instrukcja aktualizacji danych |
 | `research/` | materiały źródłowe i jednorazowe skrypty; z części korzysta `npm run data` |
 
 Technologie: [Astro](https://astro.build/), TypeScript i własny service worker.

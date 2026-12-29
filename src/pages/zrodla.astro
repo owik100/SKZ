@@ -1,13 +1,14 @@
 ---
 import Base from '../layouts/Base.astro';
-import { photos, songs } from '../lib/data';
+import { photos, songs, datePl } from '../lib/data';
+import state from '../data/state.json';
 const n = (k: string) => songs.filter((s) => s.src === k).length;
 ---
 <Base title="Źródła">
   <article class="wrap">
     <header class="title"><h1>Źródła</h1></header>
     <div class="prose">
-      <p>To prywatna, nieoficjalna strona fanowska. Stan danych: grudzień 2026.</p>
+      <p>To prywatna, nieoficjalna strona fanowska. Stan danych: {datePl(state.updated)}.</p>
       <h2>Informacje</h2>
       <p>Biografie, daty, autorzy piosenek i miejsca na listach pochodzą z angielskiej Wikipedii (<a href="https://en.wikipedia.org/wiki/Stray_Kids">Stray Kids</a>, <a href="https://en.wikipedia.org/wiki/Stray_Kids_discography">dyskografia</a>, <a href="https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Stray_Kids">lista piosenek</a> oraz artykuły o płytach i członkach), dostępnej na licencji <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.pl">CC BY-SA 4.0</a>. Teksty na tej stronie są streszczeniami po polsku i są udostępnione na tej samej licencji.</p>
       <p>Listy utworów, czasy trwania, okładki i trzydziestosekundowe fragmenty pochodzą z katalogu Apple Music. Okładki i fragmenty ładują się prosto z serwerów Apple i należą do ich właścicieli.</p>

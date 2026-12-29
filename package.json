@@ -5,6 +5,7 @@
   "version": "1.0.0",
   "license": "MIT",
   "scripts": {
+    "news": "node scripts/news.mjs",
     "data": "node scripts/build-data.mjs",
     "dev": "astro dev",
     "build": "astro build && node scripts/build-sw.mjs",
