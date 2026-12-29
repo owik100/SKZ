@@ -1,4 +1,5 @@
 ---
+import { to } from '../../lib/url';
 import { Image } from 'astro:assets';
 import Base from '../../layouts/Base.astro';
 import Credit from '../../components/Credit.astro';
@@ -34,6 +35,6 @@ const credits = songs.filter((s) => s.lyr.includes(m.name) || s.comp.includes(m.
     {own.length > 0 && <section class="wrap"><div class="head"><h2>Solo w ramach Stray Kids</h2><p>{plural(own.length, 'piosenka', 'piosenki', 'piosenek')}</p></div><ul class="songs">{own.map((s) => <SongRow s={s} />)}</ul></section>}
     {solo[m.slug]?.length > 0 && <section class="wrap"><h2>Poza zespołem</h2><ul class="ext">{[...solo[m.slug]].reverse().map(([y, t, d]) => <li><span>{y}</span><b>{t}</b><p>{d}</p></li>)}</ul></section>}
     {shared.length > 0 && <section class="wrap"><div class="head"><h2>Duety i podgrupy</h2><p>{plural(shared.length, 'piosenka', 'piosenki', 'piosenek')}</p></div><ul class="songs">{shared.map((s) => <SongRow s={s} />)}</ul></section>}
-    <nav class="wrap pn-nav" aria-label="Inni członkowie"><a href={`/czlonkowie/${prev.slug}/`}><span>Poprzedni</span><b>{prev.name}</b></a><a href={`/czlonkowie/${next.slug}/`}><span>Następny</span><b>{next.name}</b></a></nav>
+    <nav class="wrap pn-nav" aria-label="Inni członkowie"><a href={to(`/czlonkowie/${prev.slug}/`)}><span>Poprzedni</span><b>{prev.name}</b></a><a href={to(`/czlonkowie/${next.slug}/`)}><span>Następny</span><b>{next.name}</b></a></nav>
   </article>
 </Base>

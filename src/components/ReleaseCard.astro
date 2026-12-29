@@ -1,10 +1,11 @@
 ---
+import { to } from '../lib/url';
 import Cover from './Cover.astro';
 import { typeName, datePl, typeGroup, fold, type Release } from '../lib/data';
 interface Props { r: Release; filterable?: boolean; }
 const { r, filterable } = Astro.props;
 ---
-<a class="rel" href={`/wydania/${r.slug}/`} data-item={filterable ? '' : undefined} data-group={typeGroup(r)} data-market={r.market} data-text={fold(`${r.title} ${r.artist} ${r.tracks.map((t) => t.name).join(' ')}`)}>
+<a class="rel" href={to(`/wydania/${r.slug}/`)} data-item={filterable ? '' : undefined} data-group={typeGroup(r)} data-market={r.market} data-text={fold(`${r.title} ${r.artist} ${r.tracks.map((t) => t.name).join(' ')}`)}>
   <Cover art={r.art} title={r.title} color={r.color} ink={r.ink} />
   <strong>{r.title}</strong>
   <span>{typeName[r.type]}{r.market === 'JP' && ', Japonia'}<br />{datePl(r.date)}</span>

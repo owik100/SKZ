@@ -1,5 +1,5 @@
 // Sprawdza zbudowaną stronę: odnośniki, kotwice, zasoby, liczby, podstawy dostępności.
-import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url';
+import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url'; import { BASE } from './base.mjs';
 const dist = fileURLToPath(new URL('../dist/', import.meta.url));
 const songs = JSON.parse(fs.readFileSync(new URL('../src/data/songs.json', import.meta.url))), rels = JSON.parse(fs.readFileSync(new URL('../src/data/releases.json', import.meta.url)));
 const all = fs.readdirSync(dist, { recursive: true, withFileTypes: true }).filter((d) => d.isFile()).map((d) => path.join(d.parentPath, d.name));
@@ -11,7 +11,7 @@ for (const [p, h] of html) {
   const refs = [...h.matchAll(/\s(?:href|src)="([^"]+)"/g)].map((m) => m[1]).concat([...h.matchAll(/srcset="([^"]+)"/g)].flatMap((m) => m[1].split(', ').map((x) => x.split(' ')[0])));
   for (const r of refs) {
     if (/^(https?:|mailto:|data:)/.test(r)) { if (r.startsWith('http:')) err.push(`${p}: http ${r}`); continue; }
-    links++; const [u, a] = r.split('#'); let t = u ? decodeURIComponent(u) : p; if (t.endsWith('/')) t += 'index.html';
+    links++; const [u, a] = r.split('#'); if (u && !u.startsWith(BASE + '/')) { err.push(`${p}: odnośnik poza ${BASE}/ ${r}`); continue; } let t = u ? decodeURIComponent(u).slice(BASE.length) : p; if (t.endsWith('/')) t += 'index.html';
     if (!set.has(t)) err.push(`${p}: brak ${r}`); else if (a && !ids.get(t)?.has(a)) err.push(`${p}: brak kotwicy ${r}`);
   }
   if ((h.match(/<h1[\s>]/g) ?? []).length !== 1) err.push(`${p}: h1`);
@@ -22,5 +22,5 @@ for (const s of songs) if (!set.has(`/piosenki/${s.slug}/index.html`)) err.push(
 for (const r of rels) if (!set.has(`/wydania/${r.slug}/index.html`)) err.push(`wydanie ${r.slug}`);
 const rows = html.get('/piosenki/index.html').match(/<li class="song"/g).length; if (rows !== songs.length) err.push(`lista piosenek: ${rows}`);
 const sw = fs.readFileSync(path.join(dist, 'sw.js'), 'utf8');
-for (const u of [...JSON.parse(sw.match(/CORE=(\[.*?\])/)[1]), ...JSON.parse(sw.match(/REST=(\[.*?\])/)[1])]) if (!set.has(u.endsWith('/') ? u + 'index.html' : u)) err.push(`sw: ${u}`);
+for (const u of [...JSON.parse(sw.match(/CORE=(\[.*?\])/)[1]), ...JSON.parse(sw.match(/REST=(\[.*?\])/)[1])]) { const t = u.startsWith(BASE + '/') ? u.slice(BASE.length) : ''; if (!set.has(t.endsWith('/') ? t + 'index.html' : t)) err.push(`sw: ${u}`); }
 console.log(`${pages.length} stron, ${links} odnośników, ${err.length} błędów`); if (err.length) { console.log(err.slice(0, 30).join('\n')); process.exitCode = 1; }

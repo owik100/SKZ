@@ -4,6 +4,8 @@ Polskie centrum informacji o zespole Stray Kids: członkowie, solowe projekty, w
 
 > **To nieoficjalna strona fanowska.** Nie jest związana z JYP Entertainment ani z zespołem.
 
+**Strona:** <https://owik100.github.io/SKZ/>
+
 ## Co jest w środku
 
 - **Zespół i członkowie:** historia, liczby i osobna strona każdego z ośmiu członków
@@ -41,6 +43,12 @@ Strona będzie dostępna pod adresem <http://localhost:4380/>. W systemie Window
 
 Po zmianach w `content/` uruchom najpierw `npm run data`, a potem `npm run build`.
 
+## Publikacja
+
+Po każdym pushu do gałęzi `main` GitHub sprawdza stronę, buduje ją i publikuje na GitHub Pages (plik `.github/workflows/pages.yml`). W ustawieniach repozytorium, w Settings → Pages, źródłem musi być „GitHub Actions”.
+
+Adres i podfolder ustawiają zmienne `SITE_URL` i `BASE_PATH` w tym pliku. Bez nich strona działa lokalnie pod zwykłym adresem `/`. Po zmianie nazwy repozytorium trzeba poprawić `BASE_PATH`.
+
 ## Foldery
 
 | Folder | Zawartość |
@@ -67,7 +75,7 @@ Część opisów piosenek to opisy redakcyjne bez wskazanego źródła. Na stron
 
 ### Apple Music
 
-Listy utworów, czasy trwania, okładki i fragmenty pochodzą z katalogu Apple Music. W repozytorium są dane katalogowe i odnośniki, a nie same okładki czy nagrania: te ładują się z serwerów Apple. Prawa do nich należą do ich właścicieli.
+Listy utworów, czasy trwania, okładki i fragmenty pochodzą z katalogu Apple Music. W repozytorium są tylko podstawowe dane potrzebne stronie (tytuły, daty, numery i czasy utworów) oraz odnośniki, a nie same okładki czy nagrania: te ładują się z serwerów Apple. Prawa do nich należą do ich właścicieli.
 
 ### Zdjęcia
 

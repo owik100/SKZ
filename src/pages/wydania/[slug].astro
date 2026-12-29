@@ -1,4 +1,5 @@
 ---
+import { to } from '../../lib/url';
 import Base from '../../layouts/Base.astro';
 import Cover from '../../components/Cover.astro';
 import Play from '../../components/Play.astro';
@@ -30,14 +31,14 @@ const discs = new Set(r.tracks.map((t) => t.d)).size > 1;
           {r.tracks.map((t) => { const s = songBy.get(t.song); return (
             <li>
               <span class="tn">{discs ? `${t.d}.${t.n}` : t.n}</span>
-              <Play src={t.prev} title={t.name} by={r.title} href={`/piosenki/${t.song}/`} store={t.apple} />
-              <a href={`/piosenki/${t.song}/`}><b>{t.name}</b><span>{s?.pl}{t.ver && ` (${t.ver})`}</span></a>
+              <Play src={t.prev} title={t.name} by={r.title} href={to(`/piosenki/${t.song}/`)} store={t.apple} />
+              <a href={to(`/piosenki/${t.song}/`)}><b>{t.name}</b><span>{s?.pl}{t.ver && ` (${t.ver})`}</span></a>
               <span class="td">{time(t.ms)}</span>
             </li>); })}
         </ol>
       </section>
       {peaks.length > 0 && <aside><h2>Najwyższe miejsca</h2><dl class="peaks">{peaks.map((k) => <div><dt>{names[k]}</dt><dd>{r.peaks![k]}</dd></div>)}</dl></aside>}
     </div>
-    {(prev || next) && <nav class="wrap pn-nav" aria-label="Sąsiednie wydania">{prev ? <a href={`/wydania/${prev.slug}/`}><span>Wcześniej</span><b>{prev.title}</b></a> : <span></span>}{next && <a href={`/wydania/${next.slug}/`}><span>Później</span><b>{next.title}</b></a>}</nav>}
+    {(prev || next) && <nav class="wrap pn-nav" aria-label="Sąsiednie wydania">{prev ? <a href={to(`/wydania/${prev.slug}/`)}><span>Wcześniej</span><b>{prev.title}</b></a> : <span></span>}{next && <a href={to(`/wydania/${next.slug}/`)}><span>Później</span><b>{next.title}</b></a>}</nav>}
   </article>
 </Base>

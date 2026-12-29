@@ -11,6 +11,9 @@ research/photos/
 research/art/
 research/sheet*.jpg
 
+# Surowe listy płyt z katalogu Apple
+research/itunes/albums_*.json
+
 # Sekrety i ustawienia lokalne
 .env
 .env.*

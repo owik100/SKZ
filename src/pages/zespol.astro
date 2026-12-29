@@ -1,4 +1,5 @@
 ---
+import { to } from '../lib/url';
 import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import Credit from '../components/Credit.astro';
@@ -25,7 +26,7 @@ void releaseBy;
     <h2>Trzy podgrupy</h2>
     <div class="units">
       {band.units.map(([n, ms, d]) => (
-        <div><h3>{n}</h3><p>{d}</p><p>{ms.map((m, i) => <>{i > 0 && ', '}<a href={`/czlonkowie/${m}/`}>{memberBy.get(m)!.name}</a></>)}</p></div>
+        <div><h3>{n}</h3><p>{d}</p><p>{ms.map((m, i) => <>{i > 0 && ', '}<a href={to(`/czlonkowie/${m}/`)}>{memberBy.get(m)!.name}</a></>)}</p></div>
       ))}
     </div>
   </section>
@@ -42,7 +43,7 @@ void releaseBy;
   <section class="wrap cols3">
     <div><h2>W liczbach</h2><ul class="nums">{band.numbers.map(([n, t]) => <li><b>{n}</b> {t}</li>)}</ul></div>
     <div><h2>Trasy</h2><ul class="plain">{band.tours.map(([n, y]) => <li><b>{n}</b><span>{y}</span></li>)}</ul></div>
-    <div><h2>W Polsce</h2><p>Te płyty dotarły na 1. miejsce polskiej listy sprzedaży:</p><ul class="plain">{band.poland.map((t) => { const r = rel(t); return <li>{r ? <a href={`/wydania/${r.slug}/`}>{t}</a> : t}<span>{r?.date.slice(0, 4)}</span></li>; })}</ul></div>
+    <div><h2>W Polsce</h2><p>Te płyty dotarły na 1. miejsce polskiej listy sprzedaży:</p><ul class="plain">{band.poland.map((t) => { const r = rel(t); return <li>{r ? <a href={to(`/wydania/${r.slug}/`)}>{t}</a> : t}<span>{r?.date.slice(0, 4)}</span></li>; })}</ul></div>
   </section>
   <section class="wrap"><h2>Oficjalne kanały</h2><p class="links">{band.links.map(([n, u]) => <a class="btn line" href={u} target="_blank" rel="noopener">{n}</a>)}</p></section>
 </Base>

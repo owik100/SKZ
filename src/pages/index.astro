@@ -1,4 +1,5 @@
 ---
+import { to } from '../lib/url';
 import { getImage } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import ReleaseCard from '../components/ReleaseCard.astro';
@@ -13,7 +14,7 @@ const edges = [0, 17.9, 32.1, 45.4, 55.4, 65.8, 76.7, 87.7, 100];
 const latest = [...mainReleases].reverse().slice(0, 4);
 const height: Record<string, number> = { studio: 100, reedycja: 98, kompilacja: 94, ep: 90, mixtape: 88, singleAlbum: 78, singiel: 68, ost: 62 };
 const years = [...new Set(mainReleases.map((r) => r.date.slice(0, 4)))];
-const pool = songs.filter((s) => s.desc && s.pl).map((s) => ({ t: s.title, p: s.pl, d: s.desc, u: `/piosenki/${s.slug}/`, c: s.color, i: s.ink, n: s.native }));
+const pool = songs.filter((s) => s.desc && s.pl).map((s) => ({ t: s.title, p: s.pl, d: s.desc, u: to(`/piosenki/${s.slug}/`), c: s.color, i: s.ink, n: s.native }));
 const first = pool.find((p) => p.t === 'Thunderous') ?? pool[0];
 ---
 <Base title="SKZ Archiwum">
@@ -23,7 +24,7 @@ const first = pool.find((p) => p.t === 'Thunderous') ?? pool[0];
       <div class="lineup-in">
         <img src={imgs[1].src} srcset={imgs.map((im, i) => `${im.src} ${sizes[i]}w`).join(', ')} sizes="(max-width: 760px) 960px, 100vw" width={src.width} height={src.height} alt="Ośmiu członków Stray Kids w czarnych garniturach na gali Golden Disc Awards w 2026 roku" fetchpriority="high" />
         {order.map((m, i) => (
-          <a href={`/czlonkowie/${m.slug}/`} style={`left:${edges[i]}%;width:${edges[i + 1] - edges[i]}%`}>
+          <a href={to(`/czlonkowie/${m.slug}/`)} style={`left:${edges[i]}%;width:${edges[i + 1] - edges[i]}%`}>
             <span lang="ko" aria-hidden="true">{m.hangul}</span><strong>{m.name}</strong>
           </a>
         ))}
@@ -43,7 +44,7 @@ const first = pool.find((p) => p.t === 'Thunderous') ?? pool[0];
           <div class="yr" style={`flex-grow:${mainReleases.filter((r) => r.date.startsWith(y)).length}`}>
             <div class="spines">
               {mainReleases.filter((r) => r.date.startsWith(y)).map((r) => (
-                <a href={`/wydania/${r.slug}/`} style={`--c:${r.color};--i:${r.ink};--h:${height[r.type]}%`} aria-label={`${r.title}, ${typeName[r.type]}, ${r.date.slice(0, 4)}`} data-peek={cover(r.art, 400)} data-info={`${typeName[r.type]}, ${datePl(r.date)}`}><span>{r.title}</span></a>
+                <a href={to(`/wydania/${r.slug}/`)} style={`--c:${r.color};--i:${r.ink};--h:${height[r.type]}%`} aria-label={`${r.title}, ${typeName[r.type]}, ${r.date.slice(0, 4)}`} data-peek={cover(r.art, 400)} data-info={`${typeName[r.type]}, ${datePl(r.date)}`}><span>{r.title}</span></a>
               ))}
             </div>
             <b>{y}</b>
@@ -56,7 +57,7 @@ const first = pool.find((p) => p.t === 'Thunderous') ?? pool[0];
   <div class="peek" id="peek" aria-hidden="true"><img alt="" width="200" height="200" crossorigin="anonymous" /><b></b><span></span></div>
 
   <section class="wrap">
-    <div class="head"><h2>Najnowsze</h2><a class="more" href="/wydania/">Wszystkie wydania</a></div>
+    <div class="head"><h2>Najnowsze</h2><a class="more" href={to('/wydania/')}>Wszystkie wydania</a></div>
     <div class="grid four">{latest.map((r) => <ReleaseCard r={r} />)}</div>
   </section>
 

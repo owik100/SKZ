@@ -1,4 +1,5 @@
 ---
+import { to } from '../lib/url';
 import '@fontsource-variable/archivo/wdth.css';
 import '@fontsource/black-han-sans/400.css';
 import '../styles/global.css';
@@ -22,22 +23,22 @@ const nav: [string, string, string][] = [
     <title>{title === 'SKZ Archiwum' ? 'SKZ Archiwum: Stray Kids po polsku' : `${title} · SKZ Archiwum`}</title>
     <meta name="description" content={description} />
     <meta name="theme-color" content={tint ?? '#e9ebef'} />
-    <link rel="manifest" href="/manifest.webmanifest" />
-    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
-    <link rel="apple-touch-icon" href="/icon-192.png" />
+    <link rel="manifest" href={to('/manifest.webmanifest')} />
+    <link rel="icon" href={to('/icon.svg')} type="image/svg+xml" />
+    <link rel="apple-touch-icon" href={to('/icon-192.png')} />
     <link rel="preconnect" href="https://is1-ssl.mzstatic.com" />
     <ClientRouter />
   </head>
   <body>
     <a class="skip" href="#tresc">Przejdź do treści</a>
     <header class="top">
-      <a class="brand" href="/" aria-label="SKZ Archiwum, strona główna">
+      <a class="brand" href={to('/')} aria-label="SKZ Archiwum, strona główna">
         <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M1 6h3v20H1zM5 9h3v17H5zM9 4h3v22H9zM13 8h3v18h-3zM17 11h3v15h-3zM25 7h3v19h-3zM29 10h2v16h-2z" /><path fill="var(--accent)" d="M21 3h3v23h-3z" /></svg>
         <span>SKZ Archiwum</span>
       </a>
       <nav aria-label="Główna nawigacja">
         {nav.map(([href, label, d]) => (
-          <a href={href} aria-current={path.startsWith(href) ? 'page' : undefined}>
+          <a href={to(href)} aria-current={path.startsWith(to(href)) ? 'page' : undefined}>
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d={d} /></svg><span>{label}</span>
           </a>
         ))}
@@ -46,11 +47,11 @@ const nav: [string, string, string][] = [
     <main id="tresc"><slot /></main>
     <footer class="foot">
       <p>Nieoficjalna strona fanowska. Nie jest związana z JYP Entertainment ani z zespołem.</p>
-      <p><a href="/zrodla/">Źródła, autorzy zdjęć i prawa autorskie</a></p>
+      <p><a href={to('/zrodla/')}>Źródła, autorzy zdjęć i prawa autorskie</a></p>
     </footer>
     <div class="player" id="player" transition:persist hidden>
       <button type="button" class="p-toggle" data-toggle aria-label="Pauza"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M7 4l13 8-13 8z" /><path class="i-pause" d="M6 4h4v16H6zM14 4h4v16h-4z" /></svg></button>
-      <div class="p-info"><a data-p-title href="/piosenki/"></a><span data-p-by></span></div>
+      <div class="p-info"><a data-p-title href={to('/piosenki/')}></a><span data-p-by></span></div>
       <div class="p-bar" aria-hidden="true"><i data-p-bar></i></div>
       <a class="p-store" data-p-store target="_blank" rel="noopener">30 s z Apple Music</a>
       <button type="button" class="p-close" data-close aria-label="Zamknij odtwarzacz"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" /></svg></button>

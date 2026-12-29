@@ -1,4 +1,5 @@
 ---
+import { to } from '../lib/url';
 import Base from '../layouts/Base.astro';
 ---
-<Base title="Nie ma takiej strony"><div class="wrap title"><h1>Nie ma takiej strony</h1><p class="sub">Adres jest inny albo jesteś offline, a tej strony nie ma w pamięci urządzenia.</p><p class="links"><a class="btn" href="/">Strona główna</a><a class="btn line" href="/piosenki/">Piosenki</a></p></div></Base>
+<Base title="Nie ma takiej strony"><div class="wrap title"><h1>Nie ma takiej strony</h1><p class="sub">Adres jest inny albo jesteś offline, a tej strony nie ma w pamięci urządzenia.</p><p class="links"><a class="btn" href={to('/')}>Strona główna</a><a class="btn line" href={to('/piosenki/')}>Piosenki</a></p></div></Base>

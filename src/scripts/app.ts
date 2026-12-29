@@ -1,3 +1,4 @@
+import { to } from '../lib/url';
 type El = HTMLElement;
 const $ = <T extends Element = El>(s: string, r: ParentNode = document) => r.querySelector<T>(s);
 const $$ = <T extends Element = El>(s: string, r: ParentNode = document) => [...r.querySelectorAll<T>(s)];
@@ -113,4 +114,4 @@ document.addEventListener('astro:page-load', () => {
   }
   setupFilter(); setupNote(); sync();
 });
-if ('serviceWorker' in navigator && import.meta.env.PROD) window.addEventListener('load', () => void navigator.serviceWorker.register('/sw.js').catch(() => {}));
+if ('serviceWorker' in navigator && import.meta.env.PROD) window.addEventListener('load', () => void navigator.serviceWorker.register(to('/sw.js')).catch(() => {}));
