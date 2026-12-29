@@ -1,0 +1,6 @@
+---
+// Serce. Stan ustawia skrypt z danych zapisanych w przeglądarce.
+interface Props { kind: 'song' | 'release' | 'member'; slug: string; title: string; wide?: boolean; }
+const { kind, slug, title, wide } = Astro.props;
+---
+<button type="button" class:list={['fav', { wide }]} data-fav={`${kind}:${slug}`} aria-pressed="false" aria-label={`Ulubione: ${title}`}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5 4 12.6a5 5 0 0 1 7.1-7.1l.9.9.9-.9a5 5 0 0 1 7.1 7.1Z" /></svg>{wide && <span>Ulubione</span>}</button>

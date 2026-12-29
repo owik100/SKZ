@@ -2,6 +2,7 @@
 import { to } from '../../lib/url';
 import Base from '../../layouts/Base.astro';
 import Cover from '../../components/Cover.astro';
+import Fav from '../../components/Fav.astro';
 import Play from '../../components/Play.astro';
 import { releases, mainReleases, songBy, typeName, datePl, time, plural, type Release } from '../../lib/data';
 export function getStaticPaths() { return releases.map((r) => ({ params: { slug: r.slug }, props: { r } })); }
@@ -21,7 +22,7 @@ const discs = new Set(r.tracks.map((t) => t.d)).size > 1;
         <h1 class:list={{ long: r.title.length > 16 }}>{r.title}</h1>
         <p class="band-m">{typeName[r.type]}{r.market === 'JP' && ' na rynek japoński'}, {datePl(r.date)}{r.artist !== 'Stray Kids' && <><br />{r.artist}</>}</p>
         {r.blurb && <p class="band-b">{r.blurb}</p>}
-        {r.apple && <a class="btn line" href={r.apple} target="_blank" rel="noopener">Posłuchaj w Apple Music</a>}
+        <div class="acts"><Fav kind="release" slug={r.slug} title={r.title} wide />{r.apple && <a class="btn line" href={r.apple} target="_blank" rel="noopener">Posłuchaj w Apple Music</a>}</div>
       </div>
     </div></header>
     <div class="wrap rel-b">
@@ -33,7 +34,9 @@ const discs = new Set(r.tracks.map((t) => t.d)).size > 1;
               <span class="tn">{discs ? `${t.d}.${t.n}` : t.n}</span>
               <Play src={t.prev} title={t.name} by={r.title} href={to(`/piosenki/${t.song}/`)} store={t.apple} />
               <a href={to(`/piosenki/${t.song}/`)}><b>{t.name}</b><span>{s?.pl}{t.ver && ` (${t.ver})`}</span></a>
+              <span class="s-r" data-rate={t.song}></span>
               <span class="td">{time(t.ms)}</span>
+              <Fav kind="song" slug={t.song} title={t.name} />
             </li>); })}
         </ol>
       </section>

@@ -1,0 +1,32 @@
+---
+import { to } from '../lib/url';
+import Base from '../layouts/Base.astro';
+import SongRow from '../components/SongRow.astro';
+import ReleaseCard from '../components/ReleaseCard.astro';
+import MemberCard from '../components/MemberCard.astro';
+import { songs, releases, members } from '../lib/data';
+// Strona zawiera wszystko, ale ukryte. Skrypt odsłania to, co zapisano w tej przeglądarce.
+---
+<Base title="Moje" description="Twoje ulubione piosenki, wydania i członkowie Stray Kids oraz oceny.">
+  <div data-mine>
+    <div class="wrap"><header class="title"><h1>Moje</h1><p class="sub">Ulubione, oceny i notatki. Zapisują się tylko w tej przeglądarce, nikt poza Tobą ich nie widzi.</p></header>
+      <div data-mine-empty hidden>
+        <p class="lead">Jeszcze nic tu nie ma. Kliknij serce przy piosence, wydaniu albo członku zespołu lub oceń piosenkę na jej stronie.</p>
+        <p class="links mine-go"><a class="btn" href={to('/piosenki/')}>Piosenki</a><a class="btn line" href={to('/wydania/')}>Wydania</a><a class="btn line" href={to('/czlonkowie/')}>Członkowie</a></p>
+      </div>
+      <noscript><p class="lead">Ta strona potrzebuje włączonego JavaScriptu.</p></noscript>
+    </div>
+    <section class="wrap mine-s" data-mine-songs hidden>
+      <div class="head"><h2>Piosenki</h2><div class="chips" role="group" aria-label="Które piosenki pokazać">{[['all', 'Wszystkie'], ['fav', 'Ulubione'], ['rate', 'Ocenione'], ['note', 'Z notatką']].map(([k, l], i) => <button type="button" data-show={k} aria-pressed={i === 0 ? 'true' : 'false'}>{l} <small></small></button>)}</div></div>
+      <ul class="songs">{songs.map((s) => <SongRow s={s} mine />)}</ul>
+    </section>
+    <section class="wrap mine-s" data-mine-list hidden><h2>Wydania</h2><div class="grid">{releases.map((r) => <ReleaseCard r={r} hidden />)}</div></section>
+    <section class="wrap mine-s" data-mine-list hidden><h2>Członkowie</h2><ul class="people">{members.map((m) => <MemberCard m={m} hidden />)}</ul></section>
+    <section class="wrap backup" data-backup hidden>
+      <h2>Kopia i przenoszenie</h2>
+      <p>Pobierz plik z ulubionymi, ocenami i notatkami, a potem wczytaj go w innej przeglądarce lub na innym urządzeniu. Wczytanie niczego nie kasuje: dokłada to, czego brakuje, a przy różnych ocenach wygrywa ta z pliku.</p>
+      <div class="acts"><button class="btn" type="button" data-save>Pobierz</button><button class="btn line" type="button" data-load>Wczytaj</button><input type="file" accept=".json,application/json" data-file hidden aria-label="Plik z kopią" /></div>
+      <p class="backup-s" data-backup-status role="status"></p>
+    </section>
+  </div>
+</Base>

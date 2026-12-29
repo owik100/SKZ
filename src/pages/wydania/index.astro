@@ -3,7 +3,7 @@ import Base from '../../layouts/Base.astro';
 import ReleaseCard from '../../components/ReleaseCard.astro';
 import { releases, mainReleases } from '../../lib/data';
 const years = [...new Set(releases.map((r) => r.date.slice(0, 4)))].reverse();
-const opts: [string, string][] = [['main', 'Wszystkie'], ['albumy', 'Albumy i EP-ki'], ['single', 'Single i ścieżki dźwiękowe'], ['kompilacje', 'Kompilacje'], ['jp', 'Japońskie'], ['wersje', 'Wersje i remiksy']];
+const opts: [string, string][] = [['main', 'Wszystkie'], ['albumy', 'Albumy i EP-ki'], ['single', 'Single i ścieżki dźwiękowe'], ['kompilacje', 'Kompilacje'], ['jp', 'Japońskie'], ['wersje', 'Wersje i remiksy'], ['fav', 'Ulubione']];
 ---
 <Base title="Wydania">
   <div class="wrap" data-filter="releases">

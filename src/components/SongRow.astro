@@ -1,12 +1,14 @@
 ---
 import { to } from '../lib/url';
 import Play from './Play.astro';
+import Fav from './Fav.astro';
+import Stars from './Stars.astro';
 import { performers, fold, time, type Song } from '../lib/data';
-interface Props { s: Song; }
-const { s } = Astro.props;
+interface Props { s: Song; mine?: boolean; }
+const { s, mine } = Astro.props;
 const by = performers(s);
 ---
-<li class="song" data-item data-group={s.kind} data-members={s.kind === 'group' ? 'all' : s.members.join(' ')} data-year={s.date.slice(0, 4)} data-date={s.date} data-text={fold(`${s.title} ${s.native} ${s.pl} ${by}`)}>
+<li class:list={['song', { mine }]} hidden={mine} data-item data-group={s.kind} data-members={s.kind === 'group' ? 'all' : s.members.join(' ')} data-year={s.date.slice(0, 4)} data-date={s.date} data-text={fold(`${s.title} ${s.native} ${s.pl} ${by}`)}>
   <Play src={s.prev} title={s.title} by={by} href={to(`/piosenki/${s.slug}/`)} store={s.apple} />
   <a href={to(`/piosenki/${s.slug}/`)}>
     <span class="s-t"><b>{s.title}</b>{s.native && <i lang={/[\u3040-\u30ff]/.test(s.native) ? 'ja' : 'ko'}>{s.native}</i>}</span>
@@ -15,4 +17,6 @@ const by = performers(s);
     <span class="s-y">{s.date.slice(0, 4)}</span>
     <span class="s-d">{time(s.ms)}</span>
   </a>
+  {mine ? <Stars slug={s.slug} title={s.title} /> : <span class="s-r" data-rate={s.slug}></span>}
+  <Fav kind="song" slug={s.slug} title={s.title} />
 </li>

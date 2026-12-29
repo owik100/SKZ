@@ -2,6 +2,7 @@
 import { to } from '../../lib/url';
 import { Image } from 'astro:assets';
 import Base from '../../layouts/Base.astro';
+import Fav from '../../components/Fav.astro';
 import Credit from '../../components/Credit.astro';
 import SongRow from '../../components/SongRow.astro';
 import { members, songs, solo, photoSrc, datePl, plural, type Member } from '../../lib/data';
@@ -19,6 +20,7 @@ const credits = songs.filter((s) => s.lyr.includes(m.name) || s.comp.includes(m.
         <p class="mh-ko" lang="ko" aria-hidden="true">{m.hangul}</p>
         <h1>{m.name}</h1>
         <p class="mh-lead">{m.lead}</p>
+        <p class="acts"><Fav kind="member" slug={m.slug} title={m.name} wide /></p>
         <dl class="facts">
           <div><dt>Imię i nazwisko</dt><dd>{m.full}</dd></div>
           <div><dt>Urodziny</dt><dd>{datePl(m.born)}</dd></div>

@@ -2,6 +2,8 @@
 import { to } from '../../lib/url';
 import Base from '../../layouts/Base.astro';
 import Cover from '../../components/Cover.astro';
+import Fav from '../../components/Fav.astro';
+import Stars from '../../components/Stars.astro';
 import Play from '../../components/Play.astro';
 import { songs, releaseBy, memberBy, members, performers, datePl, time, typeName, q, type Song } from '../../lib/data';
 export function getStaticPaths() { return songs.map((s, i) => ({ params: { slug: s.slug }, props: { s, prev: songs[(i + songs.length - 1) % songs.length], next: songs[(i + 1) % songs.length] } })); }
@@ -22,7 +24,11 @@ const credits: [string, string[]][] = ([['Słowa', s.lyr], ['Muzyka', s.comp], [
         <h1 class:list={{ long: s.title.length > 16 }}>{s.title}</h1>
         <p class="band-pl">{s.pl === s.title ? 'Tytuł bez zmian po polsku' : s.pl}</p>
         <p class="band-m">{by}, {s.year}{s.ms > 0 && `, ${time(s.ms)}`}</p>
-        <Play src={s.prev} title={s.title} by={by} href={to(`/piosenki/${s.slug}/`)} store={s.apple} label="Odtwórz fragment" />
+        <div class="acts">
+          <Play src={s.prev} title={s.title} by={by} href={to(`/piosenki/${s.slug}/`)} store={s.apple} label="Odtwórz fragment" />
+          <Fav kind="song" slug={s.slug} title={s.title} wide />
+          <div class="rate"><Stars slug={s.slug} title={s.title} /><span data-rate-text={s.slug}>Oceń</span></div>
+        </div>
       </div>
     </div></header>
     <div class="wrap song-b">

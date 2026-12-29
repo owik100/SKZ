@@ -43,6 +43,7 @@ const nav: [string, string, string][] = [
           </a>
         ))}
       </nav>
+      <a class="mine-l" href={to('/moje/')} aria-current={path.startsWith(to('/moje/')) ? 'page' : undefined}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5 4 12.6a5 5 0 0 1 7.1-7.1l.9.9.9-.9a5 5 0 0 1 7.1 7.1Z" /></svg>Moje</a>
     </header>
     <main id="tresc"><slot /></main>
     <footer class="foot">

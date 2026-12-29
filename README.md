@@ -12,7 +12,7 @@ Polskie centrum informacji o zespole Stray Kids: członkowie, solowe projekty, w
 - **Solo:** solowe projekty członków
 - **Wydania:** 62 wydania oraz osobno 68 wersji i remiksów
 - **Piosenki:** 263 utwory z polskim tytułem, wyszukiwarką i filtrami, a przy większości także z opisem treści
-- **Dodatki:** 30-sekundowe fragmenty, losowanie piosenki i notatki zapisywane w przeglądarce
+- **Dodatki:** 30-sekundowe fragmenty, losowanie piosenki oraz ulubione, oceny i notatki zapisywane w przeglądarce (strona „Moje”, z kopią do pliku)
 
 Stan danych: grudzień 2026.
 

@@ -1,0 +1,13 @@
+---
+import { to } from '../lib/url';
+import { Image } from 'astro:assets';
+import Fav from './Fav.astro';
+import { photoSrc, datePl, type Member } from '../lib/data';
+interface Props { m: Member; hidden?: boolean; }
+const { m, hidden } = Astro.props;
+---
+<li hidden={hidden}><a href={to(`/czlonkowie/${m.slug}/`)}>
+  <Image src={photoSrc(m.photos[0])} widths={[360, 640, 900]} sizes="(max-width: 760px) 50vw, 25vw" alt="" />
+  <span class="pn"><strong>{m.name}</strong><span lang="ko">{m.hangul}</span></span>
+  <span class="pr">{m.roles.join(', ')}<br />ur. {datePl(m.born)}</span>
+</a><Fav kind="member" slug={m.slug} title={m.name} /></li>

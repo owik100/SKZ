@@ -8,9 +8,9 @@ import { songs, members } from '../../lib/data';
     <header class="title"><h1>Piosenki</h1><p class="sub">Tytuły po polsku, omówienie treści, autorzy i odnośniki do pełnych tekstów.</p></header>
     <div class="tools">
       <label class="search"><span class="vh">Szukaj piosenki</span><input type="search" placeholder="Tytuł w dowolnym języku" data-q /></label>
-      <div class="chips" role="group" aria-label="Wykonawcy">{[['', 'Wszystkie'], ['group', 'Cały zespół'], ['sub', 'Duety i podgrupy'], ['solo', 'Solo']].map(([k, l], i) => <button type="button" data-g={k} aria-pressed={i === 0 ? 'true' : 'false'}>{l}</button>)}</div>
+      <div class="chips" role="group" aria-label="Wykonawcy">{[['', 'Wszystkie'], ['group', 'Cały zespół'], ['sub', 'Duety i podgrupy'], ['solo', 'Solo'], ['fav', 'Ulubione']].map(([k, l], i) => <button type="button" data-g={k} aria-pressed={i === 0 ? 'true' : 'false'}>{l}</button>)}</div>
       <label class="sel">Członek <select data-m><option value="">dowolny</option>{members.map((m) => <option value={m.slug}>{m.name}</option>)}</select></label>
-      <label class="sel">Kolejność <select data-s><option value="az">alfabetycznie</option><option value="new">od najnowszych</option><option value="old">od najstarszych</option></select></label>
+      <label class="sel">Kolejność <select data-s><option value="az">alfabetycznie</option><option value="new">od najnowszych</option><option value="old">od najstarszych</option><option value="rate">od najwyższej oceny</option></select></label>
       <p class="count" data-count aria-live="polite">{songs.length}</p>
     </div>
     <ul class="songs" data-list>{songs.map((s) => <SongRow s={s} />)}</ul>
