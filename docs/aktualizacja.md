@@ -48,7 +48,6 @@ Gdy nie ma niczego ważnego, zakończ bez zapisywania.
    - `bez notowań` to zwykle nie błąd. Płyta nie ma jeszcze miejsc na listach.
 4. Solowe projekty dopisz w `content/members.mjs`, a wydarzenia, trasy, nagrody i liczby w `content/band.mjs`.
 5. Uruchom `npm run data` ponownie. Wszystkie braki powinny zniknąć.
-6. Popraw w `README.md` liczbę wydań, wersji i piosenek oraz „Stan danych”.
 
 ## 4. Aktualności i RSS
 
