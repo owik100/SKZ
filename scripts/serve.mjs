@@ -13,5 +13,5 @@ const server = http.createServer((q, s) => {
   s.writeHead(ok ? 200 : 404, { 'Content-Type': T[path.extname(f)] || 'application/octet-stream', 'Cache-Control': r.startsWith('/_astro/') ? 'public, max-age=31536000, immutable' : 'no-cache', 'X-Content-Type-Options': 'nosniff' });
   if (q.method === 'HEAD') s.end(); else fs.createReadStream(f).pipe(s);
 });
-server.on('error', async (e) => { if (e.code !== 'EADDRINUSE') throw e; const t = await fetch(url + 'manifest.webmanifest').then((r) => r.text()).catch(() => ''); if (t.includes('SKZ Archiwum')) { console.log('Strona już działa: ' + url); open(); } else { console.error(`Port ${port} zajmuje inny program.`); process.exitCode = 1; } });
-server.listen(port, '127.0.0.1', () => { console.log(`SKZ Archiwum działa: ${url}\nZamknij to okno, aby zatrzymać stronę.`); open(); });
+server.on('error', async (e) => { if (e.code !== 'EADDRINUSE') throw e; const t = await fetch(url + 'manifest.webmanifest').then((r) => r.text()).catch(() => ''); if (t.includes('SKZ Centrum')) { console.log('Strona już działa: ' + url); open(); } else { console.error(`Port ${port} zajmuje inny program.`); process.exitCode = 1; } });
+server.listen(port, '127.0.0.1', () => { console.log(`SKZ Centrum działa: ${url}\nZamknij to okno, aby zatrzymać stronę.`); open(); });

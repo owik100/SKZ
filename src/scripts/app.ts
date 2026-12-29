@@ -68,6 +68,19 @@ const setupFilter = () => {
   apply();
 };
 
+// --- półka: przyciski podświetlają wybrane rodzaje, reszta szarzeje
+const setupShelf = () => {
+  const chips = $$('[data-kind]'); if (!chips.length) return;
+  const spines = $$('.spines a'), on = new Set<string>();
+  for (const c of chips) c.addEventListener('click', () => {
+    const k = c.dataset.kind!;
+    if (!k) on.clear(); else if (!on.delete(k)) on.add(k);
+    if (on.size === chips.length - 1) on.clear();
+    for (const b of chips) b.setAttribute('aria-pressed', String(b.dataset.kind ? on.has(b.dataset.kind) : !on.size));
+    for (const s of spines) s.classList.toggle('off', on.size > 0 && !on.has(s.dataset.k!));
+  });
+};
+
 const setupNote = () => {
   const n = $<HTMLTextAreaElement>('[data-note]'); if (!n) return; const k = `skz:note:${n.dataset.note}`;
   n.value = localStorage.getItem(k) ?? '';
@@ -112,6 +125,6 @@ document.addEventListener('astro:page-load', () => {
     for (const ev of ['play', 'pause', 'ended']) a.addEventListener(ev, sync);
     a.addEventListener('timeupdate', () => { $('[data-p-bar]')!.style.width = `${a.duration ? (a.currentTime / a.duration) * 100 : 0}%`; });
   }
-  setupFilter(); setupNote(); sync();
+  setupFilter(); setupShelf(); setupNote(); sync();
 });
 if ('serviceWorker' in navigator && import.meta.env.PROD) window.addEventListener('load', () => void navigator.serviceWorker.register(to('/sw.js')).catch(() => {}));

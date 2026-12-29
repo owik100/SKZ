@@ -1,4 +1,4 @@
-# SKZ Archiwum
+# SKZ Centrum
 
 Polskie centrum informacji o zespole Stray Kids: członkowie, solowe projekty, wydania i piosenki. Strona działa jako PWA, czyli można ją zainstalować jak aplikację i przeglądać bez internetu.
 

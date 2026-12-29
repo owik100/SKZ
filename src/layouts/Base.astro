@@ -5,7 +5,7 @@ import '@fontsource/black-han-sans/400.css';
 import '../styles/global.css';
 import { ClientRouter } from 'astro:transitions';
 interface Props { title: string; description?: string; tint?: string; tintInk?: string; }
-const { title, description = 'Nieoficjalne archiwum Stray Kids po polsku: członkowie, solowe projekty, wydania i piosenki z tłumaczeniami tytułów i omówieniem treści.', tint, tintInk } = Astro.props;
+const { title, description = 'Nieoficjalne centrum informacji o Stray Kids po polsku: członkowie, solowe projekty, wydania i piosenki z tłumaczeniami tytułów i omówieniem treści.', tint, tintInk } = Astro.props;
 const path = Astro.url.pathname;
 const nav: [string, string, string][] = [
   ['/zespol/', 'Zespół', 'M4 20V9m4 11V5m4 15V8m4 12V4m4 16V10'],
@@ -20,7 +20,7 @@ const nav: [string, string, string][] = [
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <title>{title === 'SKZ Archiwum' ? 'SKZ Archiwum: Stray Kids po polsku' : `${title} · SKZ Archiwum`}</title>
+    <title>{title === 'SKZ Centrum' ? 'SKZ Centrum: Stray Kids po polsku' : `${title} · SKZ Centrum`}</title>
     <meta name="description" content={description} />
     <meta name="theme-color" content={tint ?? '#e9ebef'} />
     <link rel="manifest" href={to('/manifest.webmanifest')} />
@@ -32,9 +32,9 @@ const nav: [string, string, string][] = [
   <body>
     <a class="skip" href="#tresc">Przejdź do treści</a>
     <header class="top">
-      <a class="brand" href={to('/')} aria-label="SKZ Archiwum, strona główna">
-        <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M1 6h3v20H1zM5 9h3v17H5zM9 4h3v22H9zM13 8h3v18h-3zM17 11h3v15h-3zM25 7h3v19h-3zM29 10h2v16h-2z" /><path fill="var(--accent)" d="M21 3h3v23h-3z" /></svg>
-        <span>SKZ Archiwum</span>
+      <a class="brand" href={to('/')} aria-label="SKZ Centrum, strona główna">
+        <svg viewBox="0 0 400 290" aria-hidden="true"><path fill="currentColor" d="M0 278.6L6.5 205.5Q27.6 215.5 44.6 215.5Q53.2 215.5 59.8 214.9Q66.4 214.4 71.6 212.9L71.6 190.8L50.9 187.4Q37 184.8 27.6 178.6Q18.2 172.3 12.5 161.4Q6.9 150.5 4.5 135.2Q2.1 119.9 2.1 99.2Q2.1 70.8 5.2 51.8Q8.2 32.8 14.9 21.2Q21.6 9.6 32.3 4.8Q42.9 0 58.2 0Q88.6 0 113.3 11.1L107.6 81.9Q86.2 75.3 73.3 75.3Q60.5 75.3 51.5 77.5L51.5 99.2L68 102.2Q83.1 105.2 93.2 112Q103.4 118.8 109.6 129.9Q115.8 140.9 118.4 156.1Q121 171.2 121 190.8Q121 218.8 117.2 238Q113.3 257.2 108 267.1Q103.6 275.2 97.1 279.9Q90.6 284.5 83.3 286.7Q76 288.9 68.6 289.4Q61.3 290 55.3 290Q40.4 290 26.6 287Q12.8 284.1 0 278.6ZM185.8 163.9L184.8 163.9L184.8 290L133 290L133 0L184.8 0L184.8 118.3L185.8 118.3Q186 111.4 186.7 105.8Q187.3 100.1 188.4 95.9L213.6 0L269.7 0L230.9 142.3L271 290L214.9 290L188.4 186Q187.3 181.7 186.7 176.3Q186 170.9 185.8 163.9Z" /><path fill="var(--accent)" d="M400 215.8L344.8 215.8L344.1 213.1L399.1 58L399.1 0L288.4 0L292.4 74.2L338 74.2L338.5 76.9L283 232L283 290L400 290Z" /></svg>
+        <span>Centrum</span>
       </a>
       <nav aria-label="Główna nawigacja">
         {nav.map(([href, label, d]) => (

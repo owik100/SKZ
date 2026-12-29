@@ -29,7 +29,7 @@ const credits = songs.filter((s) => s.lyr.includes(m.name) || s.comp.includes(m.
       </div>
     </header>
     <div class="wrap split bio">
-      <div class="prose">{m.bio.map((p) => <p>{p}</p>)}<p>W tym archiwum jest współautorem słów lub muzyki {credits === 1 ? 'jednej piosenki' : `${credits} piosenek`}.</p></div>
+      <div class="prose">{m.bio.map((p) => <p>{p}</p>)}<p>W tym zbiorze jest współautorem słów lub muzyki {credits === 1 ? 'jednej piosenki' : `${credits} piosenek`}.</p></div>
       <div class="pics">{m.photos.slice(1).map((p) => <figure><Image src={photoSrc(p)} widths={[400, 800]} sizes="(max-width: 900px) 50vw, 24vw" alt={`${m.name}, dodatkowe zdjęcie`} /><Credit id={p} /></figure>)}</div>
     </div>
     {own.length > 0 && <section class="wrap"><div class="head"><h2>Solo w ramach Stray Kids</h2><p>{plural(own.length, 'piosenka', 'piosenki', 'piosenek')}</p></div><ul class="songs">{own.map((s) => <SongRow s={s} />)}</ul></section>}

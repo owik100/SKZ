@@ -12,12 +12,19 @@ const order = [...members].sort((a, b) => a.hero - b.hero);
 // granice kolumn (w % szerokości zdjęcia): połowa odległości między sąsiednimi głowami
 const edges = [0, 17.9, 32.1, 45.4, 55.4, 65.8, 76.7, 87.7, 100];
 const latest = [...mainReleases].reverse().slice(0, 4);
-const height: Record<string, number> = { studio: 100, reedycja: 98, kompilacja: 94, ep: 90, mixtape: 88, singleAlbum: 78, singiel: 68, ost: 62 };
+// Rodzaje na półce: wysokość grzbietu w % i przycisk filtra, który jest też legendą.
+const kinds = [
+  { id: 'album', label: 'Albumy i kompilacje', h: 100, types: ['studio', 'reedycja', 'kompilacja'] },
+  { id: 'ep', label: 'EP i mixtape’y', h: 87, types: ['ep', 'mixtape'] },
+  { id: 'singiel', label: 'Single', h: 73, types: ['singiel', 'singleAlbum'] },
+  { id: 'ost', label: 'Ścieżki dźwiękowe', h: 59, types: ['ost'] },
+].map((k) => ({ ...k, n: mainReleases.filter((r) => k.types.includes(r.type)).length }));
+const kindOf = (type: string) => kinds.find((k) => k.types.includes(type))!;
 const years = [...new Set(mainReleases.map((r) => r.date.slice(0, 4)))];
 const pool = songs.filter((s) => s.desc && s.pl).map((s) => ({ t: s.title, p: s.pl, d: s.desc, u: to(`/piosenki/${s.slug}/`), c: s.color, i: s.ink, n: s.native }));
 const first = pool.find((p) => p.t === 'Thunderous') ?? pool[0];
 ---
-<Base title="SKZ Archiwum">
+<Base title="SKZ Centrum">
   <section class="hero">
     <h1>Stray Kids</h1>
     <div class="lineup" tabindex="-1">
@@ -37,14 +44,18 @@ const first = pool.find((p) => p.t === 'Thunderous') ?? pool[0];
   </section>
 
   <section class="wrap shelf-s">
-    <div class="head"><h2>Cała półka</h2><p>Każdy grzbiet to jedno wydanie, od „Hellevator” z 2017 roku. Kolory pochodzą z okładek.</p></div>
+    <div class="head"><h2>Cała półka</h2><p>Każdy grzbiet to jedno wydanie, od „Hellevator” z 2017 roku. Kolory pochodzą z okładek. Im wyższy grzbiet, tym większe wydanie.</p></div>
+    <div class="chips kinds" role="group" aria-label="Podświetl rodzaje wydań">
+      <button type="button" data-kind="" aria-pressed="true">Wszystkie</button>
+      {kinds.map((k, i) => <button type="button" data-kind={k.id} aria-pressed="false"><i style={`height:${22 - i * 5}px`} aria-hidden="true"></i>{k.label} <small>{k.n}</small></button>)}
+    </div>
     <div class="shelf-w" tabindex="0" role="region" aria-label="Półka z wydaniami, przewijana w poziomie">
       <div class="shelf">
         {years.map((y) => (
           <div class="yr" style={`flex-grow:${mainReleases.filter((r) => r.date.startsWith(y)).length}`}>
             <div class="spines">
               {mainReleases.filter((r) => r.date.startsWith(y)).map((r) => (
-                <a href={to(`/wydania/${r.slug}/`)} style={`--c:${r.color};--i:${r.ink};--h:${height[r.type]}%`} aria-label={`${r.title}, ${typeName[r.type]}, ${r.date.slice(0, 4)}`} data-peek={cover(r.art, 400)} data-info={`${typeName[r.type]}, ${datePl(r.date)}`}><span>{r.title}</span></a>
+                <a href={to(`/wydania/${r.slug}/`)} style={`--c:${r.color};--i:${r.ink};--h:${kindOf(r.type).h}%`} data-k={kindOf(r.type).id} aria-label={`${r.title}, ${typeName[r.type]}, ${r.date.slice(0, 4)}`} data-peek={cover(r.art, 400)} data-info={`${typeName[r.type]}, ${datePl(r.date)}`}><span>{r.title}</span></a>
               ))}
             </div>
             <b>{y}</b>
