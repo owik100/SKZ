@@ -1,0 +1,549 @@
+{{Use mdy dates|date=July 2025}}
+{{Infobox album
+| name        = Karma
+| type        = studio
+| artist      = [[Stray Kids]]
+| cover       = Stray Kids - Karma.png
+| alt         = 
+| border      = yes
+| caption     = Digital cover
+| released    = August 22, 2025
+| recorded    =
+| studio      =
+* [[JYP Entertainment|JYP]] (Seoul)
+* Channie's "Room" (Seoul)
+| genre       = 
+| length      = 32:02
+| language    = {{hlist|Korean|English}}
+| label       =
+* [[JYP Entertainment|JYP]]
+* [[Republic Records|Republic]]
+| producer    = 
+* [[3Racha]]
+* [[DallasK]]
+* Jun2
+* Millionboy
+* Versachoi
+| prev_title  = [[Hollow (Stray Kids EP)|Hollow]]
+| prev_year   = 2025
+| next_title  = [[Do It (mixtape)|Do It]]
+| next_year   = 2025
+| misc        = {{Singles
+| name        = Karma
+| type        = studio
+| single1     = [[Ceremony (Stray Kids song)|Ceremony]]
+| single1date = August 22, 2025
+}}
+}}
+
+'''''Karma''''' is the fourth Korean-language studio album (sixth overall) by South Korean boy band [[Stray Kids]]. It was released on August 22, 2025, through [[JYP Entertainment]] and [[Republic Records]]. The album is the follow-up to the group's previous Korean ninth extended play, ''[[Ate (EP)|Ate]]'' (2024), and serves as their first full-length Korean studio album since ''[[5-Star (Stray Kids album)|5-Star]]'' (2023).
+
+Inspired by their [[Dominate World Tour]], ''Karma'' reflects Stray Kids' achievements, unwavering faith, growth, evolution, hope, challenges, and introspection. [[3Racha]]—[[Bang Chan]], [[Changbin]], and [[Han (musician)|Han]]—worked on the album during the tour, with collaborators [[DallasK]], Jun2, Millionboy, Ronnie Icon, and Versachoi. To support the album, the group promoted "[[Ceremony (Stray Kids song)|Ceremony]]" as its [[lead single]], appeared in various television and online shows, and held the encore shows of the tour, the Dominate: Celebrate, in October at [[Incheon Asiad Main Stadium]].
+
+Commercially, ''Karma'' topped the national album charts in various regions: South Korea, Austria, Belgium, France, Germany, Greece, Hungary, Japan, Poland, Portugal, and the United States. The album was the 2025 best-selling album in South Korea and the sixth worldwide, certified triple million by the [[Korea Music Content Association]] (KMCA), as well as gold by the [[Syndicat national de l'édition phonographique]], and the [[Recording Industry Association of America]]. ''Karma'' won [[MAMA Award for Album of the Year|Album of the Year]] at the [[2025 MAMA Awards]] and Best Music 10 and Best Selling Album at [[2025 Korea Grand Music Awards]], and Album Daesang at the [[40th Golden Disc Awards]].
+
+==Background==
+
+In 2024, [[Stray Kids]] released two Korean-language albums: the ninth extended play (EP) ''[[Ate (EP)|Ate]]'' and the first mixtape ''[[Hop (mixtape)|Hop]]'' to critical acclaim.<ref>{{cite news |last1=Myeong |first1=Hee-sook |title=스트레이 키즈, 오늘(19일) 신곡 '칙칙붐' 발매...2024년 첫 컴백 |url=https://www.xportsnews.com/article/1883594 |access-date=July 29, 2025 |work=Xportsnews |date=July 19, 2024 |language=ko}}</ref><ref>{{cite news |last1=Lee |first1=Sang-sun |title=스트레이 키즈, 신보 '합(合·HOP)' 발표…"새로운 장르 제시 앨범" |url=https://www.raonnews.com/news/article.html?no=43218 |access-date=July 29, 2025 |work=Raon News |date=December 13, 2024 |language=ko}}</ref> Both record topped the charts in their home country South Korea<ref>Citations concerning Stray Kids' number-one album on the [[Circle Album Chart]]:
+* {{cite news |last1=Park |first1=Dong-je |title=에스파·스트레이 키즈, 29주차 써클차트 3관왕...이클립스 2관왕 |url=https://www.slist.kr/news/articleView.html?idxno=566675 |access-date=July 29, 2025 |work=Single List |date=July 25, 2024 |language=ko}}
+* {{cite news |last1=Jeong |first1=Hyun-tae |title=로제, 50주차 써클 5관왕...스트레이 키즈 앨범차트 1위 |url=https://www.slist.kr/news/articleView.html?idxno=605175 |access-date=July 29, 2025 |work=Single List |date=December 19, 2024 |language=ko}}</ref> and the United States, among other countries.<ref>Citations concerning Stray Kids' number-one album on the ''[[Billboard 200]]'':
+* {{cite magazine |last1=Caulfield |first1=Keith |title=Stray Kids & Jimin Debut at Nos. 1 & 2 on Billboard 200 — K-Pop Has Top Two Albums for First Time |url=https://www.billboard.com/music/chart-beat/stray-kids-jimin-debut-billboard-200-chart-k-pop-top-two-albums-first-time-1235741972/ |access-date=July 29, 2025 |magazine=[[Billboard (magazine)|Billboard]] |date=July 28, 2024}}
+* {{cite magazine |last1=Caulfield |first1=Keith |title=Stray Kids Score Sixth No. 1 on Billboard 200 With 'HOP' |url=https://www.billboard.com/music/chart-beat/stray-kids-hop-billboard-200-number-one-1235864024/ |access-date=July 29, 2025 |magazine=[[Billboard (magazine)|Billboard]] |date=December 22, 2024}}</ref> Before the releases, the group had renewed their contracts with [[JYP Entertainment]] ahead of the expiration.<ref>{{cite news |last=Kim |first=Geon-woo |title=JYP엔터 "스트레이키즈, 재계약 성공...새로운 도약 예고" |url=https://news.mt.co.kr/mtview.php?no=2024071814025685460 |access-date=July 29, 2025 |work=Money Today |date=July 18, 2024 |language=ko}}</ref> Furthermore, the band was also a part of lineups of artist featured on the [[Deadpool & Wolverine (soundtrack)|soundtrack]]s of superhero film ''[[Deadpool & Wolverine]]'' and [[Arcane League of Legends: Season 2|the second season]] of animated fantasy series ''[[Arcane (TV series)|Arcane]]'', titled "[[Slash (song)|Slash]]" and "[[Come Play (song)|Come Play]]" (with [[Young Miko]] and [[Tom Morello]]), respectively.<ref>{{cite news |last=Makuch |first=Eddie |title=Ryan Reynolds' Beloved Stray Kids Are Officially In Deadpool And Wolverine |url=https://www.gamespot.com/articles/ryan-reynolds-beloved-stray-kids-are-officially-in-deadpool-and-wolverine/1100-6525058/ |access-date=July 29, 2025 |work=[[GameSpot]] |date=July 17, 2024}}</ref><ref>{{cite magazine |last1=Carter |first1=Emily |title=Tom Morello, Stray Kids and Young Miko team up for new Arcane Season... |url=https://www.kerrang.com/tom-morello-stray-kids-and-young-miko-team-up-for-new-arcane-season-2-single |access-date=July 29, 2025 |magazine=[[Kerrang!]] |date=October 16, 2024}}</ref> Stray Kids embarked on their [[Dominate World Tour]] in support of ''Ate'' from August 2024 to July 2025.<ref>{{cite news |last1=Park |first1=Seo-yeon |title=스트레이 키즈, 새 월드투어 'dominATE' 개최...자체 최대 규모 [공식] |url=https://mydaily.co.kr/page/view/2024070908050509603 |access-date=July 9, 2024 |work=MyDaily |date=August 20, 2025 |language=ko}}</ref><ref>{{cite news |last1=Iahn |first1=Buddy |title=Stray Kids adds more 2025 stadium dates |url=https://themusicuniverse.com/stray-kids-adds-more-2025-stadium-dates/ |access-date=August 20, 2025 |work=The Music Universe |date=January 29, 2025}}</ref>
+
+On January 6, 2025, Stray Kids announced plans to release two albums and hold an encore concert of the Dominate World Tour in [[Seoul]] in 2025 via the video "Step Out 2025", outlining their accomplishments in 2024 and plans for the next year.<ref>{{cite news |last1=Lee |first1=Jeong-eun |title=스트레이 키즈, 2025 새해 지속될 월드와이드 맹활약 |url=https://www.newsinside.kr/news/articleView.html?idxno=3222162 |access-date=July 29, 2025 |work=Newsinside |date=January 6, 2025 |language=ko}}</ref> On July 25, the band announced the fourth studio album, titled ''Karma'', via trailer.<ref>{{cite news |last1=Jeong |first1=Doo-yong |title=스트레이 키즈, 다음 달 새 정규앨범 ‘카르마’ 발매 |url=https://biz.chosun.com/culture/culture_general/2025/07/25/HT4TMI7425B2ZKLCGEJ3KQVWLQ/ |access-date=October 22, 2025 |work=[[Chosun Biz]] |date=July 25, 2025 |language=ko}}</ref> Set in the futuristic theme of the year 2081,<ref>{{cite news |last1=Woo |first1=Jae-yeon |title=Stray Kids to release new album 'Karma' in Aug. |url=https://en.yna.co.kr/view/AEN20250725006400315 |access-date=July 29, 2025 |work=[[Yonhap News Agency]] |date=July 25, 2025}}</ref> the trailer depicts an annual sports competition called "Karma Sports", being comparable to the [[Olympic Games]] or the [[FIFA World Cup|World Cup]].<ref>{{cite news |last1=Jeong |first1=Hye-won |title=스트레이 키즈, 8월 22일 컴백...정규 4집 '카르마' 발매[공식] |url=https://www.spotvnews.co.kr/news/articleView.html?idxno=761038 |access-date=July 29, 2025 |work=SpoTV News |date=July 25, 2025 |language=ko}}</ref> All eight members portray the competition's former champion from 2074 to 2080 in order: [[Hyunjin (Stray Kids singer)|Hyunjin]], [[I.N]], [[Bang Chan]], [[Lee Know]] and [[Seungmin]], [[Han (musician)|Han]], [[Changbin]], and [[Felix (rapper)|Felix]], whose all outfits feature leopard or zebra prints.<ref>{{cite news |last1=Kim |first1=Dong-hwi |title=스트레이 키즈가 무려 2081년 음악으로 컴백한다 |url=https://www.elle.co.kr/article/1885309 |access-date=July 29, 2025 |work=[[Elle (magazine)|Elle Korea]] |date=July 25, 2025 |language=ko}}</ref> All the champions receive "Karma Coin" and desire to compete for the championship once again in 2081.<ref>{{cite news |last1=Lee |first1=Ji-eun |title=스트레이키즈, 8월 22일 정규 4집 '카르마'로 컴백 |url=https://www.newspim.com/news/view/20250725000042 |access-date=July 29, 2025 |work=Newspim |date=July 25, 2025 |language=ko}}</ref>
+
+The album title refers to [[karma]] with the [[word play]] of "[[wikt:calmer|calmer]]", expressing the meaning of "when bad karma comes, [Stray Kids] will calm it with our good karma."<ref>{{cite news |last1=Kim |first1=Ji-won |title=스트레이 키즈, K팝 챔피언의 자축 '세리머니' D-1 |url=https://www.tenasia.co.kr/article/2025082127844 |access-date=August 21, 2025 |work=[[Ten Asia]] |date=August 21, 2025 |language=ko}}</ref> Changbin explained the reason at the album's press conference, said "We want to create the album that contains the positive karma of the achievements and results we have with [fans] so far."<ref>{{cite news |last1=Han |first1=Su-jin |title="우여곡절이 많았음에도"...스트레이 키즈의 눈부신 업보 |url=https://www.ize.co.kr/news/articleView.html?idxno=70015 |access-date=August 23, 2025 |work=Ize |date=August 22, 2025 |language=ko}}</ref>
+
+==Production and music==
+
+''Karma'' comprised 11 tracks, being thirty-two minutes and two seconds long. Stray Kids' in-house production team [[3Racha]]—Bang Chan, Changbin, and Han—participated in writing all tracks for the album with [[DallasK]], Jun2, Millionboy, Ronnie Icon, and Versachoi.<ref>{{cite news |last1=Yoon |first1=Joon-pil |title=[종합] 스트레이 키즈, 미쳤다(positive) |url=https://enter.etoday.co.kr/news/view/282994 |access-date=August 24, 2025 |work=BizEnter |date=August 22, 2025 |language=ko}}</ref> Most of them were worked during the 11 months of the Dominate World Tour, which was the time that inspired the album, while some tracks were prepared ahead the tour.<ref>{{cite news |last1=Hwang |first1=Hye-jin |title="스키즈도 스키즈에게 미쳤다" 전세계 스타디움 찍고 겸손하게 금의환향[종합] |url=https://www.newsen.com/news_view.php?uid=202508220943290410 |access-date=August 23, 2025 |work=Newsen |date=August 22, 2025 |language=ko}}</ref><ref name=kjd/> Heavily centered on the sport concept, the album's main theme "reflects the achievements [Stray Kids have] made so far",<ref name=kjd>{{cite news |last1=Shin |first1=Ha-nee |title=Stray Kids looks back on 'crazy' seven-year career with new album |url=https://www.koreajoongangdaily.com/entertainment/stray-kids-looks-back-on-crazy-seven-year-career-with-new-album/12227195 |access-date=August 24, 2025 |work=[[Korea JoongAng Daily]] |date=August 22, 2025}}</ref> and tells their "unwavering faith in oneself, believing that one can shape one's destiny through choices and actions."<ref>{{cite news |last1=Yang |first1=Ju-yeon |title=스키즈, 7주년 맞아 7연속 빌보드 1위...'운명 개척' 스토리 완성 |url=https://sports.donga.com/ent/article/all/20250905/132326675/1 |access-date=October 26, 2025 |work=[[Sports Donga]] |date=September 5, 2025 |language=ko}}</ref> The songs' lyrics speak of growth, evolution, hope, challenges, and introspection.<ref>{{cite magazine |title=Stray Kids faz comeback poderoso com novo álbum 'KARMA' |url=https://billboard.com.br/stray-kids-comeback-novo-album-karma/ |access-date=August 24, 2025 |magazine=[[Billboard Brasil]] |date=August 22, 2025 |language=pt-BR}}</ref><ref>{{cite news |last1=Singh |first1=Surej |title=Watch Stray Kids' powerful music video for 'Ceremony' |url=https://www.nme.com/news/music/watch-stray-kids-powerful-music-video-for-ceremony-3887162 |access-date=August 25, 2025 |work=[[NME]] |date=August 25, 2025}}</ref> Candidates for the album's [[lead single]] included "Creed", "[[Ceremony (Stray Kids song)|Ceremony]]", "In My Head", "Phoenix", and "Half Time"; "Ceremony" was eventually selected.<ref>{{cite news |last1=Ji |first1=Min-kyung |title='컴백 D-1' 스트레이 키즈, 'K팝 챔피언'이 터뜨릴 자축의 세리머니 |url=https://www.osen.co.kr/article/G1112639447 |access-date=August 21, 2025 |work=Osen |date=August 21, 2025 |language=ko}}</ref>
+
+===Songs===
+
+''Karma'' opens with "Bleep", a [[boom bap]] track, expressing Stray Kids' confidence and ignoring negative noise, using the literal [[bleep censor]] sound.<ref name=trackranking>{{cite news |author1=''[[Billboard (magazine)|Billboard Korea]]'' |title=Stray Kids' 'KARMA' Album: Every Track Ranked |url=https://www.billboard.com/lists/stray-kids-karma-album-review-tracks-ranked/ |access-date=October 23, 2025 |work=[[Billboard (magazine)|Billboard]] |date=September 2, 2025}}</ref><ref name=bbc>{{cite news |last1=Savage |first1=Mark |title=Stray Kids downplay their global fame: 'Success is a strong word' |url=https://www.bbc.com/news/articles/cy9n502g0vxo |access-date=October 24, 2025 |work=[[BBC]] |date=September 26, 2025}}</ref> "Ceremony" is an [[EDM trap music|EDM trap]] and [[baile funk]] track about celebrations of the achievement and success forged through perseverance and hard work, as well as the journey of overcoming obstacles.<ref name="스트레이 키즈, 기록에 기록 세우고 2년 만의 정규 앨범 발매">{{cite magazine |last1=Park |first1=Hanbitnuri |title=스트레이 키즈, 기록에 기록 세우고 2년 만의 정규 앨범 발매 |url=https://www.marieclairekorea.com/celebrity/2025/08/straykids-20/ |access-date=August 22, 2025 |magazine=[[Marie Claire Korea]] |date=August 22, 2025 |language=ko}}</ref> A dark [[Rock music|rock]]<ref name=bb2025kpop/> and [[Trap music|trap]] sound<ref name=trackranking/> in [[mumble rap]] style,<ref name=izm/> "Creed" talks about the group's convictions and sticking to their guts.<ref name=honeypop>{{cite news |author1=Juu |title=Stray Kids Celebrate All Their Good KARMA With Their Fourth Full-Length Album |url=https://thehoneypop.com/2025/08/28/stray-kids-celebrate-all-their-good-karma-with-their-fourth-full-length-album/ |access-date=October 24, 2025 |work=The Honey Pop |date=August 28, 2025}}</ref> ''[[Billboard (magazine)|Billboard]]''{{'}}s Amina Ayoud noted a reminder of "[[Warren G]] mixed with ''[[Anti (album)|Anti]]''-era [[Rihanna]]".<ref name=bb2025kpop/> In "Mess", the group expresses emotions and regret after breakup with [[emo rap]] genre with "crisp" [[guitar riffs]].<ref name=trackranking/> The [[pop-rock]] track with bright guitar track "In My Head", reminiscing about the early 2000s [[pop-punk]] music,<ref name=trackranking/> and rock,<ref name=rsuk/> explores personal worries in life.<ref name=honeypop/>
+
+In the second half, "Half Time", inspired by renewing the contract with JYP Entertainment,<ref name=bbc/> centered around the [[Climax (narrative)|turning point]] of [[half-time]] in sports to bolster the resolve and confidence for the second half.<ref name=honeypop/><ref name=trackranking/> It features [[maximalist]] boom-bap rap sound woven by [[Percussion instrument|percussion]] and [[American football]] sound effects.<ref name=rsuk>{{cite magazine |last1=Kocharian |first1=Joseph |title=Stray Kids talk about making history with their new album 'KARMA' |url=https://www.rollingstone.co.uk/music/stray-kids-talk-about-making-history-with-their-new-album-karma-53787/ |access-date=October 24, 2025 |magazine=[[Rolling Stone UK]] |date=September 17, 2025}}</ref> Inspired by [[Avicii]] and [[Zedd]], "Phoenix", a mixing of [[drum and bass]] and [[Upbeat (music)|upbeat]] EDM,<ref name=trackranking/><ref name=rsuk/> depicts the group's overcoming hardships and continuing to rise to the occasion, comparing to [[Phoenix (mythology)|phoenix]].<ref name=euphoria>{{cite magazine |last1=Jackson |first1=Jada |title=Stray Kids - Karma |url=https://www.euphoriazine.com/blog/2025/08/music/albums-stray-kids-karma/ |access-date=October 24, 2025 |magazine=Euphoria |date=August 28, 2025}}</ref> "Ghost" is a [[big beat]]-influenced track with "heart-pounding bass, stabbing [[synths]], and emotional [[Organ (music)|organ]] sounds".<ref name=melon>{{cite web |author1=Stray Kids |title=[정규] KARMA |url=https://www.melon.com/album/detail.htm?albumId=12066972 |website=[[Melon (online music service)|Melon]] |access-date=October 24, 2025 |language=ko |date=August 22, 2025}}</ref> Despite upbeat rhythm, it talks about loss, numbness, and emptiness, yet still holds onto hope.<ref name=honeypop/><ref name=trackranking/> "0801", named after August 1, the day the group announced the fan club name, "Stay",<ref name=euphoria/> is a fan-dedicated track with [[synthwave]] [[Pop music|pop]] sound, promising that they will "stay forever" and "stay here" for fans.<ref name=trackranking/> The album concludes with the "Festival" and English versions of "Ceremony".<ref name=tkt>{{cite news |last1=Cabel |first1=Inna Christine |title=Stray Kids prove their might in 'Karma' |url=https://www.koreatimes.co.kr/entertainment/k-pop/20250904/stray-kids-prove-their-might-in-karma |access-date=October 24, 2025 |work=[[The Korea Times]] |date=September 4, 2025}}</ref>
+
+==Release and promotion==
+
+''Karma'' was released on August 22, 2025.<ref>{{cite news |last1=Geum |first1=Bit-na |title='글로벌 탑 아티스트' 스키즈, 드디어 컴백...8월 22일 정규 4집 'KARMA' 발매 [공식] |url=https://www.mk.co.kr/news/entertain/11377181 |access-date=July 29, 2025 |work=[[Maeil Business Newspaper]] |date=July 25, 2025 |language=ko}}</ref> The album's pre-orders and pre-save began on the same day as its trailer premiere, coming in 16 versions: ''Karma'' (limited), ''Ceremony'', ''Hooray'', eight ''Accordion'', ''Compact'', ''SKZoo'' (Nemo), and three [[Phonograph record|vinyl]]s.<ref>{{cite magazine |last1=Saenz |first1=Rome |title=Stray Kids To Release New Album ''KARMA'' This August |url=https://billboardphilippines.com/music/news/stray-kids-fourth-album-karma-august-2025/ |access-date=July 29, 2025 |magazine=[[Billboard Philippines]] |date=July 25, 2025}}</ref> On July 27, the group posted football-match-table-styled pre-release promotional itinerary for ''Karma'', as well as "2025 Stayweek" contents to celebrate the seventh anniversary of the band's official fan club Stay.<ref>{{cite news |last1=Yoon |first1=Ki-baek |title='8월 컴백' 스트레이 키즈, 정규 4집 콘텐츠 쏟아진다 |url=https://www.edaily.co.kr/news/read?newsId=01121766642238456&mediaCodeNo=258 |access-date=July 29, 2025 |work=Edaily |date=July 26, 2025 |language=ko}}</ref> The next four days, they unveiled the track list with "festive" background of red [[smoke bomb]] and blue [[confetti]] on the blue sky; "Ceremony" serves as the album's lead single.<ref>{{cite news |last1=Jang |first1=Yu-jin |title=스트레이 키즈, 컴백 타이틀곡은 '세리머니'...트랙리스트 공개 |url=https://www.etoday.co.kr/news/view/2492433 |access-date=July 30, 2025 |work=E Today |date=July 30, 2025 |language=ko}}</ref> [[Korean Broadcasting System|KBS]] deemed "Bleep" unsuitable for broadcast due to the lyrics "promot[ing] [[Anti-social behaviour|anti-social]] or unhealthy values."<ref>{{cite news |last1=Lee |first1=Hyun-seung |title=KBS, 스키즈 신곡 '삐처리' 방송 불가 판정 |url=https://www.bntnews.co.kr/article/view/bnt202508200162 |access-date=August 20, 2025 |work=BNT News |date=August 20, 2025 |language=ko}}</ref> The snippet of the album's tracks were teased: "0801" via the song's "street video" teaser;<ref>{{cite news |last1=Park |first1=Dong-sun |title=스트레이 키즈, 콘텐츠 축제 '2025 STAYweeK' 성료...스테이 7주년 '유쾌선물' |url=https://www.nc.press/news/articleView.html?idxno=570726 |access-date=August 1, 2025 |work=NCTV |date=August 1, 2025 |language=ko}}</ref> "Bleep",<ref>{{cite news |last1=Park |first1=Han-yong |title=스트레이 키즈, 부정은 삐-처리...'KARMA' 컴백 신호탄 |url=https://www.gpkorea.com/news/articleView.html?idxno=132177 |access-date=August 8, 2025 |work=GP Korea |date=August 8, 2025 |language=ko}}</ref> "Creed",<ref>{{cite news |last1=Yoo |first1=Byung-chul |title=스트레이 키즈, 신보 수록곡 'CREED' 티저 영상 공개...유럽 도시 떠도는 방랑자 존재감 |url=https://www.globalepic.co.kr/view.php?ud=202508131010004213d3244b4fed_29 |access-date=August 13, 2025 |work=Global Epic |date=August 13, 2025 |language=ko}}</ref> and "Half Time" via video series "Unveil: Track";<ref>{{cite news |last1=Noh |first1=Yi-seul |title='22일 컴백' 스트레이 키즈, 상반기 스타디움 투어→하프 타임 지나 선보일 더 큰 도약 |url=https://swtvnews.com/news/newsview.php?ncode=1065572869100276 |access-date=August 18, 2025 |work=SWTV |date=August 18, 2025 |language=ko}}</ref> and all tracks via the EDM-based [[Mashup (music)|mashup]] video.<ref>{{cite news |last1=Jeong |first1=Byung-geun |title=스트레이 키즈, 신보 매시업 비디오 공개…청량 가득 |url=https://news.tf.co.kr/read/entertain/2233913.htm |access-date=August 14, 2025 |work=The Fact |date=August 14, 2025 |language=ko}}</ref>
+
+The teaser images were released in three sets. The first reminisces about a [[high-end]] magazine cover, showcasing the members' mixing and matching of a formal [[blazer]] and athletic elements, along with [[hand wrap]] wrapped around each hand and finger, and flashy accessories.<ref>Citations:
+* {{cite news |last1=Jeong |first1=Jee-won |title='22일 컴백' 스트레이 키즈, 리노·필릭스·현진 무결점 비주얼 |url=https://www.joynews24.com/view/1872401 |access-date=August 4, 2025 |work=Joynews24 |date=August 4, 2025 |language=ko}}
+* {{cite news |last1=Kim |first1=Joon-hyuk |title=스트레이 키즈 쓰리라차, 정규 4집 'KARMA' 티저 공개로 3색 매력 발산 |url=https://www.ttlnews.com/news/articleView.html?idxno=3018797 |access-date=August 5, 2025 |work=TTL News |date=August 5, 2025 |language=ko}}
+* {{cite news |last1=Hwang |first1=Seo-yeon |title="비주얼로 압도" 스트레이 키즈, 8人 8色 압도적 매력 |url=https://www.tvdaily.co.kr/read.php3?aid=17544515291758516010 |access-date=August 6, 2025 |work=TV Daily |date=August 6, 2025 |language=ko}}</ref> The second expresses the members in black-and-white modified [[dobok|taekwondo's uniform]] striking various poses, surrounded by vibrantly colored lights in a stadium-like space.<ref>Citations:
+* {{cite news |last1=Song |first1=Oh-jeong |title='22일 컴백' 스트레이 키즈, 태권도복 재해석한 콘셉트 챔피언 |url=http://www.stoo.com/article.php?aid=101939213593 |access-date=August 9, 2025 |work=Sports Today |date=August 9, 2025 |language=ko}}
+* {{cite news |last1=Hahm |first1=Sang-beom |title=위풍당당 스트레이키즈, 이유있는 자신감 |url=https://www.sportsseoul.com/news/read/1537332 |access-date=August 10, 2025 |work=Sports Seoul |date=August 10, 2025 |language=ko}}</ref> The third depicts members in red-white costumes against the background of red smoke on the sky.<ref>{{cite news |last1=Choi |first1=Jae-hyuk |title=스트레이 키즈, 신보 'KARMA'로 뿜어나오는 승리의 카타르시스! |url=https://www.cbci.co.kr/news/articleView.html?idxno=511006 |access-date=August 11, 2025 |work=CBC News |date=August 11, 2025 |language=ko}}</ref> Before the release, on August 20, Stray Kids held ''Karma''{{'}}s pre-listening session in Seoulfor fans who were selected by purchasing the album via JYP's own Fan Shop,<ref>{{cite web |title=Stray Kids <Karma Sports> Pre-Listening Ceremony |url=http://app.fans/shop/StrayKids/event/cytpuggtmq |website=Fans |access-date=August 11, 2025}}</ref> and released the video ''Intro: Karma'' to discuss the album's production and behind-the-scene.<ref>{{cite news |last1=Park |first1=Se-yeon |title=스트레이 키즈 컴백 D-1...운명의 세리머니를 펼치다 |url=https://isplus.com/article/view/isp202508210029 |access-date=August 21, 2025 |work=[[Ilgan Sports]] |date=August 21, 2025 |language=ko}}</ref>
+
+On the release day, Stray Kids held a press conference for ''Karma'' at Conrad Seoul,<ref>{{cite news |last1=Park |first1=Se-hyun |title=[K현장] 스트레이 키즈, "우린 음악에 미X 놈들...신보 '카르마', 다른 색깔 보여줄 것" |url=http://www.starnewsk.com/news/articleView.html?idxno=48276 |access-date=August 24, 2025 |work=Kstarnews |date=August 22, 2025 |language=ko}}</ref> and an accompanying music video for "Ceremony" premiered in conjunction with the album release, featuring [[Cameo appearance|cameo]] from professional gamer [[Faker (gamer)|Faker]].<ref name="스트레이 키즈, 기록에 기록 세우고 2년 만의 정규 앨범 발매"/> The album's three further music videos are "Bleep",<ref>{{cite news |title=Stray Kids releases MV for new track "BLEEP" |url=https://www.allkpop.com/video/2025/09/stray-kids-releases-mv-for-new-track-bleep |access-date=September 2, 2025 |work=[[Allkpop]] |date=September 2, 2025}}</ref> "0801" (street version),<ref>{{cite news |title=Stray Kids celebrate STAY's 7th anniversary with heartwarming "0801" Video (Street Ver.) |url=https://www.allkpop.com/video/2025/09/stray-kids-celebrate-stays-7th-anniversary-with-heartwarming-0801-video-street-ver |access-date=September 2, 2025 |work=[[Allkpop]] |date=September 2, 2025}}</ref> and "Creed".<ref>{{cite news |title=Stray Kids drops "CREED" MV, showing their unshakable belief |url=https://www.allkpop.com/video/2025/09/stray-kids-drops-creed-mv-showing-their-unshakable-belief |access-date=September 5, 2025 |work=[[Allkpop]] |date=September 5, 2025}}</ref> To promote the album, Stray Kids performed "Ceremony" at ''[[Music Bank]]'',<ref>{{cite news |last1=Lee |first1=Nam-hee |title=[뮤직뱅크] 스트레이 키즈, 컴백 무대 'CEREMONY'... 위풍당당 퍼포먼스 |url=https://kstar.kbs.co.kr/list_view.html?idx=374615 |access-date=August 24, 2025 |work=[[Korean Broadcasting System|KBS Entertainment]] |date=August 22, 2025 |language=ko}}</ref> ''[[Show! Music Core]]'',<ref>{{cite news |last1=Choi |first1=Eun-joo |title='쇼 음악중심' 23일 조이·스트레이 키즈 등 컴백...출연진 라인업 명단 |url=https://www.gukjenews.com/news/articleView.html?idxno=3357209 |access-date=August 24, 2025 |work=Gukje News |date=August 23, 2025 |language=ko}}</ref> ''[[Inkigayo]]'',<ref>{{cite news |last1=Kim |first1=Soo-young |title=하루 만에 200만장…스트레이 키즈, 본격 '세리머니'는 지금부터 |url=https://www.hankyung.com/article/202508250057H |access-date=August 25, 2025 |work=[[The Korea Economic Daily]] |date=August 25, 2025 |language=ko}}</ref> and ''[[M Countdown]]'',<ref>{{cite news |last1=Im |first1=Ye-bin |title='엠카' 오늘(28일) 아이브·스트레이 키즈·선미·AB6IX·틴탑 |url=http://www.celuvmedia.com/article.php?aid=1756342165505784007 |access-date=August 28, 2025 |work=Celuv Media |date=August 28, 2025 |language=ko}}</ref> and a medley of their songs at ''Killing Voice''.<ref>{{cite news |last1=Lee |first1=Sang-sun |title=스트레이 키즈, '킬링 보이스' 출연해 신곡 '세리머니' 라이브 공개 |url=https://www.raonnews.com/news/article.html?no=50469 |access-date=August 27, 2025 |work=Raon News |date=August 27, 2025 |language=ko}}</ref> The selected members appeared on the television programs ''SBS Nightline''<ref>{{cite news |last1=Kim |first1=Suk-jae |title=[나이트라인 초대석] 세계 음악 시장을 뒤흔든 아이돌 '스트레이 키즈' |url=http://news.sbs.co.kr/news/endPage.do?news_id=N1008223024 |access-date=August 20, 2025 |work=[[Seoul Broadcasting System|SBS News]] |date=August 20, 2025 |language=ko}}</ref> ''MBC 2 News Side Story'',<ref>{{cite news |title=[단독인터뷰] 美 빌보드 70년 역사상 최초 7차례 1위 '스트레이 키즈' |url=https://imnews.imbc.com/replay/2025/nw1400/article/6755276_36776.html |access-date=September 17, 2025 |work=[[Munhwa Broadcasting Corporation|MBC News]] |date=September 12, 2025 |language=ko}}</ref> ''Talkpawon 25 O'Clock'',<ref>{{cite news |last1=Yoon |first1=Da-hye |title="파리의 떼창 울려 퍼지다"...'톡파원 25시' 스트레이키즈, 글로벌 흥분→만남의 기적 |url=https://www.topstarnews.net/news/articleView.html?idxno=15781801 |access-date=September 2, 2025 |work=Topstarnews |date=August 25, 2025 |language=ko}}</ref> and ''[[Please Take Care of My Refrigerator]]'',<ref>{{cite news |last1=Han |first1=Yu-jin |title="질문 폭격기 천러 활약"...냉장고를 부탁해 NCT·스트레이키즈 팀대결→유쾌한 레시피 열전 |url=https://www.topstarnews.net/news/articleView.html?idxno=15797229 |access-date=September 10, 2025 |work=Topstarnews |date=September 7, 2025 |language=ko}}</ref> and web shows, such as ''Salon Drip 2'',<ref>{{cite news |last1=Park |first1=Ha-na |title=스키즈 창빈 "필릭스 본명 이용복, 약 봉투 보고 알아" |url=https://www.news1.kr/entertain/broadcast-tv/5884131 |access-date=August 19, 2025 |work=News1 |date=August 19, 2025 |language=ko}}</ref> ''[[Vanity Fair (magazine)|Vanity Fair]]'',<ref>{{cite magazine |title=Stray Kids Reveal Uncomfortable Truths in the Hot Seat |url=https://www.vanityfair.com/video/watch/hot-seat-stray-kids-reveal-uncomfortable-truths-in-the-hot-seat |access-date=August 21, 2025 |magazine=[[Vanity Fair (magazine)|Vanity Fair]] |date=August 20, 2025}}</ref> ''[[GQ]]''{{'}}s ''Actually Us'',<ref>{{cite magazine |title=Stray Kids Reply To More Fans Online |url=https://www.gq.com/video/watch/actually-us-stray-kids |access-date=August 21, 2025 |magazine=[[GQ]] |date=August 20, 2025}}</ref> and ''[[Teen Vogue]]'', etc.<ref>{{cite magazine |title=Stray Kids Play Never Have I Ever |url=https://www.teenvogue.com/video/watch/tv-are-you-fr-stray-kids |access-date=August 26, 2025 |magazine=[[Teen Vogue]] |date=August 25, 2025}}</ref> The group opened [[pop-up store]] to sell the album's limited merchandise from August 23 to September 3 at [[Lotte World Mall]] and [[Lotte Cinema|Lotte Cinema World Tower]], Seoul.<ref>{{cite news |last1=Choi |first1=Jeong-ah |title=스트레이 키즈, 오늘(23일)부터 정규 4집 'KARMA' 발매 기념 팝업 |url=https://www.sportsworldi.com/newsView/20250823503720 |access-date=August 23, 2025 |work=Sports World |date=August 23, 2025 |language=ko}}</ref> They partnered with [[Spotify]] for "Staydium" pop-up store in Seoul, [[Jakarta]], and [[Tokyo]],<ref>{{cite news |last1=Yong |first1=Won-joong |title=스키즈 컴백 기념 팝업 '스포티파이 스테이디움' 오픈 |url=https://www.slist.kr/news/articleView.html?idxno=671199 |access-date=August 22, 2025 |work=Single List |date=August 22, 2025 |language=ko}}</ref> and [[TikTok]] for the in-app campaign #Karma.<ref>{{cite news |last1=Son |first1=Bong-seok |title=틱톡, 스트레이 키즈 정규앨범 '카르마' 발매 기념 글로벌 캠페인 #KARMA 전개 |url=https://sports.khan.co.kr/article/202508221816003 |access-date=August 24, 2025 |work=[[Sports Kyunghyang]] |date=August 22, 2025 |language=ko}}</ref> Stray Kids held the encore shows of the Dominate World Tour, titled Dominate: Celebrate, on October 18 and 19 at [[Incheon Asiad Main Stadium]], where they performed "Ceremony", "Bleep", "Half Time", and "In My Head" from the album.<ref>{{cite news |last1=Seon |first1=Mi-kyung |title=스트레이 키즈, 인천아시아드주경기장 입성→11월 21일 컴백 발표[공식] |url=https://www.osen.co.kr/article/G1112679530 |access-date=October 20, 2025 |work=Osen |date=October 20, 2025 |language=ko}}</ref>
+
+==Critical reception==
+{{Music ratings
+| rev1 = [[AllMusic]]
+| rev1score = {{rating|4.5|5}}<ref name=allmusic>{{cite web |title=KARMA - Stray Kids |url=https://www.allmusic.com/album/karma-mw0004578056 |website=[[AllMusic]] |access-date=April 7, 2026 |language=en}}</ref>
+| rev2 = ''[[IZM]]''
+| rev2score = {{rating|2|5}}<ref name=izm>{{cite web |last1=Han |first1=Sung-hyun |title=Karma – 스트레이 키즈(Stray Kids) |url=https://izm.co.kr/posts?id=33588 |website=[[IZM]] |access-date=October 23, 2025 |language=ko |date=September 16, 2025}}</ref>
+}}
+
+Han Sung-hyun of ''[[IZM]]'' gave ''Karma'' two out of five stars, which "leans toward the negative". He wrote that the album's first half tracks are solid. Still, the second half is relatively stable, and has a weaker impact than its predecessors, "falls short of the predictable metaphor," and "the unexpected brilliance of the tracks" on ''[[Rock-Star (EP)|Rock-Star]]'' (2023) and ''[[Maxident]]'' (2022). Meanwhile, Han chose "Bleep" and "Half Time" as his recommendations.<ref name=izm/> ''[[The Korea Times]]''{{'}}s Inna Christine Cabel called the album "a force to be reckoned with — a fierce musical identity that sets them apart in the [[K-pop]] industry," and praised the group that "dare to dream further, choosing to curate a genre-spanning record with a fearlessness nourished by artistic growth and influenced by their travels across the world".<ref name=tkt/> Writing for [[AllMusic]], Neil Z. Yeung rated the album 4.5 stars, lauding "a triumphant salvo that finds them at the peak of their powers" and "every track could have been a single" as it has no clear highlight track as "each of the original songs is worth a listen".<ref name=allmusic/>
+
+===Year-end lists===
+{| class="wikitable plainrowheaders sortable" style="text-align:center"
+|+ Year-end lists for ''Karma''
+! scope="col" | Publication
+! scope="col" | List
+! scope="col" | Rank
+! scope="col" class="unsortable" | {{Ref.}}
+|-
+! scope="row" | ''[[Billboard (magazine)|Billboard]]''
+| style="text-align:left" | The 25 Best K-Pop Albums of 2025: Staff Picks
+| 8
+| <ref name=bb2025kpop>{{cite magazine |last1=Ayoud |first1=Amina |last2=Benjamin |first2=Jeff |author3=''[[Billboard Korea]]'' |last4=Webster |first4=Abby |title=The 25 Best K-Pop Albums of 2025: Staff Picks |url=https://www.billboard.com/lists/best-kpop-albums-2025/ |access-date=December 19, 2025 |magazine=[[Billboard (magazine)|Billboard]] |date=December 18, 2025 |archive-url=https://web.archive.org/web/20251218214839/https://www.billboard.com/lists/best-kpop-albums-2025/ |archive-date=December 18, 2025 |url-status=live}}</ref>
+|}
+
+==Accolades==
+{| class="wikitable plainrowheaders"
+|+ List of awards and nominations received by ''Karma''
+! scope="col" | Ceremony
+! scope="col" | Year
+! scope="col" | Category
+! scope="col" | Result
+! scope="col" class="unsortable" | {{Ref.}}
+|-
+! scope="row" | [[Asia Artist Awards]]
+| [[10th Asia Artist Awards|2025]]
+| Album of the Year
+| {{won}}
+| style="text-align:center" | <ref>{{cite news |last1=Lee |first1=Joon |title=대만 달군 'AAA 2025' 아이유·스트레이 키즈, 6관왕...5만5000명 열광 |url=https://www.starnewsk.com/news/articleView.html?idxno=51024 |access-date=December 7, 2025 |work=Kstarnews |date=December 7, 2025 |language=ko}}</ref>
+|-
+! scope="row" rowspan="2" | [[Asian Pop Music Awards]]
+| rowspan="2" | 2025
+| Best Group
+| {{nom}}
+| style="text-align:center" rowspan="2" | <ref>{{cite news |last1=Grover |first1=Ashima |title=2025 Asian Pop Music Awards: Jennie beats BTS’ Jin for most wins, Jackson Wang-Diljit Dosanjh is best collab |url=https://www.financialexpress.com/life/entertainment-2025-asian-pop-music-awards-jennie-beats-bts-jin-for-most-wins-jackson-wang-diljit-dosanjh-is-best-collab-4092973/ |access-date=October 12, 2026 |work=[[The Financial Express (India)|The Financial Express]] |date=December 31, 2025 |language=en}}</ref>
+|-
+| Top 20 Albums of the Year
+| {{won}}
+|-
+! scope="row" | [[D Awards]]
+| style="text-align:center" | 2026
+| Album of the Year
+| {{won}}
+| style="text-align:center" | <ref>{{cite news |last1=Han |first1=Ah-jin |title='제2회 디 어워즈', K팝 별들의 축제 성료 |url=https://star.fnnews.com/article/202602121026459622 |access-date=February 12, 2026 |work=Financial News |date=February 12, 2026 |language=ko-KR}}</ref>
+|-
+! scope="row" | [[Hanteo Music Awards]]
+| style="text-align:center" | [[33rd Hanteo Music Awards|2026]]
+| Best Album (Daesang)
+| {{won}}
+| style="text-align:center" | <ref>{{cite news |title=K팝 시상식 이정표...'HMA 2025', 글로벌 호평 속 성황리 마무리 |url=https://www.etnews.com/20260216000034 |access-date=February 16, 2026 |work=ETNews |date=February 16, 2026 |language=ko}}</ref>
+|-
+! scope="row" rowspan="2" | [[Golden Disc Awards]]
+| style="text-align:center" rowspan="2" | [[40th Golden Disc Awards|2026]]
+| Album Daesang
+| {{won}}
+| style="text-align:center" rowspan="2" | <ref>{{cite news |last1=Lee |first1=Mi-ji |title=스트레이 키즈, 제40회 골든디스크 대상 “진실되게 감사할 줄 아는 아티스트 될 것” |url=https://www.heraldmuse.com/article/10652945 |access-date=January 11, 2026 |work=[[Herald Corporation|Herald Muse]] |date=January 11, 2026 |language=ko}}</ref>
+|-
+| Album Bonsang
+| {{won}}
+|-
+! scope="row" rowspan="2" | [[Korea Grand Music Awards]]
+| rowspan="2" | [[2025 Korea Grand Music Awards|2025]]
+| Best Music 10
+| {{won}}
+| style="text-align:center" rowspan="2" | <ref>{{cite news |last1=Yoon |first1=Ki-baek |title=스트레이 키즈·아이브, '2025 KGMA' 최고 영예 그랜드상 품었다(종합) |url=https://www.edaily.co.kr/News/Read?newsId=02692886642366048 |access-date=November 15, 2025 |work=Edaily |date=November 15, 2025 |language=ko}}</ref>
+|-
+| Best Selling Album
+| {{won}}
+|-
+! scope="row" | [[MAMA Awards]]
+| style="text-align:center" | [[2025 MAMA Awards|2025]]
+| [[MAMA Award for Album of the Year|Album of the Year]]
+| {{won}}
+| style="text-align:center" | <ref>{{cite news |last1=Kim |first1=Kyung-yoon |title=마마어워즈서 지드래곤 대상 등 4관왕...스키즈는 '올해의앨범상'(종합) |url=https://www.yna.co.kr/view/AKR20251129039551005 |access-date=November 29, 2025 |work=[[Yonhap News Agency]] |date=November 29, 2025 |language=ko}}</ref>
+|}
+
+==Commercial performance==
+
+On [[Spotify]], ''Karma'' received 18.26 million streams, breaking the highest single-day streams by K-pop album in 2025.<ref>{{cite news |last1=Choi |first1=Ju-seong |title=스트레이 키즈 4집 '카르마', 발매 하루만 더블 밀리언셀러 |url=https://www.yna.co.kr/view/AKR20250825071900005 |access-date=August 25, 2025 |work=[[Yonhap News Agency]] |date=August 25, 2025 |language=ko}}</ref> According to Hanteo Chart, the album sold over two million copies on the first day of the release,<ref>{{cite news |last1=Lee |first1=Yu-min |title=스트레이 키즈, 신화 썼다...'카르마' 발매 하루 만에 200만 장 |url=https://sports.hankooki.com/news/articleView.html?idxno=6907881 |access-date=August 25, 2025 |work=Sports Hankook |date=August 25, 2025 |language=ko}}</ref> and 3.03 million within one week, becoming the best-selling 2025 album in South Korea.<ref>{{cite news |last1=Kang |first1=Ju-hee |title=스트레이 키즈 '카르마', 첫주 판매량 303만장…올해 초동 1위 |url=https://www.newsis.com/view/NISX20250829_0003308203 |access-date=August 29, 2025 |work=[[Newsis]] |date=August 29, 2025 |language=ko}}</ref> ''Karma'' debuted at number one on the [[Circle Album Chart]] for the week of August 17 to 23, 2025, with 2,277,910 copies.<ref>{{cite news |last1=Jeong |first1=Han-tae |title='케데헌' 사운드트랙 'Golden', 34주차 써클차트 8관왕...스키즈 3관왕 |url=https://www.slist.kr/news/articleView.html?idxno=672790 |access-date=August 28, 2025 |work=Single List |date=August 28, 2025 |language=ko}}</ref> The Nemo edition peaked at number two with 223,267 copies.<ref name=circle/> The [[Korea Music Content Association]] (KMCA) certified the album triple million for surpassing three million shipments, while the Nemo version was certified platinum for 250,000 shipments.<ref>{{cite news |last1=Park |first1=Dong-je |title=2025년 9월 써클차트, '케데헌' 헌트릭스·임영웅 활약..식지 않는 인기 |url=https://www.breaknews.com/1152891 |access-date=October 11, 2025 |work=BreakNews |date=October 10, 2025 |language=ko}}</ref> Eventually, the album finished 2025 as the year's best-selling album in South Korea.<ref>{{cite news |last1=Lee |first1=Seo-hoo |title=스트레이 키즈, 써클차트 2025 연간 앨범 차트 1위 |url=https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202601090363&t=NN |access-date=January 9, 2026 |work=[[The Korea Economic Daily|KETV]] |date=January 9, 2026 |language=ko}}</ref> In Japan, ''Karma'' debuted atop the [[Oricon Albums Chart]] and the [[Oricon Combined Albums Chart|Combined Albums Chart]], the fourth consecutive and seventh overall number-one album, selling 146,000 physical copies in that week.<ref>{{cite news |title=Stray Kids、通算7作目のアルバム1位獲得【オリコンランキング】 |url=https://www.oricon.co.jp/news/2404297/full/ |access-date=September 2, 2025 |work=[[Oricon]] |date=September 2, 2025 |language=ja}}</ref><ref>{{cite news |title=Stray Kids、自身通算7作目の合算アルバム1位【オリコンランキング】 |url=https://www.oricon.co.jp/news/2404780/full/ |access-date=September 4, 2025 |work=[[Oricon]] |date=September 4, 2025 |language=ja}}</ref> The album also topped the national album charts in Austria, Belgium, France, Germany, Greece, Hungary, Poland, and Portugal.<ref>{{cite news |last1=Iahn |first1=Buddy |title=Stray Kids break records with 'Karma' debut |url=https://themusicuniverse.com/stray-kids-break-records-with-karma-debut/ |access-date=September 25, 2025 |work=The Music Universe |date=September 2, 2025}}</ref><ref>{{cite news |last1=Schube |first1=Will |title=Stray Kids Become First Act In History To Have Seven Billboard 200 Entries Debut At No.1 |url=https://www.udiscovermusic.com/news/stray-kids-become-first-act-in-history-to-have-seven-billboard-200-entries-debut-at-no-1/ |access-date=September 25, 2025 |work=[[uDiscover Music]] |date=September 4, 2025}}</ref> In France, the album received gold certification for 50,000 units.<ref>{{cite news |last1=Geum |first1=Bit-na |title=스트레이 키즈, 정규 4집 'KARMA' 단일앨범 기준 2025 美 연간 누적 음반 판매량 1위 |url=https://www.mksports.co.kr/news/entertain/11428891 |access-date=September 25, 2025 |work=MK Sports |date=September 25, 2025 |language=ko}}</ref> The [[International Federation of the Phonographic Industry]] (IFPI) reported that ''Karma'' was the sixth best-selling album in 2025 worldwide.<ref>{{cite news |last1=Yoo |first1=Ji-hye |title=스트레이 키즈, IFPI 글로벌 앨범 6위...K팝 유일 톱10 |url=https://news.jtbc.co.kr/article/NB12286337 |access-date=February 21, 2026 |work=[[JTBC]] |date=February 21, 2026 |language=ko}}</ref>
+
+In the United States, ''Karma'' entered [[Billboard 200|''Billboard'' 200]] at number one dated September 6, 2025, becoming the first ever act in ''Billboard'' history to debut atop the chart with the first seven entries, and the most number one albums among musical groups in the 21st century, surpassing [[BTS]], [[Linkin Park]], and [[Dave Matthews Band]]. The album received 313,000 [[album-equivalent unit]]s in its first week, the third biggest week sales in 2025 at the time, behind [[Morgan Wallen]]'s ''[[I'm the Problem (Morgan Wallen album)|I'm the Problem]]'' and [[the Weeknd]]'s ''[[Hurry Up Tomorrow]]''.<ref>{{cite news |last1=Kim |first1=Hyo-kyung |title=스트레이 키즈, 美 빌보드 200 7연속 1위...대기록 달성 |url=https://www.econovill.com/news/articleView.html?idxno=709538 |access-date=September 1, 2025 |work=Economic Review |date=September 1, 2025 |language=ko}}</ref> The album-equivalent units comprises 296,000 pure sales, topped the [[Top Album Sales]] and being the second largest weeks after ''Hurry Up Tomorrow''; 1,000 track equivalent album; and 23.12 million on-demand streams, debuted at number 34 on the [[Top Streaming Albums]]. ''Karma'' was also the 29th mostly non-English-language album to reach number one. The second in 2025 since [[Bad Bunny]]'s ''[[Debí Tirar Más Fotos]]''.<ref name=karmabb>{{cite magazine |last1=Caulfield |first1=Keith |title=Stray Kids Earn Seventh No. 1 on Billboard 200 With 'KARMA' |url=https://www.billboard.com/music/chart-beat/stray-kids-karma-seventh-number-one-album-billboard-200-1236055754/ |access-date=September 1, 2025 |magazine=[[Billboard (magazine)|Billboard]] |date=August 31, 2025}}</ref> The album also topped the [[World Albums]] for 10 non-consecutive weeks.<ref>{{cite magazine|url=https://www.billboard.com/charts/world-albums/2025-11-15/|title=World Albums: Week of November 15, 2025|magazine=[[Billboard (magazine)|Billboard]]|access-date=November 11, 2025}}</ref> According to [[Luminate (company)|Luminate]], ''Karma'' sold 585,000 copies in the US as of December 2025.<ref>{{cite magazine |last1=Caulfield |first1=Keith |title=Taylor Swift's 'The Life of a Showgirl' Is Luminate's Top Album of 2025 In U.S. |url=https://www.billboard.com/pro/luminate-2025-year-end-music-report-taylor-swift-showgirl/ |access-date=February 20, 2026 |magazine=[[Billboard (magazine)|Billboard]] |date=January 14, 2026}}</ref>
+
+==Track listing==
+{{Track listing
+| headline = ''Karma'' track listing
+| extra_column = Arrangement
+| total_length = 32:02
+| title_width = 25%
+| lyrics_width = 25%
+| music_width = 25%
+| extra_width = 25%
+| title1 = Bleep
+| note1 = {{lang|ko|삐처리}}
+| lyrics1 = {{hlist|[[Bang Chan]] ([[3Racha]])|[[Changbin]] (3Racha)|[[Han (musician)|Han]] (3Racha)}}
+| music1 = {{hlist|Bang Chan|Changbin|Han|Versachoi}}
+| extra1 = {{hlist|Versachoi|Bang Chan}}
+| length1 = 2:47
+| title2 = [[Ceremony (Stray Kids song)|Ceremony]]
+| lyrics2 = {{hlist|Bang Chan|Changbin|Han}}
+| music2 = {{hlist|Bang Chan|Changbin|Han|Versachoi}}
+| extra2 = {{hlist|Versachoi|Bang Chan}}
+| length2 = 2:44
+| title3 = Creed
+| lyrics3 = {{hlist|Bang Chan|Changbin|Han}}
+| music3 = {{hlist|Bang Chan|Changbin|Han|Millionboy}}
+| extra3 = {{hlist|Millionboy|Bang Chan}}
+| length3 = 2:41
+| title4 = Mess
+| note4 = {{lang|ko|엉망}}
+| lyrics4 = {{hlist|Han|Bang Chan}}
+| music4 = {{hlist|Han|Bang Chan|Millionboy}}
+| extra4 = {{hlist|Millionboy|Bang Chan}}
+| length4 = 3:29
+| title5 = In My Head
+| lyrics5 = {{hlist|Changbin|Bang Chan}}
+| music5 = {{hlist|Changbin|Bang Chan|Jun2}}
+| extra5 = {{hlist|Jun2|Bang Chan}}
+| length5 = 2:56
+| title6 = Half Time
+| note6 = {{lang|ko|반전}}
+| lyrics6 = {{hlist|Bang Chan|Changbin|Han}}
+| music6 = {{hlist|Bang Chan|Changbin|Han|Versachoi}}
+| extra6 = {{hlist|Versachoi|Bang Chan}}
+| length6 = 2:50
+| title7 = Phoenix
+| lyrics7 = {{hlist|Bang Chan|Changbin|Han}}
+| music7 = {{hlist|Bang Chan|Changbin|Han|Ronnie Icon|[[DallasK]]}}
+| extra7 = {{hlist|DallasK|Bang Chan}}
+| length7 = 3:02
+| title8 = Ghost
+| lyrics8 = {{hlist|Bang Chan|Changbin|Versachoi}}
+| music8 = {{hlist|Bang Chan|Changbin|Versachoi}}
+| extra8 = {{hlist|Versachoi|Bang Chan}}
+| length8 = 2:33
+| title9 = 0801
+| lyrics9 = Bang Chan
+| music9 = {{hlist|Bang Chan|Versachoi}}
+| extra9 = Versachoi
+| length9 = 3:24
+| title10 = Ceremony
+| note10 = Festival version
+| lyrics10 = {{hlist|Bang Chan|Changbin|Han}}
+| music10 = {{hlist|Bang Chan|Changbin|Han|Versachoi}}
+| extra10 = Versachoi
+| length10 = 2:52
+| title11 = Ceremony
+| note11 = English version
+| lyrics11 = {{hlist|Bang Chan|Changbin|Han}}
+| music11 = {{hlist|Bang Chan|Changbin|Han|Versachoi}}
+| extra11 = {{hlist|Versachoi|Bang Chan}}
+| length11 = 2:44
+}}
+
+==Credits and personnel==
+'''Musicians'''
+* [[Stray Kids]] – lead vocals (all), background vocals (1–2, 5–7, 9–11)
+** [[Bang Chan]] ([[3Racha]]) – background vocals (3–4, 8), instruments (1–6, 8, 11), [[Programming (music)|computer programming]] (1–2, 5–6, 8, 11), vocal direction (all)
+** [[Changbin]] (3Racha) – background vocals (3), vocal direction (1–3, 5–6, 10–11)
+** [[Han (musician)|Han]] (3Racha) – background vocals (3–4), vocal direction (1–4, 6, 10–11)
+** [[Felix (rapper)|Felix]] – background vocals (3)
+* Versachoi – instruments (1–2, 6, 8–11), computer programming (1–2, 6, 8–11), vocal direction (1–2, 6–11)
+* Millionboy – instruments (3–4), vocal direction (3)
+* Jun2 – instruments (5), computer programming (5)
+* Nickko Young – guitar (5)
+
+'''Technical'''
+{{col div}}
+* Seo Eun-il – [[Sound recording and reproduction|recording]] (1, 6–7, 11)
+* Eom Se-hee – recording (1–2, 4–5, 7, 9–11), [[digital editing]] (9)
+* Bang Chan (3Racha) – recording (1–3, 7, 10–11), digital editing (1–4, 7, 9–11)
+* Goo Hye-jin – recording (1–3, 6, 8)
+* Kwak Bo-eun – recording (5)
+* Lee Chang-hoon – recording (6, 8–9)
+* Lee Kyeong-won – digital editing (1)
+* Jang Woo-young – digital editing (2, 10–11)
+* A.Zero – digital editing (5), [[Audio mixing (recorded music)|mixing]] (5)
+* Kwon Yu-jin – digital editing (6, 8)
+* Versachoi – digital editing (6), mixing (10)
+* Elliot Harper – digital editing (7), mixing (7)
+* [[Dallas Koehlke]] – digital editing (7), mixing (7)
+* Yoon Won-kwon – mixing (1, 3, 6, 8)
+* [[Manny Marroquin]] – mixing (2, 11)
+* Chris Galland – mix engineering (2, 11)
+** Ben Rugg – assistant (2, 11)
+* Stay Tuned – mixing (4)
+* Kwon Nam-woo – [[Mastering (audio)|mastering]] (all)
+* Gu Jong-pil – mixing in [[Dolby Atmos]] (all)
+** P.O.D – assistant (all)
+{{col div end}}
+
+'''Locations'''
+* [[JYP Entertainment|JYP Studios]] – recording (all), digital editing (9)
+* Channie's "Room" – recording (1–3, 7, 10–11), digital editing (2–4, 7, 9–11)
+* Millennium Mix Lab – digital editing (5), mixing (5)
+* Madmiix – mixing (1, 3, 6, 8)
+* [[Larrabee Studios]] – mixing (2, 11)
+* Stay Tuned Studio – mixing (4)
+* 821 Sound Mastering – mastering (all)
+* Klang Studio – mixing in Dolby Atmos (all)
+
+==Charts==
+{{col-begin}}
+{{col-2}}
+===Weekly charts===
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+|+ Weekly chart performance for ''Karma''
+! scope="col"| Chart (2025)
+! scope="col"| Peak<br />position
+|-
+{{album chart|Australia|3|artist=Stray Kids|album=Karma|rowheader=true|access-date=November 15, 2025}}
+|-
+{{album chart|Austria|1|artist=Stray Kids|album=Karma|rowheader=true|access-date=September 6, 2025}}
+|-
+{{album chart|Flanders|1|artist=Stray Kids|album=Karma|rowheader=true|access-date=August 31, 2025}}
+|-
+{{album chart|Wallonia|1|artist=Stray Kids|album=Karma|rowheader=true|access-date=August 31, 2025}}
+|-
+{{album chart|BillboardCanada|11|artist=Stray Kids|rowheader=true|access-date=September 3, 2025}}
+|-
+! scope="row"| Croatian International Albums ([[Top of the Shops|HDU]])<ref>{{cite web |date=November 16, 2025 |title=Lista prodaje 46. tjedan 2025 |trans-title=Sales list Week 46 2025 |url=https://www.top-lista.hr/www/lista-prodaje-strano-46-tjedan-2025/ |publisher=[[Top of the Shops|HDU]] |language=hr |access-date=November 27, 2025 |archive-url=https://web.archive.org/web/20251127194847/https://www.top-lista.hr/www/lista-prodaje-strano-46-tjedan-2025/ |archive-date=November 27, 2025}}</ref>
+| 1
+|-
+{{album chart|Czech|14|year=2025|week=35|rowheader=true|access-date=September 1, 2025}}
+|-
+{{album chart|Denmark|5|artist=Stray Kids|album=Karma|rowheader=true|access-date=November 15, 2025}}
+|-
+{{album chart|Netherlands|3|artist=Stray Kids|album=Karma|rowheader=true|access-date=August 29, 2025}}
+|-
+{{album chart|Finland|11|artist=Stray-Kids|album=Karma|rowheader=true|access-date=September 20, 2025}}
+|-
+{{album chart|France|1|artist=Stray Kids|album=Karma|rowheader=true|access-date=February 20, 2026}}
+|-
+{{album chart|Germany|1|id=555600|artist=Stray Kids|album=Karma|rowheader=true|access-date=August 29, 2025}}
+|-
+! scope="row"| Greek Albums ([[IFPI Greece|IFPI]])<ref>{{cite web|url=http://www.ifpi.gr/charts_en.html|title=Official IFPI Charts Top-75 Albums Sales Chart (Combined) – Εβδομάδα: 38/2025|publisher=[[IFPI Greece]]|access-date=September 24, 2025|language=el|archive-url=https://web.archive.org/web/20250924060927/https://www.ifpi.gr/charts_el.html|archive-date=September 24, 2025|url-status=dead}}</ref>
+| 1
+|-
+{{album chart|Hungary|1|year=2025|week=35|rowheader=true|access-date=September 3, 2025}}
+|-
+! scope="row"| Icelandic Albums ([[Tónlistinn]])<ref>{{cite web|url=https://plotutidindi.is/tonlistinn/|title=Tónlistinn – Plötur: Streymi, spilun og sala viku 35. Birt 30. ágúst 2025 – Næst uppfært 6. september 2025.|language=is|publisher=Plötutíðindi|access-date=August 29, 2025|archive-url=https://web.archive.org/web/20250829163631/https://plotutidindi.is/tonlistinn/|archive-date=August 29, 2025|url-status=dead}}</ref>
+| 4
+|-
+{{album chart|Ireland2|52|artist=Stray Kids|rowheader=true|access-date=November 15, 2025}}
+|-
+! scope="row"| Irish Independent Albums ([[Irish Recorded Music Association|IRMA]])<ref>{{cite web|url=https://www.irma.ie//index.cfm?page=irish-charts&chart=Independent|title=Irish Independent Chart – Week 35 2025 – Week Ending 5 Sep 2025|publisher=[[Irish Recorded Music Association|IRMA]]|access-date=August 30, 2025}} ''Note: Select'' 29-Aug-25 ''on the date selector.''</ref>
+| 6
+|-
+! scope="row"| Italian Albums ([[Federazione Industria Musicale Italiana|FIMI]])<ref name="Italy">{{cite web|url=https://www.fimi.it/top-of-the-music/archivio-classifiche-settimanali/archivio-classifiche-per-settimana/?tipo=2&anno=2025&settimana=36|title=Album – Classifica settimanale WK 36 (dal 29.08.2025 al 04.09.2025)|publisher=[[Federazione Industria Musicale Italiana]]|language=it|access-date=September 6, 2025}}</ref>
+| 3
+|-
+{{album chart|Oricon|1|date=2025<!-- needs to stay YYYY-MM-DD -->-09-08|rowheader=true|access-date=September 3, 2025}}
+|-
+! scope="row"| Japanese Combined Albums ([[Oricon]])<ref>{{cite web |title=Oricon Top 50 Combined Albums: 2025-09-08 |url=https://www.oricon.co.jp/rank/coa/w/2025-09-08/ |publisher=[[Oricon]] |access-date=September 4, 2025 |language=ja |archive-url=https://web.archive.org/web/20250904210041/https://www.oricon.co.jp/rank/coa/w/2025-09-08/ |archive-date=September 4, 2025}}</ref>
+| 1
+|-
+! scope="row"| Japanese Hot Albums (''[[Billboard Japan]]'')<ref>{{cite web|url=https://billboard-japan.com/charts/detail?a=hot_albums&year=2025&month=09&day=01|title=Billboard Japan Hot Albums – Week of August 27, 2025|website=[[Billboard Japan]]|language=ja|access-date=August 28, 2025}}</ref>
+| 6
+|-
+! scope="row"| Lithuanian Albums ([[AGATA (organization)|AGATA]])<ref>{{cite web|url=https://www.agata.lt/naujienos/s35-4/|title=2025 35-os savaitės klausomiausi (Top 100)|publisher=[[AGATA (organization)|AGATA]]|language=lt|date=August 29, 2025|access-date=August 29, 2025}}</ref>
+| 9
+|-
+{{album chart|New Zealand|7|artist=Stray Kids|album=Karma|rowheader=true|access-date=November 15, 2025}}
+|-
+! scope="row"| Norwegian Albums ([[IFPI Norge]])<ref>{{cite web|url=https://topplista.no/charts/albums/2025-w35/|title=Album 2025 uke 35|publisher=[[IFPI Norge]]|access-date=August 29, 2025}}</ref>
+| 34
+|-
+{{album chart|Poland2|1|date=22.08.2025–28.08.2025|rowheader=true|access-date=September 4, 2025}}
+|-
+! scope="row"| Portuguese Albums ([[Associação Fonográfica Portuguesa|AFP]])<ref>{{cite web|url=https://audiogest.pt/uploads/files/file_2025-09-02-13-46-16.pdf|title=Top 200 Álbuns Semana 35 de 2025|page=2|publisher=[[Associação Fonográfica Portuguesa]]|access-date=September 3, 2025|language=pt-pt}}</ref><!--{{album chart|Portugal|1|artist=Stray Kids|album=Karma|rowheader=true|access-date=September 3, 2025}}</ref>Replace citation with the template if portuguesecharts.com is updated.-->
+| 1
+|-
+! scope="row"| Portuguese Albums ([[Associação Fonográfica Portuguesa|AFP]])<ref>{{cite web|url=https://audiogest.pt/uploads/files/file_2025-12-30-16-16-30.pdf|title=Top 200 Álbuns Semana 52 de 2025|page=2|publisher=[[Associação Fonográfica Portuguesa]]|access-date=December 31, 2025|language=pt-pt}}</ref><br />{{small|''Compact version''}}
+| 51
+|-
+{{album chart|Scotland|18|date=20250829|rowheader=true|access-date=August 30, 2025}}
+|-
+! scope="row"| Slovak Albums ([[International Federation of the Phonographic Industry|ČNS IFPI]])<ref>{{cite web|url=https://ifpicr.cz/hitparada/36?weekId=2979|title=Top 100 Slovak Albums|publisher=[[International Federation of the Phonographic Industry]]|access-date=September 4, 2025}}</ref>
+| 5
+|-
+! scope="row"| South Korean Albums ([[Circle Album Chart|Circle]])<ref name=circle>{{cite web|url=https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=34&hitYear=2025&termGbn=week&yearTime=3|title=Circle Album Chart –  Week 34 of 2025|website=[[Circle Chart]]|language=ko|access-date=August 28, 2025}}</ref>
+| 1
+|-
+{{album chart|Spain|6|artist=Stray Kids|album=Karma|rowheader=true|access-date=November 15, 2025}}
+|-
+{{album chart|Sweden|5|artist=Stray Kids|album=Karma|rowheader=true|access-date=November 15, 2025}}
+|-
+{{album chart|Switzerland|2|artist=Stray Kids|album=Karma|rowheader=true|access-date=September 1, 2025}}
+|-
+{{album chart|UK2|22|date=20250829|rowheader=true|access-date=August 30, 2025}}
+|-
+{{album chart|UKIndependent|32|date=20250829|rowheader=true|access-date=August 30, 2025}}
+|-
+{{album chart|Billboard200|1|artist=Stray Kids|rowheader=true|access-date=September 3, 2025}}
+|-
+{{album chart|BillboardWorld|1|artist=Stray Kids|rowheader=true|access-date=September 3, 2025}}
+|}
+{{col-2}}
+
+===Monthly charts===
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+|+ Monthly chart performance for ''Karma''
+! scope="col"| Chart (2025)
+! scope="col"| Position
+|-
+! scope="row"| Japanese Albums (Oricon)<ref>{{cite web |title=Oricon Top 50 Albums: 2025-08 |url=https://www.oricon.co.jp/rank/ja/m/2025-08/ |publisher=[[Oricon]] |access-date=September 10, 2025 |archive-url=https://web.archive.org/web/20250910051615/https://www.oricon.co.jp/rank/ja/m/2025-08/ |archive-date=September 10, 2025 |language=ja}}</ref>
+| 1
+|-
+! scope="row"| South Korean Albums (Circle)<ref>{{cite web|url=https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=08&hitYear=2025&termGbn=month&yearTime=3|title=Circle Album Chart – August 2025|website=[[Circle Chart]]|language=ko|access-date=September 11, 2025}}</ref>
+| 1
+|}
+
+===Year-end charts===
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+|+ 2025 year-end chart performance for ''Karma''
+! scope="col"| Chart (2025)
+! scope="col"| Position
+|-
+! scope="row"| Australian Albums (ARIA)<ref>{{cite web|url=https://www.aria.com.au/charts/2025/albums-chart|title=ARIA Top 100 Albums Chart for 2025|publisher=[[Australian Recording Industry Association]]|access-date=January 12, 2026}}</ref>
+| 96
+|-
+! scope="row"| Austrian Albums (Ö3 Austria)<ref>{{cite web|url=https://oe3.orf.at/m/charts/stories/3051413/|title=Ö3 Austria Top40 Jahrescharts 2025: Longplay|publisher=[[Ö3 Austria Top 40]]|language=de|access-date=December 30, 2025}}</ref>
+| 7
+|-
+! scope="row"| Belgian Albums (Ultratop Flanders)<ref>{{cite web|url=https://www.ultratop.be/nl/annual.asp?year=2025&cat=a|title=Jaaroverzichten 2025|publisher=[[Ultratop]]|language=nl|access-date=January 9, 2026}}</ref>
+| 31
+|-
+! scope="row"| Belgian Albums (Ultratop Wallonia)<ref>{{cite web|url=https://www.ultratop.be/fr/annual.asp?year=2025&cat=a|title=Rapports annuels 2025|publisher=[[Ultratop]]|language=fr|access-date=January 9, 2026}}</ref>
+| 45
+|-
+! scope="row"| Croatian International Albums (HDU)<ref>{{cite web|url=https://www.top-lista.hr/www/download/top-lista-prodaje-strano-godisnja-lista-2025/?wpdmdl=84107|title=Inozemna izdanja – Godišnja lista 2025|publisher=[[Top lista]]|access-date=February 3, 2026|language=hr}}</ref>
+| 16
+|-
+! scope="row"| French Albums (SNEP)<ref>{{cite web|url=https://snepmusique.com/wp-content/uploads/2025/12/202552-200-Albums-YTD-SNEP.xlsx-Top-200-Albums.pdf|title=200 Albums Cumul YTD (27/12/2024 – 25/12/2025)|publisher=[[Syndicat National de l'Édition Phonographique]]|language=fr|access-date=December 30, 2025}}</ref>
+| 47
+|-
+! scope="row"| German Albums (Offizielle Top 100)<ref>{{cite web|url=https://www.offiziellecharts.de/charts/album-jahr/for-date-2025|title=Offizielle Deutsche Charts – Top 100 Album-Jahrescharts – 2025|publisher=[[GfK Entertainment]]|language=de|access-date=December 14, 2025}}</ref>
+| 31
+|-
+! scope="row"| Global Albums ([[International Federation of the Phonographic Industry|IFPI]])<ref name=ifpi2025>{{cite web |title=Taylor Swift's The Life of a Showgirl named IFPI's Official Biggest-Selling Global Album of the Year 2025 |url=https://www.ifpi.org/taylor-swifts-the-life-of-a-showgirl-named-ifpis-official-biggest-selling-global-album-of-the-year-2025/ |publisher=[[IFPI]] |access-date=February 20, 2026 |date=February 20, 2026}}</ref>
+| 6
+|-
+! scope="row"| Hungarian Albums (MAHASZ)<ref>{{cite web|url=https://slagerlistak.hu/archivum/eves-osszesitett-slagerlistak/album/2025|title=Album Top 100 – digitális és fizikai értékesítés alapján – 2025|publisher=MAHASZ|access-date=January 29, 2026|url-status=live|archive-url=https://web.archive.org/web/20260129101832/https://slagerlistak.hu/archivum/eves-osszesitett-slagerlistak/album/2025|archive-date=January 29, 2026|language=hu}}</ref>
+| 13
+|-
+! scope="row"| Japanese Albums (Oricon)<ref>{{cite web |title=Oricon Top 100 Albums: 2025 |url=https://www.oricon.co.jp/rank/ja/y/2025/p/2/ |publisher=[[Oricon]] |access-date=December 17, 2025 |archive-url=https://web.archive.org/web/20251217091217/https://www.oricon.co.jp/rank/ja/y/2025/p/2/ |archive-date=December 17, 2025}}</ref>
+| 15
+|-
+! scope="row"| Japanese Download Albums (''Billboard Japan'')<ref>{{cite web|url=https://www.billboard-japan.com/charts/detail?a=dlalbums_year&year=2025|title=Billboard Japan Download Albums – 2025 Year-End|website=[[Billboard Japan]]|language=ja|access-date=December 5, 2025}}</ref>
+| 49
+|-
+! scope="row"| Polish Albums (ZPAV)<ref>{{cite web|url=https://www.olis.pl/summary/podsumowania/2025-roczne-albumy|title=Podsumowanie roku 2025 – albumy|publisher=[[Polish music charts|OLiS]]. [[Polish Society of the Phonographic Industry]]|language=pl|access-date=February 10, 2026}}</ref>
+| 75
+|-
+! scope="row"| South Korean Albums (Circle)<ref>{{cite web|url=https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=2025&hitYear=2025&termGbn=year&yearTime=3|title=Circle Album Chart – 2025|website=[[Circle Chart]]|language=ko|access-date=January 9, 2026}}</ref>
+| 1
+|-
+! scope="row"| Swiss Albums (Schweizer Hitparade)<ref>{{cite web|url=https://hitparade.ch/charts/jahreshitparade/alben|title=Schweizer Jahreshitparade 2025|website=hitparade.ch|language=de|access-date=December 29, 2025|archive-date=December 28, 2025|archive-url=https://web.archive.org/web/20251228150741/https://hitparade.ch/charts/jahreshitparade/alben|url-status=dead}}</ref>
+| 48
+|-
+! scope="row"| US ''Billboard'' 200<ref>{{Cite web|url=https://www.billboard.com/charts/year-end/2025/top-billboard-200-albums/|title=Billboard 200 Albums – Year-End 2025|magazine=[[Billboard (magazine)|Billboard]]|access-date=December 10, 2025}}</ref>
+| 128
+|-
+! scope="row"| US World Albums (''Billboard'')<ref>{{cite magazine|url=https://www.billboard.com/charts/year-end/2025/world-albums/|title=World Albums – Year-End 2025|magazine=[[Billboard (magazine)|Billboard]]|access-date=December 11, 2025}}</ref>
+| 2
+|}
+
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+|+ 2026 year-end chart performance for ''Karma''
+! scope="col"| Chart (2026)
+! scope="col"| Position
+|-
+! scope="row"| Japanese Albums (Oricon)<ref>{{cite web |title=Oricon Top 100 Albums: 2026 |url=https://www.oricon.co.jp/rank/ja/y/2026/p/9/ |publisher=[[Oricon]] |access-date=December 29, 2026 |archive-url=https://web.archive.org/web/20261229051641/https://www.oricon.co.jp/rank/ja/y/2026/p/9/ |archive-date=December 29, 2026 |language=ja}}</ref>
+| 84
+|-
+! scope="row"| US [[Top Album Sales]] (''Billboard'')<ref>{{cite magazine|url=https://www.billboard.com/charts/year-end/2026/top-album-title-sales/|title=Top Album Sales – Year-End 2026|magazine=[[Billboard (magazine)|Billboard]]|access-date=December 4, 2026}}</ref>
+| 24
+|-
+! scope="row"| US World Albums (''Billboard'')<ref>{{cite magazine|url=https://www.billboard.com/charts/year-end/2026/world-albums/|title=World Albums – Year-End 2026|magazine=[[Billboard (magazine)|Billboard]]|access-date=December 4, 2026}}</ref>
+| 7
+|}
+{{col-end}}
+
+==Certifications and sales==
+{{Certification Table Top|caption=Certifications and sales for ''Karma''}}
+{{Certification Table Entry|region=France|artist=Stray Kids|title=Karma|award=Gold|certyear=2025|type=album|access-date=September 23, 2025}}
+{{Certification Table Entry|region=South Korea|type=album|artist=Stray Kids|title=Karma|award=Million|number=3|certyear=2025|certmonth=9|access-date=October 14, 2025}}
+{{Certification Table Entry|region=South Korea|type=album|artist=Stray Kids|title=Karma (Nemo)|award=Platinum|certyear=2025|certmonth=9|access-date=October 14, 2025|note=Nemo}}
+{{Certification Table Entry|region=United States|type=album|artist=Stray Kids|title=Karma|award=Gold|certyear=2025|relyear=2025|access-date=November 26, 2025}}
+{{Certification Table Summary}}
+{{Certification Table Entry|region=Worldwide ([[International Federation of the Phonographic Industry|IFPI]])|nocert=yes|salesamount=3,490,000|salesref=<ref name=ifpi2025/>}}
+{{Certification Table Bottom|nosales=true|streaming=true}}
+
+==Release history==
+{| class="wikitable plainrowheaders"
+|+ Release dates and formats for ''Karma''
+! scope="col" | Region
+! scope="col" | Date
+! scope="col" | Format
+! scope="col" | Version
+! scope="col" | Label
+! scope="col" | {{Ref.}}
+|-
+! scope="row" rowspan="2" | Various
+| rowspan="5" | August 22, 2025
+| {{hlist|[[Music download|Digital download]]|[[Streaming media|streaming]]}}
+| Standard
+| rowspan="5" | {{hlist|[[JYP Entertainment|JYP]]|[[Republic Records|Republic]]}}
+| style="text-align:center" | <ref>{{cite web |title=Stray Kids(스트레이 키즈) "KARMA" Released Online |url=https://straykids.jype.com/Default/NoticeView?AnSeq=6848 |website=Stray Kids Official Website |access-date=August 23, 2025 |language=ko |date=August 22, 2025}}</ref>
+|-
+| [[Compact disc|CD]]
+| {{hlist|Limited|standard}}
+| style="text-align:center" | <ref>Citations concerning ''Karma'' CD release formats:
+* {{cite web |title=Stray Kids(스트레이 키즈) "KARMA" DETAILED ALBUM PREVIEW KARMA VER. (LIMITED) |url=https://straykids.jype.com/Default/NoticeView?AnSeq=6827 |website=Stray Kids Official Website |access-date=August 23, 2025 |language=ko |date=August 14, 2025}}
+* {{cite web |title=Stray Kids(스트레이 키즈) "KARMA" DETAILED ALBUM PREVIEW CEREMONY VER. / HOORAY VER. |url=https://straykids.jype.com/Default/NoticeView?AnSeq=6828 |website=Stray Kids Official Website |access-date=August 23, 2025 |language=ko |date=August 14, 2025}}
+* {{cite web |title=Stray Kids(스트레이 키즈) "KARMA" DETAILED ALBUM PREVIEW ACCORDION VER. |url=https://straykids.jype.com/Default/NoticeView?AnSeq=6829 |website=Stray Kids Official Website |access-date=August 23, 2025 |language=ko |date=August 14, 2025}}
+* {{cite web |title=Stray Kids(스트레이 키즈) "KARMA" DETAILED ALBUM PREVIEW COMPACT VER. |url=https://straykids.jype.com/Default/NoticeView?AnSeq=6830 |website=Stray Kids Official Website |access-date=August 23, 2025 |language=ko |date=August 14, 2025}}</ref>
+|-
+! scope="row" | South Korea
+| Nemo
+| ''SKZoo''
+| style="text-align:center" | <ref>{{cite web |title=Stray Kids(스트레이 키즈) "KARMA" DETAILED ALBUM PREVIEW SKZOO VER. |url=https://straykids.jype.com/Default/NoticeView?AnSeq=6831 |website=Stray Kids Official Website |access-date=August 23, 2025 |language=ko |date=August 14, 2025}}</ref>
+|-
+! scope="row" rowspan="2" | United States
+| [[Phonograph record|Vinyl]]
+| Vinyl
+| style="text-align:center" | <ref>{{cite web |title=Stray Kids(스트레이 키즈) "KARMA" DETAILED ALBUM PREVIEW VINYL |url=https://straykids.jype.com/Default/NoticeView?AnSeq=6832 |website=Stray Kids Official Website |access-date=August 23, 2025 |language=ko |date=August 14, 2025}}</ref>
+|-
+| Digital download
+| Exclusive digital
+| style="text-align:center" | <ref>Citations concerning ''Karma'' exclusive digital release formats:
+* {{cite web |title=KARMA - EXCLUSIVE DIGITAL VER. (BANG CHAN & SEUNGMIN) |url=https://straykidsshop.com/products/karma-exclusive-digital-ver-bang-chan-seungmin |website=Stray Kids Official Store |access-date=August 19, 2025 |archive-url=https://web.archive.org/web/20250819155152/https://straykidsshop.com/products/karma-exclusive-digital-ver-bang-chan-seungmin |archive-date=August 19, 2025}}
+* {{cite web |title=KARMA - EXCLUSIVE DIGITAL VER. (LEE KNOW & I.N) |url=https://straykidsshop.com/products/karma-exclusive-digital-ver-lee-know-i-n |website=Stray Kids Official Store |access-date=August 19, 2025 |archive-url=https://web.archive.org/web/20250819155221/https://straykidsshop.com/products/karma-exclusive-digital-ver-lee-know-i-n |archive-date=August 19, 2025}}
+* {{cite web |title=KARMA - EXCLUSIVE DIGITAL VER. (CHANGBIN & HYUNJIN) |url=https://straykidsshop.com/products/karma-exclusive-digital-ver-changbin-hyunjin |website=Stray Kids Official Store |access-date=August 19, 2025 |archive-url=https://web.archive.org/web/20250819155248/https://straykidsshop.com/products/karma-exclusive-digital-ver-changbin-hyunjin |archive-date=August 19, 2025}}
+* {{cite web |title=KARMA - EXCLUSIVE DIGITAL VER. (HAN & FELIX) |url=https://straykidsshop.com/products/karma-exclusive-digital-ver-han-felix |website=Stray Kids Official Store |access-date=August 19, 2025 |archive-url=https://web.archive.org/web/20250819155229/https://straykidsshop.com/products/karma-exclusive-digital-ver-han-felix |archive-date=August 19, 2025}}</ref>
+|}
+
+==See also==
+* [[List of Billboard 200 number-one albums of 2025|List of ''Billboard'' 200 number-one albums of 2025]]
+* [[List of Circle Album Chart number ones of 2025]]
+* [[List of number-one albums of 2025 (Belgium)]]
+* [[List of number-one albums of 2025 (Portugal)]]
+* [[List of number-one hits of 2025 (Austria)]]
+* [[List of number-one hits of 2025 (France)]]
+* [[List of number-one hits of 2025 (Germany)]]
+* [[List of Oricon number-one albums of 2025]]
+
+==References==
+{{reflist}}
+
+{{Stray Kids}}
+{{Asia Artist Awards Grand Award Winners}}
+{{Golden Disc Award for Album of the Year}}
+{{MAMA Award for Album of the Year}}
+
+{{Authority control}}
+
+[[Category:2020s Korean-language albums]]
+[[Category:2025 albums]]
+[[Category:JYP Entertainment albums]]
+[[Category:Republic Records albums]]
+[[Category:Stray Kids albums]]

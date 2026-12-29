@@ -1,0 +1,5 @@
+import sharp from 'sharp';import fs from 'fs';
+const fs_=fs.readdirSync('research/photos').filter(f=>!f.startsWith('group'));const W=230,H=310,C=8;const comp=[];
+for(const [i,f] of fs_.entries()){const b=await sharp('research/photos/'+f).resize(W-6,H-6,{fit:'contain',background:'#222'}).composite([{input:Buffer.from(`<svg width="220" height="22"><rect width="220" height="22" fill="#000"/><text x="4" y="16" fill="#fff" font-size="14">${f}</text></svg>`),gravity:'southwest'}]).png().toBuffer();comp.push({input:b,left:(i%C)*W,top:Math.floor(i/C)*H})}
+await sharp({create:{width:W*C,height:H*Math.ceil(fs_.length/C),channels:3,background:'#444'}}).composite(comp).jpeg({quality:80}).toFile('research/sheet.jpg');
+const g=fs.readdirSync('research/photos').filter(f=>f.startsWith('group'));await sharp({create:{width:1200,height:1160,channels:3,background:'#444'}}).composite([{input:await sharp('research/photos/'+g[0]).resize(1200).toBuffer(),left:0,top:0},{input:await sharp('research/photos/'+g[1]).resize(1200).toBuffer(),left:0,top:600}]).jpeg().toFile('research/sheetg.jpg')

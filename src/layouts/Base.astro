@@ -1,0 +1,62 @@
+---
+import '@fontsource-variable/archivo/wdth.css';
+import '@fontsource/black-han-sans/400.css';
+import '../styles/global.css';
+import { ClientRouter } from 'astro:transitions';
+interface Props { title: string; description?: string; tint?: string; tintInk?: string; }
+const { title, description = 'Nieoficjalne archiwum Stray Kids po polsku: członkowie, solowe projekty, wydania i piosenki z tłumaczeniami tytułów i omówieniem treści.', tint, tintInk } = Astro.props;
+const path = Astro.url.pathname;
+const nav: [string, string, string][] = [
+  ['/zespol/', 'Zespół', 'M4 20V9m4 11V5m4 15V8m4 12V4m4 16V10'],
+  ['/czlonkowie/', 'Członkowie', 'M12 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm-8 10c0-4.4 3.6-7 8-7s8 2.6 8 7'],
+  ['/solo/', 'Solo', 'M12 15a4 4 0 0 0 4-4V6a4 4 0 0 0-8 0v5a4 4 0 0 0 4 4Zm-7-4a7 7 0 0 0 14 0M12 18v4'],
+  ['/wydania/', 'Wydania', 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Zm0-6.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z'],
+  ['/piosenki/', 'Piosenki', 'M9 18a3 3 0 1 1-2-2.8V5l13-2v12.5M20 16a3 3 0 1 1-2-2.8'],
+];
+---
+<!doctype html>
+<html lang="pl" style={tint ? `--tint:${tint};--tint-ink:${tintInk}` : undefined}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{title === 'SKZ Archiwum' ? 'SKZ Archiwum: Stray Kids po polsku' : `${title} · SKZ Archiwum`}</title>
+    <meta name="description" content={description} />
+    <meta name="theme-color" content={tint ?? '#e9ebef'} />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/icon-192.png" />
+    <link rel="preconnect" href="https://is1-ssl.mzstatic.com" />
+    <ClientRouter />
+  </head>
+  <body>
+    <a class="skip" href="#tresc">Przejdź do treści</a>
+    <header class="top">
+      <a class="brand" href="/" aria-label="SKZ Archiwum, strona główna">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M1 6h3v20H1zM5 9h3v17H5zM9 4h3v22H9zM13 8h3v18h-3zM17 11h3v15h-3zM25 7h3v19h-3zM29 10h2v16h-2z" /><path fill="var(--accent)" d="M21 3h3v23h-3z" /></svg>
+        <span>SKZ Archiwum</span>
+      </a>
+      <nav aria-label="Główna nawigacja">
+        {nav.map(([href, label, d]) => (
+          <a href={href} aria-current={path.startsWith(href) ? 'page' : undefined}>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d={d} /></svg><span>{label}</span>
+          </a>
+        ))}
+      </nav>
+    </header>
+    <main id="tresc"><slot /></main>
+    <footer class="foot">
+      <p>Nieoficjalna strona fanowska. Nie jest związana z JYP Entertainment ani z zespołem.</p>
+      <p><a href="/zrodla/">Źródła, autorzy zdjęć i prawa autorskie</a></p>
+    </footer>
+    <div class="player" id="player" transition:persist hidden>
+      <button type="button" class="p-toggle" data-toggle aria-label="Pauza"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M7 4l13 8-13 8z" /><path class="i-pause" d="M6 4h4v16H6zM14 4h4v16h-4z" /></svg></button>
+      <div class="p-info"><a data-p-title href="/piosenki/"></a><span data-p-by></span></div>
+      <div class="p-bar" aria-hidden="true"><i data-p-bar></i></div>
+      <a class="p-store" data-p-store target="_blank" rel="noopener">30 s z Apple Music</a>
+      <button type="button" class="p-close" data-close aria-label="Zamknij odtwarzacz"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" /></svg></button>
+      <audio preload="none"></audio>
+    </div>
+    <p class="toast" id="toast" role="status" transition:persist></p>
+    <script>import '../scripts/app';</script>
+  </body>
+</html>

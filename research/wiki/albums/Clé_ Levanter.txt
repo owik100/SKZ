@@ -1,0 +1,211 @@
+{{Infobox album
+| name         = Clé: Levanter
+| type         = EP
+| artist       = [[Stray Kids]]
+| cover        = File:Stray Kids - Clé Levanter.jpg
+| alt          = 
+| caption      = Digital cover
+| released     = December 9, 2019
+| genre        = {{flatlist|
+* [[Hip hop music|Hip-hop]]
+* [[Electronic dance music|EDM]]
+* [[K-pop]]
+}}
+| recorded     = 2019
+| studio       = {{flatlist|
+* The Vibe Studio
+* RCAVE Sound
+* W Sound
+* Ji-sang’s Studio
+* Ingrid Studio
+* 821 Sound
+}}
+| length       = 27:20
+| language     = {{hlist|Korean|English}}
+| label        =
+* [[JYP Entertainment|JYP]]
+* [[Dreamus]]
+| producer     =
+* [[Stray Kids|3Racha]]
+* Cook Classics
+* Lorenzo Cosi
+* Crash Cove
+* [[DallasK]]
+* Hong Ji-sang
+* Josh Wei
+* Nick Lee
+* Henrik Nordenback
+* [[Matthew Tishler]]
+* YK Koi
+| prev_title   = [[Clé 2: Yellow Wood]]
+| prev_year    = 2019
+| next_title   = [[Step Out of Clé]]
+| next_year    = 2020
+| misc         = {{Singles
+ | name        = Clé: Levanter
+ | type        = ep
+ | single1     = Double Knot
+ | single1date = October 9, 2019
+ | single2     = Astronaut
+ | single2date = November 14, 2019
+ | single3     = Levanter
+ | single3date = December 9, 2019
+}}
+}}
+
+'''''Clé: Levanter''''' (stylized as '''''Clé : LEVANTER''''') is the fifth extended play (sixth overall) by [[South Korea]]n boy group [[Stray Kids]]. It was released on December 9, 2019, by [[JYP Entertainment]] and distributed through [[Iriver Inc|Dreamus]]. The EP spawned three [[Single (music)|singles]]. Its [[lead single]], "Double Knot", was released on October 9, 2019, followed by "Astronaut" on November 14, 2019, and the title track "Levanter" on the same day as the EP released date.
+
+The EP was originally set to be released on November 25, 2019, but was delayed to December 9, 2019, due to member Woojin's departure from the group on October 27, 2019.<ref>{{cite web|title=안녕하세요, JYPE입니다.|url=https://fans.jype.com/BoardView?BoardName=NOTICE_SK&Num=434&DivisionId=&SearchField=&SearchQuery=|website=JYP Fans|access-date=October 27, 2019}}</ref> Woojin's departure resulted in the group having to re-record the songs on the EP without Woojin's voice as well as having to re-organize the choreographies shortly before the album drop.
+
+== Background ==
+On the half of October with the success of its lead single of "Double Knot", JYP announced that the group will held Olympic Hall starting November 23–24, with their upcoming mini-album ''Clé: Levanter'' will be released on November 25.
+
+Following Woojin's departure was announced on October 27, the release date was pushed back to December as a result. Concept teasers were released on November 27 following the music video teasers on December 6–7 and the full music video release on December 9.
+
+== Commercial performance ==
+''Clé: Levanter'' was a success in term of album sales, debuting atop the [[Gaon Album Chart]] and topping the chart for two consecutive weeks. The EP became the second best-selling album for the December issue of Gaon Monthly Album Chart with 182,300 copies sold.<ref>{{Cite web|title=2019년 12월 Album Chart|url=http://gaonchart.co.kr/main/section/chart/album.gaon?nationGbn=T&serviceGbn=&targetTime=12&hitYear=2019&termGbn=month|website=Gaon|language=ko}}</ref> The EP also charted at number 30 of Gaon Year-End Album Chart for 2019, became the best-selling album of the group in 2019.<ref>{{Cite web|title=2019년 Album Chart|url=http://gaonchart.co.kr/main/section/chart/album.gaon?nationGbn=T&serviceGbn=&termGbn=year&hitYear=2019|website=Gaon|language=ko}}</ref>
+
+== Track listing ==
+{{Track listing
+| all_writing = 
+| extra_column = Arrangement
+| lyrics1 = {{hlist|3Racha{{efn|Normally in track's credit, 3Racha is separated as Bang Chan (3Racha), Changbin (3Racha), and Han (3Racha).}}}}
+| lyrics2 = {{hlist|3Racha}}
+| lyrics3 = {{hlist|3Racha|[[J.Y. Park "The Asiansoul"]]|Herz Analog}}
+| lyrics4 = {{hlist|3Racha}}
+| lyrics5 = {{hlist|3Racha}}
+| lyrics6 = Han (3Racha)
+| lyrics7 = {{hlist|3Racha}}
+
+| music1 = {{hlist|3Racha|[[Matthew Tishler]]|Andrew Underberg|Crash Cove}}
+| music2 = {{hlist|3Racha|Nick Furlong|[[DallasK|Dallas Koehlke]]}}
+| music3 = {{hlist|3Racha|Hong Ji-sang}}
+| music4 = {{hlist|Christian Fast|Henrik Nordenback|Albin Nordqvist}}
+| music5 = {{hlist|3Racha|Lorenzo Cosi|YK Koi}}
+| music6 = {{hlist|Han (3Racha)|Nicholas Lee|Joshua Wei}}
+| music7 = {{hlist|3Racha|Cook Classics}}
+
+| extra1 = {{hlist|Matthew Tishler|Crash Cove}}
+| extra2 = {{hlist|DallasK|Bang Chan (3Racha)}}
+| extra3 = Hong Ji-sang
+| extra4 = Henrik Nordenback
+| extra5 = {{hlist|Lorenzo Cosi|YK Koi}}
+| extra6 = {{hlist|Nicholas Lee|Joshua Wei}}
+| extra7 = Cook Classics
+
+| headline = Clé: Levanter {{nobold|– Digital EP}}
+| all_lyrics = 
+| title1 = Stop
+| length1 = 3:10
+| title2 = Double Knot
+| length2 = 3:10
+| title3 = Levanter
+| note3 = 바람{{efn|''Baram'' {{abbreviation|lit.|literally}} "Wind"}}
+| length3 = 3:16
+| title4 = Booster
+| length4 = 3:41
+| title5 = Astronaut
+| length5 = 2:59
+| title6 = Sunshine
+| length6 = 3:42
+| title7 = You Can Stay
+| length7 = 3:28
+| total_length = 23:25
+}}
+
+{{Track listing
+| all_writing = 
+| title8 = Mixtape #5
+| extra8 = {{hlist|Edmmer|ALOM}}
+| music8 = {{hlist|Stray Kids}}
+| extra_column = Arrangement
+| lyrics8 = {{hlist|Stray Kids}}
+| length8 = 3:54
+| total_length = 27:16
+| headline = Clé: Levanter {{nobold|– Physical EP bonus track}}
+}}
+
+==Charts==
+{{col-begin}}
+{{col-2}}
+
+===Weekly charts===
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+! scope="col"| Chart (2019–2021)
+! scope="col"| Peak<br />position
+|-
+{{album chart|Flanders|132|artist=Stray Kids|album=Clé: Levanter|rowheader=true|access-date=July 11, 2021}}
+|-
+{{album chart|Wallonia|138|artist=Stray Kids|album=Clé: Levanter|rowheader=true|access-date=December 17, 2020}}
+|-
+{{album chart|Hungary|15|year=2020|week=19|rowheader=true|accessdate=July 14, 2021}}
+|-
+{{album chart|Oricon|17|date=2019-12-30|rowheader=true|access-date=July 8, 2020}}
+|-
+! scope="row"| Japanese Combined Albums ([[Oricon]])<ref>{{cite web |title=Stray Kidsの合算アルバム売上 |url=https://www.oricon.co.jp/prof/715375/rank/coa/ |publisher=[[Oricon]] |access-date=August 12, 2023 |language=ja}}</ref>
+| 20
+|-
+! scope="row"| Japanese Download Albums ([[Billboard (magazine)|''Billboard'']])<ref>{{cite web|url=http://www.billboard-japan.com/charts/detail?a=dlalbums&year=2019&month=12&day=23|title=Download Albums [ 2019/12/23 付け ]|website=Billboard Japan|language=ja|accessdate=November 4, 2020}}</ref>
+|67
+|-
+{{album chart|Spain|85|artist=Stray Kids|album=Clé: Levanter|rowheader=true|access-date=July 16, 2023}}
+|-
+! scope="row"| South Korean Albums ([[Gaon Album Chart|Gaon]])<ref>{{Cite web|title=2019년 51주차 Album Chart|url=http://gaonchart.co.kr/main/section/chart/album.gaon?nationGbn=T&serviceGbn=&targetTime=51&hitYear=2019&termGbn=week|url-status=live|archive-url=https://web.archive.org/web/20191226020400/http://gaonchart.co.kr/main/section/chart/album.gaon?nationGbn=T&serviceGbn=&targetTime=51&hitYear=2019&termGbn=week |archive-date=December 26, 2019 |access-date=December 26, 2019|website=[[Gaon Chart]]}}</ref>
+|1
+|-
+{{album chart|UKDigital|86|date=20191213|rowheader=true|access-date=December 17, 2020}}
+|-
+{{album chart|BillboardHeatseekers|18|artist=Stray Kids|rowheader=true|access-date=May 23, 2021}}
+|-
+{{album chart|BillboardWorld|9|artist=Stray Kids|rowheader=true|access-date=May 23, 2021}}
+|}
+{{col-2}}
+
+===Year-end charts===
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+|-
+! scope="col" | Chart (2019)
+! scope="col" | Position
+|-
+! scope="row" | Hungarian Albums (MAHASZ)<ref>{{cite web |title=Összesített album- és válogatáslemez-lista - eladási darabszám alapján |url=https://slagerlistak.hu/archivum/eves-osszesitett-listak/album_db/2020 |publisher=[[Association of Hungarian Record Companies|MAHASZ]] |access-date=September 19, 2021 |language=hu}}</ref>
+| 79
+|-
+! scope="row"| South Korean Albums (Gaon)<ref>{{cite web|url=http://gaonchart.co.kr/main/section/chart/album.gaon?nationGbn=T&serviceGbn=&termGbn=year&hitYear=2019|title=2019년 Album Chart|website=Gaon|access-date=December 21, 2020|url-status=live|archive-url=https://web.archive.org/web/20200808094159/http://www.gaonchart.co.kr:80/main/section/chart/album.gaon?nationGbn=T&serviceGbn=&termGbn=year&hitYear=2019 |archive-date=2020-08-08 }}</ref>
+| 30
+|}
+
+{{col-end}}
+
+==Certifications==
+{{Certification Table Top|caption=Certifications for ''Clé: Levanter''}}
+{{Certification Table Entry|region=South Korea|type=album|title=Clé: Levanter|artist=Stray Kids|award=Platinum|number=2|relyear=2019|certyear=2025|accessdate=September 16, 2025}}
+{{Certification Table Bottom|nosales=true}}
+
+== Accolades ==
+{| class="wikitable" style="text-align:center;"
+|+Music program wins
+! style="width:140px;" |Song
+! style="width:200px;" |Program
+! style="width:150px;" |Date
+! {{abbr|Ref.|Reference}}
+|-
+|"Levanter"
+|''[[M Countdown]]'' ([[Mnet (TV channel)|Mnet]])
+|December 19, 2019
+|<ref>{{Cite web|last=Aram|first=Jeon|date=December 20, 2019|script-title=ko:스트레이 키즈, 신곡 '바람'으로 '엠카' 1위…"음악방송 접수 시작"|trans-title=Stray Kids, 'M Countdown' 1st place with new song 'Levanter'... "Starting to receive music broadcasting wins"|url=https://n.news.naver.com/entertain/article/311/0001089351|archive-url=|archive-date=|access-date=November 6, 2020|website=X Sports News|language=ko|via=Naver}}</ref>
+|}
+
+== Notes ==
+{{notelist}}
+
+== References ==
+{{reflist}}
+
+{{Stray Kids}}
+{{Authority control}}
+
+[[Category:2019 EPs]]
+[[Category:JYP Entertainment EPs]]
+[[Category:IRiver EPs]]
+[[Category:Korean-language EPs]]
+[[Category:Stray Kids EPs]]

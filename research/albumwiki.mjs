@@ -1,0 +1,7 @@
+import fs from 'node:fs';import {strip} from './strip.mjs';
+const T=['Mixtape (Stray Kids EP)','I Am Not','I Am Who','I Am You (EP)','Clé 1: Miroh','Clé 2: Yellow Wood','Clé: Levanter','Go Live (Stray Kids album)','In Life (album)','All In (Stray Kids EP)','Noeasy','Christmas EveL','Oddinary','Circus (Stray Kids EP)','Maxident','SKZ-Replay','The Sound (Stray Kids album)','5-Star (album)','Rock-Star','Ate (EP)','Giant (Stray Kids album)','Hop (Stray Kids album)','Mixtape: Dominate','Hollow (EP)','Karma (Stray Kids album)','Do It (Stray Kids EP)','SKZ-Replay 2026 Pt.1','This & That (EP)','Suiatsu','SKZ-Replay 2026 Pt.2','Social Path / Super Bowl (Japanese Ver.)','SKZ2020','SKZ2021',"Know (EP)"];
+fs.mkdirSync('wiki/albums',{recursive:true});const src=fs.readFileSync('wiki/Stray_Kids_discography.txt','utf8')+fs.readFileSync('wiki/Lee_Know.txt','utf8');
+// resolve titles through the API in one request
+const r=await (await fetch('https://en.wikipedia.org/w/api.php?format=json&formatversion=2&action=query&redirects=1&prop=revisions&rvprop=content&rvslots=main&titles='+encodeURIComponent(T.join('|')),{headers:{'User-Agent':'OfflineFanSiteBuilder/1.0'}})).json();
+for(const p of r.query.pages){const c=p.revisions?.[0].slots.main.content;console.log(p.title,c?c.length:'MISSING');if(c)fs.writeFileSync('wiki/albums/'+p.title.replace(/[\/:?]/g,'_')+'.txt',c)}
+console.log([...src.matchAll(/\[\[([^\]|]*(?:EP|album|mixtape|single)\))/g)].map(m=>m[1]).filter((x,i,a)=>a.indexOf(x)==i).join('; '))

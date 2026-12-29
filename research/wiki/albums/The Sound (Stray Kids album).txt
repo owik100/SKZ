@@ -1,0 +1,374 @@
+{{Infobox album
+| name         = The Sound
+| type         = studio
+| artist       = [[Stray Kids]]
+| cover        = Stray Kids - The Sound.png
+| alt          = Close-ups of Stray Kids members' every hand while playing a musical instrument, showing the album's logo in the center of the image.
+| caption      = Regular and digital cover
+| released     = February 22, 2023
+| studio       = 
+* [[JYP Entertainment|JYPE]] (Seoul)
+* Channie's "Room" (Seoul)
+| genre        = [[J-pop]]
+| length       = 32:38
+| language     = {{hlist|Japanese|English}}
+| label        = [[Epic Records Japan|Epic Japan]]
+| producer     = 
+* [[3Racha]]
+* Zack Djurich
+* Kyle Reynolds
+* Frants
+* Versachoi
+* Nickko Young
+* Raphael
+* Daviid
+* Yosia
+* HotSauce
+* Jun2
+| prev_title   = [[SKZ-Replay]]
+| prev_year    = 2022
+| next_title   = [[5-Star (Stray Kids album)|5-Star]]
+| next_year    = 2023
+| misc         = {{Singles
+ | name        = The Sound
+ | type        = studio
+ | single1     = [[Scars (Stray Kids song)|Scars]]" / "[[Thunderous|Thunderous (Japanese ver.)]]
+ | single1date = October 13, 2021
+ | single2     = [[Case 143|Case 143 (Japanese ver.)]]
+ | single2date = December 15, 2022
+ | single3     = [[The Sound (Stray Kids song)|The Sound]]
+ | single3date = January 28, 2023
+}}
+}}
+
+'''''The Sound''''' is the debut Japanese-language studio album and third overall by South Korean boy band [[Stray Kids]]. It was released on February 22, 2023, through [[Epic Records Japan]], eight months after their second Japanese-language EP ''[[Circus (EP)|Circus]]'' (2022). Centered on an [[orchestra]] theme and the group's own unique music concept, the album consists of ten tracks, preceded by "[[Scars (Stray Kids song)|Scars]]",  the Japanese versions of "[[Thunderous]]" and "[[Case 143]]", and the [[The Sound (Stray Kids song)|title track]]. ''The Sound'' debuted atop [[Oricon Albums Chart]] for the first time, and ''[[Billboard Japan]]'' Hot Albums.
+
+==Background and release==
+
+After the release of the Japanese version of "[[Case 143]]" on December 15, 2022,<ref>{{cite news |last1=Shin |first1=Min-hee |title=Stray Kids set to release first full-length Japanese album on Feb. 22 |url=https://www.koreajoongangdaily.com/entertainment/stray-kids-set-to-release-first-fulllength-japanese-album-on-feb-22/11264484 |access-date=January 16, 2023 |work=[[Korea JoongAng Daily]] |date=December 23, 2022}}</ref> Stray Kids first announced their debut Japanese studio album via a trailer on December 23, 2022, scheduled for release on February 22 next year.<ref>{{cite news |title=Stray Kidsの日本1stアルバム発売 オフラインの2ショット撮影会も決定 |trans-title=Stray Kids' 1st Japanese Album Release, and Offline 2-Shot Photo Session Announcement |url=https://natalie.mu/music/news/506388 |access-date=January 16, 2023 |work=[[Music Natalie]] |date=December 23, 2022 |language=ja}}</ref> The album made available to pre-order on the same day, coming in four editions–limited A ([[Compact disc|CD]] + [[Blu-ray]]), limited B (CD + SpecialZine), regular, and eight individual-cover FC limited editions.<ref>{{cite news |title=Stray Kids、JAPAN 1st Album2023年2月発売 |trans-title=Stray Kids, Japan 1st Album February 2023 Release |url=https://www.barks.jp/news/?id=1000228173 |access-date=January 16, 2023 |work=Barks |date=December 23, 2022 |language=ja}}</ref> The album's title, ''The Sound'', alongside the track listing, main promotional images, and each edition's cover artworks, were revealed on January 16, 2023.<ref>{{cite news |title=Stray Kids、日本1stアルバム『THE SOUND』新ビジュアル&ジャケ写、オフライン特典会詳細も一挙公開 |trans-title=Stray Kids Reveals New Visual & Cover Artworks for Japan 1st Album "THE SOUND", and Details of Offline Special Event at Once |url=https://www.oricon.co.jp/news/2264191/full/ |access-date=January 16, 2023 |work=[[Oricon]] |date=January 16, 2023 |language=ja}}</ref> The visuals depict the concept of an [[orchestra]], showing the members playing different musical instruments.<ref>{{cite news |title=Stray Kids、JAPAN 1st Albumは『THE SOUND』。オーケストラに扮したビジュアル公開 |trans-title=Stray Kids, JAPAN 1st Album is "THE SOUND": Visual Shows Dressing as an Orchestra |url=https://www.barks.jp/news/?id=1000228892 |access-date=January 16, 2023 |work=Barks |date=January 16, 2023 |language=ja}}</ref> The main trailer was uploaded later on January 25.<ref>{{cite web |title=Stray Kids、JAPAN 1st Album『THE SOUND』 Main Trailerが公開！ |trans-title=Stray Kids, JAPAN 1st Album "THE SOUND" Main Trailer Released! |url=https://www.straykidsjapan.com/info/archive/?549063 |website=Stray Kids Japan Official Website |access-date=January 25, 2023 |language=ja |date=January 25, 2023}}</ref> The original track "[[The Sound (Stray Kids song)|The Sound]]" was released on January 28,<ref>{{cite web |title=Stray Kids、「THE SOUND」の先行配信がスタート！ さらに、「THE SOUND」のMusic Video Teaser 1も同時公開！ |trans-title=Stray Kids, "THE SOUND" Pre-Release Available! In Addition, Music Video Teaser 1 of "THE SOUND" Was Released at the Same Time! |url=https://www.straykidsjapan.com/info/archive/?549144 |website=Stray Kids Japan Official Website |access-date=January 27, 2023 |language=ja |date=January 27, 2023}}</ref> while "There" later as a promotional single on February 15.<ref>{{cite web |title=Stray Kids、2月22日(水)に発売となるJAPAN 1st Album『THE SOUND』の収録曲「There」の先行配信がスタート！ |trans-title=Stray Kids, Pre-Release of "There" from JAPAN 1st album "THE SOUND" to be Released on February 22 (Wednesday)! |url=https://www.straykidsjapan.com/info/archive/?549697 |website=Stray Kids Japan Official Website |access-date=February 15, 2023 |language=ja |date=February 15, 2023}}</ref>
+
+==Music and lyrics==
+
+''The Sound'' consists of ten tracks; six tracks are original Japanese songs, and four tracks are previous releases recorded in Japanese: "[[Case 143]]" and "Chill" from the EP ''[[Maxident]]'' (2022), and the double A-side single "[[Scars (Stray Kids song)|Scars]]" and the Japanese version of "[[Thunderous]]".<ref>{{cite news |title=Stray Kids、日本1stアルバム「THE SOUND」新ビジュアル＆収録曲を公開…オフライン特典会の開催決定 |trans-title=Stray Kids Release New Visuals and Tracklist for 1st Japanese Album "THE SOUND" |url=https://news.kstyle.com/article.ksn?articleNo=2209715 |access-date=January 16, 2023 |work=Kstyle |date=January 16, 2023 |language=ja}}</ref> The FC limited edition additionally includes the instrumental version of the title track.<ref>{{cite news |title=Stray Kidsの日本1stアルバム楽曲＆対面イベント詳細発表、ヒョンジン＆スンミンも楽曲制作に参加 |trans-title=Stray Kids Japan 1st Album Songs & Face-to-Face Event Details Announced, Hyunjin & Seungmin Also Participate in Song Production |url=https://natalie.mu/music/news/509022 |access-date=January 16, 2023 |work=[[Music Natalie]] |date=January 16, 2023 |language=ja}}</ref> [[3Racha]]—an in-house production team of Stray Kids members Bang Chan, Changbin, and Han—wrote and produced most songs on the album. In addition, the members Hyunjin and Seungmin also participated in writing "DLMLU", and "Novel", respectively.<ref>{{cite news |title=Stray Kids、JAPAN 1stアルバム『THE SOUND』新ビジュアル、収録曲など一挙公開 |trans-title=Stray Kids, JAPAN 1st album "THE SOUND" New Visual, Songs, etc. Revealing |url=https://www.thefirsttimes.jp/news/0000234924/ |access-date=January 16, 2023 |work=The First Time |date=January 16, 2023 |language=ja}}</ref>
+
+The album opens with the title track "The Sound", depicting the group's confidence and attitude toward their music.<ref>{{cite news |title=Stray Kids、日本1stアルバム「THE SOUND」がついに発売！リリース記念オンラインパーティが21時より開催 |trans-title=Stray Kids to Release Their 1st Japanese Album "THE SOUND"! Release Commemoration Online Party Will Be Held at 21:00 |url=https://news.kstyle.com/article.ksn?articleNo=2212275 |access-date=February 22, 2023 |work=Kstyle |date=February 22, 2023 |language=ja}}</ref> "Battle Ground" shows "their enthusiasm and determination to survive in the world of music."<ref>{{cite news |title=Stray Kids、JAPAN1stアルバム『THE SOUND』のリリースを記念したオンラインパーティを開催 |trans-title=Stray Kids to Hold an Online Party to Celebrate the Release of Their JAPAN 1st album "THE SOUND" |url=https://www.thefirsttimes.jp/news/0000249579/ |access-date=February 22, 2023 |work=The First Times |date=February 22, 2023 |language=ja}}</ref> "Lost Me" is a "heartrending" [[sentimental ballad|ballad]] about loneliness without a loved one.<ref>{{cite news |last1=Mori |first1=Tomoyuki |last2=Watabe |first2=Akiko |title=Stray Kids、豆柴の大群、THE RAMPAGE、NOA、Dragon Ash……2月22日リリースの新譜5作をレビュー |trans-title=Stray Kids, Mameshiba no Taigun, THE RAMPAGE, NOA, Dragon Ash… Review of 5 New Albums Released on February 22 |url=https://realsound.jp/2023/02/post-1262630.html |access-date=February 21, 2023 |date=February 21, 2023 |language=ja}}</ref> "DLMLU" stands for "Don't Let Me Love You", expressing the feeling of "breaking up".<ref name=melon/> "Novel" shows the imagination of "sweet love in novel or drama" and "the feeling of falling in love".<ref name=melon/> The final track "There" is a "heartrending" and "sad" ballad about the end of love. Described by members, it is the second part of the song "[[Your Eyes (Stray Kids song)|Your Eyes]]" from their previous EP ''[[Circus (EP)|Circus]]'' (2022).<ref>{{cite news |title=Stray Kids、JAPAN 1st Album「THE SOUND」を発売 オンラインパーティーの開催も決定 |trans-title=Stray Kids to Release JAPAN 1st Album "THE SOUND", Online Party Will Be Held |url=https://thetv.jp/news/detail/1125992/ |access-date=February 22, 2023 |work=The TV |date=February 22, 2023 |language=ja}}</ref>
+
+==Promotion==
+
+To commemorate the release, Stray Kids partnered with [[Shibuya 109]] for [[Valentine's Day]] and [[White Day]] campaigns, decorating the department store and launching a [[pop-up store]] in [[Tokyo]] and [[Osaka]] in February and March 2023.<ref>{{cite news |title=Stray Kids×SHIBUYA109、バレンタイン＆ホワイトデーキャンペーンが決定！ポップアップストアもオープン |trans-title=Stray Kids × SHIBUYA109, Valentine's & White Day Campaign Decided! Pop-Up Store Open |url=https://www.thefirsttimes.jp/news/0000238333/ |access-date=January 24, 2023 |work=The First Times |date=January 24, 2023 |language=ja}}</ref> The group also partnered with [[Spotify|Spotify Japan]] for a [[stamp rally]] to attend a special pop-up exhibition at [[109 (department store)|Magnet by Shibuya109]] in a week of the release date,<ref>{{cite news |title=Stray Kids、渋谷をジャック！スタンプラリーの開催がスタート…初の衣装展示も実施 |trans-title=Stray Kids Jacks Shibuya! The Stamp Rally Has Started … The First Costume Exhibition Is Also Held |url=https://news.kstyle.com/article.ksn?articleNo=2212202 |access-date=February 21, 2023 |work=Kstyle |date=February 21, 2023 |language=ja}}</ref> and [[FamilyMart]] for limited goods.<ref>{{cite news |title=Stray Kids×ファミマがコラボ、『スキズプリン』『ビッグアクスタ』ほか限定オリジナルグッズ発売 |trans-title=Stray Kids x FamilyMart Collaboration to Release Limited Original Goods such as "SKZ Pudding" and "Big Acrylic Stand" |url=https://www.oricon.co.jp/news/2269186/full/ |access-date=February 24, 2023 |work=[[Oricon]] |date=February 24, 2023 |language=ja}}</ref> Stray Kids appeared on the covers and gave interviews for magazines ''[[Nylon (magazine)|Nylon Japan]]'',<ref>{{cite magazine |title=大人気の《Stray Kids》がダブルカバー・中面40ページで 威風堂々『NYLON JAPAN Stray Kids ISSUE』に登場！ フォトカードの特別付録付き！ |trans-title=The Popular "Stray Kids" to Appear in the Majestic "NYLON JAPAN Stray Kids ISSUE" with a Double Cover and 40 Pages Inside! Comes with a Special Photo Card Appendix!" |url=https://www.nylon.jp/StrayKidsISSUE |access-date=January 26, 2023 |magazine=[[Nylon (magazine)|Nylon Japan]] |date=January 26, 2023 |language=ja}}</ref> and ''[[Aera (magazine)|Aera]]''.<ref>{{cite news |title=Stray Kids、『AERA』の表紙に登場！グループ内のルールは「信頼すること」 |trans-title=Stray Kids to Appear on the Cover of "AERA"! The Rule in the Group Is "Trust" |url=https://www.thefirsttimes.jp/news/0000247889/ |access-date=February 17, 2023 |work=The First Times |date=February 17, 2023 |language=ja}}</ref> On the release date, the group held a pre-record live event to introduce the album.<ref>{{cite news |title=Stray Kids、JAPAN 1stアルバム『THE SOUND』オンラインパーティを開催 |trans-title=Stray Kids to Hold Online Party for JAPAN 1st album "THE SOUND" |url=https://www.billboard-japan.com/d_news/detail/122217/2 |access-date=February 22, 2023 |work=[[Billboard Japan]] |date=February 22, 2023 |language=ja}}</ref> On March 5, Stray Kids appeared on the [[Nippon TV]]'s variety show ''[[:ja:行列のできる相談所|Gyōretsu no Dekiru Sōdansho]]'' for breaking foam walls to surprise Japanese actor [[Rihito Itagaki]].<ref>{{cite news |title=Stray Kids、日本テレビ「行列のできる相談所」に初登場 K-POPアーティスト史上初! 壁破りドッキリ企画に挑戦 |trans-title=Stray Kids First Appearance on NTV's "Gyōretsu no Dekiru Sōdansho" in K-POP Artists History! To Challenge the Wall-Breaking Surprise Project |url=https://spice.eplus.jp/articles/315498 |access-date=March 5, 2023 |work=Spice |date=March 4, 2023 |language=ja}}</ref>
+
+Stray Kids performed "The Sound" for the first time at ''[[Music Station]]'' on January 27, 2023,<ref>{{cite news |title=今夜のMステ：出演者＆楽曲紹介 スキズ、トラジャ、LE SSERAFIMら6組 |trans-title=Tonight's M-Sta: Performers and Song Introductions 6 Groups including SKZ, TraJa, and LE SSERAFIM, etc. |url=https://mantan-web.jp/article/20230127dog00m200000000c.html |access-date=January 27, 2023 |work=Mantan Web |date=January 27, 2023 |language=ja}}</ref> as well as at ''[[:ja:バズリズム|Buzz Rhythm 02]]'' on February 17,<ref>{{cite news |title=King & Princeが今夜「バズリズム」でお互いのかわいさ語る、Stray Kidsは新曲披露 |trans-title=King & Prince Talks About Each Other's Cuteness on "Buzz Rhythm" Tonight, Stray Kids Show New Song |url=https://natalie.mu/music/news/513405 |access-date=February 18, 2023 |work=[[Music Natalie]] |date=February 17, 2023 |language=ja}}</ref> The group appeared on the YouTube channel ''[[The First Take]]'' to perform the re-arranged Japanese version of "[[Case 143]]", and "Lost Me" on February 24, and March 8, respectively.<ref>{{cite news |title=Stray Kidsが今夜「THE FIRST TAKE」に登場 オリジナルアレンジで「CASE 143 -Japanese ver.-」披露 |trans-title=Stray Kids Will Appear at "THE FIRST TAKE" Tonight, Performing "CASE 143 -Japanese ver.-" with an Original Arrangement |url=https://lp.p.pia.jp/article/news/264198/index.html?detail=true |access-date=February 24, 2023 |work=Pia |date=February 24, 2023 |language=ja}}</ref><ref>{{cite news |title=Stray Kidsが今夜再び「THE FIRST TAKE」に登場、日本1stアルバムより「Lost Me」披露 |trans-title=Stray Kids to Appear Again at "THE FIRST TAKE" Tonight and Perform "Lost Me" from the 1st Japanese Album |url=https://natalie.mu/music/news/515793 |access-date=March 8, 2023 |work=[[Music Natalie]] |date=March 8, 2023 |language=ja}}</ref> The group held the encore shows for [[Maniac World Tour]] in Japan on February 11–12 at [[Saitama Super Arena]] and 25–26 at [[Kyocera Dome Osaka]].<ref>{{cite news |last1=Jeong |first1=Bit |title=[공식] 스트레이 키즈, 북미 스타디움 입성…K팝 보이그룹 두 번째 |trans-title=[Official] Stray Kids, North America Stadium Entering… Second Boy Group |url=https://sports.chosun.com/news/ntype.htm?id=202211080100059820007729 |access-date=February 13, 2023 |work=[[Sports Chosun]] |date=November 8, 2022 |language=ko}}</ref> They performed the title track and the Japanese version of "Case 143" from the album at shows.<ref>{{cite news |last1=Song |first1=Hyo-jin |last2=Oh |first2=Min-ah |title=[D-eye] 도쿄 중심에 진짜 '소리꾼'이 나타났다 (스트레이 키즈) |trans-title=[D-eye] The Real 'Sorikkun' Appeared in the Center of Tokyo (Stray Kids) |url=https://www.dispatch.co.kr/2238729 |access-date=February 13, 2023 |work=Dispatch |date=February 13, 2023 |language=ko}}</ref><ref>{{cite news |title=Stray Kids、たまアリ2daysで10万人熱狂 声出し解禁に「これ以上にうれしいことはない」 |trans-title=Stray Kids, Saitama Super Arena 2 Days 100,000 Enthusiastic Voice Ban Lifted "There Is Nothing Happier" |url=https://www.oricon.co.jp/news/2267711/full/ |access-date=February 13, 2023 |work=[[Oricon]] |date=February 13, 2023 |language=ja}}</ref>
+
+==Commercial performance==
+
+According to [[Oricon]], ''The Sound'' sold 250,422 copies on February 21, 2023, a [[wikt:フライングゲット|flying get]] date.<ref>{{cite news |last1=Noh |first1=Yi-seul |title=스트레이 키즈, 日 정규 1집 오리콘 차트 정상...첫 돔 공연 개최 앞두고 '축포' |trans-title=Stray Kids, Japan's 1st Full-Length Album Tops the Oricon Chart...'Celebration' Ahead of the First Dome Concert |url=https://www.sportsw.kr/news/newsview.php?ncode=1065577139056549 |access-date=February 23, 2023 |work=Sports W |date=February 23, 2023 |language=ko}}</ref> and 378,000 copies on its first week, debuting at number one on the [[Oricon Albums Chart|weekly Albums Chart]] dated March 6, 2023, surpassing 132,000 copies of the previous release ''Circus'' and becoming their first number-one album and highest overall physical sales in Japan.<ref>{{cite news |title=Stray Kids、自身初のアルバム1位 初週で売上自己最高の37.8万枚【オリコンランキング】 |trans-title=Stray Kids Ranked Number One for Their First Album, Selling 378,000 Copies in the First Week, the Highest Sales Ever [Oricon Ranking] |url=https://www.oricon.co.jp/news/2269464/full/ |access-date=February 28, 2023 |work=[[Oricon]] |date=February 28, 2023 |language=ja}}</ref> The album also debuted atop the Combined Albums Chart and monthly Albums Chart.<ref>{{cite news |title=Stray Kids、週間38.1万PTで自身初「合算アルバム」1位【オリコンランキング】 |trans-title=Stray Kids, This Week First "Combined Album" with 381,000 Points |url=https://www.oricon.co.jp/news/2269914/full/ |access-date=March 3, 2023 |work=[[Oricon]] |date=March 3, 2023 |language=ja}}</ref><ref>{{cite news |last1=Park |first1=Ah-reum |title=스트레이 키즈 日서 핫하네, 오리콘 월간 앨범 차트 정상 |trans-title=Stray Kids Are Hot in Japan, Topped Oricon's Monthly Album Chart |url=https://www.newsen.com/news_view.php?uid=202303101101111910 |access-date=March 10, 2023 |work=Newsen |date=March 10, 2023 |language=ko}}</ref>
+
+''[[Billboard Japan]]'' initially reported that ''The Sound'' sold 354,746 physical copies and 1,006 downloads during February 20–22.<ref>{{cite news |title=【先ヨミ】Stray Kids『THE SOUND』がALセールス首位を走行中 |trans-title=Stray Kids' "THE SOUND" Is Running at the Top of AL Sales |url=https://www.billboard-japan.com/d_news/detail/122276/2 |access-date=February 24, 2023 |work=[[Billboard Japan]] |date=February 24, 2023 |language=ja}}</ref><ref>{{cite news |title= 【先ヨミ・デジタル】Stray Kids『THE SOUND』がDLアルバム首位を走行中 |trans-title=Stray Kids' "THE SOUND" Is Running on the DL Album |url=https://www.billboard-japan.com/d_news/detail/122282/2 |access-date=February 25, 2023 |work=[[Billboard Japan]] |date=February 24, 2023 |language=ja}}</ref> The album debut at number one on the ''Billboard Japan'' Hot Albums,<ref>{{cite news |title=【ビルボード】Stray Kids『THE SOUND』総合アルバム首位獲得 |trans-title=[Billboard] Stray Kids "THE SOUND" to Top Overall Albums |url=https://billboard-japan.com/d_news/detail/122445/2 |access-date=March 1, 2023 |work=[[Billboard Japan]] |date=March 1, 2023 |language=ja}}</ref> earning 450,808 physical copies, debuting atop the Top Albums Sales;<ref>{{cite news |title=【ビルボード】Stray Kids『THE SOUND』がALセールス首位獲得 |trans-title=[Billboard] Stray Kids' "THE SOUND" to Top Album Sales |url=https://www.billboard-japan.com/d_news/detail/122372/2 |access-date=February 27, 2023 |work=[[Billboard Japan]] |date=February 27, 2023 |language=ja}}</ref> and 1,434 digital sales, landing at number two on the Download Albums.<ref>{{cite news |title=【ビルボード】結束バンド『結束バンド』、通算7度目のDLアルバム首位 |trans-title=[Billboard] Kessoku Band "Kessoku Band" to Top DL Albums for 7 Times |url=https://billboard-japan.com/d_news/detail/122442/2 |access-date=March 1, 2023 |work=[[Billboard Japan]] |date=March 1, 2023 |language=ja}}</ref> For the 2023 ''Billboard Japan'' year-end charts, the album reached number six on the Hot Albums, earning 624,173 CDs and 2,754 digital sales.<ref>{{cite news |last1=Saito |first1=Haruki |title=【ビルボード 2023年 年間Hot Albums】今年最速でミリオン突破、King & Prince『Mr.5』が総合アルバム首位 (コメントあり) |trans-title=[Billboard 2023 Annual Hot Albums] Fastest to Surpass Million Sales This Year, King & Prince's ''Mr.5'' Tops Overall Albums (with Comments) |url=https://www.billboard-japan.com/d_news/detail/132510/2 |access-date=December 8, 2023 |work=[[Billboard Japan]] |date=December 8, 2023 |language=ja}}</ref> ''The Sound'' was certified gold by [[Recording Industry Association of Japan]] (RIAJ) on March 10.<ref>{{cite news |title=BTS（防弾少年団）、日本4thアルバム「MAP OF THE SOUL ： 7 ～ THE JOURNEY ～」がミリオン認定！ |trans-title=BTS, 4th Japan Album "MAP OF THE SOUL: 7 ~ THE JOURNEY ~" Has Been Certified as a Million! |url=https://news.kstyle.com/article.ksn?articleNo=2213314 |access-date=March 10, 2023 |work=Kstyle |date=March 10, 2023 |language=ja}}</ref> and later double platinum next month.<ref>{{cite news |author1=Recording Industry Association of Japan |author1-link=Recording Industry Association of Japan |title=3月度GD認定～Snow Man「タペストリー / W」がミリオン認定！乃木坂46「人は夢を二度見る」がトリプル・プラチナ認定 |trans-title=March GD Certifications: Snow Man "Tapestry / W" Certified Million! Nogizaka46 "Hito wa Yume o Nido Miru" Certified Triple Platinum |url=https://prtimes.jp/main/html/rd/p/000000487.000010908.html |access-date=April 10, 2023 |work=PR Times |date=April 10, 2023}}</ref>
+
+==Track listing==
+{{Track listing
+| headline      = ''The Sound'' track listing
+| extra_column  = Arrangement
+
+| title_width   = 26%
+| lyrics_width  = 26%
+| music_width   = 26%
+| extra_width   = 22%
+
+| title1        = [[The Sound (Stray Kids song)|The Sound]]
+| lyrics1       = {{hlist|Bang Chan ([[3Racha]])|Changbin (3Racha)|Han (3Racha)|D&H (Purple Night)}}
+| music1        = {{hlist|Bang Chan|Changbin|Han|Zack Djurich|Kyle Reynolds}}
+| extra1        = {{hlist|Djurich|Reynolds|Bang Chan}}
+| length1       = 3:00
+
+| title2        = Battle Ground
+| lyrics2       = {{hlist|Bang Chan|Changbin|Han|[[KM-Markit]]}}
+| music2        = {{hlist|Bang Chan|Changbin|Han|Frants}}
+| extra2        = {{hlist|Bang Chan|Frants}}
+| length2       = 3:33
+
+| title3        = Lost Me
+| lyrics3       = {{hlist|Changbin|Sunny Boy}}
+| music3        = {{hlist|Changbin|Bang Chan|Versachoi}}
+| extra3        = {{hlist|Bang Chan|Versachoi}}
+| length3       = 3:09
+
+| title4        = DLMLU
+| lyrics4       = {{hlist|Hyunjin|Yohei}}
+| music4        = {{hlist|Hyunjin|Bang Chan|Versachoi}}
+| extra4        = {{hlist|Bang Chan|Versachoi}}
+| length4       = 3:14
+
+| title5        = Novel
+| lyrics5       = {{hlist|Seungmin|KM-Markit}}
+| music5        = {{hlist|Seungmin|Bang Chan|Nickko Young}}
+| extra5        = {{hlist|Bang Chan|Nickko Young}}
+| length5       = 3:08
+
+| title6        = [[Case 143]]
+| note6         = Japanese version
+| lyrics6       = {{hlist|Bang Chan|Changbin|Han|KM-Markit}}
+| music6        = {{hlist|Bang Chan|Changbin|Han|Raphael (Producing Lab)|Daviid (3scape)|Yosia (3scape)}}
+| extra6        = {{hlist|Raphael|Daviid|Yosia|Bang Chan}}
+| length6       = 3:13
+
+| title7        = Chill
+| note7         = Japanese version
+| lyrics7       = {{hlist|Han|KM-Markit}}
+| music7        = {{hlist|Han|Bang Chan}}
+| extra7        = {{hlist|Versachoi|Bang Chan}}
+| length7       = 3:18
+
+| title8        = [[Scars (Stray Kids song)|Scars]]
+| lyrics8       = {{hlist|Bang Chan|Changbin|Han|KM-Markit}}
+| music8        = {{hlist|Armadillo|Bang Chan|Changbin|Han}}
+| extra8        = {{hlist|Bang Chan|Versachoi}}
+| length8       = 3:19
+
+| title9        = [[Thunderous]]
+| note9         = Japanese version
+| lyrics9       = {{hlist|Bang Chan|Changbin|Han|KM-Markit}}
+| music9        = {{hlist|Bang Chan|Changbin|Han|HotSauce}}
+| extra9        = {{hlist|HotSauce|Bang Chan}}
+| length9       = 3:04
+
+| title10       = There
+| lyrics10      = {{hlist|Changbin|Bang Chan|KM-Markit}}
+| music10       = {{hlist|Changbin|Bang Chan|Jun2}}
+| extra10       = {{hlist|Jun2|Bang Chan}}
+| length10      = 3:35
+
+| total_length  = 32:38
+
+}}
+
+{{Track listing
+| headline      = ''The Sound'' FC limited bonus track
+| extra_column  = Arrangement
+
+| title_width   = 52%
+| music_width   = 26%
+| extra_width   = 22%
+
+| title11       = The Sound
+| note11        = instrumental
+| music11       = {{hlist|Bang Chan|Changbin|Han|Djurich|Reynolds}}
+| extra11       = {{hlist|Djurich|Reynolds|Bang Chan}}
+| length11      = 3:00
+
+| total_length  = 35:38
+
+}}
+
+{{Track listing
+| headline      = ''The Sound'' Limited A bonus tracks (Blu-ray)
+| extra_column  = Director(s)
+
+| title_width   = 52%
+| extra_width   = 48%
+
+| title1        = Jacket Shooting Making Movie
+| length1       =
+
+| title2        = ''The Sound'' Recording Making Movie
+| length2       =
+
+| title3        = SKZ Museum
+| length3       =
+
+| title4        = [[Circus (Stray Kids song)|Circus]]
+| note4         = music video
+| extra4        = Bang Jae-yeob
+| length4       = 3:20
+
+| title5        = Circus
+| note5         = music video making movie
+| length5       =
+
+| title6        = [[Your Eyes (Stray Kids song)|Your Eyes]]
+| note6         = music video
+| extra6        = Novvkim
+| length6       = 3:33
+
+| title7        = Your Eyes
+| note7         = music video making movie
+| length7       =
+
+| total_length  = 128:38
+}}
+
+'''Notes'''
+* "DLMLU" is an acronym for "Don't Let Me Love You".<ref>{{cite AV media |author=Stray Kids Japan Official YouTube |date=February 16, 2023 |title=JAPAN 1st Album 『THE SOUND』 Blu-ray Digest (Jacket Shooting Making Movie) |medium=video |url=https://www.youtube.com/watch?v=sdoxkQ0dmH4 |time=1:40 |access-date=February 18, 2023 |publisher=[[Epic Records Japan]] |via=[[YouTube]]}}</ref>
+
+==Credits and personnel==
+
+'''Musicians'''
+{{div col}}
+* [[Stray Kids]] – vocals (all), background vocals (1, 3–5, 10)
+** Bang Chan ([[3Racha]]) – background vocals (8), all instruments (1–5, 10), [[Programming (music)|computer programming]] (1, 3–5, 8, 10), vocal directing (1, 3–5, 10), synthesizer (7), piano (7)
+** Changbin (3Racha) – background vocals (8), vocal directing (1, 3, 10)
+** Hyunjin – vocal directing (4)
+** Han (3Racha) – background vocals (8), vocal directing (1)
+** Felix – background vocals (8)
+** Seungmin – background vocals (8), vocal directing (5)
+* Zach Djurich – all instruments (1), computer programming (1)
+* Frants – computer programming (2), all instruments (2)
+* Versachoi – all instruments (3–4), computer programming (3–4, 8), vocal directing (3), synthesizer (7), piano (7), bass (7), drum (7)
+* Nickko Young – all instruments (5), computer programming (5)
+* Raphael (Producing Lab) – drum (6), bass guitar (6), synthesizer (6), electric guitar (6), computer programming (6)
+* Daviid (3scape) – drum (6), bass (6), synthesizer (6), computer programming (6)
+* Yosia (3scape) – piano (6), electric piano (6)
+* HotSauce – keyboard (9), drum programming (9), computer programming (9)
+* Jun2 – all instruments (10), computer programming (10), vocal directing (10)
+{{div col end}}
+
+'''Technical'''
+{{div col}}
+* Lee Kyeong-won – [[digital editing]] (1–6, 9–10)
+* Bang Chan (3Racha) – digital editing (1, 6–8), [[Sound recording and reproduction|recording]] (6–7)
+* HotSauce – digital editing (9)
+* Goo Hye-jin – recording (1, 5, 7, 10)
+* Lee Sang-yeop – recording (2, 6, 9)
+* Lim Chan-mi – recording (3–4, 6)
+* Eom Se-hee – recording (6, 9)
+* Choi Hye-jin – recording (8)
+* Curtis Douglas – [[Audio mixing (recorded music)|mixing]] (1)
+* Lee Tae-sub – mixing (2, 6, 8)
+* Yoon Won-kwon – mixing (3–5, 7, 10)
+* [[Tony Maserati]] – mixing (9)
+* David K. Younghyun – mix engineering (9)
+* [[Dave Kutch]] – [[Mastering (audio)|mastering]] (1, 6)
+* Park Jeong-eon – mastering (2)
+* Kwon Nam-woo – mastering (3–5, 7–10)
+{{div col end}}
+
+'''Locations'''
+{{div col}}
+* [[Sony Music Entertainment Japan|Sony Music Publishing (Japan) Inc.]] – [[Music publisher|publishing]] (all)
+* [[JYP Publishing]] ([[Korea Music Copyright Association|KOMCA]]) – publishing (all)
+* Copyright Control – publishing (1, 5–6)
+* [[Hybe Corporation|Hybe Co., Ltd.]] publishing (2)
+* [[JYP Entertainment|JYPE Studios]] – recording (all), mixing (2, 6, 8)
+* Channie's "Room" – recording (6)
+* Studio DDeepKick – mixing (3–5, 7, 10)
+* Chapel Swing Studios – mixing (9)
+* The Mastering Palace – mastering (1, 6)
+* Honey Butter Studio – mastering (2)
+* 821 Sound Mastering – mastering (3–5, 7–10)
+{{div col end}}
+
+==Charts==
+{{col begin}}
+{{col 2}}
+===Weekly charts===
+{| class="wikitable sortable plainrowheaders" style="text-align:center;"
+|+ Weekly chart performance for ''The Sound''
+! scope="col"| Chart (2023)
+! scope="col"| Peak<br />position
+|-
+{{album chart|Hungary|13|year=2023|week=11|rowheader=true|access-date=March 24, 2023}}
+|-
+{{album chart|Oricon|1|date=2023-<!-- YYYY-MM-DD -->03-06|rowheader=true|access-date=March 1, 2023}}
+|-
+! scope="row"| Japanese Combined Albums ([[Oricon]])<ref>{{cite web |title=Oricon Top 50 Combined Albums: 2023-03-06 |url=https://www.oricon.co.jp/rank/coa/w/2023-03-06/ |publisher=[[Oricon]] |access-date=March 3, 2023|language=ja}}</ref>
+| 1
+|-
+! scope="row"| Japanese Hot Albums (''[[Billboard Japan]]'')<ref>{{cite web|url=https://billboard-japan.com/charts/detail?a=hot_albums&year=2023&month=03&day=06|title=Billboard Japan Hot Albums – Week of March 1, 2023|website=[[Billboard Japan]]|language=ja|access-date=March 1, 2023}}</ref>
+| 1
+|-
+{{album chart|UKDigital|87|date=20230224|rowheader=true|access-date=February 24, 2023}}
+|}
+{{col 2}}
+
+===Monthly charts===
+{| class="wikitable plainrowheaders" style="text-align:center"
+|+ Monthly chart performance for ''The Sound''
+! scope="col"| Chart (2023)
+! scope="col"| Position
+|-
+! scope="row"| Japanese Albums (Oricon)<ref>{{cite web |title=Oricon Top 50 Albums: 2023-02 |url=https://www.oricon.co.jp/rank/ja/m/2023-02/ |publisher=[[Oricon]] |access-date=March 8, 2022 |archive-url=https://web.archive.org/web/20230308032844/https://www.oricon.co.jp/rank/ja/m/2023-02/ |archive-date=March 8, 2023 |language=ja}}</ref>
+| 1
+|}
+
+===Year-end charts===
+{| class="wikitable plainrowheaders" style="text-align:center"
+|+ Year-end chart performance for ''The Sound''
+! scope="col"| Chart (2023)
+! scope="col"| Position
+|-
+! scope="row"| Japanese Albums (Oricon)<ref>{{cite web |title=Oricon Top 100 Albums: 2023 |url=https://www.oricon.co.jp/rank/ja/y/2023/ |publisher=[[Oricon]] |access-date=December 20, 2023|language=ja |archive-url=https://web.archive.org/web/20231220071047/https://www.oricon.co.jp/rank/ja/y/2023/ |archive-date=December 20, 2023}}</ref>
+| 9
+|-
+! scope="row"| Japanese Combined Albums (Oricon)<ref>{{cite news |title=【オリコン年間ランキング2023】King & Prince、「シングル」「アルバム」ともにミリオン達成で「音楽」3ジャンルで首位 YOASOBI「アイドル」が3冠 {{!}} 合算アルバムランキング 1位~10位 |url=https://www.oricon.co.jp/special/66026/8/ |access-date=December 20, 2023 |work=[[Oricon]] |date=December 20, 2023 |language=ja}}</ref>
+| 8
+|-
+! scope="row"| Japanese Hot Albums (''Billboard Japan'')<ref>{{cite web|url=https://www.billboard-japan.com/charts/detail?a=hot_albums_year&year=2023|title=Billboard Japan Hot Albums – 2023 Year-End|website=[[Billboard Japan]]|language=ja|access-date=December 8, 2023}}</ref>
+| 6
+|}
+{{col end}}
+
+==Certifications and sales==
+{{Certification Table Top|caption=Certifications and sales figures for ''The Sound''}}
+{{Certification Table Entry|region=Japan|type=album|artist=Stray Kids|title=The Sound|award=Platinum|number=2|relyear=2023|certyear=2023|certmonth=3|access-date=April 10, 2023|note=Physical}}{{Certification Table Entry|region=Japan|nocert=yes|salesamount=2,252<!--1,443+361+206+128+114-->|note=Digital|salesref=<ref>Cumulative digital sales for ''The Sound'':
+*{{cite web |title=Oricon Top 50 Digital Albums: 2023-03-06 |url=https://www.oricon.co.jp/rank/dia/w/2023-03-06/ |publisher=[[Oricon]] |access-date=March 1, 2023 |archive-url=https://web.archive.org/web/20230301032342/https://www.oricon.co.jp/rank/dia/w/2023-03-06/ |archive-date=March 1, 2023 |language=ja}}
+*{{cite web |title=Oricon Top 50 Digital Albums: 2023-03-13 |url=https://www.oricon.co.jp/rank/dia/w/2023-03-13/ |publisher=Oricon |access-date=March 8, 2023 |archive-url=https://web.archive.org/web/20230308023202/https://www.oricon.co.jp/rank/dia/w/2023-03-13/ |archive-date=March 8, 2023 |language=ja}}
+*{{cite web |title=Oricon Top 50 Digital Albums: 2023-03-20 |url=https://www.oricon.co.jp/rank/dia/w/2023-03-20/p/2/ |publisher=Oricon |access-date=March 15, 2023 |archive-url=https://web.archive.org/web/20230315025205/https://www.oricon.co.jp/rank/dia/w/2023-03-20/p/2/ |archive-date=March 15, 2023 |language=ja}}
+*{{cite web |title=Oricon Top 50 Digital Albums: 2023-03-27 |url=https://www.oricon.co.jp/rank/dia/w/2023-03-27/p/4/ |publisher=Oricon |access-date=March 22, 2023 |archive-url=https://web.archive.org/web/20230322043050/https://www.oricon.co.jp/rank/dia/w/2023-03-27/p/4/ |archive-date=March 22, 2023 |language=ja}}
+*{{cite web |title=Oricon Top 50 Digital Albums: 2023-04-03 |url=https://www.oricon.co.jp/rank/dia/w/2023-03-27/p/4/ |publisher=Oricon |access-date=March 29, 2023 |archive-url=https://web.archive.org/web/20230329043256/https://www.oricon.co.jp/rank/dia/w/2023-04-03/p/5/ |archive-date=March 29, 2023 |language=ja}}</ref>}}
+{{Certification Table Bottom|nosales=true}}
+
+==Release history==
+{| class="wikitable plainrowheaders"
+|+ Release dates and formats for ''The Sound''
+! scope="col" | Region
+! scope="col" | Date
+! scope="col" | Format
+! scope="col" | Version
+! scope="col" | Label
+! scope="col" | {{abbr|Ref.|Reference}}
+|-
+! scope="row" rowspan="4" | Japan
+| rowspan="6" | February 22, 2023
+| [[Compact disc|CD]] + [[Blu-ray]]
+| Limited A
+| rowspan="5" | [[Epic Records Japan|Epic Japan]]
+| style="text-align:center;" rowspan="4" | <ref>{{cite web |title=Stray Kids、JAPAN 1st Albumのタイトルが『THE SOUND』に決定！ メインビジュアルやジャケット写真、収録曲も一挙解禁！ |trans-title=Stray Kids, JAPAN 1st Album Title Is "THE SOUND"! The Main Visual, Cover Photo, and Track List Also Release! |url=https://www.straykidsjapan.com/info/archive/?548756 |website=Stray Kids Official Website |access-date=January 16, 2023 |language=ja |date=January 16, 2023}}</ref>
+|-
+| CD + SpecialZine
+| Limited B
+|-
+| rowspan="2" | CD
+| Regular
+|-
+| FC limited
+|-
+! scope="row" | Various
+| rowspan="2" | {{hlist|[[Music download|Digital download]]|[[Streaming media|streaming]]}}
+| rowspan="2" | Regular
+| style="text-align:center;" | <ref>{{cite web |title=Stray Kids、JAPAN 1st Album『THE SOUND』、いよいよ全曲配信スタート！ |trans-title=Stray Kids, JAPAN 1st Album "THE SOUND", Finally All Tracks Release! |url=https://www.straykidsjapan.com/info/archive/?549914 |website=Stray Kids Japan Official Website |access-date=February 22, 2023 |language=ja |date=February 22, 2023}}</ref>
+|-
+! scope="row" | South Korea
+| [[JYP Entertainment|JYP]]
+| style="text-align:center;" | <ref name=melon>{{cite web |author1=Stray Kids |title=[정규] THE SOUND – Stray Kids (스트레이 키즈) |url=https://www.melon.com/album/detail.htm?albumId=11183666 |website=[[Melon (online music service)|Melon]] |access-date=February 22, 2023 |language=ko |date=February 22, 2023}}</ref>
+|}
+
+==See also==
+* [[List of Oricon number-one albums of 2023]]
+* [[List of Billboard Japan Hot Albums number ones of 2023|List of ''Billboard Japan'' Hot Albums number ones of 2023]]
+
+==References==
+{{reflist}}
+
+==External links==
+* {{Official website|https://www.straykidsjapan.com/thesound/}} {{in lang|ja}}
+
+{{Stray Kids}}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Sound (Stray Kids album), The}}
+[[Category:2020s Japanese-language albums]]
+[[Category:2023 albums]]
+[[Category:JYP Entertainment albums]]
+[[Category:Sony Music Entertainment Japan albums]]
+[[Category:Stray Kids albums]]

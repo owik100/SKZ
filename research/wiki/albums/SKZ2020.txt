@@ -1,0 +1,376 @@
+{{Infobox album
+| name         = SKZ2020
+| type         = compilation
+| artist       = [[Stray Kids]]
+| cover        = Stray Kids - SKZ2020.jpg
+| alt          = 
+| caption      = Regular edition and digital cover
+| released     = March 18, 2020
+| genre        = 
+| length       = 90:29
+| language     = {{hlist|Japanese|Korean|English}}
+| label        = {{hlist|[[Epic Records Japan|Epic Japan]]|[[JYP Entertainment|JYP]]}}
+| producer     = 
+* [[3Racha]]
+* Hong Ji-sang
+* [[DallasK]]
+* Earattack
+* Lamook
+* Gongdo
+* Armadillo
+* Rangga
+* Trippy
+* Lee Woo-min "Collapsedone"
+* Fredrik "Fredro" Ödesjö
+* HotSauce
+* Kim Mong-e
+* Time
+* Justin Reinstein
+* Yong Jong-sung (MonoTree)
+* Song Ha-eun
+* Brian Atwood
+* Glory Face (Full8loom)
+* Jake K (Artiffect)
+* Kairos
+* SamUIL
+* K.O
+* Chan
+* Tak1
+* Take
+* Grvvity
+* Lorenzo Cosi
+* YK Koi
+| prev_title   = [[Step Out of Clé]]
+| prev_year    = 2020
+| next_title   = [[Go Live (album)|Go Live]]
+| next_year    = 2020
+| misc         = {{Singles
+| name         = SKZ2020
+| type         = compilation
+| single1      = My Pace (Japanese ver.)
+| single1date  = January 31, 2020
+| single2      = Double Knot (Japanese ver.)
+| single2date  = February 18, 2020
+| single3      = Levanter (Japanese ver.)
+| single3date  = March 9, 2020
+}}
+}}
+
+'''''SKZ2020''''' is the first [[compilation album]] by South Korean boy band [[Stray Kids]]. It was released on March 18, 2020, through [[Epic Records Japan]], and [[JYP Entertainment]], as the group's Japanese debut release. This   consists of twenty-seven tracks that the group had released previously, but re-recorded versions consisting of their current lineup, following  the departure of [[Kim Woo-jin|Woojin]] from the group in late October 2019.<ref>{{cite news |last1=Delgado |first1=Sara |title=Stray Kids Member Woojin Is Leaving the K-Pop Group |url=https://www.teenvogue.com/story/stray-kids-woojin-leaving-k-pop-group-personal-reasons |access-date=December 23, 2021 |work=Teen Vogue |date=October 28, 2019}}</ref>
+
+''SKZ2020'' preceded by the Japanese version of "My Pace", "Double Knot", and "Levanter".<ref>{{cite news |last1=Jeon |first1=Ah-ram |title=스트레이 키즈, 18일 새 앨범 'SKZ2020' 韓·日 동시 발매…'띵곡' 집약체 [공식입장] |trans-title=Stray Kids, New Album 'SKZ2020' Korea-Japan Simultaneous Release on 18th…'Masterpieces' Integration [Public Announcement] |url=http://www.xportsnews.com/?ac=article_view&entry_id=1246011 |access-date=December 23, 2021 |work=Xportsnews |date=March 12, 2020 |language=ko}}</ref><ref>{{cite news |title=TWICE弟分「Stray Kids」、3・18ベストアルバムで日本デビュー 大阪・横浜公演も決定 |trans-title=TWICE's younger brother 'Stray Kids' Announced Japan Debut with the Best Album on March 18, and Osaka・Yokohama Concert |url=https://www.oricon.co.jp/news/2153287/full/ |access-date=December 23, 2021 |work=Oricon |date=January 6, 2020 |language=ja}}</ref> In Japan, the album was released physically in four versions: first press limited, regular, period time limited, and complete limited edition (cassette tape).<ref>{{cite news |title=Stray Kids、ジャパンデビューアルバム 『SKZ2020』3月18日発売 |trans-title=Stray Kids, Japan Debut Album 'SKZ2020' March 18 Release |url=https://tower.jp/article/feature_item/2020/01/16/0102 |access-date=March 23, 2022 |work=Tower Records Japan |date=January 16, 2020 |language=ja}}</ref> ''SKZ2020'' debuted at number three on both the [[Oricon Albums Chart]],<ref>{{cite news |author1=Stray Kids |title=SKZ2020 |url=https://www.oricon.co.jp/prof/715375/products/1350957/1/ |access-date=December 23, 2021 |work=Oricon |language=ja}}</ref> and the ''[[Billboard Japan]]'' Hot Albums,<ref>{{cite news |title=【ビルボード】ジャニーズWEST『W trouble』が総合アルバム首位 トップ5はすべて初登場でのチャートイン |trans-title=[Billboard] Johnny's West "W Problem" Topped on the Overall Albums, All Top 5 Are All New Entry |url=https://www.billboard-japan.com/d_news/detail/86337/2 |access-date=December 23, 2021 |work=Billboard Japan |date=March 25, 2020 |language=ja}}</ref> selling 36,347 copies in Japan as of March 2020.<ref>{{cite web|url=https://www.oricon.co.jp/rank/ja/m/2020-03/|title=月間 アルバムランキング 2020年03月度|trans-title=Monthly Album Chart March 2020|website=Oricon|language=ja|archive-url=https://web.archive.org/web/20200408164108/https://www.oricon.co.jp/rank/ja/m/2020-03/|archive-date=April 8, 2020|access-date=December 23, 2021}}</ref> In the United States, the album entered the [[Billboard World Albums|''Billboard'' World Albums]] at number fourteen, selling 1,000 units in its first week.<ref>{{cite magazine |last1=Benjamin |first1=Jeff |title=Stray Kids Send 'SKZ2020' Compilation to World Albums Chart |url=https://www.billboard.com/pro/stray-kids-skz2020-mixtape-on-track-world-albums-digital-songs-charts/ |access-date=December 23, 2021 |magazine=Billboard |date=April 2, 2020 |url-access=subscription}}</ref>
+
+== Track listing ==
+
+{{Track listing
+| headline        = First press limited and regular edition {{nobold|– CD, digital download, streaming}}
+| extra_column    = Arrangement
+| title1          = Levanter
+| note1           = {{lang|ja|風}}; Japanese version
+| length1         = 3:17
+| lyrics1         = {{hlist|Bang Chan ([[3Racha]])|Changbin (3Racha)|Han (3Racha)|[[J.Y. Park "The Asiansoul"]]|Herz Analog|[[KM-Markit]]}}
+| music1          = {{hlist|Bang Chan|Changbin|Han|Hong Ji-sang}}
+| extra1          = {{hlist|Bang Chan|Changbin|Han|Hong}}
+| title2          = Double Knot
+| note2           = Japanese version
+| length2         = 3:11
+| lyrics2         = {{hlist|Bang Chan|Changbin|Han|KM-Markit}}
+| music2          = {{hlist|Bang Chan|Changbin|Han|Nick Furlong|[[DallasK]]}}
+| extra2          = {{hlist|DallasK|Bang Chan}}
+| title3          = My Pace
+| note3           = Japanese version
+| length3         = 3:11
+| lyrics3         = {{hlist|Bang Chan|Changbin|Han|KM-Markit|Park{{ref|a|[a]}}}}
+| music3          = {{hlist|Bang Chan|Changbin|Han|Earattack|Larmook}}
+| extra3          = {{hlist|Earattack|Larmook|Gongdo}}
+| title4          = Hellevator
+| note4           = from ''[[Mixtape (Stray Kids EP)|Mixtape]]'', 2018
+| length4         = 3:59
+| lyrics4         = {{hlist|Armadillo|Bang Chan|Changbin|Han}}
+| music4          = {{hlist|Armadillo|Bang Chan|Changbin|Han|Rangga}}
+| extra4          = {{hlist|Armadillo|Bang Chan|Rangga}}
+| title5          = Beware
+| note5           = {{lang|ko|Grrr 총량의 법칙}}; from ''Mixtape'', 2018
+| length5         = 3:10
+| lyrics5         = {{hlist|Bang Chan|Changbin|Han}}
+| music5          = {{hlist|Bang Chan|Changbin|Han|Trippy|1take}}
+| extra5          = {{hlist|Trippy}}
+| title6          = Spread My Wings
+| note6           = {{lang|ko|어린 날개}}; from ''Mixtape'', 2018
+| length6         = 3:22
+| lyrics6         = {{hlist|Bang Chan|Changbin|Han}}
+| music6          = {{hlist|Bang Chan|Changbin|Han|Trippy}}
+| extra6          = {{hlist|Trippy}}
+| title7          = Yayaya
+| note7           = from ''Mixtape'', 2018
+| length7         = 3:21
+| lyrics7         = {{hlist|Bang Chan|Changbin|Han|Earattack}}
+| music7          = {{hlist|Earattack|Bang Chan|Changbin|Han}}
+| extra7          = {{hlist|Earattack}}
+| title8          = District 9
+| note8           = from ''[[I Am Not]]'', 2018
+| length8         = 3:33
+| lyrics8         = {{hlist|Bang Chan|Changbin|Han}}
+| music8          = {{hlist|Bang Chan|Changbin|Han|Trippy}}
+| extra8          = {{hlist|Trippy|Bang Chan}}
+| title9          = Mirror
+| note9           = from ''I Am Not'', 2018
+| length9         = 3:42
+| lyrics9         = {{hlist|Bang Chan|Changbin|Han}}
+| music9          = {{hlist|Bang Chan|Changbin|Han|Lee Woo-min "Collapsedone"|Fredrik "Fredro" Ödesjö}}
+| extra9          = {{hlist|Collapsedone|Ödesjö}}
+| title10         = Grow Up
+| note10          = {{lang|ko|잘 하고 있어}}; from ''I Am Not'', 2018
+| length10        = 3:33
+| lyrics10        = {{hlist|Bang Chan|Changbin|Han}}
+| music10         = {{hlist|Bang Chan|Changbin|Han|Trippy}}
+| extra10         = {{hlist|Trippy|Bang Chan}}
+| title11         = My Pace
+| note11          = from ''[[I Am Who]]'', 2018
+| length11        = 3:10
+| lyrics11        = {{hlist|Bang Chan|Changbin|Han|Park{{ref|a|[a]}}}}
+| music11         = {{hlist|Bang Chan|Changbin|Han|Earattack|Larmook}}
+| extra11         = {{hlist|Earattack|Larmook|Gongdo}}
+| title12         = Voices
+| note12          = from ''I Am Who'', 2018
+| lyrics12        = {{hlist|Bang Chan|Changbin|Han}}
+| music12         = {{hlist|Bang Chan|Changbin|Han|Trippy}}
+| extra12         = {{hlist|Trippy|Bang Chan}}
+| length12        = 3:22
+| title13         = Question
+| note13          = from ''I Am Who'', 2018
+| lyrics13        = {{hlist|Bang Chan|Changbin|Han}}
+| music13         = {{hlist|Bang Chan|Changbin|Han|HotSauce}}
+| extra13         = HotSauce
+| length13        = 3:04
+| title14         = M.I.A.
+| note14          = from ''I Am Who'', 2018
+| lyrics14        = {{hlist|Bang Chan|Changbin|Han}}
+| music14         = {{hlist|Bang Chan|Changbin|Han|Kim Mung-i}}
+| extra14         = {{hlist|Kim Mong-e|Bang Chan}}
+| length14        = 3:31
+| title15         = Awkward Silence
+| note15          = {{lang|ko|갑자기 분위기 싸해질 필요 없잖아요}}; from ''I Am Who'', 2018
+| lyrics15        = {{hlist|Bang Chan|Changbin|Han}}
+| music15         = {{hlist|Bang Chan|Changbin|Han|Time}}
+| extra15         = Time
+| length15        = 3:15
+| title16         = I Am You
+| note16          = from ''[[I Am You (EP)|I Am You]]'', 2018
+| length16        = 3:26
+| lyrics16        = {{hlist|Bang Chan|Changbin|Han}}
+| music16         = {{hlist|Bang Chan|Changbin|Han|Collapsedone|Justin Reinstein|KZ|Zene the Zilla}}
+| extra16         = {{hlist|Collapsedone|Reinstein}}
+| title17         = Get Cool
+| note17          = from ''I Am You'', 2018
+| length17        = 3:16
+| lyrics17        = {{hlist|Bang Chan|Changbin|Han|Inner Child (MonoTree)}}
+| music17         = {{hlist|Yong Jong-sung (MonoTree)|Inner Child|Song Ha-eun|Totem|Bang Chan|Changbin|Han}}
+| extra17         = {{hlist|Yong Jong-sung|Song Ha-eun}}
+| title18         = Miroh
+| note18          = from ''[[Clé 1: Miroh]]'', 2019
+| lyrics18        = {{hlist|Bang Chan|Changbin|Han}}
+| music18         = {{hlist|Bang Chan|Changbin|Han|Brian Atwood}}
+| extra18         = {{hlist|Atwood|Bang Chan}}
+| length18        = 3:28
+| title19         = Victory Song
+| note19          = {{lang|ko|승전가}}; from ''Clé 1: Miroh'', 2019
+| lyrics19        = {{hlist|Bang Chan|Changbin|Han}}
+| music19         = {{hlist|Bang Chan|Changbin|Han|Earattack|Larmook}}
+| extra19         = {{hlist|Earattack|Larmook}}
+| length19        = 3:18
+| title20         = Boxer
+| note20          = from ''Clé 1: Miroh'', 2019
+| lyrics20        = {{hlist|Bang Chan|Changbin|Han}}
+| music20         = {{hlist|Bang Chan|Changbin|Han|Glory Face (Full8loom)|Jake K (Artiffect)}}
+| extra20         = {{hlist|Glory Face|Jake K}}
+| length20        = 3:22
+| title21         = Chronosaurus
+| note21          = from ''Clé 1: Miroh'', 2019
+| lyrics21        = {{hlist|Bang Chan|Changbin|Han}}
+| music21         = {{hlist|Bang Chan|Kairos|SamUIL}}
+| extra21         = {{hlist|Kairos|SamUIL|K.O}}
+| length21        = 3:20
+| title22         = 19
+| note22          = from ''Clé 1: Miroh'', 2019
+| lyrics22        = Han
+| music22         = {{hlist|Bang Chan|Han}}
+| extra22         = Chan
+| length22        = 3:26
+| title23         = Side Effects 
+| note23          = {{lang|ko|부작용}}; from ''[[Clé 2: Yellow Wood]]'', 2019
+| lyrics23        = {{hlist|Bang Chan|Changbin|Han}}
+| music23         = {{hlist|Bang Chan|Changbin|Han|Tak|1Take}}
+| extra23         = {{hlist|Tak|1Take}}
+| length23        = 3:15
+| title24         = TMT
+| note24          = {{lang|ko|별생각}}; from ''Clé 2: Yellow Wood'', 2019
+| lyrics24        = {{hlist|Bang Chan|Changbin|Han}}
+| music24         = {{hlist|Bang Chan|Changbin|Han|Time|Grvvity}}
+| extra24         = {{hlist|Time|Grvvity}}
+| length24        = 3:29
+| title25         = Double Knot
+| note25          = from ''[[Clé: Levanter]]'', 2019
+| length25        = 3:11
+| lyrics25        = {{hlist|Bang Chan|Changbin|Han}}
+| music25         = {{hlist|Bang Chan|Changbin|Han|Furlong|DallasK}}
+| extra25         = {{hlist|DallasK|Bang Chan}}
+| title26         = Levanter
+| note26          = {{lang|ko|바람}}; from ''Clé: Levanter'', 2019
+| length26        = 3:17
+| lyrics26        = {{hlist|Bang Chan|Changbin|Han|Park|Analog}}
+| music26         = {{hlist|Bang Chan|Changbin|Han|Hong}}
+| extra26         = Hong
+| title27         = Astronaut
+| note27          = from ''Clé: Levanter'', 2019
+| length27        = 3:00
+| lyrics27        = {{hlist|Bang Chan|Changbin|Han}}
+| music27         = {{hlist|Bang Chan|Changbin|Han|Lorenzo Cosi|YK Koi}}
+| extra27         = {{hlist|Lorenzo Cosi|YK Koi}}
+| total_length    = 90:29
+}}
+
+{{Track listing
+| headline        = First press limited edition {{nobold|– DVD}}
+| extra_column    = Director(s)
+| title1          = Stray Kids Japan Showcase 2019 "Hi-Stay" Live
+| title2          = Levanter
+| note2           = Japanese version; music video
+| extra2          = Ziyong Kim (FantazyLab)
+| length2         = 3:27
+| title3          = Levanter
+| note3           = music video
+| extra3          = Ziyong Kim
+| length3         = 3:27
+| title4          = Astronaut
+| note4           = music video
+| extra4          = Pinklabel Visual
+| length4         = 3:23
+}}
+
+{{Track listing
+| headline        = Period limited and complete limited edition {{nobold|– CD, cassette}}
+| title1          = Levanter
+| note1           = Japanese version
+| length1         = 3:17
+| title2          = Double Knot
+| note2           = Japanese version
+| length2         = 3:11
+| title3          = My Pace
+| note3           = Japanese version
+| length3         = 3:11
+| title4          = Hellevator
+| length4         = 3:59
+| title5          = District 9
+| length5         = 3:33
+| title6          = Grow Up
+| length6         = 3:33
+| title7          = My Pace
+| length7         = 3:10
+| title8          = I Am You
+| length8         = 3:26
+| title9          = Get Cool
+| length9         = 3:16
+| title10         = Miroh
+| length10        = 3:28
+| title11         = Victory Song
+| length11        = 3:18
+| title12         = Side Effects 
+| length12        = 3:15
+| title13         = Double Knot
+| length13        = 3:11
+| title14         = Levanter
+| length14        = 3:17
+| total_length    = 47:05
+}}
+
+'''Notes'''
+* {{sup|{{note|a|[a]}}}} Signifies an additional lyricist
+* The album's CD package of first press limited and regular editions consists of two discs; one containing tracks 1–14, and the other with tracks 15–27.
+* The Korean version of ''SKZ2020'' ordered the Japanese version track to be the last three tracks,<ref>{{cite web |author=Stray Kids |title=SKZ2020 |url=https://www.melon.com/album/detail.htm?albumId=10404130 |access-date=March 24, 2022 |date=March 18, 2020 |via=[[Melon (online music service)|Melon]]}}</ref> while the international version were not included, but released standalone instead.<ref>{{cite web |author=Stray Kids |title=SKZ2020 |url=https://music.apple.com/us/album/skz2020/1608257176 |access-date=March 24, 2022 |date=March 18, 2020 |via=[[Apple Music]]}}</ref>
+
+==Charts==
+{{col-begin}}
+{{col-2}}
+
+===Weekly charts===
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+|+ Chart performance for ''SKZ2020''
+! Chart (2020–2026)
+! Peak<br>position
+|-
+! scope="row"| Hungarian Physical Albums ([[Association of Hungarian Record Companies|MAHASZ]])<ref>{{cite web |title=Album Top 40 slágerlista (fizikai hanghordozók) – 2026. 9. hét |url=https://slagerlistak.hu/album-top-40-slagerlista-fizikai-hanghordozok/2026/9 |publisher=[[Association of Hungarian Record Companies|MAHASZ]] |access-date=March 4, 2026}}</ref>
+| 14
+|-
+{{album chart|Oricon|3|date=2020-03-30|rowheader=true|accessdate=September 15, 2020}}
+|-
+! scope="row"| Japanese Hot Albums (''[[Billboard Japan]]'')<ref>{{cite web |title=Hot Albums 2020/03/30 付け |url=http://www.billboard-japan.com/charts/detail?a=hot_albums&year=2020&month=03&day=30|website=[[Billboard Japan]] |accessdate=30 March 2020}}</ref>
+| 3
+|-
+{{album chart|BillboardWorld|14|artist=Stray Kids|rowheader=true|accessdate=May 23, 2021}}
+|}
+{{col-2}}
+
+===Monthly charts===
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+|+ Monthly chart performance for ''SKZ2020''
+! scope="col" | Chart (2020)
+! scope="col" | Position
+|-
+! scope="row" | Japanese Albums (Oricon)<ref>{{cite web |title=Oricon Top 50 Albums: 2020-03 |url=https://www.oricon.co.jp/rank/ja/m/2020-03/ |publisher=[[Oricon]] |access-date=March 23, 2022 |archive-url=https://web.archive.org/web/20200408164108/https://www.oricon.co.jp/rank/ja/m/2020-03/ |archive-date=April 8, 2020}}</ref>
+| 10
+|}
+
+===Year-end charts===
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+|+ Year-end chart performance for ''SKZ2020''
+! scope="col" | Chart (2020)
+! scope="col" | Position
+|-
+! scope="row" | Japanese Albums (Oricon)<ref>{{Cite web|url=https://www.oricon.co.jp/rank/ja/y/2020/p/9/|title=2020 Oricon Yearly Album Chart|work=Oricon|language=ja|access-date=December 26, 2020|archive-date=December 25, 2020|archive-url=https://web.archive.org/web/20201225071800/https://www.oricon.co.jp/rank/ja/y/2020/p/9/|url-status=live}}</ref>
+| 86
+|-
+! scope="row" | Japanese Hot Albums (''Billboard Japan'')<ref>{{cite web|url=http://www.billboard-japan.com/charts/detail?a=hot_albums_year&year=2020|title=Billboard Japan Hot Albums Year End|date=December 3, 2020|work=[[Billboard Japan]]|language=ja|url-status=live|archive-url=https://archive.today/20201204005637/http://www.billboard-japan.com/charts/detail?a=hot_albums_year&year=2020|archive-date=December 4, 2020|access-date=December 21, 2020}}</ref>
+| 97
+|}
+{{col-end}}
+
+==Certifications==
+{{Certification Table Top|caption=Certifications for ''SKZ2020''}}
+{{Certification Table Entry|region=Japan|type=album|artist=Stray Kids|title=SKZ2020|award=Gold|relyear=2020|certyear=2022|certmonth=12|accessdate=January 13, 2023}}
+{{Certification Table Bottom|nosales=true}}
+
+==Release history==
+{| class="wikitable plainrowheaders"
+|+Release history and formats for ''SKZ2020''
+! scope="col" | Country
+! scope="col" | Date
+! scope="col" | Format
+! scope="col" | Label
+|-
+! scope="row" | Japan
+| rowspan=2 | March 18, 2020
+| [[Compact disc|CD]], CD+[[DVD]], [[Music download|digital download]], [[Streaming media|streaming]]
+| [[Epic Records Japan|Epic]]
+|-
+! scope="row" |  Various
+| rowspan=2 | Digital download, streaming
+| {{hlist|[[JYP Entertainment|JYP]]}}
+|}
+
+== References ==
+{{Reflist}}
+
+==External links==
+* {{Official website|https://www.straykidsjapan.com/skz2020/}} {{in lang|ja}}
+
+{{Stray Kids}}
+{{Authority control}}
+
+[[Category:2020 compilation albums]]
+[[Category:Japanese-language compilation albums]]
+[[Category:2020s Japanese-language albums]]
+[[Category:JYP Entertainment albums]]
+[[Category:Korean-language compilation albums]]
+[[Category:2020s Korean-language albums]]
+[[Category:Stray Kids albums]]

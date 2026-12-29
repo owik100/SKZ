@@ -1,0 +1,312 @@
+{{Infobox album
+| name         = SKZ2021
+| type         = compilation
+| artist       = [[Stray Kids]]
+| cover        = Stray Kids - SKZ2021.jpeg
+| border       = yes
+| alt          = 
+| caption      = 
+| released     = {{Start date|2021|12|23}}
+| recorded     = 
+| studio       = 
+* JYPE (Seoul)
+* The Vibe (Seoul)
+* In Grid (Seoul)
+* 821 Sound (Seoul)
+* U Productions (Seoul)
+| genre        = 
+| length       = 51:16
+| language     = {{hlist|Korean|English}}
+| label        = [[JYP Entertainment|JYP]]
+| producer     = 
+* [[3Racha]]
+* Versachoi
+* Kim Park Chella
+* Glory Face (Full8loom)
+* This N That
+* Lee Woo-min 'Collapsedone'
+* Space One
+* Frants
+* Slo
+* Hong Ji-sang
+* Doplamingo
+* J;Key
+* Edmmer
+* Alom
+| prev_title   = [[Christmas EveL]]
+| prev_year    = 2021
+| next_title   = [[Oddinary]]
+| next_year    = 2022
+| misc         = {{Singles
+ | name        = SKZ2021
+ | type        = compilation
+ | single1     = [[Scars (Stray Kids song)|Scars (Korean ver.)]]
+ | single1date = {{Start date|2021|12|23}}
+ }}
+}}
+
+'''''SKZ2021''''' is the second compilation album by South Korean [[boy band]] [[Stray Kids]]. It was released digitally on December 23, 2021, through [[JYP Entertainment]]. It consists of fourteen tracks that the group had released previously, but re-recorded versions consisting of their current lineup, which were not included in their previous compilation album, ''[[SKZ2020]]'' (2020), as well as the Korean version of "[[Scars (Stray Kids song)|Scars]]", which serves as its [[lead single]].
+
+==Background and release==
+
+Following the departure of [[Kim Woo-jin|Woojin]] from Stray Kids in late October 2019,<ref>{{cite news |last1=Delgado |first1=Sara |title=Stray Kids Member Woojin Is Leaving the K-Pop Group |url=https://www.teenvogue.com/story/stray-kids-woojin-leaving-k-pop-group-personal-reasons |access-date=December 23, 2021 |work=Teen Vogue |date=October 28, 2019}}</ref> the group released their first compilation album ''[[SKZ2020]]'' on March 18, 2020, as the group's Japanese debut. ''SKZ2020'' consists of 27 tracks of the 8-member [[Re-recording (music)|re-recorded]] version of several previous songs since their pre-debut EP ''[[Mixtape (Stray Kids EP)|Mixtape]]'' (2018), and the singles "My Pace", "Double Knot", and "Levanter" recorded in Japanese.<ref>{{cite news |last1=Jeon |first1=Ah-ram |title=스트레이 키즈, 18일 새 앨범 'SKZ2020' 韓·日 동시 발매…'띵곡' 집약체 [공식입장] |trans-title=Stray Kids, New Album 'SKZ2020' Korea-Japan Simultaneous Release on 18th…'Masterpieces' Integration [Public Announcement] |url=http://www.xportsnews.com/?ac=article_view&entry_id=1246011 |access-date=December 23, 2021 |work=Xportsnews |date=March 12, 2020 |language=ko}}</ref><ref>{{cite news |title=TWICE弟分「Stray Kids」、3・18ベストアルバムで日本デビュー 大阪・横浜公演も決定 |trans-title=TWICE's younger brother 'Stray Kids' Announced Japan Debut with the Best Album on March 18, and Osaka・Yokohama Concert |url=https://www.oricon.co.jp/news/2153287/full/ |access-date=December 23, 2021 |work=Oricon |date=January 6, 2020 |language=ja}}</ref> On January 1, 2021, the group uploaded the video ''Step Out 2021'', containing the group's achievements in 2020, and to-do plans of 2021, including their upcoming ''SKZ2021'', which and highlighted the title of the tracks not included on the previous ''SKZ2020''.<ref>{{cite news |last1=Lee |first1=Ji-sun |title=스트레이 키즈, 2021년 대세 굳히기 목표…K팝 선두주자의 열일 예고 |trans-title=Stray Kids, Goals to Solidify the Trend…K-pop Leader's Hard Work Notice |url=http://pop.heraldcorp.com/view.php?ud=202101010825036083501_1 |access-date=December 23, 2021 |work=Herald Pop |date=January 1, 2021 |language=ko}}</ref> 
+
+Almost a year after uploading ''Step Out 2021'', on December 21, the group uploaded a poster to announce ''SKZ2021'' would be released on December 23 at 6:00 PM [[Time in South Korea|KST]] to [[Music download|digital music]] and [[Streaming media|streaming]] platform only.<ref>{{cite news |last1=Ji |first1=Min-kyung |title=스트레이 키즈, 23일 디지털 앨범 'SKZ2021' 발표..팬 약속 지킨다 |trans-title=Stray Kids, Digital Album 'SKZ2021' Release at 23rd..Keeping Fans' Promises |url=http://osen.mt.co.kr/article/G1111719649 |access-date=December 23, 2021 |work=Osen |date=December 23, 2021 |language=ko}}</ref><ref>{{cite news |last1=Yim |first1=Seung-hye |title='SKZ2021' from Stray Kids available on Dec. 23 |url=https://www.koreajoongangdaily.com/entertainment/skz2021-from-stray-kids-available-on-dec-23/11229943 |access-date=December 23, 2021 |work=Korea JoongAng Daily |date=December 23, 2021}}</ref> The complete track listing was revealed on the next day, consisting of thirteen of the previous-release tracks from the debut EP ''[[I Am Not]]'' (2018) to the sixth EP ''[[Clé: Levanter]]'' (2019), including the CD-exclusive tracks, titled "Mixtape", which use the original title instead, as well as "[[Scars (Stray Kids song)|Scars]]", the group's second Japanese single recorded in Korean.<ref>{{cite news |last1=Hwang |first1=Hye-jin |title=스트레이 키즈, 오늘(23일) 디지털 앨범 'SKZ2021' 발매 '2021 성공적 마무리' |trans-title=Stray Kids, Today(23rd) Digital Album 'SKZ2021' Release '2021 Successful Completion' |url=https://www.newsen.com/news_view.php?uid=202112230808090410 |access-date=December 23, 2021 |work=Newsen |date=December 23, 2021 |language=ko}}</ref><ref>{{cite news |last1=Dongre |first1=Divyansha |title=Stray Kids Rings In The New Year With 'SKZ 2021' |url=https://rollingstoneindia.com/stray-kids-rings-in-the-new-year-with-skz-2021/ |access-date=December 24, 2021 |work=Rolling Stone India |date=December 23, 2021}}</ref> The special music video of "Placebo", stated that it was made by the group's alter ego as SKZ Company personnel from their online program ''SKZ Code'', was released on December 24.<ref>{{cite AV media |author=Stray Kids |date=December 22, 2021 |title=스테이 컴퍼니 #1｜ [SKZ CODE] Ep.14 |medium=video |url=https://www.youtube.com/watch?v=EHTbxyv7OHA |time=24:05 |access-date=December 23, 2021 |publisher=JYP Entertainment}}</ref><ref>{{cite news |last1=Kacker |first1=Akanksha |title=Stray Kids drops compilation album 'SKZ 2021' with special video for 'Placebo' |url=https://www.pinkvilla.com/entertainment/stray-kids-drops-compilation-album-skz-2021-special-video-placebo-974811 |access-date=December 29, 2021 |work=Pinkvilla |date=December 24, 2021 |archive-date=December 29, 2021 |archive-url=https://web.archive.org/web/20211229093237/https://www.pinkvilla.com/entertainment/stray-kids-drops-compilation-album-skz-2021-special-video-placebo-974811 |url-status=dead }}</ref>
+
+==Commercial performance==
+
+In Japan, ''SKZ2021'' entered [[Oricon]] Digital Albums Chart at number five with 959 download units,<ref name=skz2021jpn/> as well as ''[[Billboard Japan]]'' Hot Albums at number 40,<ref name=bbjphot/> selling 955 downloads, debuted at number four on the component Download Albums.<ref>{{cite news |title=【ビルボード】UVERworld『30』がDLアルバム首位、東京事変／Stray Kids／ITZYがトップ5デビュー |url=https://www.billboard-japan.com/d_news/detail/107427/2 |access-date=January 8, 2022 |work=Billboard Japan |date=January 5, 2022 |language=ja}}</ref> The lead single "Scars (Korean ver.)" reached number 114 on the [[Gaon Download Chart]],<ref>{{cite web|url=http://gaonchart.co.kr/main/section/chart/online.gaon?nationGbn=T&serviceGbn=S1020&targetTime=52&hitYear=2021&termGbn=week|title=2021년 52주차 Download Chart|trans-title=52nd week of 2021 Download Chart|website=Gaon Music Chart|language=ko|access-date=December 30, 2021}}</ref> while the track "Hoodie Season" number 39 on the Hungarian Single Top 40 Chart.<ref>{{cite web|url=https://slagerlistak.hu/single-track-top-40-lista/2021/52|title=Single Top 40 slágerlista: 2021. 52. hét|publisher=[[Association of Hungarian Record Companies]]|access-date=January 7, 2022}}</ref>
+
+==Track listing==
+
+{{Track listing
+| headline      = ''SKZ2021'' track listing
+| extra_column  =  Arrangement
+
+| title1        = [[Scars (Stray Kids song)|Scars]]
+| note1         = Korean version
+| lyrics1       = {{hlist|Bang Chan ([[3Racha]])|Changbin (3Racha)|Han (3Racha)}}
+| music1        = {{hlist|Bang Chan|Changbin|Han|Armadillo}}
+| extra1        = {{hlist|Bang Chan|Versachoi}}
+| length1       = 3:19
+
+| title2        = Awaken
+| note2         = from ''[[I Am Not]]'', 2018
+| lyrics2       = {{hlist|Bang Chan|Changbin|Han}}
+| music2        = {{hlist|Bang Chan|Changbin|Han|Kim Park Chella}}
+| extra2        = {{hlist|Kim Park Chella|Bang Chan}}
+| length2       = 3:13
+
+| title3        = Rock
+| note3         = {{lang|ko|돌}}; from ''I Am Not'', 2018
+| lyrics3       = {{hlist|Bang Chan|Changbin|Han}}
+| music3        = {{hlist|Bang Chan|Changbin|Han|Glory Face (Full8loom)}}
+| extra3        = Glory Face
+| length3       = 3:13
+
+| title4        = 3rd Eye
+| note4         = from ''I Am Not'', 2018
+| lyrics4       = {{hlist|Bang Chan|Changbin|Han}}
+| music4        = {{hlist|Bang Chan|Changbin|Han|This N That}}
+| extra4        = This N That
+| length4       = 4:03
+
+| title5        = Placebo
+| note5         = from ''I Am Not'', 2018
+| lyrics5       = {{hlist|Bang Chan|Lee Know|Changbin|Hyunjin|Han|Felix|Seungmin|I.N}}
+| music5        = {{hlist|Bang Chan|Changbin|Han}}
+| extra5        = Lee Woo-min 'Collapsedone'
+| length5       = 3:55
+
+| title6        = Insomnia
+| note6         = {{lang|ko|불면증}}; from ''[[I Am Who]]'', 2018
+| lyrics6       = {{hlist|Bang Chan|Changbin|Han}}
+| music6        = {{hlist|Bang Chan|Changbin|Han|KZ|Space One}}
+| extra6        = Space One
+| length6       = 3:26
+
+| title7        = Behind the Light
+| note7         = {{lang|ko|그림자도 빛이 있어야 존재}}; from ''I Am Who'', 2018
+| lyrics7       = {{hlist|Bang Chan|Lee Know|Changbin|Hyunjin|Han|Felix|Seungmin|I.N}}
+| music7        = {{hlist|Bang Chan|Lee Know|Changbin|Hyunjin|Han|Felix|Seungmin|I.N}}
+| extra7        = Bang Chan
+| length7       = 4:30
+
+| title8        = My Side
+| note8         = {{lang|ko|편}}; from ''[[I Am You (EP)|I Am You]]'', 2018
+| lyrics8       = {{hlist|Bang Chan|Changbin|Han}}
+| music8        = {{hlist|Bang Chan|Changbin|Han|Frants}}
+| extra8        = Frants
+| length8       = 3:36
+
+| title9        = N/S
+| note9         = {{lang|ko|극과 극}}; from ''I Am You'', 2018
+| lyrics9       = {{hlist|Bang Chan|Changbin|Han}}
+| music9        = {{hlist|Bang Chan|Changbin|Han|Slo}}
+| extra9        = Slo
+| length9       = 3:44
+
+| title10       = 0325
+| note10        = from ''I Am You'', 2018
+| lyrics10      = {{hlist|Bang Chan|Changbin|Han}}
+| music10       = {{hlist|Bang Chan|Changbin|Han|Hong Ji-sang}}
+| extra10       = Hong Ji-sang
+| length10      = 3:38
+
+| title11       = For You
+| note11        = from ''I Am You'', 2018
+| lyrics11      = {{hlist|Bang Chan|Lee Know|Changbin|Hyunjin|Han|Felix|Seungmin|I.N}}
+| music11       = {{hlist|Bang Chan|Lee Know|Changbin|Hyunjin|Han|Felix|Seungmin|I.N}}
+| extra11       = {{hlist|Bang Chan|Doplamingo}}
+| length11      = 4:09
+
+| title12       = Maze of Memories
+| note12        = {{lang|ko|잠깐의 고요}}; from ''[[Clé 1: Miroh]]'', 2019
+| lyrics12      = {{hlist|Bang Chan|Changbin|Han}}
+| music12       = {{hlist|Bang Chan|Changbin|Han|J;Key}}
+| extra12       = {{hlist|J;Key|Bang Chan}}
+| length12      = 2:55
+
+| title13       = Broken Compass
+| note13        = {{lang|ko|고장난 나침반}}; from ''Clé 1: Miroh'', 2019
+| lyrics13      = {{hlist|Bang Chan|Lee Know|Changbin|Hyunjin|Han|Felix|Seungmin|I.N}}
+| music13       = {{hlist|Bang Chan|Lee Know|Changbin|Hyunjin|Han|Felix|Seungmin|I.N}}
+| extra13       = {{hlist|Versachoi|Bang Chan}}
+| length13      = 3:41
+
+| title14       = Hoodie Season
+| note14        = from ''[[Clé: Levanter]]'', 2019
+| lyrics14      = {{hlist|Bang Chan|Lee Know|Changbin|Hyunjin|Han|Felix|Seungmin|I.N}}
+| music14       = {{hlist|Bang Chan|Lee Know|Changbin|Hyunjin|Han|Felix|Seungmin|I.N}}
+| extra14       = {{hlist|Edmmer|Alom}}
+| length14      = 3:54
+
+| total_length  = 51:16
+
+}}
+
+'''Notes'''
+
+* "Placebo", "Behind the Light", "For You", "Broken Compass", and "Hoodie Season", which are an original title, titled "Mixtape#1", "Mixtape#2", "Mixtape#3", "Mixtape#4", and "Mixtape#5", respectively on its original included EP.
+
+==Credits and personnel==
+
+Credits adapted from [[Melon (online music service)|Melon]].<ref>{{cite web |title=SKZ2021 |url=https://www.melon.com/album/detail.htm?albumId=10821764 |access-date=December 23, 2021 |date=December 23, 2021 |via=[[Melon (online music service)|Melon]]}}</ref>
+
+'''Musicians'''
+{{div col|colwidth=25em}}
+* [[Stray Kids]] – lead vocals {{small|(all)}}
+** Bang Chan ([[3Racha]]) – background vocals {{small|(except 9, 14)}}, lyrics {{small|(all)}}, composition {{small|(all)}}, arrangement {{small|(1, 2, 7, 11, 12, 13)}}, computer programming {{small|(1, 2, 7, 12)}}, instrumentation {{small|(13)}}
+** Changbin (3Racha) – background vocals {{small|(1, 6, 7, 10)}}, lyrics {{small|(all)}}, composition {{small|(all)}}
+** Han (3Racha) – background vocals {{small|(except 6, 8, 9, 12, 13, 14)}}, lyrics {{small|(all)}}, composition {{small|(all)}}
+** Lee Know – background vocals {{small|(5, 7)}}, lyrics {{small|(5, 7, 11, 13, 14)}}, composition {{small|(7, 11, 13, 14)}}
+** Hyunjin – background vocals {{small|(6, 7)}}, lyrics {{small|(5, 7, 11, 13, 14)}}, composition {{small|(7, 11, 13, 14)}}
+** Felix – background vocals {{small|(1, 7)}}, lyrics {{small|(5, 7, 11, 13, 14)}}, composition {{small|(7, 11, 13, 14)}}
+** Seungmin – background vocals {{small|(1, 5, 7, 8, 13)}}, lyrics {{small|(5, 7, 11, 13, 14)}}, composition {{small|(7, 11, 13, 14)}}
+** I.N – background vocals {{small|(7)}}, lyrics {{small|(5, 7, 11, 13, 14)}}, composition {{small|(7, 11, 13, 14)}}
+* Armadillo – composition {{small|(1)}}
+* Versachoi – arrangement {{small|(1, 13)}}, instrumentation {{small|(13)}}, computer programming {{small|(1, 13)}}
+* Kim Park Chella – background vocals {{small|(2)}}, composition {{small|(2)}}, arrangement {{small|(2)}}, computer programming {{small|(2)}}, guitar {{small|(2)}}, bass {{small|(2)}}, keyboard {{small|(2)}}, drum programming {{small|(2)}}
+* Glory Face (Full8loom) (Jang Jun-ho) – composition {{small|(3)}}, arrangement {{small|(3)}}, instrumentation {{small|(3)}}
+* This N That – composition {{small|(4)}}, arrangement {{small|(4)}}, computer programming {{small|(4)}}, piano {{small|(4)}}, synthesizer {{small|(4)}}
+* Lee Woo-min 'Collapsedone' – arrangement {{small|(5)}}, computer programming {{small|(5)}}, synthesizer {{small|(5)}}, piano {{small|(5)}}, bass {{small|(5)}}
+* KZ – background vocals {{small|(6)}}, composition {{small|(6)}}, MIDI programming {{small|(6)}}, electric piano {{small|(6)}}, bass {{small|(6)}}
+* Space One – composition {{small|(6)}}, arrangement {{small|(6)}}, MIDI programming {{small|(6)}}, piano {{small|(6)}}, bass {{small|(6)}}
+* Lee Seung-han – background vocals {{small|(6)}}
+* Jukjae – guitar {{small|(7)}}
+* Frants – composition {{small|(8)}}, arrangement {{small|(8)}}, computer programming {{small|(8)}}, guitar {{small|(8)}}, keyboard {{small|(8)}}, synthesizer {{small|(8)}}, drum programming {{small|(8)}}
+* Slo – composition {{small|(9)}}, arrangement {{small|(9)}}, computer programming {{small|(9)}}, synthesizer {{small|(9)}}, drum programming {{small|(9)}}, flute programming {{small|(9)}}, bass programming {{small|(9)}}
+* Hong Ji-sang – composition {{small|(10)}}, arrangement {{small|(10)}}, computer programming {{small|(10)}}, guitar {{small|(10)}}, keyboard {{small|(10)}}, drum programming {{small|(10)}}
+* Doplamingo – arrangement {{small|(11)}}, computer programming {{small|(11)}}, acoustic guitar {{small|(11)}}, keyboard {{small|(11)}}, drum programming {{small|(11)}}, bass {{small|(11)}}
+* Sojun – acoustic guitar {{small|(11)}}, electric guitar {{small|(11)}}
+* Cash Pie – electric guitar {{small|(11)}}
+* J;Key – composition {{small|(12)}}, arrangement {{small|(12)}}, piano {{small|(12)}}, bass {{small|(12)}}, synthesizer {{small|(12)}}, computer programming {{small|(12)}}
+* Edmmer – arrangement {{small|(14)}}, instrumentation {{small|(14)}}
+* Alom – arrangement {{small|(14)}}, instrumentation {{small|(14)}}
+{{div col end}}
+
+'''Technical'''
+{{div col|colwidth=25em}}
+* Bang Chan (3Racha) – digital editing {{small|(1)}}
+* Glory Face (Full8loom) (Jang Jun-ho) – digital editing {{small|(3)}}
+* This N That – digital editing {{small|(4)}}
+* Yue – vocal editing {{small|(4, 8, 11, 14)}}, additional vocal editing {{small|(5, 7, 9)}}
+* KZ – vocal editing {{small|(6)}}
+* Kim Hye-kwang – vocal editing {{small|(6)}}
+* Hong Ji-sang – vocal editing {{small|(10)}}
+* Jiyoung Shin NYC – additional editing {{small|(5, 7)}}
+* Edmmer – sound design {{small|(14)}}
+* Alom – sound design {{small|(14)}}
+* Choi Hye-jin – recording {{small|(1, 2, 3, 4)}}, additional recording {{small|(4, 6, 7, 10)}}, mixing {{small|(3)}}
+* Kwak Jeong-shin – recording {{small|(3, 7, 8)}}
+* Jung Mo-yeon – recording {{small|(3, 7, 8)}}
+* Jung Eun-kyung – recording {{small|(4)}}
+* Woo Min-jung – recording {{small|(4)}}
+* Eom Se-hee – recording {{small|(4)}}, mixing {{small|(4)}}, mixing assistant {{small|(13)}}
+* Noh Min-ji – recording {{small|(5, 6)}}
+* Hong Eun-yi – recording {{small|(7, 8)}}
+* Lim Hong-jin – recording {{small|(9)}}, mixing {{small|(4, 6, 7, 13, 14)}}
+* Jang Han-soo (JYPE Studio) – recording {{small|(10, 11)}}
+* Kim Min-hee – recording {{small|(12, 14)}}
+* Lee Sang-yeop – recording {{small|(13)}}, additional recording {{small|(3, 5, 7, 8, 9, 11, 13)}}
+* Lee Kyung-won – additional recording {{small|(12)}}
+* Lee Tae-sub – mixing {{small|(1, 3, 6, 7)}}
+* Nahzam Sue – mixing {{small|(2)}}
+* Yoon Won-kwon – mixing {{small|(5)}}
+* Cliff Lin – mixing {{small|(8)}}
+* Jang Han-soo (Looda Sound) – mixing {{small|(9, 11, 12)}}
+* Shin Bong-won – mixing {{small|(10)}}
+* Kwon Nam-woo – mastering {{small|(1, 12, 13)}}
+* Park Jeong-eon – mastering {{small|(except 1, 12, 13)}}
+{{div col end}}
+
+'''Locations'''
+{{div col|colwidth=25em}}
+* [[JYP Entertainment#JYP Publishing|JYP Publishing]] ([[Korea Music Copyright Association|KOMCA]]) – original publishing {{small|(all)}}, sub-publishing {{small|(5)}}
+* Copyright Control – original publishing {{small|(except 1, 5, 7, 8, 10, 13)}}
+* [[Hybe Corporation|Hybe]] – original publishing {{small|(8)}}
+* Kwang Sound – vocal editing {{small|(6)}}
+* JYPE Studios – recording {{small|(1, 2, 3, 4, 5, 6)}}, additional recording {{small|(except 1, 2, 13)}}, mixing {{small|(1, 3, 4, 6, 7, 9, 11)}}
+* The Vibe Studio – recording {{small|(3, 7, 8, 9, 10, 11, 13)}}
+* In Grid Studio – recording {{small|(4)}}
+* 821 Sound – recording {{small|(12, 14)}}, mastering {{small|(1, 12, 13)}}
+* U Productions – additional recording {{small|(12)}}
+* Wormwood Hill Studio – mixing {{small|(2)}}
+* Studio DDeepKick – mixing {{small|(5)}}
+* Glab Studio – mixing {{small|(10)}}
+* Nonhyeon-dong Studio – mixing {{small|(13)}}
+* RCAVE Sound – mixing {{small|(14)}}
+* Honey Butter Studio – mastering {{small|(except 1, 12, 13)}}
+{{div col end}}
+
+==Charts==
+
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+|+ Chart performance for ''SKZ2021''
+! scope="col" | Chart (2021)
+! scope="col" | Peak<br />position
+|-
+! scope="row" | Japanese Digital Albums ([[Oricon]])<ref name=skz2021jpn>{{cite web|url=https://www.oricon.co.jp/rank/dia/w/2022-01-03/|title=週間 デジタルアルバムランキング 2022年01月03日付|date=January 3, 2022|publisher=Oricon|language=ja|archive-url=https://web.archive.org/web/20211229045920/https://www.oricon.co.jp/rank/dia/w/2022-01-03/|archive-date=December 29, 2021|access-date=December 29, 2021}}</ref>
+| 5
+|-
+! scope="row" | Japanese Hot Albums (''[[Billboard Japan]]'')<ref name=bbjphot>{{cite web|url=https://www.billboard-japan.com/charts/detail?a=hot_albums&year=2022&month=01&day=03|title=Hot Albums [2021/12/29 付け]|date=December 29, 2021|work=[[Billboard Japan]]|language=ja|access-date=January 5, 2022}}</ref>
+| 40
+|}
+
+==Sales==
+
+{{Certification Table Top|caption=Sales figures for ''SKZ2021''}}
+{{Certification Table Entry|region=Japan|nocert=yes|salesamount=959|note=Digital|salesref=<ref name=skz2021jpn/>}}
+{{table end}}
+
+==Release history==
+
+{| class="wikitable plainrowheaders"
+|+ Release dates and formats for ''SKZ2021''
+! scope="col" | Region
+! scope="col" | Date
+! scope="col" | Format
+! scope="col" | Label
+! scope="col" | {{abbr|Ref.|Reference}}
+|-
+! scope="row" | Various
+| rowspan="3" | December 23, 2021
+| {{hlist|[[Music download|Digital download]]|[[Streaming media|streaming]]}}
+| rowspan="4" | [[JYP Entertainment|JYP]]
+| style="text-align:center" | <ref>{{cite web |title=Stray Kids(스트레이 키즈) <SKZ2021> 발매 안내 |trans-title=Stray Kids <SKZ2021> Release Informantion |url=https://straykids.jype.com/Default/NoticeView?AnSeq=3314&PgIndex=0 |website=Stray Kids Official Website |publisher=JYP Entertainment |access-date=December 26, 2021 |language=ja |date=December 24, 2021}}</ref><ref>Citation for various digital release formats of ''SKZ2021'':
+* {{cite web |title=SKZ2021 |url=https://music.apple.com/us/album/skz2021/1599689409 |access-date=December 23, 2021 |date=December 23, 2021 |via=[[Apple Music]]}}
+* {{cite web |title=SKZ2021 |url=https://open.spotify.com/album/5eWA9aiVzEO8y9Cf6aUPw5 |access-date=December 23, 2021 |date=December 23, 2021 |via=[[Spotify]]}}
+* {{cite web |title=SKZ2021 |url=https://listen.tidal.com/album/208925505 |access-date=December 23, 2021 |date=December 23, 2021 |via=[[Tidal (service)|Tidal]]}}</ref>
+|}
+
+==References==
+{{reflist}}
+
+{{Stray Kids}}
+{{Authority control}}
+
+[[Category:2021 compilation albums]]
+[[Category:JYP Entertainment albums]]
+[[Category:Korean-language compilation albums]]
+[[Category:2020s Korean-language albums]]
+[[Category:Stray Kids albums]]

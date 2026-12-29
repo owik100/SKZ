@@ -1,0 +1,9 @@
+import fs from 'node:fs';
+const H={'User-Agent':'OfflineFanSiteBuilder/1.0'};const api=async p=>(await fetch('https://commons.wikimedia.org/w/api.php?format=json&'+new URLSearchParams(p),{headers:H})).json();
+const all=[];
+for(const c of ['Stray Kids','Stray Kids in 2026','Stray Kids in 2025','Bang Chan','Lee Know','Changbin','Hwang Hyunjin','Hyunjin (Stray Kids singer)','Han (musician)','Han Jisung','Felix (rapper)','Lee Felix','Seungmin','Kim Seungmin','I.N','I.N (singer)','Yang Jeongin']){
+ const r=await api({action:'query',list:'categorymembers',cmtitle:'Category:'+c,cmlimit:'200',cmtype:'subcat|file'});const m=r.query?.categorymembers||[];console.log('##',c,m.length,'SUB:',m.filter(x=>x.ns==14).map(x=>x.title.slice(9)).join(' ; '));all.push([c,m.filter(x=>x.ns==6).map(x=>x.title)]);await new Promise(s=>setTimeout(s,150))}
+fs.writeFileSync('commons.json',JSON.stringify(all,null,1));
+const f=['Stray Kids at the 40th Golden Disc Awards, January 10, 2026 (1).png','Bang Chan of Stray Kids, February 23, 2026 (1).png','Lee Know at the Gucci Edit Room event, July 30, 2026 (1).png','Changbin of Stray Kids at the 40th Golden Disc Awards, January 10, 2026 (1).png','Hyunjin of Stray Kids, September 24, 2025.png','Han of Stray Kids at the 40th Golden Disc Awards, January 10, 2026 (1).png',"Stray Kids' Felix at the Happiz brand launch, 13 April 2026 (1).png",'Seungmin of Stray Kids, March 20, 2025.png','I.N of Stray Kids at the Incheon Airport, February 25, 2026 (1).png'];
+const r=await api({action:'query',titles:f.map(x=>'File:'+x).join('|'),prop:'imageinfo',iiprop:'url|size|extmetadata'});for(const p of Object.values(r.query.pages)){const i=p.imageinfo?.[0];console.log(p.title,i&&[i.width,i.height,i.extmetadata.LicenseShortName?.value,i.extmetadata.Artist?.value.replace(/<[^>]*>/g,'').slice(0,60)].join(' | '))}
+for(const [c,m] of all)console.log(c,'::',m.slice(0,45).map(x=>x.slice(5)).join(' ; '))

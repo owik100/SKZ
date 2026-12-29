@@ -1,0 +1,204 @@
+{{Infobox album
+| name         = Clé 1: Miroh
+| type         = EP
+| artist       = [[Stray Kids]]
+| cover        = Stray Kids - Clé 1 - Miroh.png
+| alt          = 
+| released     = {{Start date|2019|03|25}}
+| recorded     = 2018–19
+| studio       = {{flatlist|
+* Kairos Music Group LLC
+* The Vibe Studio
+* 821 Sound
+* W Sound
+}}
+| genre        = {{hlist|[[Hip-hop]]|[[Electronic dance music|EDM]]|[[K-pop]]}}
+| length       = 25:23
+| language     = {{hlist|[[Korean language|Korean]]|English}}
+| label        = {{hlist|[[JYP Entertainment|JYP]]|[[Dreamus|Iriver]]}}
+| producer     =
+* [[Stray Kids|3Racha]]
+* Brian Atwood
+* earattack
+* Glory Face
+* Jake K
+* J;Key
+* Kairos
+* K.O
+* Larmook
+* samUIL
+* Versachoi
+| prev_title   = [[I Am You (EP)|I Am You]]
+| prev_year    = 2018
+| next_title   = [[Clé 2: Yellow Wood]]
+| next_year    = 2019
+| misc         = {{Singles
+ | name        = Clé 1: Miroh
+ | type        = EP
+ | single1     = Miroh
+ | single1date = March 25, 2019
+}}
+}}
+
+'''''Clé 1: Miroh''''' (stylized as '''''Clé 1 : MIROH''''') is the fourth [[extended play]] by South Korean boy group [[Stray Kids]]. The EP was released digitally and physically on March 25, 2019, by [[JYP Entertainment]] and distributed through [[Iriver Inc|Iriver]]. The release of the EP was in conjunction with the first anniversary of the group's debut.<ref>{{Cite web|url=https://entertain.naver.com/read?oid=109&aid=0003963639|title=스트레이키즈, 3월25일 컴백 확정.."데뷔 1주년 기념 앨범"[공식입장]|website=entertain.naver.com|language=ko|access-date=2019-03-23}}</ref><ref>{{Cite web|url=http://news.jtbc.joins.com/article/article.aspx?news_id=NB11779496|title=스트레이 키즈, 25일 1주년 기념 앨범 '클레 원 : 미로' 컴백|date=2019-03-07|website=news.jtbc.joins.com|language=ko|access-date=2019-03-23}}</ref><ref>{{Cite web|url=http://www.hankookilbo.com/News/Read/201903060805050222|title=스트레이 키즈, 25일 '클레 원: 미로' 컴백 확정…데뷔 1주년 기념|date=2019-03-06|website=한국일보|language=ko|access-date=2019-03-23}}</ref>
+
+It is with the single "Miroh" that Stray Kids obtained their first win on the music show ''[[M Countdown]]''.<ref>{{Cite news|url=https://sports.donga.com/article/all/20190405/94904638/1|script-title=ko:'엠카' 스트레이 키즈, 데뷔 첫 음악방송 1위 "초심 잃지 않겠다"|date=April 5, 2019|access-date=March 9, 2026|work=[[The Dong-A Ilbo|Sports Donga]]|last=Jeon|first=Hyo-jin|archive-url=https://web.archive.org/web/20260309022233/https://sports.donga.com/article/all/20190405/94904638/1|archive-date=March 9, 2026|language=ko|trans-title='Mka' Stray Kids ranks first on their first music show "I won't lose my original intention"|url-status=live}}</ref>
+
+== Promotion ==
+To promote the release of the EP, JYP Entertainment announced on March 7 that the group would travel around South Korea to meet with fans, titled "Hi-Stay Tour in Korea".<ref>{{Cite web|url=https://entertain.naver.com/read?oid=109&aid=0003965099|title=스트레이 키즈, 전국 프로모션 투어 '하이 스테이 투어' 개최 확정|website=entertain.naver.com|language=ko|access-date=2019-03-23}}</ref> The group visited Busan, Daejeon, and Incheon prior to the album's release, and followed it with a special event in Seoul on April 4.
+
+== Track listing ==
+{{Track listing
+| headline = ''Clé 1: Miroh'' – {{nobold|Digital EP}}
+| extra_column = Arrangement
+| title1 = Entrance
+| lyrics1 = 
+| music1 = {{hlist|Bang Chan (3Racha)|Kairos|samUIL}}
+| extra1 = {{hlist|Bang Chan (3Racha)|Kairos|samUIL|K.O}}
+| length1 = 1:38
+| title2 = Miroh
+| lyrics2 = {{hlist|3Racha{{efn|Normally in track's credit, 3Racha is separated as Bang Chan (3Racha), Changbin (3Racha), and Han (3Racha).}}}}
+| music2 = {{hlist|3Racha|Brian Atwood}}
+| extra2 = {{hlist|Brian Atwood|Bang Chan (3Racha)}}
+| length2 = 3:27
+| title3 = Victory Song
+| note3 = {{Korean|승전가|||labels=no}}{{efn|Pronounce ''Seungjeon-ga''}}
+| lyrics3 = 3Racha
+| music3 = {{hlist|3Racha|earattack|Larmook}}
+| extra3 = {{hlist|earattack|Larmook}}
+| length3 = 3:16
+| title4 = Maze of Memories
+| note4 = {{Korean|잠깐의 고요|||labels=no}}{{efn|''Jamkkan-ui goyo'' {{abbreviation|lit.|literally}} "Moment of silence"}}
+| lyrics4 = {{hlist|3Racha}}
+| music4 = {{hlist|3Racha|J;Key}}
+| extra4 = {{hlist|J;Key|Bang Chan (3Racha)}}
+| length4 = 2:55
+| title5 = Boxer
+| lyrics5 = {{hlist|3Racha}}
+| music5 = {{hlist|3Racha|Glory Face|Jake K}}
+| extra5 = {{hlist|Glory Face|Jake K}}
+| length5 = 3:20
+| title6 = Chronosaurus
+| lyrics6 = {{hlist|3Racha}}
+| music6 = {{hlist|Bang Chan (3Racha)|Kairos|samUIL}}
+| extra6 = {{hlist|Kairos|samUIL|K.O}}
+| length6 = 3:18
+| title7 = 19
+| lyrics7 = Han (3Racha)
+| music7 = {{hlist|Bang Chan (3Racha)|Han (3Racha)}}
+| extra7 = Chan
+| length7 = 3:25
+| total_length = 21:30
+}}
+{{Track listing
+| headline = ''Clé 1: Miroh'' – {{nobold|Physical EP bonus track}}
+| extra_column = Arrangement
+| title8 = Mixtape #4
+| lyrics8 = {{hlist|Stray Kids}}
+| music8 = {{hlist|Stray Kids}}
+| extra8 = {{hlist|Versachoi|Bang Chan (3Racha)}}
+| length8 = 3:51
+| total_length = 25:23
+}}
+
+==Charts==
+{{col-begin}}
+{{col-2}}
+
+===Weekly charts===
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+! scope="col"| Chart (2019–20)
+! scope="col"| Peak<br>position
+|-
+! scope="row"| French Download Albums ([[Syndicat National de l'Édition Phonographique|SNEP]])<ref>{{cite web|url=http://www.snepmusique.com/tops-semaine/top-albums-telecharges/?ye=2019&we=13|title=Le Top de la semaine : Top Albums Téléchargés (Week 13, 2019)|publisher=[[Syndicat National de l'Édition Phonographique]]|language=French|accessdate=April 2, 2019}}{{Dead link|date=July 2020 |bot=InternetArchiveBot |fix-attempted=yes }}</ref>
+| 47
+|-
+{{album chart|Hungary|19|year=2020|week=37|rowheader=true|accessdate=September 18, 2020}}
+|-
+{{album chart|Oricon|15|date=2019-04-08|rowheader=true|accessdate=April 3, 2019}}
+|-
+! scope="row"| Japanese Combined Albums ([[Oricon]])<ref>{{cite web |title=Stray Kidsの合算アルバム売上 |url=https://www.oricon.co.jp/prof/715375/rank/coa/ |publisher=[[Oricon]] |access-date=August 12, 2023 |language=ja}}</ref>
+| 18
+|-
+! scope="row"| Japanese Download Albums ([[Billboard (magazine)|''Billboard'']])<ref>{{cite web|url=http://www.billboard-japan.com/charts/detail?a=dlalbums&year=2019&month=04&day=8|title=Download Albums [ 2019/04/08 付け ]|website=Billboard Japan|language=ja|accessdate=November 4, 2020}}</ref>
+|69
+|-
+! scope="row"| South Korean Albums ([[Gaon Album Chart|Gaon]])<ref>{{cite web|url=http://gaonchart.co.kr/main/section/chart/album.gaon?nationGbn=T&serviceGbn=&targetTime=13&hitYear=2019&termGbn=week|title=Gaon Album Chart – Week 13, 2019|website=[[Gaon Music Chart|Gaon Chart]]|language=ko|accessdate=April 4, 2019}}</ref>
+| 1
+|-
+{{album chart|UKDigital|63|date=20190329|rowheader=true|accessdate=August 2, 2020}}
+|-
+! scope="row"| [[UK Independent Singles and Album Breakers Charts|UK Independent Album Breakers]] ([[Official Charts Company|OCC]])<ref>{{cite web |title=Official Independent Album Breakers Chart Top 20 |url=https://www.officialcharts.com/charts/independent-albums-breakers-chart/20190822/255 |publisher=[[Official Charts Company]] |access-date=August 12, 2023}}</ref>
+| 18
+|-
+{{album chart|BillboardHeatseekers|13|artist=Stray Kids|rowheader=true|access-date=July 16, 2023}}
+|-
+{{album chart|BillboardIndependent|30|artist=Stray Kids|rowheader=true|access-date=July 16, 2023}}
+|-
+{{album chart|BillboardWorld|3|artist=Stray Kids|rowheader=true|access-date=July 16, 2023}}
+|}
+{{col-2}}
+
+===Year-end charts===
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+|-
+! scope="col" | Chart (2019)
+! scope="col" | Position
+|-
+! scope="row"| South Korean Albums (Gaon)<ref>{{cite web|url=http://gaonchart.co.kr/main/section/chart/album.gaon?nationGbn=T&serviceGbn=&termGbn=year&hitYear=2019|title=2019년 Album Chart|website=Gaon|access-date=December 21, 2020|url-status=live|archive-url=https://web.archive.org/web/20200808094159/http://www.gaonchart.co.kr:80/main/section/chart/album.gaon?nationGbn=T&serviceGbn=&termGbn=year&hitYear=2019 |archive-date=2020-08-08 }}</ref>
+| 31
+|}
+{{col-end}}
+
+==Certifications==
+
+{{Certification Table Top|caption=Certifications for ''Clé 1: Miroh''}}
+{{Certification Table Entry|region=South Korea|type=album|title=Clé 1: Miroh|artist=Stray Kids|award=Platinum|relyear=2019|certyear=2021|accessdate=September 9, 2021}}
+{{Certification Table Bottom|nosales=true}}
+
+==Accolades==
+<!---- Accolades by Year-end lists ---->
+{| class="wikitable" style="text-align:center"
+|+Year-end lists
+!Critic/Publication
+!List
+!Song
+!Rank
+!{{Abbr|Ref.|Reference}}
+|-
+| ''[[BuzzFeed]]''
+| Best K-pop Music Videos of 2019
+| "Miroh"
+| 5
+| <ref>{{cite web |title=Best K-pop Music Videos of 2019 |url=https://www.buzzfeed.com/emlyntravis/the-30-best-k-pop-music-videos-of-the-year-5bhzmv5641 |website=[[BuzzFeed]]|date=January 1, 2020|accessdate=January 1, 2020}}</ref>
+|-
+| ''[[Elite Daily]]''
+| These Songs About Winning Are Perfect<br />For Your Super Bowl Playlist
+| "Victory Song"
+| 13
+| <ref>{{cite news |last1=Robidoux |first1=Brandy |title=These Songs About Winning Are Perfect For Your Super Bowl Playlist |url=https://www.elitedaily.com/p/these-songs-about-winning-are-perfect-for-your-super-bowl-playlist-60739582 |access-date=February 7, 2021 |work=Elite Daily |publisher=Elite Daily |date=February 6, 2021}}</ref>
+|-
+| ''[[MTV]]''
+| The Best K-pop B-sides of 2019
+| "Chronosaurus"
+| 8
+| <ref>{{cite web |title=The Best K-pop B-sides of 2019, From Twice to BTS |url=http://www.mtv.com/news/3150475/best-k-pop-b-sides-2019-bts-twice-list/|website=[[MTV]]|last=Bell|first=Crystal|date=December 27, 2019|archive-url=https://web.archive.org/web/20191227051006/http://www.mtv.com/news/3150475/best-k-pop-b-sides-2019-bts-twice-list/|archive-date=December 27, 2019|url-status=dead|access-date=December 27, 2019}}</ref>
+|}
+
+== Notes ==
+<references group="lower-alpha" />
+
+== References ==
+{{Reflist|30em}}
+
+{{Stray Kids}}
+{{Authority control}}
+
+[[Category:2019 EPs]]
+[[Category:JYP Entertainment EPs]]
+[[Category:Korean-language EPs]]
+[[Category:Stray Kids EPs]]
+[[Category:IRiver EPs]]
+
+
+{{EP-stub}}

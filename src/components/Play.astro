@@ -1,0 +1,9 @@
+---
+interface Props { src: string; title: string; by: string; href: string; store: string; label?: string; }
+const { src, title, by, href, store, label } = Astro.props;
+---
+{src ? (
+  <button type="button" class:list={['play', { wide: label }]} data-play={src} data-title={title} data-by={by} data-href={href} data-store={store} aria-label={`Odtwórz fragment: ${title}`}>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M7 4l13 8-13 8z" /><path class="i-pause" d="M6 4h4v16H6zM14 4h4v16h-4z" /></svg>{label && <span>{label}</span>}
+  </button>
+) : <span class="play none" aria-hidden="true"></span>}

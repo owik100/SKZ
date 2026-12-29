@@ -1,0 +1,22 @@
+---
+import Base from '../../layouts/Base.astro';
+import ReleaseCard from '../../components/ReleaseCard.astro';
+import { releases, mainReleases } from '../../lib/data';
+const years = [...new Set(releases.map((r) => r.date.slice(0, 4)))].reverse();
+const opts: [string, string][] = [['main', 'Wszystkie'], ['albumy', 'Albumy i EP-ki'], ['single', 'Single i ścieżki dźwiękowe'], ['kompilacje', 'Kompilacje'], ['jp', 'Japońskie'], ['wersje', 'Wersje i remiksy']];
+---
+<Base title="Wydania">
+  <div class="wrap" data-filter="releases">
+    <header class="title"><h1>Wydania</h1><p class="sub">Od przeddebiutanckiego singla po grudzień 2026. Osobno zebrane są remiksy i wersje językowe.</p></header>
+    <div class="tools">
+      <label class="search"><span class="vh">Szukaj wydania</span><input type="search" placeholder="Tytuł płyty albo piosenki z niej" data-q /></label>
+      <div class="chips" role="group" aria-label="Rodzaj wydania">{opts.map(([k, l], i) => <button type="button" data-g={k} aria-pressed={i === 0 ? 'true' : 'false'}>{l}</button>)}</div>
+      <p class="count" data-count aria-live="polite">{mainReleases.length}</p>
+    </div>
+    {years.map((y) => {
+      const list = releases.filter((r) => r.date.startsWith(y)).reverse();
+      return <section class="year" data-section><h2>{y}</h2><div class="grid">{list.map((r) => <ReleaseCard r={r} filterable />)}</div></section>;
+    })}
+    <p class="empty" data-empty hidden>Nic nie pasuje. Spróbuj krótszego słowa albo wybierz „Wszystkie”.</p>
+  </div>
+</Base>

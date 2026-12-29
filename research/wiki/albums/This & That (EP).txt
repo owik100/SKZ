@@ -1,0 +1,508 @@
+{{Use mdy dates|date=August 2026}}
+{{Infobox album
+| name        = This & That
+| type        = EP
+| artist      = [[Stray Kids]]
+| cover       = Stray Kids - This & That.png
+| alt         = 
+| caption     = Digital cover
+| released    = {{start date|2026|8|7}}
+| recorded    = 
+| studio      = 
+* [[JYP Entertainment|JYPE]] (Seoul)
+* Channie's "Room" (Seoul)
+| genre       = 
+| length      = {{Duration|m=25|s=11}}
+| language    = {{hlist|Korean|English}}
+| label       =
+* [[JYP Entertainment|JYP]]
+* [[Republic Records|Republic]]
+| producer    =
+* [[3Racha]]
+* Chae Gang-hae
+* German
+* Helixx (Vendors)
+* Jun2
+* [[The Monsters & Strangerz]]
+* Rayman
+* Restart
+* Isaiah Tejada
+* Tele
+* Versachoi
+| prev_title  = [[SKZ-Replay 2026 Pt.1]]
+| prev_year   = 2026
+| next_title  = [[Suiatsu]]
+| next_year   = 2026
+| misc        = {{Singles
+| name        = This & That
+| type        = EP
+| single1     = [[Run It (Stray Kids song)|Run It]]
+| single1date = June 24, 2026
+| single2     = [[This & That (song)|This & That]]
+| single2date = August 7, 2026
+}}
+}}
+
+'''''This & That''''' is the tenth Korean-language extended play ({{tooltip|sixteen overall|When combined with the band's pre-debut EP, special EP, and Japanese-language EPs}}) by South Korean boy band [[Stray Kids]]. It was released on August 7, 2026, through [[JYP Entertainment]] and [[Republic Records]]. The EP is a follow-up to the band's second mixtape, ''[[Do It (mixtape)|Do It]]'' (2025), and spawned two singles—"[[Run It (Stray Kids song)|Run It]]" and the [[This & That (song)|title track]]. In support of the EP, the band embarked on their [[Run It World Tour]] from 2026 to 2027.
+
+Commercially, ''This & That'' peaked at number one on the [[Circle Album Chart]] in South Korea, with three million copies sold, and also topped the national charts in Austria, Belgium (both Flanders and Wallonia), France, Greece, Hungary, Italy, Japan, the Netherlands, Poland, Switzerland, and the United States, and was certified triple million by the [[Korea Music Content Association]] (KMCA) and gold by the [[SNEP]].
+
+==Background==
+
+In 2025, [[Stray Kids]] released their fourth Korean-language studio album, ''[[Karma (Stray Kids album)|Karma]]'', and the second mixtape, ''[[Do It (mixtape)|Do It]]''. The albums expanded the records for the first act ever to top the [[Billboard 200|''Billboard'' 200]] with their first eight entries.<ref>{{cite magazine |last1=Caulfield |first1=Keith |title=Stray Kids Claim Eighth No. 1 on Billboard 200 With 'DO IT' |url=https://www.billboard.com/music/chart-beat/stray-kids-do-it-billboard-200-number-one-debut-1236124898/ |access-date=August 1, 2026 |magazine=[[Billboard (magazine)|Billboard]] |date=December 1, 2025}}</ref> The former became the best-selling 2025 album in South Korea, earning 3.03 million copies.<ref>{{cite news |last1=Kang |first1=Ju-hee |title=스트레이 키즈 '카르마', 첫주 판매량 303만장...올해 초동 1위 |url=https://www.newsis.com/view/NISX20250829_0003308203 |access-date=August 1, 2026 |work=[[Newsis]] |date=August 29, 2025 |language=ko}}</ref> Additionally, the band featured on French record producer [[DJ Snake]]'s track "[[In the Dark (DJ Snake and Stray Kids song)|In the Dark]]" from his third studio album ''[[Nomad (DJ Snake album)|Nomad]]'' (2025).<ref>{{cite news |title=DJ Snake's 'Nomad' Features Stray Kids, J Balvin & Travis Scott |url=https://inmusicblog.com/dj-snakes-nomad-features-stray-kids-j-balvin-travis-scott/ |access-date=August 1, 2026 |work=InMusic |date=October 28, 2025}}</ref> The [[International Federation of the Phonographic Industry]] (IFPI) reported that Stray Kids was the second best-selling artist worldwide in 2025, behind only [[Taylor Swift]].<ref>{{cite web |title=Taylor Swift named IFPI's Official Biggest-Selling Global Artist of the Year for a sixth time |url=https://www.ifpi.org/taylor-swift-named-ifpis-official-biggest-selling-global-artist-of-the-year-for-a-sixth-time/ |website=[[IFPI]] |access-date=August 1, 2026 |date=February 18, 2026}}</ref>
+
+On January 1, 2026, Stray Kids uploaded the video "Step Out 2026", outlining their 2025 accomplishments and plans for 2026, including a new album.<ref>{{cite news |last1=Lee |first1=Seong-mi |title=스트레이 키즈, 2026년도 '스키즈 시대' |url=https://enter.etoday.co.kr/news/view/290629 |access-date=August 1, 2026 |work=BizEnter |date=January 1, 2026 |language=ko}}</ref> On March 12, [[JYP Entertainment]] released a statement about the member [[Seungmin]]'s suffering from [[stress fracture]] in his left ankle.<ref>{{cite magazine |last1=Dailey |first1=Hannah |title=Stray Kids Member Seungmin Suffers Ankle Injury, Upcoming Performances to Be 'Limited' |url=https://www.billboard.com/music/music-news/stray-kids-seungmin-injures-ankle-performances-limited-1236198027/ |access-date=August 1, 2026 |magazine=[[Billboard (magazine)|Billboard]] |date=March 12, 2026}}</ref> On July 2, JYP further revealed that Seungmin would absent from filming some content for the upcoming release due to an ongoing injury, which is taking longer than expected to heal.<ref>{{cite news |last1=Park |first1=Seon-ha |title=스트레이 키즈 승민, 발목 부상 여파 계속..."활동 최소화" |url=https://mhnse.com/news/articleView.html?idxno=1450851 |access-date=August 1, 2026 |work=MHN |date=July 3, 2026 |language=ko}}</ref>
+
+==Music and lyrics==
+
+The tracks on ''This & That'' incorporates elements of various genres, including [[hip-hop]], [[Electronic music|electronic]], and [[Pop music|pop]] music.<ref>{{cite news |last1=Park |first1=Hye-jin |title=스키즈, 신보 32개 지역 1위..."이곳저곳서, 이것저것 잘해" |url=https://www.dispatch.co.kr/2346127 |access-date=August 8, 2026 |work=Dispatch |date=August 8, 2026 |language=ko}}</ref> Stray Kids' in-house production team, [[3Racha]], consisting of [[Bang Chan]], [[Changbin]], and [[Han (musician)|Han]], co-wrote all tracks,<ref>{{cite news |last1=Jang |first1=Ju-yeon |title=스트레이 키즈 '디스 앤드 댓' 트랙리스트 공개...쓰리라차 전곡 참여 |url=https://isplus.com/article/view/isp202607110040 |access-date=August 7, 2026 |work=[[Ilgan Sports]] |date=July 11, 2026 |language=ko}}</ref> showcasing their versatile side and justified confidence to do "this" and "that",<ref>{{cite news |last1=Ji |first1=Min-kyung |title="아직 배고프다" 스트레이 키즈, 군백기 넘어 보여줄 '이것 저것' (종합) [Oh!쎈 현장] |url=http://www.osen.co.kr/article/G1112853049 |access-date=August 6, 2026 |work=[[OSEN (newspaper)|Osen]] |date=August 7, 2026 |language=ko}}</ref> and reflecting their own experiences of growth, challenges, relationships, comfort,<ref name=mkst>{{cite news |last1=Jin |first1=Hyang-hee |title=팬 향한 진심 담았다...스트레이 키즈, 자작곡으로 돌아온 이유 |url=https://www.mk.co.kr/news/hot-issues/12110204 |access-date=August 1, 2026 |work=Star Today |date=July 29, 2026 |language=ko}}</ref> as well as [[hustle culture]], [[loyalty]], [[nostalgia]], etc., which is more personal than its predecessors.<ref name=bbrank>{{cite magazine |last1=Benjamin |first1=Jeff |title=Stray Kids' 'THIS & THAT' Album: All 7 Tracks Ranked |url=https://www.billboard.com/lists/stray-kids-this-that-album-tracks-ranked-review/ |access-date=August 8, 2026 |magazine=[[Billboard (magazine)|Billboard]] |date=August 7, 2026}}</ref>
+
+===Songs===
+
+The EP opens with "[[Run It (Stray Kids song)|Run It]]", a pop and [[alternative hip-hop]] track, incorporating a [[worldbeat]] rhythm and driven by [[brass instrument]]s and [[Marching percussion|marching drum]]s.<ref name=melon>{{cite web |author1=[[Stray Kids]] |title=[싱글] RUN IT |url=https://www.melon.com/album/detail.htm?albumId=13755284 |website=[[Melon (online music service)|Melon]] |access-date=August 1, 2026 |language=ko |date=June 22, 2026}}</ref> It conveys the message of "unstoppable progress and the confidence of racing toward victory" from "small room" to "the world".<ref>{{cite news |last1=Kim |first1=No-eul |title=스트레이 키즈, 오늘(24일) 신곡 'RUN IT'으로 질주 시작 |url=https://www.starnewskorea.com/music/2026/06/24/2026062409114350019 |access-date=August 1, 2026 |work=StarNews |date=June 24, 2026 |language=ko}}</ref> The title track, "[[This & That (song)|This & That]]", is a hip-hop track<ref>{{cite news |last1=Shin |first1=Ha-nee |title=Boy band Stray Kids still hungry to prove that it can do 'This & That' and more |url=https://www.koreajoongangdaily.com/entertainment/boy-band-stray-kids-still-hungry-to-prove-that-it-can-do-this-amp-that-and-more/12812709 |access-date=August 7, 2026 |work=[[Korea JoongAng Daily]] |date=August 6, 2026}}</ref> that speaks of their composure and confidence<ref>{{cite news |last1=Jo |first1=Kwang-hyung |title=스트레이 키즈, 'THIS & THAT'로 증명할 '자체 프로듀싱'의 힘 ... "직접 만든 음악으로 또 한 번 도약" |url=https://www.newdaily.co.kr/site/data/html/2026/07/29/2026072900057.html |access-date=August 1, 2026 |work=NewDaily |date=July 29, 2026 |language=ko}}</ref> that anything can be possible,<ref name=mkst/> with departing from the band's previous lead singles' sound with more chill and relaxed sounds.<ref>{{cite news |last1=Pyo |first1=Kyung-min |title=Stray Kids returns with genre-fluid mini album 'THIS & THAT' |url=https://www.koreatimes.co.kr/entertainment/k-pop/20260806/stray-kids-returns-with-genre-fluid-mini-album-this-that |access-date=August 7, 2026 |work=[[The Korea Times]] |date=August 6, 2026}}</ref> "After You", a [[dance-pop|dance-]],<ref name=bbnewmusic>{{cite magazine |last1=Havens |first1=Lyndsey |last2=Denis |first2=Kyle |last3=Roiz |first3=Jessica |title=Karol G, Role Model, FLO, Stray Kids & More: New Music Friday Guide |url=https://www.billboard.com/music/music-news/karol-g-role-model-flo-stray-kids-new-music-friday-guide-1236310598/ |access-date=August 7, 2026 |magazine=[[Billboard (magazine)|Billboard]] |date=August 7, 2026}}</ref> [[electropop]],<ref name=allmusic/> and [[progressive house]] song, expresses the moment of falling in love at first sight.<ref>{{cite news |last1=Park |first1=Se-yeon |title=자체제작 원톱 '음악 보부상' 스트레이 키즈 온다...오늘(7일) '디스 앤드 댓' 컴백 |url=https://isplus.com/article/view/isp202608070008 |access-date=August 7, 2026 |work=[[Ilgan Sports]] |date=August 7, 2026 |language=ko}}</ref> Inspired by the [[Internet slang|slang]] "[[aura farming]]",<ref>{{cite news |last1=Kang |first1=Kyung-yoon |title=스트레이 키즈 'THIS &THAT' 비하인드 공개…"가장 오래 걸린 곡은 타이틀곡" |url=https://ent.sbs.co.kr/news/article.do?article_id=E10010320139 |access-date=August 5, 2026 |work=[[Seoul Broadcasting System|SBS Entertainment]] |date=August 5, 2026 |language=ko}}</ref> and the [[Farming (gaming)|gaming term of the same name]],<ref>{{cite news |last1=Park |first1=Dong-je |title=스트레이 키즈, 새 미니앨범 'THIS & THAT' 컴백..여덟 멤버 단단한 자신감 |url=https://www.breaknews.com/1227515 |access-date=August 8, 2026 |work=BreakNews |date=August 7, 2026 |language=ko}}</ref> "Farming" is an [[electroclash]]<ref name=allmusic/> featuring hip-hop<ref>{{cite news |last1=Ji |first1=Min-kyung |title=스트레이 키즈, 이번엔 지뢰 찾기 헌터..수록곡 'FARMING' 티저 공개 |url=http://www.osen.co.kr/article/G1112841805 |access-date=August 1, 2026 |work=[[OSEN (newspaper)|Osen]] |date=July 18, 2026 |language=ko}}</ref> and [[Electronic music|electronic]] sounds,<ref>{{cite news |last1=Park |first1=Da-yeon |title=스트레이 키즈, "THIS&THAT 다 갖췄다" 자체 프로듀싱 미니 앨범 |url=https://www.topstarnews.net/news/articleView.html?idxno=16141164 |access-date=August 1, 2026 |work=Topstarnews |date=July 21, 2026 |language=ko}}</ref> [[Synthesizer|synth]] [[riff]], and [[shuffle rhythm]].<ref name=dispatch>{{cite news |last1=Park |first1=Hye-jin |title=[ⓓ리뷰] "이것저것, 다 잘하니까"...스키즈, '다잘할'의 증명 (디스앤드댓) |url=https://www.dispatch.co.kr/2346386 |access-date=October 22, 2026 |work=Dispatch |date=August 14, 2026 |language=ko}}</ref> It depicts the process of moving toward their goals until they are satisfied.<ref>{{cite news |last1=Jang |first1=Yu-jin |title=스트레이 키즈, 컴백 전 수록곡 들려주는 자신감...'직접 만든 음악' 각인 |url=https://www.etoday.co.kr/news/view/2608540 |access-date=August 1, 2026 |work=E Today |date=July 29, 2026 |language=ko}}</ref> ''[[Billboard (magazine)|Billboard]]''{{'}}s Jeff Benjamin noted that the song recalls [[Missy Elliott]] and [[Timbaland]].<ref name=bbrank/>
+
+"I Do" offers comfort and encouragement in times of loneliness<ref>{{cite news |last1=Jeong |first1=Ga-young |title='자체 제작' 스트레이 키즈, 이유 있는 자신감 |url=https://www.sportsworldi.com/newsView/20260729503831 |access-date=August 1, 2026 |work=Sports World |date=July 29, 2026}}</ref> with pop and [[Rock music|rock]] sound<ref>{{cite news |last1=Lee |first1=Jae-hoon |title='음악 보부상' 스트레이 키즈, 대범함과 자유 에너지 '디스 & 댓' |url=https://www.newsis.com/view/NISX20260807_0003739970 |access-date=August 7, 2026 |work=[[Newsis]] |date=August 7, 2026 |language=ko}}</ref><ref name=bbrank/> and [[Retro (music)|retro]]-styled melody.<ref name=dispatch/> An [[acoustic hip-hop]] and [[electro-R&B]] song with [[Trap music|trap]] beats and guitar [[strumming]], "Way Out" captures the understated emotions of a breakup, featuring "good-bye" in Japanese, Spanish, Korean, and French: "{{nihongo|sayonara|さようなら}}, adiós, jal ga ({{lang|ko|잘 가}}), au revoir",<ref>{{cite news |last1=Park |first1=Seo-hyun |title=스트레이 키즈, 한계 없는 '음악 보부상' 귀환..오늘(7일) 컴백 |url=https://www.heraldmuse.com/article/10833812 |access-date=August 7, 2026 |work=[[Herald Corporation|Herald Muse]] |date=August 7, 2026 |language=ko}}</ref><ref name=bbrank/> with a "cold, sharp" tone, but guitar creates "warm, inviting atmosphere".<ref name=dispatch/> The [[1980s in music|1980s]]<ref name=bbrank/> and [[2000s pop|2000s]]-styled<ref>{{cite news |last1=Han |first1=Su-jin |title=스트레이 키즈가 곧 장르, 또 신기록 정조준 |url=https://www.ize.co.kr/news/articleView.html?idxno=79549 |access-date=August 5, 2026 |work=Ize |date=August 5, 2026 |language=ko}}</ref> [[alternative pop]]<ref name=bbnewmusic/> "Back Then" inspired by a television series Han watched,<ref>{{cite news |last1=Park |first1=Seung-hyun |title="후회 없는 앨범" 스트레이 키즈, 'THIS & THAT' 명반 예고한 이유 |url=http://www.atstar1.com/news/articleView.html?idxno=6037274 |access-date=August 5, 2026 |work=AtStar1 |date=August 5, 2026 |language=ko}}</ref> ''[[Our Beloved Summer]]'' (2021),<ref name=dispatch/> and talks about the sentiment of looking back on moments spent with a past love.<ref>{{cite news |last1=Son |first1=Bong-seok |title=스트레이 키즈(Stray Kids) 승민, 새 앨범 수록곡 '그날' 일부 구간 감미로운 목소리로 전달 |url=https://sports.khan.co.kr/article/202608050157003 |access-date=August 5, 2026 |work=[[Sports Kyunghyang]] |date=August 5, 2026 |language=ko}}</ref> ''This & That'' concluded with the "Festival" version of the title track.<ref>{{cite news |last1=Kang |first1=Bo-ra |title=스트레이 키즈, 신보 타이틀곡 'This & That'..."고민하지 말고 걍 이거 마셔" |url=https://www.slist.kr/news/articleView.html?idxno=751067 |access-date=August 5, 2026 |work=Single List |date=July 10, 2026 |language=ko}}</ref>
+
+==Release and promotion==
+
+On June 22, Stray Kids announced their tenth Korean-language EP, titled ''This & That'', alongside its [[pre-save]], set to be released on August 7, 2026, as well as its supporting [[Run It World Tour]], through a teaser video for "Run It".<ref>{{cite news |last1=Kim |first1=Geon-woo |title=스트레이 키즈, 24일 신곡 'RUN IT' 발표..새 월드투어 개최까지 |url=https://www.osen.co.kr/article/G1112826329 |access-date=August 1, 2026 |work=[[OSEN (newspaper)|Osen]] |date=June 22, 2026 |language=ko}}</ref> The band surprisingly uploaded the video, "Test", on July 6.<ref>{{cite news |last1=Yang |first1=Jeong-ui |title=스트레이 키즈, 8월 7일 새 미니 앨범 'THIS & THAT' 발매 |url=https://www.mdtoday.co.kr/news/articleView.html?idxno=604163 |access-date=August 1, 2026 |work=MDtoday |date=July 8, 2026 |language=ko}}</ref> Adopting the format from [[Yoo Byung-jae]]'s web show ''Hate Scary Stuff'',<ref>{{cite news |last1=Hwang |first1=So-young |title='8월 컴백' 스키즈 '디스 앤드 댓' 초현실 세계관 눈길 |url=https://news.jtbc.co.kr/article/NB12307137 |access-date=August 1, 2026 |work=[[JTBC]] |date=July 8, 2026 |language=ko}}</ref> the video features Yoo hosts the show and monitors Stray Kids—except Seungmin—exploring an abandoned house from a first-person [[camcorder]] perspective via laptop. After an abnormal situation, Yoo suddenly glitches and switches to Seungmin's appearance. The truck's tailgate closes, and its [[license plate]] displays the EP's title.<ref>{{cite news |last1=Hwang |first1=Mi-hyun |title=스트레이 키즈, 신보 트레일러 공개...기묘한 초현실적 세계관 |url=https://www.news1.kr/entertain/music/6220990 |access-date=August 1, 2026 |work=News1 |date=July 8, 2026 |language=ko}}</ref>
+
+The EP's official trailer was released and physical formats [[pre-order]]s began on July 8.<ref>{{cite news |last1=Lee |first1=Duk-haeng |title='8월 컴백' 스트레이 키즈, 새 앨범 트레일러 오픈..초현실적 세계관 눈길 |url=https://www.ize.co.kr/news/articleView.html?idxno=78626 |access-date=August 1, 2026 |work=Ize |date=July 8, 2026 |language=ko}}</ref> The "cinematic" and "surreal" video begins with a protagonist receiving an [[LP record|LP]] from Seungmin and walking into a mysterious truck. After the music is played, he is drawn into the "unreal" world, where everyone bear the faces of Stray Kids in each situation—[[Bang Chan]] as [[barista]], [[Lee Know]] as photographer, [[Changbin]] as chef, [[Hyunjin]] as dancer, [[Han (musician)|Han]] as [[auctioneer]], [[Felix (rapper)|Felix]] as bakery clerk, and [[I.N]] as waiter—and the conversation is limited to only "this" and "that".<ref>{{cite news |last1=Yoon |first1=Joon-pil |title=스트레이 키즈, 영화 같은 '디스 앤드 댓' 예고편 공개 |url=https://enter.etoday.co.kr/news/view/299468 |access-date=August 1, 2026 |work=BizEnter |date=July 8, 2026 |language=ko}}</ref> The next day, the band posted the EP's [[3D-animated]] promotional itinerary, showing stickers stuck on orange boxes pouring out from the door-opening ''This & That'' truck.<ref>{{cite news |last1=Jang |first1=Yu-jin |title=스트레이 키즈, 신보 트레일러부터 유튜브 1위...타임테이블도 공개 |url=https://www.etoday.co.kr/news/view/2601824 |access-date=August 1, 2026 |work=E Today |date=July 9, 2026 |language=ko}}</ref>
+
+The track list for ''This & That'' was revealed on July 10. The image features coffee cascading from eight paper cups, each inscribed with the song's title, credits, [[Coffee roasting|roast level]]s, tasting scores, and track mood hints. The video version depicts coffee pouring out alongside the song titles.<ref>{{cite news |last1=Jeong |first1=Ga-young |title=스트레이 키즈, '다재다능' 쓰리라차 빛난다 |url=https://www.sportsworldi.com/newsView/20260711506205 |access-date=August 1, 2026 |work=Sports World |date=July 11, 2026 |language=ko}}</ref> The EP's four sets of concept images were teased. The first depicts the members with the coffee concept, including props such as cups of coffee, bread, and LPs.<ref>
+* {{cite news |last1=Park |first1=Dong-sun |title=스트레이 키즈, 초현실 파격에 유쾌함 얹다...'THIS & THAT' 기묘한 변주 |url=https://www.nc.press/news/articleView.html?idxno=620552 |access-date=August 1, 2026 |work=Newsculture |date=July 12, 2026 |language=ko}}
+* {{cite news |last1=Choi |first1=Hyun-jung |title=스트레이 키즈, 방찬·창빈·한 개별 이미지 공개…강렬한 '쓰리라차 맛' |url=https://news.tf.co.kr/read/entertain/2342528.htm |access-date=August 1, 2026 |work=The Fact |date=July 13, 2026 |language=ko}}
+* {{cite news |last1=Lee |first1=Su-min |title=스트레이 키즈 승민·아이엔, 'THIS & THAT' 티저로 커피 콘셉트 소화 |url=https://www.topstarnews.net/news/articleView.html?idxno=16133630 |access-date=August 1, 2026 |work=Topstarnews |date=July 14, 2026 |language=ko}}
+* {{cite news |last1=Kim |first1=Min-ho |title=스트레이 키즈, '디스앤댓' 컴백...5회 공연 전석 매진 새 창 열림 |url=https://www.slist.kr/news/articleView.html?idxno=751892 |access-date=August 1, 2026 |work=Single List |date=July 15, 2026 |language=ko}}</ref> The second set features each member wearing white inside decorated trucks.<ref>{{cite news |last1=Lee |first1=Geum-joo |title=스키즈의 새 감각...'THIS & THAT' 티저 이미지 |url=https://www.etnews.com/20260717000027 |access-date=August 1, 2026 |work=ETNews |date=July 17, 2026 |language=ko}}</ref> The third depicts "[[vintage]] yet [[kitsch]]y" [[Y2K aesthetic|Y2K]] styling with the members in mint-colored outfits.<ref>{{cite news |last1=Ahn |first1=Ga-eul |title=스트레이 키즈, 'THIS & THAT' 티저서 8인8색 Y2K 감성...컴백 예열 |url=https://www.fnnews.com/news/202607231056104025 |access-date=August 1, 2026 |work=Financial News |date=July 23, 2026 |language=ko}}</ref> The final set showcases each member's "vintage yet sophisticated" photograph with various shooting techniques, such as [[Flash (photography)|flash]], shaky frames, and rough cropping.<ref>{{cite news |last1=Song |first1=Ma-hee |title=스트레이 키즈, '디스 앤드 댓' 개별 포토 공개 |url=https://www.bntnews.co.kr/article/view/bnt202608010054 |access-date=August 1, 2026 |work=BNT News |date=August 1, 2026 |language=ko}}</ref> Stray Kids teased the EP's tracks through the video series "Unveil: Track" for "Farming",<ref>{{cite news |last1=Choi |first1=Jae-hyuk |title=스트레이 키즈, 8월 7일 컴백...새 미니 앨범 'THIS & THAT' 발매 |url=https://www.cbci.co.kr/news/articleView.html?idxno=590074 |access-date=August 1, 2026 |work=CBC News |date=July 18, 2026 |language=ko}}</ref> "After You",<ref>{{cite news |last1=Yoo |first1=Byung-chul |title=스트레이 키즈, 새 앨범 수록곡 '애프터 유' 티저 영상 공개 |url=https://www.swtvnews.com/news/newsview.php?ncode=1065576025480644 |access-date=August 1, 2026 |work=SWTV |date=July 24, 2026 |language=ko}}</ref> and "Back Then",<ref>{{cite news |last1=Lee |first1=Myung-joo |title=스키즈, 수록곡 미리 듣기..."그날, 여름날 우리의 추억" |url=https://www.dispatch.co.kr/2345975 |access-date=August 4, 2026 |work=Dispatch |date=August 4, 2026 |language=ko}}</ref> and [[Street music|street]]-styled [[Retro (music)|retro]] [[Electronic dance music|EDM]] [[Mashup (music)|mashup]] on café-styled animated video.<ref>{{cite news |last1=Lee |first1=Min-ji |title=스트레이 키즈, 신보 매시업 공개...청량한 여름 에너지 예고 |url=https://www.newsen.com/news_view.php?uid=202607250909312410 |access-date=August 1, 2026 |work=Newsen |date=July 25, 2026 |language=ko}}</ref>
+
+During the pre-release promotion, Stray Kids held the "2026 StayWeek" from July 26 to August 1 to commemorate the eighth anniversary of their official fan club Stay. Its contents include a [[short-form drama]], [[behind-the-scenes]], a livestream, a [[vlog]], and the compilation album ''[[SKZ-Replay 2026 Pt.1]]''.<ref>{{cite news |last1=Hahm |first1=Seong-beom |title=스트레이 키즈, 팬덤 '스테이' 8주년 생일 선물 푼다 |url=https://www.sportsseoul.com/news/read/1624574 |access-date=August 1, 2026 |work=Sports Seoul |date=July 26, 2026 |language=ko}}</ref> On August 4, the band uploaded the video, ''Intro "This & That"'', to discuss the album's production and behind-the-scenes.<ref>{{cite news |last1=Kang |first1=Da-yoon |title="후회 없이 준비했다"...스트레이 키즈, 2026 첫 컴백 정조준 |url=https://www.mydaily.co.kr/page/view/2026080512525517409 |access-date=August 5, 2026 |work=Mydaily |date=August 5, 2026 |language=ko}}</ref> The next two days, the band held the EP's press conference<ref>{{cite news |last1=Kwak |first1=Hyun-soo |title="변수 있어도 도전" 스트레이 키즈, ‘THIS & THAT’으로 보여줄 새 얼굴 [종합] |url=https://sports.donga.com/ent/article/all/20260806/134432718/1 |access-date=August 6, 2026 |work=[[Sports Donga]] |date=August 6, 2026 |language=ko}}</ref> and the "Listening Gallery" in partnership with [[Apple Music]] in Seoul.<ref name=mck>{{cite news |last1=Kim |first1=Ho-jung |title=스트레이 키즈, 올해 첫 미니 앨범 'THIS & THAT' 발매 |url=https://www.marieclairekorea.com/celebrity/2026/08/straykids-24/ |access-date=August 7, 2026 |work=[[Marie Claire Korea]] |date=August 7, 2026 |language=ko}}</ref> Stray Kids and Soundwave launched the EP's [[pop-up store]] at the Gabae Seongsu, Seoul, from August 8 to 20.<ref>{{cite web |title=[더 가베 성수] Stray Kids (스트레이 키즈) "THIS & THAT" POP-UP STORE OFFLINE MERCH INFORMATION |url=https://sound-wave.co.kr/board/free/read.html?no=238042&board_no=1 |website=Soundwave |access-date=August 1, 2026 |language=ko |date=July 29, 2026}}</ref> Bang Chan, Changbin, and Han hosted the six-episode [[Spotify]] [[podcast]], ''3Racha Session'',<ref>{{cite news |last1=Jeon |first1=Joo-won |title=JYP엔터테인먼트, 스포티파이에서 신규 팟캐스트 '쓰리라차 세션' 공개한다 |url=https://www.businesspost.co.kr/BP?command=article_view&num=443704 |access-date=August 1, 2026 |work=Business Post |date=July 31, 2026 |language=ko}}</ref> The band appeared on several web shows during the promotion: ''[[Hyoyeon|Fake Kim Hyoyeon]]'',<ref>{{cite news |last1=Lee |first1=Seung-gi |title="빌보드 딱 기다려라" 효연, 스키즈도 탐낸 자작곡 공개 |url=https://sports.khan.co.kr/article/202608052049003?pt=nv |access-date=August 5, 2026 |work=[[Sports Kyunghyang]] |date=August 5, 2026 |language=ko}}</ref> [[Melon (online music service)|Melon]]'s ''Global K-Chart Fansewer'',<ref>{{cite news |last1=Lee |first1=Jae-eun |title=멜론 '글로벌-K 차트' 콘텐츠 확장... 스트레이 키즈 인터뷰 공개 |url=https://biz.chosun.com/it-science/ict/2026/08/07/UCSHYUFPF5AZLMGZIN6FKHIHN4/ |access-date=August 8, 2026 |work=[[Chosun Biz]] |date=August 7, 2026 |language=ko}}</ref> ''[[Glamour (magazine)|Glamour]]'',<ref>{{cite news |title=Stray Kids Take Another Friendship Test |url=https://www.glamour.com/video/watch/friended-stray-kids-take-another-friendship-test |access-date=August 8, 2026 |work=[[Glamour (magazine)|Glamour]] |date=August 7, 2026}}</ref> Spotify's ''Shuffle Live'', [[YouTube]]'s ''K-bongbakdu'', Workman's ''Work-dol'', ''Matchunda Kany'',<ref>{{cite news |last1=Lee |first1=Ha-young |title=스트레이 키즈, 국·내외 각종 차트 1위 석권 |url=https://www.insight.co.kr/news/567867 |access-date=August 12, 2026 |work=Insight |date=August 12, 2026 |language=ko}}</ref> ''[[Daesung|Zip Daesung]]'',<ref>{{cite news |last1=Park |first1=Seon-ha |title=스키즈 현진, 8000만원 귀걸이 분실 해프닝 '아찔'...필릭스가 살렸다(집대성)[MHN:픽] |url=https://mhnse.com/news/articleView.html?idxno=1489477 |access-date=August 14, 2026 |work=MHN |date=August 14, 2026 |language=ko}}</ref> ''[[Sana (singer)|Sana]]'s Fridge Interview'', etc.<ref>{{cite news |last1=Lee |first1=Ha-na |title=트와이스 사나, JYP 남돌 후배 노출 단속 "옷 벗고 난리, 너무 느끼해"(일일칠) |url=https://www.newsen.com/news_view.php?uid=202608250904492510 |access-date=August 25, 2026 |work=Newsen |date=August 25, 2026 |language=ko}}</ref>
+
+===Singles and music videos===
+
+Self-described the song as their "new anthem",<ref>{{cite news |last1=Goo |first1=Min-ji |title=스키즈, 24일 '런 잇' 발표..."승리 향해, 달려나간다" |url=https://www.dispatch.co.kr/2344390 |access-date=August 1, 2026 |work=Dispatch |date=June 24, 2026 |language=ko}}</ref> "Run It" was released as pre-released single for ''This & That'' on June 24, 2026.<ref>{{cite news |last1=Jang |first1=Yu-jin |title=스트레이 키즈, 올해도 달린다...오늘(24일) '런 잇' 발매로 신호탄 |url=https://www.etoday.co.kr/news/view/2596640 |access-date=August 1, 2026 |work=E Today |date=June 24, 2026 |language=ko}}</ref> Sam Son directed the song's accompanying music video.<ref>{{cite instagram |last=Son |first=Sam |user=samsonii |postid=DZ9F4wohy7y |date=June 24, 2026 |title=Stray Kids "RUN IT" MV |access-date=June 24, 2026}}</ref> The title track was released as the EP's [[lead single]] alongside its parent EP on August 7.<ref>{{cite news |last1=Lee |first1=Jae-hoon |title='음악 보부상' 스트레이 키즈, 대범함과 자유 에너지 '디스 & 댓' |url=https://www.newsis.com/view/NISX20260807_0003739970 |access-date=August 10, 2026 |work=[[Newsis]] |date=August 7, 2026 |language=ko}}</ref> Its music video premiered the same day,<ref>{{cite news |last1=Leung |first1=Zoe |title=Stray Kids Drops "This & That" Music Video in Tandem With 'THIS&THAT' Album Release |url=https://hypebeast.com/2026/8/stray-kids-this-that-music-video-thisthat-album-stream-info |access-date=August 7, 2026 |work=[[Hypebeast (company)|Hypebeast]] |date=August 7, 2026}}</ref> directed by Bang Jae-yeob.<ref>{{cite instagram |last=Bang |first=Jae-yeob |user=bangjaeyeob |postid=DbunjrjJA6B |date=August 7, 2026 |title=Bang Jae-yeob's post |access-date=August 9, 2026}}</ref> The song peaked at number 35 on the [[Circle Digital Chart]],<ref>{{cite web|url=https://circlechart.kr/page_chart/onoff.circle?nationGbn=T&serviceGbn=ALL&targetTime=33&hitYear=2026&termGbn=week&yearTime=3|title=Circle Digital Chart – Week 33 of 2026|website=[[Circle Chart]]|language=ko|access-date=August 21, 2026}}</ref> and reached number 38 on the [[Billboard Hot 100|''Billboard'' Hot 100]], their highest peaked to date.<ref>{{cite news |last1=Jeong |first1=Jee-won |title=[순위표] 스트레이 키즈, 美 빌보드 200 9연속 1위→'핫 100' 자체 최고 39위 |url=https://www.joynews24.com/view/1996144 |access-date=August 21, 2026 |work=Joynews24 |date=August 19, 2026 |language=ko}}</ref> Other music videos include Seungmin's "Song By" version of "Back Then",<ref>{{cite AV media |author=[[Stray Kids]] |date=August 17, 2026 |title=Stray Kids "그날 (Back Then)" Video (SONG by VER.) |medium=video |url=https://www.youtube.com/watch?v=EjaQdBcF6K4 |access-date=August 21, 2026 |via=[[YouTube]]}}</ref> "After You",<ref>{{cite news |last1=Hwang |first1=You-mee |title=Stray Kids unveil follow-up track music video on Spotify |url=https://www.koreaherald.com/article/10847791 |access-date=August 21, 2026 |work=[[The Korea Herald]] |date=August 21, 2026}}</ref> and "Farming".<ref>{{cite AV media |author=[[Stray Kids]] |date=August 27, 2026 |title=Stray Kids "FARMING" Video |medium=video |url=https://www.youtube.com/watch?v=6CqeGHXXioU |access-date=August 27, 2026 |via=[[YouTube]]}}</ref>
+
+===Tour and performances===
+
+The Run It World Tour supported the promotion of ''This & That''. It ran for five days at [[KSPO Dome]] in Seoul, South Korea, on July 25–26, 29, and August 1–2; they debuted the EP's tracks, "I Do" and "After You", before the official release.<ref>{{cite news |last1=Park |first1=Seo-hyun |title=스트레이 키즈, 서울 KSPO DOME 5회 공연 성료 "멈추지 않고 달려나갈 에너지 얻어" |url=http://heraldmuse.com/article/10828954 |access-date=August 3, 2026 |work=[[Herald Corporation|Herald Muse]] |date=August 3, 2026 |language=ko}}</ref> The tour's travelled through various countries in Asia,<ref>{{cite news |last1=Kim |first1=Soo-young |title=스트레이 키즈, 7월부터 또 달린다...월드투어 '런 잇' 韓서 5회 공연 |url=https://www.hankyung.com/article/202606231895H |access-date=August 1, 2026 |work=[[The Korea Economic Daily]] |date=June 23, 2026 |language=ko}}</ref> North American, and Europe.<ref>{{cite news |last1=Young |first1=Alex |title=Stray Kids Announce 2027 World Tour |url=https://consequence.net/2026/11/stray-kids-2027-world-tour/ |access-date=December 25, 2026 |work=[[Consequence (publication)|Consequence]] |date=November 9, 2026}}</ref> To promote the EP on [[Music programs of South Korea|domestic music shows]], Stray Kids performed "This & That" for two weeks at ''[[Music Bank]]'',<ref>{{cite news |last1=Jeong |first1=Won-hee |title='뮤직뱅크' 오늘(7일) 스키즈·레드벨벳·다영X박재범·키오프·피철인 |url=http://www.celuvmedia.com/article.php?aid=1786060900525297007 |access-date=August 7, 2026 |work=Celuv Media |date=August 7, 2026 |language=ko}}</ref> ''[[Show! Music Core]]'',<ref>{{cite news |last1=Choi |first1=Jae-hyuk |title=스트레이 키즈, 신보 'THIS & THAT' 국내외 이차트 저차트 1위 |url=https://www.cbci.co.kr/news/articleView.html?idxno=596104 |access-date=August 9, 2026 |work=CBC News |date=August 8, 2026 |language=ko}}</ref> and scheduled for ''[[Inkigayo]]''.<ref>{{cite news |last1=Lee |first1=Su-min |title=스트레이 키즈, "이것저것 다 해낼 수 있다"...'This & That' 2주 차 음악방송 출격 |url=https://www.topstarnews.net/news/articleView.html?idxno=16163366 |access-date=August 14, 2026 |work=Topstarnews |date=August 14, 2026 |language=ko}}</ref> The band participated in ''[[SBS Gayo Daejeon|SBS Gayo Daejeon: Summer]]'' on August 9 to perform "This & That", alongside "[[Ceremony (Stray Kids song)|Ceremony]]", "[[Chk Chk Boom]]", and "Miroh".<ref>{{cite news |last1=Kwon |first1=Mi-na |title=스트레이 키즈, 'This & That'으로 컴백...아이스 아메리카노처럼 중독성 강한 매력 |url=https://www.ppss.kr/news/articleView.html?idxno=304763 |access-date=August 10, 2026 |work=PPSS |date=August 10, 2026 |language=ko}}</ref> Furthermore, the band performed songs from the EP at the music festivals [[Rock in Rio]] and their own StrayCity in Latin America.<ref>{{cite magazine |last1=Calazans |first1=Bruna |last2=Arai |first2=Dora |title=Stray Kids Drives Fans Wild in Historic Rock in Rio Debut |url=https://www.billboard.com/music/music-news/stray-kids-rock-in-rio-brazil-debut-review-recap-1236338948/ |access-date=October 22, 2026 |magazine=[[Billboard (magazine)|Billboard]] |date=September 12, 2026}}</ref><ref>{{cite magazine |last1=Cano |first1=Natalia |title=Stray Kids Close Latin American Tour in Mexico With Festival STRAYCITY: 'Did You Miss Us?' |url=https://www.billboard.com/music/latin/stray-kids-mexico-straycity-show-night-one-review-1236348306/ |access-date=October 22, 2026 |magazine=[[Billboard (magazine)|Billboard]] |date=September 26, 2026}}</ref>
+
+==Critical reception==
+{{Music ratings
+| rev1 = [[AllMusic]]
+| rev1score = {{rating|4|5}}<ref name=allmusic>{{cite web |last1=Yeung |first1=Neil Z. |title=Stray Kids: THIS & THAT Tracks & Reviews |url=https://www.allmusic.com/album/mw0004842413 |website=[[AllMusic]] |access-date=October 22, 2026}}</ref>
+}}
+
+''TV Daily'' wrote that ''This & That'' "expands Stray Kids' unique genre in the freest and most relaxed way possible," and "retains the group's characteristic raw charm while achieving an even greater level of polish and cohesion," as well as "dialing back the intensity to focus on the [[Groove (music)|groove]], with their confidence shining through in the song's subtle variations."<ref>{{cite news |last1=Kim |first1=Han-gil |title=스트레이 키즈ㆍ아르테미스ㆍ휘브ㆍ레드벨벳ㆍ피철인 [이번주 뭐 들었니?] |url=https://www.tvdaily.co.kr/read.php3?aid=17862556481797038010 |access-date=October 22, 2026 |work=TV Daily |date=August 9, 2026 |language=ko}}</ref> Park Hye-jin from ''Dispatch'' noted that the EP "takes a step closer to the general public" with more catchy sound, while the music remains experimental.<ref name=dispatch/> Similarly, Cho Sung-jin of ''Sports Hankook'' felt ''This & That'' was "softer" than Stray Kids' predecessors and believed it could be a "major turning point" for the group.<ref>{{cite news |last1=Cho |first1=Sung-jin |title=[조성진의 가창신공] 스트레이 키즈, 'THIS & THAT'은 어떤 변화가? |url=https://sports.hankooki.com/news/articleView.html?idxno=6937725 |access-date=October 22, 2026 |date=August 10, 2026 |language=ko}}</ref> [[AllMusic]]'s Neil Z. Yeung called the EP "another reliable Stray Kids effort".<ref name=allmusic/>
+
+===Year-end lists===
+{| class="wikitable plainrowheaders sortable" style="text-align:center"
+|+ Year-end lists for ''This & That''
+! scope="col" | Publication
+! scope="col" | List
+! scope="col" | Rank
+! scope="col" class="unsortable" | {{Ref.}}
+|-
+! scope="row" | ''[[Billboard (magazine)|Billboard]]''
+| style="text-align:left" | The 25 Best K-Pop Albums of 2026: Staff Picks
+| 16
+| <ref>{{cite magazine |last1=Kim |first1=Sukyong |last2=Benjamin |first2=Jeff |last3=Webster |first3=Abby |last4=Kwak |first4=Kristine |title=The 25 Best K-Pop Albums of 2026: Staff Picks |url=https://www.billboard.com/lists/best-k-pop-albums-2026/stray-kids-this-that-2/ |access-date=December 12, 2026 |magazine=[[Billboard (magazine)|Billboard]] |date=December 11, 2026}}</ref>
+|-
+! scope="row" | ''[[Complex (magazine)|Complex]]''
+| style="text-align:left" | The 20 Best K-Pop Albums of 2026
+| 4
+| <ref>{{cite magazine |last1=Rosenbaum |first1=Esperanza |last2=Granados |first2=James |last3=Sanfiorenzo |first3=Dimas |last4=Ocho |first4=Alex |title=The 20 Best K-Pop Albums Of 2026, Ranked |url=https://www.complex.com/music/a/esperanza-rosenbaum/best-kpop-albums-2026 |access-date=December 17, 2026 |magazine=[[Complex (magazine)|Complex]] |date=December 16, 2026}}</ref>
+|}
+
+==Commercial performance==
+
+According to Hanteo Chart, ''This & That'' sold 1,895,617 copies between August 3 and 9, 2026,<ref>{{cite news |last1=Hong |first1=Seon-hwa |title=스트레이 키즈, 8월 1주 한터 주간 월드·음반 차트 싹쓸이 |url=https://enter.etoday.co.kr/news/view/300856 |access-date=August 10, 2026 |work=BizEnter |date=August 10, 2026 |language=ko}}</ref> and 3.28 million in its first week, an increase of about 8% from the previous 3.04 million copies of ''Karma''.<ref>{{cite news |last1=Lee |first1=Seon-myeong |title=[속보] 스키즈, 초동 323만장···빌보드 새 기록 '유력' |url=https://sports.khan.co.kr/article/202608140919003 |access-date=August 14, 2026 |work=[[Sports Kyunghyang]] |date=August 14, 2026 |language=ko}}</ref> With two-day tracking, the EP debuted at number one on the [[Circle Album Chart]] dated August 2–8, 2026, earning 3,475,460 copies, which consists of 3,124,490 CDs, 300,000 ''Fans'' albums, and 50,970 LPs.<ref>{{cite news |last1=Park |first1=Han-yong |title=리센느 '러브 어택', 2년 만에 써클차트 정상...'프리티 걸'도 6위 |url=https://www.gpkorea.com/news/articleView.html?idxno=145618 |access-date=August 13, 2026 |work=GP Korea |date=August 13, 2026 |language=ko}}</ref> The [[Korea Music Content Association]] (KMCA) certified ''This & That'' triple million in October.<ref>{{cite news |last1=Park |first1=Dong-sun |title=리센느·앤팀·영탁·임영웅 정상...'공감과 서사'로 물든 9월 써클차트 |url=https://www.nc.press/news/articleView.html?idxno=628128 |access-date=October 8, 2026 |work=Newsculture |date=October 9, 2026 |language=ko}}</ref> In Japan, the EP reached number one on the [[Oricon Albums Chart]] and [[Oricon Combined Albums Chart|Combined Albums Chart]] dated August 24, selling 104,000 copies.<ref>{{cite news |title=Stray Kids、アルバム『THIS & THAT』が1位 通算8作目の記録【オリコンランキング】 |url=https://www.oricon.co.jp/news/2474418/full/ |access-date=August 19, 2026 |work=[[Oricon]] |date=August 18, 2026 |language=ja}}</ref><ref>{{cite news |title=Stray Kids『THIS & THAT』、「週間アルバム」で2冠【オリコンランキング】 |url=https://www.oricon.co.jp/news/2474803/full/ |access-date=August 19, 2026 |work=[[Oricon]] |date=August 19, 2026 |language=ja}}</ref> Elsewhere, ''This & That'' topped the national album charts in various regions, including Austria, Belgium, France, Italy, the Netherlands, and Switzerland,<ref>{{cite news |last1=Lee |first1=Min-ji |title=여기저기 장악하는 스트레이 키즈, 유럽부터 일본까지 음반 차트 정상 |url=https://www.newsen.com/news_view.php?uid=202608220931302410 |access-date=August 22, 2026 |work=Newsen |date=August 22, 2026 |language=ko}}</ref> and reached top-five in Australia, Germany, etc.<ref>{{cite news |last1=Yoon |first1=Sang-geun |title=[속보]스트레이키즈 'THIS & THAT' 빌보드 핫100 38위 '자체 최고' |url=https://www.starnewskorea.com/music/2026/08/19/2026081909023830715 |access-date=August 21, 2026 |work=StarNews |date=August 19, 2026 |language=ko}}</ref> The EP received gold certification by the [[Syndicat national de l'édition phonographique]] (SNEP).<ref>{{cite news |last1=Choi |first1=Song-hee |title=스트레이 키즈 '디스 앤드 댓', 佛 SNEP 골드 인증...빌보드 3주 연속 톱10 |url=https://www.ajunews.com/view/20260903103508485 |access-date=September 3, 2026 |work=Ajunews |date=September 3, 2026 |language=ko}}</ref>
+
+In the United States, ''This & That'' debuted at number one on the ''Billboard'' 200 for the issue dated August 22, 2026.<ref>{{cite news |last1=Clarke |first1=Devon |title=Stray Kids' 'THIS & THAT' Makes Historic Debut |url=https://www.udiscovermusic.com/news/stray-kids-this-and-that/ |access-date=August 21, 2026 |work=[[uDiscover Music]] |date=August 18, 2026}}</ref> The ninth US number-one album, it extended the record for the first act to debut the first nine entries at number one on the chart, and the second most number-one album in the US by a group act, tying with [[the Rolling Stones]], and behind [[the Beatles]] (19).<ref>{{cite magazine |last1=Horowitz |first1=Steven J. |title=Stray Kids Score Their Biggest Sales Week as 'This & That' Debuts Atop Albums Chart |url=https://variety.com/2026/music/news/stray-kids-biggest-sales-week-this-that-no-1-albums-chart-1236835702/ |access-date=August 21, 2026 |magazine=[[Variety (magazine)|Variety]] |date=August 16, 2026}}</ref> Topped the [[Top Album Sales]], it earned 369,000 [[album-equivalent unit]]s in its first week, including 357,000 pure sales and 12.21 million on-demand streams, becoming their biggest sales week in the US and the second biggest in 2026, behind only 532,000 units of [[BTS]]'s ''[[Arirang (album)|Arirang]]''.<ref name=tntdebut>{{cite news |last1=Caulfield |first1=Keith |title=Stray Kids Score Ninth No. 1 on Billboard 200 With 'THIS & THAT' |url=https://www.billboard.com/music/chart-beat/stray-kids-this-and-that-number-one-billboard-200-chart-1236317298/ |access-date=August 17, 2026 |work=[[Billboard (magazine)|Billboard]] |date=August 16, 2026}}</ref> The EP also peaked at number one on the specific-genre [[World Albums]] for two consecutive weeks.<ref>{{cite news |last1=Jang |first1=Da-hee |title='이것저것 다' 해내는 스키즈, 'THIS & THAT' 빌보드 200 2주 연속 톱3 |url=https://enews.imbc.com/News/RetrieveNewsInfo/515965 |access-date=August 26, 2026 |work=[[Munhwa Broadcasting Corporation|MBC Entertainment]] |date=August 26, 2026 |language=ko}}</ref>
+
+==Accolades==
+{| class="wikitable plainrowheaders"
+|+ List of awards and nominations for ''This & That''
+! scope="col" | Ceremony
+! scope="col" | Year
+! scope="col" | Category
+! scope="col" | Result
+! scope="col" class="unsortable" | {{Ref.}}
+|-
+! scope="row" | [[Golden Disc Awards]]
+| 2027
+| Album Bonsang
+| {{pending}}
+| style="text-align:center" | <ref>{{cite news |last1=Geum |first1=Bit-na |title=방탄소년단부터 코르티스까지…‘골든디스크어워즈’ 본상 후보 공개 |url=https://www.mksports.co.kr/news/entertain/12218297 |access-date=November 25, 2026 |work=MK Sports |date=November 25, 2026 |language=ko}}</ref>
+|-
+! scope="row" | [[MAMA Awards]]
+| [[2026 MAMA Awards|2026]]
+| [[MAMA Award for Album of the Year|Album of the Year]]
+| {{nom}}
+| style="text-align:center" | <ref>{{cite news |title=MAMA Awards 2026 Nominations: Full List |url=https://inmusicblog.com/k-pop/mama-awards-2026-nominations/ |access-date=October 12, 2026 |work=InMusic |date=October 12, 2026}}</ref>
+|}
+
+==Track listing==
+{{Track listing
+| headline = ''This & That'' track listing
+| extra_column = Arrangement
+| total_length = 25:11
+| title_width = 25%
+| lyrics_width = 25%
+| music_width = 25%
+| extra_width = 25%
+| title1 = [[Run It (Stray Kids song)|Run It]]
+| lyrics1 = {{hlist|[[Bang Chan]] ([[3Racha]])|[[Changbin]] (3Racha)|[[Han (musician)|Han]] (3Racha)|[[Marcus Lomax|Marcus "MarcLo" Lomax]]}}
+| music1 = {{hlist|Bang Chan|Changbin|Han|Lomax|Versachoi}}
+| extra1 = {{hlist|Versachoi|Bang Chan}}
+| length1 = 3:29
+| title2 = [[This & That (song)|This & That]]
+| lyrics2 = {{hlist|Bang Chan|Changbin|Han|[[Stefan Johnson]]|[[Jordan K. Johnson]]|[[Loote|Jackson Foote]]|Tele|Rayman|Isaiah Tejada}}
+| music2 = {{hlist|Bang Chan|Changbin|Han|S. Johnson|J. Johnson|Foote|Tele|Rayman|Tejada}}
+| extra2 = {{hlist|[[The Monsters & Strangerz]]|Tele|Rayman|Tejada|Bang Chan}}
+| length2 = 3:05
+| title3 = After You
+| lyrics3 = {{hlist|Bang Chan|Changbin|Han|S. Johnson|J. Johnson|Foote|Oliver Peterhof}}
+| music3 = {{hlist|Bang Chan|Changbin|Han|S. Johnson|J. Johnson|Foote|Oliver Peterhof}}
+| extra3 = The Monsters & Strangerz & German
+| length3 = 2:52
+| title4 = Farming
+| lyrics4 = {{hlist|Bang Chan|Changbin|Han}}
+| music4 = {{hlist|Bang Chan|Changbin|Han|Restart|Chae Gang-hae}}
+| extra4 = {{hlist|Restart|Chae|Bang Chan}}
+| length4 = 2:31
+| title5 = I Do
+| lyrics5 = Changbin
+| music5 = {{hlist|Changbin|Restart|Chae}}
+| extra5 = {{hlist|Restart|Chae}}
+| length5 = 2:53
+| title6 = Way Out
+| lyrics6 = {{hlist|Bang Chan|Changbin}}
+| music6 = {{hlist|Bang Chan|Changbin|Jun2}}
+| extra6 = {{hlist|Jun2|Bang Chan}}
+| length6 = 2:54
+| title7 = Back Then
+| note7 = {{lang|ko|그날}}
+| lyrics7 = Han
+| music7 = {{hlist|Han|Vendors (Helixx)}}
+| extra7 = Helixx
+| length7 = 3:45
+| title8 = This & That
+| note8 = Festival version; with Tele
+| lyrics8 = {{hlist|Bang Chan|Changbin|Han|S. Johnson|J. Johnson|Foote|Tele|Rayman|Tejada}}
+| music8 = {{hlist|Bang Chan|Changbin|Han|S. Johnson|J. Johnson|Foote|Tele|Rayman|Tejada}}
+| extra8 = {{hlist|The Monsters & Strangerz|Tejada|Tele|Rayman|Bang Chan}}
+| length8 = 3:42
+}}
+{{Track listing
+| headline = ''Cool'' edition bonus tracks
+| extra_column = Arrangement
+| total_length = 35:05
+| title9 = This & That
+| note9 = Cool version; with Will Not Fear and Minit
+| lyrics9 = 
+| music9 = 
+| extra9 = 
+| length9 = 2:33
+| title10 = This & That
+| note10 = instrumental
+| lyrics10 = 
+| music10 = 
+| extra10 = 
+| length10 = 3:05
+| title11 = This & That
+| note11 = Cool edition voice memo
+| lyrics11 = 
+| music11 = 
+| extra11 = 
+| length11 = 1:43
+| title12 = This & That
+| note12 = Cool edition video
+| lyrics12 = 
+| music12 = 
+| extra12 = 
+| length12 = 2:33
+}}
+{{Track listing
+| headline = ''Chill'' edition bonus tracks
+| extra_column = Arrangement
+| total_length = 36:16
+| title9 = This & That
+| note9 = Chill version; with Imlay
+| lyrics9 = 
+| music9 = 
+| extra9 = 
+| length9 = 3:08
+| title10 = This & That
+| note10 = instrumental
+| lyrics10 = 
+| music10 = 
+| extra10 = 
+| length10 = 3:05
+| title11 = This & That
+| note11 = Chill edition voice memo
+| lyrics11 = 
+| music11 = 
+| extra11 = 
+| length11 = 1:44
+| title12 = This & That
+| note12 = Chill edition video
+| lyrics12 = 
+| music12 = 
+| extra12 = 
+| length12 = 3:08
+}}
+
+==Credits and personnel==
+===Musicians===
+{{col div}}
+* [[Stray Kids]] – lead vocals (all), background vocals (all)
+** [[Bang Chan]] ([[3Racha]]) – instruments (1–2, 4, 6), [[Programming (music)|computer programming]] (1–2, 4, 6)
+* Versachoi – instruments (1), computer programming (1)
+* [[Loote|Jackson Foote]] – background vocals (2–3, 8)
+* [[The Monsters & Strangerz]] – instruments (2–3), computer programming (2–3)
+* Isaiah Tejada – instruments (2), computer programming (2)
+* Tele – instruments (2, 8), computer programming (2, 8)
+* Rayman – instruments (2), computer programming (2)
+* German – instruments (3), computer programming (3)
+* Restart – instruments (4–5), computer programming (4–5)
+* Chae Gang-hae – instruments (4–5), computer programming (4–5)
+* Lee Dong-jun – guitar (5)
+* Jun2 – instruments (6), computer programming (6)
+* Vendors (Helixx) – drums (7), bass (7), computer programming (7)
+* Vendors (Zenur) – guitar (7)
+* Im Young-woo – piano (7)
+{{col div end}}
+===Technical===
+{{col div}}
+* Lee Sang-yeob – [[Sound recording and reproduction|recording]] (1, 6)
+* Bang Chan (3Racha) – recording (1, 4, 6), [[digital editing]] (1, 3)
+* Choi Hye-jin – recording (2, 8)
+* Eom Se-hee – recording (3–4, 7)
+* Lee Chang-hoon – recording (5)
+* Kwak Bo-eun – recording (7)
+* Lee Kyeong-won – digital editing (1, 4)
+* Versachoi – digital editing (1)
+* Goo Hye-jin – digital editing (2, 6, 8)
+* [[Stefan Johnson]] – digital editing (2–3), [[Audio mixing (recorded music)|mixing]] (3)
+* Restart – digital editing (5)
+* Kim Min-seok – digital editing (7)
+* Yoon Won-kwon – mixing (1, 4–5)
+* [[Manny Marroquin]] – mixing (2)
+* Louis. K – mixing (3, 6, 8), mixing and [[Mastering (audio)|mastering]] in [[Dolby Atmos]] (6)
+* Stay Tuned – mixing (7)
+* Chris Galland – mix engineering (2)
+** Ramiro Fernandez-Seoane – assistant (2)
+* Kwon Nam-woo – mastering (all)
+* Lee Ha-neul – mixing and mastering in Dolby Atmos (1–5, 7–8)
+{{col div end}}
+===Locations===
+{{col div}}
+* [[JYP Entertainment|JYPE Studios]] – recording (all), digital editing (2, 6, 8)
+* Channie's "Room" – recording (1, 4, 6), digital editing (1, 3)
+* Salpotstudios – digital editing (7)
+* MadMiix – mixing (1, 4–5)
+* [[Larrabee Studios]] – mixing (2)
+* Ritz Lab Studio – mixing (3, 6, 8), mixing and mastering in Dolby Atmos (6)
+* Stay Tuned Studio – mixing (7)
+* 821 Sound Mastering – mastering (all)
+* BK Studio – mixing and mastering in Dolby Atmos (1–5, 7–8)
+{{col div end}}
+
+==Charts==
+{{col-begin}}
+{{col-2}}
+===Weekly charts===
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+|+ Weekly chart performance for ''This & That''
+! scope="col"| Chart (2026)
+! scope="col"| Peak<br />position
+|-
+{{album chart|Australia|3|artist=Stray Kids|album=This & That|rowheader=true|access-date=November 12, 2026}}
+|-
+{{album chart|Austria|1|artist=Stray Kids|album=This & That|rowheader=true|access-date=August 16, 2026}}
+|-
+{{album chart|Flanders|1|artist=Stray Kids|album=This & That|rowheader=true|access-date=August 16, 2026}}
+|-
+{{album chart|Wallonia|1|artist=Stray Kids|album=This & That|rowheader=true|access-date=August 16, 2026}}
+|-
+{{album chart|BillboardCanada|9|artist=Stray Kids|rowheader=true|access-date=August 18, 2026}}
+|-
+! scope="row"| Croatian International Albums ([[Top of the Shops|HDU]])<ref>{{cite web |url=https://www.top-lista.hr/www/lista-prodaje-strano-33-tjedan-2026/ |title=Lista prodaje 33. tjedan 2026. (10.08.2026. - 16.08.2026.)|date=August 16, 2026 |trans-title=Sales list Week 33 2026 |publisher=[[Top of the Shops|HDU]] |language=hr |access-date=August 29, 2026|archive-url=https://web.archive.org/web/20260829124232/https://www.top-lista.hr/www/lista-prodaje-strano-33-tjedan-2026/|archive-date=August 29, 2026}}</ref>
+| 1
+|-
+{{album chart|Czech|19|year=2026|week=33|rowheader=true|access-date=August 19, 2026}}
+|-
+{{album chart|Denmark|4|artist=Stray Kids|album=This & That|rowheader=true|access-date=November 12, 2026}}
+|-
+{{album chart|Netherlands|1|artist=Stray Kids|album=This & That|rowheader=true|access-date=August 14, 2026}}
+|-
+{{album chart|Finland|3|artist=Stray Kids|album=This That|rowheader=true|access-date=August 15, 2026}}
+|-
+{{album chart|France|1|artist=Stray Kids|album=This & That|rowheader=true|access-date=November 12, 2026}}
+|-
+{{album chart|Germany|2|id=570253|artist=Stray Kids|album=This & That|rowheader=true|access-date=August 14, 2026}}
+|-
+! scope="row"| German Pop Albums ([[Offizielle Top 100]])<ref>{{cite web|url=https://www.offiziellecharts.de/charts/pop/for-date-1786709064000|title=Offizielle Deutsche Charts: Top 20 Pop-Charts – 14 August 2026|publisher=[[GfK Entertainment charts]]|access-date=August 17, 2026|language=de}}</ref>
+| 1
+|-
+! scope="row"| Greek Albums ([[IFPI Greece|IFPI]])<ref name="GRC">{{cite web|url=https://www.ifpi.gr/charts_el.html|title=Official IFPI Charts Top-100 Albums Sales Chart (Combined) – Εβδομάδα: 35/2026|publisher=[[IFPI Greece]]|access-date=September 9, 2026|language=el|archive-url=https://ghostarchive.org/archive/20260909064744/https://www.ifpi.gr/charts_el.html|archive-date=September 9, 2026|url-status=deviated}}</ref>
+| 1
+|-
+{{album chart|Hungary|1|year=2026|week=33|rowheader=true|access-date=August 19, 2026}}
+|-
+{{album chart|Ireland4|75|date=2026-08-21|rowheader=true|access-date=August 22, 2026}}
+|-
+{{album chart|Ireland Independent|14|date=2026-08-14|rowheader=true|access-date=August 14, 2026}}
+|-
+! scope="row"| Italian Albums ([[Federazione Industria Musicale Italiana|FIMI]])<ref>{{cite web|url=https://www.fimi.it/top-of-the-music/archivio-classifiche-settimanali/archivio-classifiche-per-settimana/?tipo=2&anno=2026&settimana=33|title=Album & Compilation – Classifica settimanale WK 33|publisher=[[Federazione Industria Musicale Italiana]]|language=it|access-date=August 15, 2026}}</ref>
+| 1
+|-
+{{album chart|Oricon|1|date=2026<!-- needs to stay YYYY-MM-DD -->-08-24|rowheader=true|access-date=August 19, 2026}}
+|-
+! scope="row"| Japanese Combined Albums ([[Oricon]])<ref>{{cite web |title=Oricon Top 50 Combined Albums: 2026-08-24 |url=https://www.oricon.co.jp/rank/coa/w/2026-08-24/ |publisher=[[Oricon]] |language=ja |access-date=August 19, 2026 |archive-url=https://web.archive.org/web/20260819040529/https://www.oricon.co.jp/rank/coa/w/2026-08-24/ |archive-date=August 19, 2026}}</ref>
+| 1
+|-
+! scope="row"| Japanese Hot Albums (''[[Billboard Japan]]'')<ref>{{cite web|url=https://billboard-japan.com/charts/detail?a=hot_albums&year=2026&month=08&day=24|title=Billboard Japan Hot Albums – Week of August 19, 2026|website=[[Billboard Japan]]|language=ja|access-date=August 20, 2026}}</ref>
+| 6
+|-
+! scope="row"| Lithuanian Albums ([[AGATA (organization)|AGATA]])<ref>{{cite web|url=https://www.agata.lt/lt/naujienos/s33-5/|title=2026 33-os savaitės klausomiausi (Top 100)|publisher=[[AGATA (organization)|AGATA]]|language=lt|date=August 14, 2026|access-date=August 15, 2026}}</ref>
+| 18
+|-
+{{album chart|New Zealand|7|artist=Stray Kids|album=This & That|rowheader=true|access-date=November 12, 2026}}
+|-
+{{album chart|Norway|14|artist=Stray Kids|album=This & That|rowheader=true|access-date=November 12, 2026}}
+|-
+{{album chart|Poland2|1|date=07.08.2026–13.08.2026|rowheader=true|access-date=August 20, 2026}}
+|-
+{{album chart|Portugal|2|artist=Stray Kids|album=This & That|rowheader=true|access-date=November 12, 2026}}
+|-
+{{album chart|Scotland|16|date=20260821|rowheader=true|access-date=August 29, 2026}}
+|-
+! scope="row"| South Korean Albums ([[Circle Chart|Circle]])<ref>{{cite web|url=https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=32&hitYear=2026&termGbn=week&yearTime=3|title=Circle Album Chart – Week 32, 2026|website=[[Circle Chart]]|language=ko|access-date=August 13, 2026}}</ref>
+| 1
+|-
+{{album chart|Spain|2|artist=Stray Kids|album=This & That|rowheader=true|access-date=August 30, 2026}}
+|-
+{{album chart|Sweden|5|artist=Stray Kids|album=This & That|rowheader=true|access-date=November 12, 2026}}
+|-
+{{album chart|Switzerland|1|artist=Stray Kids|album=This & That|rowheader=true|access-date=August 17, 2026}}
+|-
+{{album chart|UK2|80|date=20260814|rowheader=true|access-date=August 15, 2026}}
+|-
+{{album chart|UKIndependent|10|date=20260814|rowheader=true|access-date=August 15, 2026}}
+|-
+{{album chart|Billboard200|1|artist=Stray Kids|rowheader=true|access-date=August 18, 2026}}
+|-
+{{album chart|BillboardWorld|1|artist=Stray Kids|rowheader=true|access-date=August 18, 2026}}
+|}
+{{col-2}}
+
+===Monthly charts===
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+|+ Monthly chart performance for ''This & That''
+! scope="col"| Chart (2026)
+! scope="col"| Peak<br />position
+|-
+! scope="row"| Japanese Albums (Oricon)<ref>{{cite web |title=Oricon Top 50 Albums: 2026-08 |url=https://www.oricon.co.jp/rank/ja/m/2026-08/ |publisher=[[Oricon]] |access-date=September 9, 2026 |language=ja |archive-url=https://web.archive.org/web/20260909085324/https://www.oricon.co.jp/rank/ja/m/2026-08/ |archive-date=September 9, 2026}}</ref>
+| 2
+|-
+! scope="row"| South Korean Albums (Circle)<ref>{{cite web|url=https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=08&hitYear=2026&termGbn=month&yearTime=3|title=Circle Album Chart – August 2026|website=[[Circle Chart]]|language=ko|access-date=September 10, 2026}}</ref>
+| 1
+|}
+
+===Year-end charts===
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+|+ Year-end chart performance for ''This & That''
+! scope="col"| Chart (2026)
+! scope="col"| Position
+|-
+! scope="row"| Austrian Albums (Ö3 Austria)<ref>{{cite web|url=https://austriancharts.at/jahrescharts/alben/2026|title=Album-Jahreshitparade 2026|website=austriancharts.at|language=de|access-date=December 24, 2026}}</ref>
+| 11
+|-
+! scope="row"| German Albums (Offizielle Top 100)<ref>{{cite web|url=https://www.offiziellecharts.de/charts/album-jahr/for-date-2026|title=Offizielle Deutsche Charts – Top 100 Album-Jahrescharts – 2026|publisher=[[GfK Entertainment]]|language=de|access-date=December 16, 2026}}</ref>
+| 30
+|-
+! scope="row"| Japanese Albums (Oricon)<ref>{{cite web |title=Oricon Top 100 Albums: 2026 |url=https://www.oricon.co.jp/rank/ja/y/2026/p/3/ |publisher=[[Oricon]] |access-date=December 29, 2026 |archive-url=https://web.archive.org/web/20261229051520/https://www.oricon.co.jp/rank/ja/y/2026/p/3/ |archive-date=December 29, 2026 |language=ja}}</ref>
+| 21
+|-
+! scope="row"| Japanese Download Albums (''Billboard Japan'')<ref>{{cite web|url=https://www.billboard-japan.com/charts/detail?a=dlalbums_year&year=2026|title=Billboard Japan Download Albums – 2026 Year-End|website=[[Billboard Japan]]|language=ja|access-date=December 4, 2026}}</ref>
+| 51
+|-
+! scope="row"| US ''Billboard'' 200<ref>{{cite magazine|url=https://www.billboard.com/charts/year-end/2026/top-billboard-200-albums/|title=Billboard 200 Albums – Year-End 2026|magazine=[[Billboard (magazine)|Billboard]]|access-date=December 1, 2026}}</ref>
+| 104
+|-
+! scope="row"| US World Albums (''Billboard'')<ref>{{cite magazine|url=https://www.billboard.com/charts/year-end/2026/world-albums/|title=World Albums – Year-End 2026|magazine=[[Billboard (magazine)|Billboard]]|access-date=December 4, 2026}}</ref>
+| 2
+|}
+{{col-end}}
+
+==Certifications==
+{{Certification Table Top|caption=Certifications for ''This & That''}}
+{{Certification Table Entry|region=France|award=Gold|artist=Stray Kids|title=This & That|type=album|relyear=2026|certyear=2026|access-date=September 1, 2026}}
+{{Certification Table Entry|region=South Korea|type=album|artist=Stray Kids|title=This & That|award=Million|number=3|certyear=2026|certmonth=10|access-date=October 9, 2026}}
+{{Certification Table Entry|region=South Korea|type=album|artist=Stray Kids|title=This & That (Fans)|award=Platinum|number=2|certyear=2026|certmonth=11|access-date=November 13, 2026|note=Fans}}
+{{Certification Table Bottom|nosales=true|noshipments=true|streaming=true}}
+
+==Release history==
+{| class="wikitable plainrowheaders"
+|+ Release dates and formats for ''This & That''
+! scope="col" | Region
+! scope="col" | Date
+! scope="col" | Format
+! scope="col" | Version
+! scope="col" | Label
+! scope="col" | {{Ref.}}
+|-
+! scope="row" | Various
+| rowspan="3" | August 7, 2026
+| {{hlist|[[CD]]|[[mini CD]]|[[vinyl LP]]|[[Music download|digital download]]|[[Music streaming|streaming]]}}
+| {{hlist|Limited|standard}}
+| rowspan="5" | {{hlist|[[JYP Entertainment|JYP]]|[[Republic Records|Republic]]}}
+| style="text-align:center" | <ref>Citations concerning ''This & That'' release formats:
+* {{cite web |title=Stray Kids(스트레이 키즈) "THIS & THAT" DETAILED ALBUM PREVIEW TRUCK VER. (LIMITED) |url=https://straykids.jype.com/Default/NoticeView?AnSeq=7194 |website=Stray Kids Official Website |access-date=August 2, 2026 |language=ko |date=August 2, 2026}}
+* {{cite web |title=Stray Kids(스트레이 키즈) "THIS & THAT" DETAILED ALBUM PREVIEW THIS VER. / THAT VER. |url=https://straykids.jype.com/Default/NoticeView?AnSeq=7195 |website=Stray Kids Official Website |access-date=August 2, 2026 |language=ko |date=August 2, 2026}}
+* {{cite web |title=Stray Kids(스트레이 키즈) "THIS & THAT" DETAILED ALBUM PREVIEW & VER. |url=https://straykids.jype.com/Default/NoticeView?AnSeq=7196 |website=Stray Kids Official Website |access-date=August 2, 2026 |language=ko |date=August 2, 2026}}
+* {{cite web |title=Stray Kids(스트레이 키즈) "THIS & THAT" DETAILED ALBUM PREVIEW LP VER. |url=https://straykids.jype.com/Default/NoticeView?AnSeq=7197 |website=Stray Kids Official Website |access-date=August 2, 2026 |language=ko |date=August 2, 2026}}
+* {{cite web |title=Stray Kids(스트레이 키즈) "THIS & THAT" DETAILED ALBUM PREVIEW VINYL |url=https://straykids.jype.com/Default/NoticeView?AnSeq=7199 |website=Stray Kids Official Website |access-date=August 2, 2026 |language=ko |date=August 2, 2026}}</ref>
+|-
+! scope="row" | South Korea
+| rowspan="4" | Digital download
+| ''Fans Album''
+| style="text-align:center" | <ref>{{cite web |title=Stray Kids(스트레이 키즈) "THIS & THAT" DETAILED ALBUM PREVIEW FANS ALBUM VER. |url=https://straykids.jype.com/Default/NoticeView?AnSeq=7198 |website=Stray Kids Official Website |access-date=August 2, 2026 |language=ko |date=August 2, 2026}}</ref>
+|-
+! scope="row" | United States
+| Exclusive digital
+| style="text-align:center" | <ref>Citations concerning ''This & That'' exclusive digital release formats:
+* {{cite web |title=This & That - Exclusive Digital Ver. (Bang Chan & Lee Know) |url=https://straykidsshop.com/products/this-that-exclusive-digital-ver-br-bang-chan-lee-know |website=Stray Kids Official Store |access-date=August 4, 2026 |archive-url=https://web.archive.org/web/20260803172743/https://straykidsshop.com/products/this-that-exclusive-digital-ver-br-bang-chan-lee-know |archive-date=August 3, 2026}}
+* {{cite web |title=This & That - Exclusive Digital Ver. (Changbin & Felix) |url=https://straykidsshop.com/products/this-that-exclusive-digital-ver-br-changbin-felix |website=Stray Kids Official Store |access-date=August 4, 2026 |archive-url=https://web.archive.org/web/20260803172759/https://straykidsshop.com/products/this-that-exclusive-digital-ver-br-changbin-felix |archive-date=August 3, 2026}}
+* {{cite web |title=This & That - Exclusive Digital Ver. (Hyunjin & Seungmin) |url=https://straykidsshop.com/products/this-that-exclusive-digital-ver-br-hyunjin-seungmin |website=Stray Kids Official Store |access-date=August 4, 2026 |archive-url=https://web.archive.org/web/20260804074006/https://straykidsshop.com/products/this-that-exclusive-digital-ver-br-hyunjin-seungmin |archive-date=August 4, 2026}}
+* {{cite web |title=This & That - Exclusive Digital Ver. (Han & I.N) |url=https://straykidsshop.com/products/this-that-exclusive-digital-ver-br-han-i-n |website=Stray Kids Official Store |access-date=August 4, 2026 |archive-url=https://web.archive.org/web/20260804133235/https://straykidsshop.com/products/this-that-exclusive-digital-ver-br-han-i-n |archive-date=August 4, 2026}}
+</ref>
+|-
+! scope="row" | Various
+| August 8, 2026
+| {{hlist|''Cool''|''Chill''}}
+| style="text-align:center" | <ref>Citations concerning ''This & That'' iTunes exclusive digital release formats:
+* {{cite web |author1=[[Stray Kids]] |title=THIS & THAT (Cool Edition) |url=https://music.apple.com/us/album/this-that-cool-edition/6798751931 |website=[[Apple Music]] (US) |access-date=August 8, 2026 |archive-url=https://web.archive.org/web/20260808061227/https://music.apple.com/us/album/this-that-cool-edition/6798751931 |archive-date=August 8, 2026 |date=August 8, 2026 |url-status=live}}
+* {{cite web |author1=[[Stray Kids]] |title=THIS & THAT (Chill Edition) |url=https://music.apple.com/us/album/this-that-chill-edition/6798507373 |website=[[Apple Music]] (US) |access-date=August 8, 2026 |archive-url=https://web.archive.org/web/20260808060518/https://music.apple.com/us/album/this-that-chill-edition/6798507373 |archive-date=August 8, 2026 |date=August 8, 2026 |url-status=live}}</ref>
+|-
+! scope="row" | South Korea
+| October 22, 2026
+| ''Market SKZoo''
+| style="text-align:center" | <ref>{{cite tweet |author=Stray Kids |user=Stray_Kids |number=2109449012319486237 |date=October 12, 2026 |title=Stray Kids(스트레이 키즈) "THIS & THAT" / DETAILED ALBUM PREVIEW / MARKET SKZOO VER. |access-date=October 12, 2026}}</ref>
+|}
+
+==References==
+{{reflist}}
+
+==External links==
+* {{Official website|https://www.skz-thisandthat.com/|name=''This & That'' special website}}
+
+{{Stray Kids}}
+{{Authority control}}
+
+[[Category:2020s Korean-language albums]]
+[[Category:2026 EPs]]
+[[Category:JYP Entertainment EPs]]
+[[Category:Korean-language EPs]]
+[[Category:Republic Records EPs]]
+[[Category:Stray Kids EPs]]

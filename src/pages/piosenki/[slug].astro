@@ -1,0 +1,56 @@
+---
+import Base from '../../layouts/Base.astro';
+import Cover from '../../components/Cover.astro';
+import Play from '../../components/Play.astro';
+import { songs, releaseBy, memberBy, members, performers, datePl, time, typeName, q, type Song } from '../../lib/data';
+export function getStaticPaths() { return songs.map((s, i) => ({ params: { slug: s.slug }, props: { s, prev: songs[(i + songs.length - 1) % songs.length], next: songs[(i + 1) % songs.length] } })); }
+const { s, prev, next } = Astro.props as { s: Song; prev: Song; next: Song };
+const by = performers(s);
+const byName = new Map(members.map((m) => [m.name, m.slug]));
+const seen = new Set<string>();
+const on = s.on.map((o) => ({ ...o, rel: releaseBy.get(o.r)! })).filter((o) => { const k = o.r + o.ver; if (seen.has(k)) return false; seen.add(k); return true; }).sort((a, b) => a.rel.date.localeCompare(b.rel.date));
+const lang = /[\u3040-\u30ff]/.test(s.native) ? 'ja' : 'ko';
+const credits: [string, string[]][] = ([['Słowa', s.lyr], ['Muzyka', s.comp], ['Aranżacja', s.arr]] as [string, string[]][]).filter(([, l]) => l.length);
+---
+<Base title={s.title} description={s.desc || `${s.title}: polski tytuł, autorzy i wydania.`} tint={s.color} tintInk={s.ink}>
+  <article>
+    <header class="band song-h"><div class="wrap">
+      <Cover art={s.art} title={s.title} color={s.color} ink={s.ink} size={600} lazy={false} />
+      <div>
+        {s.native && <p class="band-ko" lang={lang}>{s.native}</p>}
+        <h1 class:list={{ long: s.title.length > 16 }}>{s.title}</h1>
+        <p class="band-pl">{s.pl === s.title ? 'Tytuł bez zmian po polsku' : s.pl}</p>
+        <p class="band-m">{by}, {s.year}{s.ms > 0 && `, ${time(s.ms)}`}</p>
+        <Play src={s.prev} title={s.title} by={by} href={`/piosenki/${s.slug}/`} store={s.apple} label="Odtwórz fragment" />
+      </div>
+    </div></header>
+    <div class="wrap song-b">
+      <section class="prose">
+        <h2>O czym jest</h2>
+        {s.desc ? <p class="desc">{s.desc}</p> : <p class="desc dim">Nie mamy jeszcze pewnego opisu tej piosenki, więc go nie zmyślamy. Poniżej są odnośniki do tekstu.</p>}
+        {s.note && <p>{s.note}</p>}
+        {s.src && <p class="src">{s.src === 'w' ? 'Na podstawie artykułów angielskiej Wikipedii.' : 'Opis redakcyjny, bez wskazanego źródła. Może upraszczać.'}</p>}
+        <h2>Tekst i tłumaczenie</h2>
+        <p>Pełnych słów nie publikujemy, bo chroni je prawo autorskie. Te strony szukają tekstu i tłumaczeń tej piosenki:</p>
+        <p class="links">
+          <a class="btn" href={`https://www.tekstowo.pl/szukaj/${q(s)}`} target="_blank" rel="noopener">Tekstowo.pl, po polsku</a>
+          <a class="btn line" href={`https://genius.com/search?q=${q(s)}`} target="_blank" rel="noopener">Genius, po angielsku</a>
+          <a class="btn line" href={`https://www.youtube.com/results?search_query=${q(s)}`} target="_blank" rel="noopener">YouTube</a>
+          {s.apple && <a class="btn line" href={s.apple} target="_blank" rel="noopener">Apple Music</a>}
+        </p>
+        <h2><label for="note">Moje notatki</label></h2>
+        <textarea id="note" data-note={s.slug} rows="4" placeholder="Własne tłumaczenie, ulubiony moment, cokolwiek"></textarea>
+        <p class="src">Zapisują się tylko w tej przeglądarce.</p>
+      </section>
+      <aside>
+        <h2>Autorzy</h2>
+        <dl class="facts">{credits.map(([k, l]) => <div><dt>{k}</dt><dd>{l.map((n, i) => <>{i > 0 && ', '}{byName.has(n) ? <a href={`/czlonkowie/${byName.get(n)}/`}>{n}</a> : n}</>)}</dd></div>)}
+          {s.kind !== 'group' && s.members.length > 0 && <div><dt>Śpiewają</dt><dd>{s.members.map((m, i) => <>{i > 0 && ', '}<a href={`/czlonkowie/${m}/`}>{memberBy.get(m)!.name}</a></>)}</dd></div>}
+        </dl>
+        <h2>Gdzie się ukazała</h2>
+        <ul class="on">{on.map((o) => <li><a href={`/wydania/${o.r}/`}><i style={`background:${o.rel.color}`}></i><span><b>{o.rel.title}</b>{o.ver || typeName[o.rel.type]}, {datePl(o.rel.date)}</span></a></li>)}</ul>
+      </aside>
+    </div>
+    <nav class="wrap pn-nav" aria-label="Sąsiednie piosenki"><a href={`/piosenki/${prev.slug}/`}><span>Poprzednia</span><b>{prev.title}</b></a><a href={`/piosenki/${next.slug}/`}><span>Następna</span><b>{next.title}</b></a></nav>
+  </article>
+</Base>

@@ -1,0 +1,722 @@
+{{Distinguish|Noeazy}}
+{{Infobox album
+| name         = Noeasy
+| type         = studio
+| artist       = [[Stray Kids]]
+| cover        = Stray Kids - Noeasy (Digital).jpeg
+| alt          = 
+| caption      = Digital cover
+| released     = {{Start date|2021|8|23}}
+| recorded     = 
+| studio       = 
+* [[JYP Entertainment|JYPE]] (Seoul)
+* Jisang's (Seoul)
+* Channie's Room (Seoul)
+| genre        = 
+* [[Hip hop music|Hip hop]]
+* [[Electronic dance music|EDM]]
+* [[Pop music|pop]]
+* [[Contemporary R&B|R&B]]
+* [[Rock music|rock]]
+| length       = 46:35
+| language     = {{hlist|Korean|English}}
+| label        = [[JYP Entertainment|JYP]]
+| producer     = 
+* [[3Racha]]
+* Versachoi
+* HotSauce
+* ByHVN (153/Joombas)
+* Telykast
+* Millionboy
+* Hong Ji-sang
+* [[Dsign Music|JinbyJin]]
+* Earattack
+* DaviDior
+* Armadillo
+* Gump
+* Kobee
+* Holy M
+| prev_title   = [[All In (EP)|All In]]
+| prev_year    = 2020
+| next_title   = [[Christmas EveL]]
+| next_year    = 2021
+| misc         = {{Singles
+ | name        = Noeasy
+ | type        = studio
+ | single1     = [[Thunderous]]
+ | single1date = August 23, 2021
+ }}
+}}
+
+'''''Noeasy''''' is the second studio album by South Korean boy group [[Stray Kids]]. It was released on August 23, 2021, through [[JYP Entertainment]], nine months after its predecessor the Japanese-language [[extended play]] (EP) ''[[All In (EP)|All In]]'' (2020), and eleven months after the Korean reissue ''[[Go Live (album)|In Life]]'' (2020). The album's title is a wordplay on "[[noise|noisy]]" and "no easy", and conveys the idea of the group making a loud impact on the world with their music.
+
+For the album, [[3Racha]] (Bang Chan, Changbin, and Han), an in-house production team consisting of members of Stray Kids, worked with songwriters and producers including Versachoi, HotSauce, Hong Ji-sang, Krysta Youngs, and the group's other members. The fourteen-track album spans the [[musical genre]]s  [[Hip hop music|hip hop]], [[Electronic dance music|EDM]], [[Pop music|pop]], [[Contemporary R&B|R&B]], and [[Rock music|rock]], and includes the [[lead single]] "[[Thunderous]]", and earlier releases "[[Wolfgang (song)|Wolfgang]]" and "[[Mixtape: Oh]]".
+
+Upon its release, ''Noeasy'' received favorable reviews for its creativity, storytelling, themes, and energy. The album peaked at number one on the [[Gaon Album Chart]], and in the top 20 of album charts in Australia, Austria, Belgium, Denmark, Finland, Hungary, Japan, the Netherlands, Poland, and Switzerland. Over 1.3 million copies of ''Noeasy'' were sold in 2021 and the [[Korea Music Content Association]] (KMCA) certified it a million-seller, acknowledging it as the first million-selling album for the group and their label. ''Noeasy'' won Best Album (''Bonsang'') at the [[36th Golden Disc Awards]].
+
+==Background==
+
+{{multiple image
+| align = right
+| image1 = 190106 Stray Kids 方燦.png
+| width1 = 100
+| alt1 = 
+| caption1 = 
+| image2 = 190106 Stray Kids Changbin.png
+| width2 = 82
+| alt2 = 
+| caption2 = 
+| image3 = 190106 Stray Kids Han Ji Sung.png
+| width3 = 89
+| alt3 = 
+| caption3 = 
+| footer = [[3Racha]], consisting of Bang Chan (''left''), Changbin (''center''), and Han (''right''), a production team of Stray Kids, who wrote and produced all the group's release, including ''Noeasy''.
+}}
+
+Stray Kids uploaded the video "Step Out 2021", which describes the group's accomplishments in 2020 and plans for 2021—including a second studio album—.through their social media channels on January 1, 2021.<ref>{{cite news |last1=Lee |first1=Ji-sun |title=스트레이 키즈, 2021년 대세 굳히기 목표…K팝 선두주자의 열일 예고 |trans-title=Stray Kids, Goals to Solidify the Trend:&nbsp;... K-pop Leader's Hard Work Notice |url=http://pop.heraldcorp.com/view.php?ud=202101010825036083501_1 |access-date=September 7, 2021 |work=Herald Pop |publisher=Herald |date=January 1, 2021 |language=ko}}</ref> Between April and June of that year, the group participated in the [[Mnet (TV channel)|Mnet]] competitive reality television show ''[[Kingdom: Legendary War]]'', in which they competed against other similar groups and  emerged as the winner.<ref name=report/> During the program, they released the song "[[Wolfgang (song)|Wolfgang]]" on May 28, from the extended play (EP) ''[[Kingdom: Legendary War#Kingdom <Finale: Who Is the King?>|Kingdom <Final: Who Is the King?>]]'',<ref>{{cite web |author1=Various Artists |title=킹덤 〈FINAL : WHO IS THE KING?〉  |url=https://www.melon.com/album/detail.htm?albumId=10616485 |access-date=May 29, 2021 |date=May 28, 2021 |via=[[Melon (online music service)|Melon]]}}</ref> as part of the final performance competition.<ref name=wolfgang/> This was followed by the single "[[Mixtape: Oh]]" on June 26 and the announcement Hyunjin would rejoin the group in July following a hiatus since late February.<ref name=oh/><ref name=ohnme/>
+
+On June 29, 2021, the South Korean news outlet ''SpoTV News'' reported the group would release an album in late August and hold ''Kingdom Week'', a television-program benefit for the winner.<ref name=report>{{cite news |last1=Jang |first1=Jin-ri |title=[단독]스트레이 키즈, 8월 말 컴백…'킹덤' 우승 후 '왕의 귀환' |url=http://www.spotvnews.co.kr/?mod=news&act=articleView&idxno=428936 |trans-title=[Exclusive] Stray Kids, Comeback at the End of August&nbsp;... 'the Return of the King' After Winning 'Kingdom' |access-date=June 29, 2021 |work=SpoTV News |date=June 29, 2021 |language=ko}}</ref> Later, JYP Entertainment confirmed the group were preparing a new album but had not decided its format. Hyunjin would also participate in the new album's promotion.<ref>{{cite news |last1=Hwang |first1=Hye-jin |title=JYP "스트레이키즈 새 앨범 준비중" 현진 논란 후 첫 완전체 컴백(공식) |trans-title=JYP “Stray Kids Preparing a New Album” First Full Comeback After Hyunjin Controversy (Official) |url=https://www.newsen.com/news_view.php?uid=202106291447520410 |access-date=June 29, 2021 |work=Newsen |date=June 29, 2021 |language=ko}}</ref><ref>{{cite news |last1=Chin |first1=Carmen |title=Stray Kids currently working on new music, reportedly set for release in August |url=https://www.nme.com/news/music/stray-kids-confirmed-preparations-august-comeback-new-music-hyunjin-2981769 |access-date=June 30, 2021 |work=NME |date=June 30, 2021}}</ref> A month later, via the album trailer "Thunderous", the group announced their second studio album would be titled ''Noeasy'' and was scheduled for release on August 23, 2021, marking their first Korean physical release in 11 months.<ref name=trailer/><ref name=trailernme/>
+
+Before the album announcement, in early July, Stray Kids released ''SKZ Camp Song: Howl in Harmony'', a five-episode camp-type online program that documents the group's song-creation process and the making of music videos for them.<ref name=songcamp>{{cite news |last1=Hwang |first1=Hye-jin |title='컴백' 스트레이 키즈, 스키즈 송 캠프로 증명한 '자체 프로듀싱돌' |trans-title='Comeback' Stray Kids, "Self-Producing Idol" Proven in SKZ Song Camp |url=https://newsen.com/news_view.php?uid=202107230802290410 |access-date=August 6, 2021 |work=Newsen |date=July 23, 2021 |language=ko}}</ref> They group were separated into three teams: Quokka Bbang Daengi (Han, Seungmin, I.N; formerly Margarine Bbang) to write the song "Gone Away";<ref name=goneawayut/> Yeoreum Wangja (Lee Know, Changbin, Felix) for "Surfin'";<ref name=surfinut/> and Bekka Wang (Bang Chan, Hyunjin) for "Red Lights".<ref name=unveilrl/><ref name=songcamp/> In early April, the group also teased the [[B-side]] "Sorry, I Love You" on their [[V Live]]'s live-streaming content ''Chan's Room'',<ref>{{cite AV media |author=Stray Kids |date=April 4, 2021 |title=Chan's Room 🐺 Ep. 100 🎉 SPECIAL GUESTS |medium=livestreaming |url=https://www.vlive.tv/video/243570 |time=2:02:55 |access-date=August 17, 2021 |publisher=V Live |archive-url=https://web.archive.org/web/20210404133618/https://www.vlive.tv/video/243570 |archive-date=April 4, 2021}}</ref><ref name=dominomeawww>{{cite news |last1=K |first1=Lopa |title=Stray Kids unveils track 'Domino' from album 'NOEASY', fans welcome glittery teaser |url=https://meaww.com/stray-kids-unveils-the-track-domino-for-album-noeasy-fans-get-a-glittery-teaser |access-date=August 17, 2021 |work=Meaww |date=August 14, 2021}}</ref> and "The View" was teased as a title on the music video of "Mixtape: Oh" in late June.<ref>{{cite AV media |author=JYP Entertainment |date=June 26, 2021 |title=Stray Kids "애" M/V |medium=video |url=https://www.youtube.com/watch?v=M7lIml8-eHU |time=1:48 |access-date=August 17, 2021 |publisher=JYP Entertainment}}</ref>
+
+===Title and concept===
+
+The album's title, ''Noeasy'', is a [[wordplay]] on "noisy"—describing the misconception of the group's music as "[[noise music]]"—<ref name=rsind/><ref name=teenvogue/> and "no easy", reflecting the highs and lows of life.<ref>{{cite news |last1=Frances |first1=Lai |title=Stray Kids Are Breaking Records, Breaking Eardrums and Breaking Limits (INTERVIEW) |url=https://popcrush.com/stray-kids-noeasy-interview/ |access-date=September 24, 2021 |work=PopCrush |date=September 24, 2021}}</ref> According to Bang Chan; "We [Stray Kids] actually thought the term 'noise music' was something that we could use as our own weapon".<ref name=teenvogue>{{cite news |last1=Assis |first1=Tássia |title=Stray Kids Talks New Album "NOEASY" & Embracing Their Noise Music Label |url=https://www.teenvogue.com/story/stray-kids-talks-new-album-noeasy-embracing-noise-music-interview |access-date=September 2, 2021 |work=Teen Vogue |publisher=Condé Nast |date=September 1, 2021}}</ref>
+
+Both interpretations express that despite the group's hardships, they aim to be the noisiest group.<ref name=rsiitv/> Bang Chan, the group leader, told several South Korean news outlets; "[''Noeasy''] means that we want to leave a loud impact on the world with our music". Seungmin said; "the meaning (of ''Noeasy'') is something like, 'life is not easy because of the naggers who tell us to do this and that, but we are Stray Kids, and we are not backing down'&nbsp;... "<ref>{{cite news |last1=Lee |first1=Min-ji |title='컴백' 스트레이 키즈 "우리 소리 줏대있게 내뱉겠다"[일문일답] |trans-title='Comeback' Stray Kids "We Will Speak Out Our Voices with Principles" [1Q1A] |url=https://www.newsen.com/news_view.php?uid=202108230804592410 |access-date=August 24, 2021 |work=Newsen |date=August 23, 2021 |language=ko |archive-date=August 24, 2021 |archive-url=https://web.archive.org/web/20210824123337/https://www.newsen.com/news_view.php?uid=202108230804592410 |url-status=live }}</ref>
+
+==Music and lyrics==
+
+''Noeasy'' is forty-six minutes and thirty-five seconds long, and has fourteen tracks of various [[music genres]].<ref name=tlnews/> The album's first four tracks are described as [[Hip hop music|hip hop]] and [[Electronic dance music|EDM]] songs with aggressive bass sounds to represent fighting, and to mock the group's critics and haters. Tracks five through nine are "emotional" songs with [[Pop music|pop]], [[Rock music|rock]], and [[Contemporary R&B|R&B]] sounds. The album concludes with three sub-unit songs and two previously released songs.<ref name=rsiitv>{{cite news |last1=Chakraborty |first1=Riddhi |title=Stray Kids: Can't Stop, Won't Stop |url=https://rollingstoneindia.com/stray-kids-cant-stop-wont-stop/ |access-date=September 28, 2021 |work=Rolling Stone India |date=September 27, 2021}}</ref><ref name=rsind/><ref name=melon/> All of the tracks were produced and mostly written by Bang Chan, Changbin, and Han, who work together as the group's production team [[3Racha]]. Other group members also participated in song writing; Lee Know and Felix co-wrote "Surfin'", Hyunjin co-wrote "Red Lights", and Seungmin and I.N co-wrote "Gone Away".<ref name=tlnews/><ref name=melon/> Several other Korean and foreign songwriter-producers, including Versachoi, HotSauce, Hong Ji-sang, and Krysta Youngs, also contributed to the album.<ref name=tlnews/>
+
+===Songs===
+[[File:Korea-Busan 3404-06 Pansori.JPG|thumb|left|205px|The Korean title of "Thunderous", "Sori-kkun", is inspired by a singer position of ''[[pansori]]'' (''pictured'') of the same name.]]
+
+''Noeasy'' opens with "Cheese", an EDM track with a "strong" rock sound, "cheerful" energy, and "rough" bass synth, which uses the word "cheese" as a wordplay to compare smiling with a variety of cheeses.<ref name=unveilcheese/> The lyrics include a flippant response to the group's critics.<ref name=geniusreview>{{cite web |author1=PlanNine |title=[REVIEW] Stray Kids Isn't Afraid to Get 'Noisy' on Their Long-Awaited Return with 'NOEASY' |url=https://genius.com/discussions/431438-Review-stray-kids-isnt-afraid-to-get-noisy-on-their-long-awaited-return-with-noeasy |website=Genius |access-date=August 26, 2021 |date=August 25, 2021}}</ref><ref name=nme/> "[[Thunderous]]", the second track and the album's lead single, is a hip-hop<ref name=rsind/> and trap<ref name=rsind/> song that includes elements of [[Traditional music of Korea|Korean traditional music]] (''gugak''), brass instruments, and ''[[chuimsae]]''. The song expresses the conviction the group will not be discouraged and will maintain their principles despite criticism. The Korean title "Sori-kkun" ({{lang|ko|소리꾼}}) has a dual meaning of ''jansori-kkun'' ({{lang|ko|잔소리꾼}}) meaning "nagger", and ''sori-kkun'' ({{lang|ko|소리꾼}}) meaning "(''[[pansori]]''{{'s}}) singer".<ref name=tlnews/><ref name=osen2/><ref name=teenvogue/>
+
+The hip-hop-influenced third track "Domino"<ref name=geniusreview/> begins with a doorbell sound, alluding to [[Domino's Pizza|the pizza brand]]; the song also has "intense" beats, "distinctive" sounds, and high-pitched ''[[taepyeongso]]''.<ref name="utdomino" /><ref name="nme" /> It compares the group's ambition and confidence to a game of [[dominoes]]. The lyrics imply the group's actions encourage other to follow after them in a domino effect.<ref name=pinkvilla/> "Ssick", the fourth track, is a mid-tempo<ref name=pinkvilla/> hip-hop and EDM song whose title has the dual meaning of "sick", which in English is slang for "good", and the Korean word ''ssik'' ({{lang|ko|씩}}), which means "grin smile".<ref name=melon/> It references the influence of fame<ref name=rsiitv/> and its attraction, and conveys the message feeling special about oneself is enough.<ref name=pinkvilla>{{cite news |last1=Agrawal |first1=Ayushi |title=Album review: Stray Kids' 'NOEASY' comeback with a 'Thunderous' sound that shatters any haters' opinions |url=https://www.pinkvilla.com/entertainment/album-review-stray-kids-noeasy-comeback-thunderous-sound-shatters-any-haters-opinions-873792 |access-date=September 20, 2021 |work=Pinkvilla |date=August 26, 2021}}</ref>
+
+"The View", the fifth track, is described as a "rhythmic",<ref name=nme/> "summery",<ref name=nme/><ref name=pinkvilla/> and "hopeful healing",<ref name=tvut/> upbeat, [[synth-pop]] track.<ref name=theviewmv/><ref name=redbrick>{{cite web |last1=Matthews |first1=Molly |title=Album Review: Stray Kids – NOEASY |url=https://www.redbrick.me/album-review-stray-kids-noeasy/ |website=Redbrick |access-date=September 30, 2021 |date=September 29, 2021}}</ref> The song is based on an EDM sound;<ref name=theviewmv/> its lyrics are about  winning over past difficulties and future uncertainties while feeling refreshed and optimistic.<ref name=melon/><ref name=pinkvilla/> "Sorry, I Love You", the mid-tempo R&B<ref name=redbrick/> sixth track expresses a feeling of guilt and regret for liking someone and potentially ruining a friendship.<ref name=silyut/><ref name=silyutnme/> The seventh track "Silent Cry" is an [[alternative rock]] song about two people who cannot see each other's pain, and offers comfort to the silent, world-weary soul.<ref name=melon/><ref name=pinkvilla/> The eighth track "Secret Secret" is a slow-tempo R&B<ref name=geniusreview/> song that conveys comfort and sympathy with the narrator wanting to tell their secrets to rain.<ref name=ssut/><ref name=melon/> "Star Lost", the [[dance-pop]],<ref name=redbrick/> [[soft rock]]<ref name=rsibest/> ninth track, is a "feel-good" song with a nostalgic composition<ref name=melon/><ref name=geniusreview/> that calls on fans who feel alone to believe in themselves.<ref name=pinkvilla/>
+
+The upbeat,<ref name=rlmv/> [[alternative R&B]]<ref name=scmp/> tenth track was performed by Bang Chan and Hyunjin; "Red Lights" features a "wild" feeling created by "violent" [[String (music)|string]] sounds and electric guitar, giving it a "ripened sexy charm".<ref name=unveilrl/> Its lyrics use the theme of continuing to love someone despite having concerns and suffering, and talk about an unhealthy obsession with work.<ref name=rlmv/> The summer-vibe, upbeat, dance-pop<ref name=thelantern>{{cite news |last1=McGowan |first1=Chloe |title=K-pop group Stray Kids embraces 'noise music' in new album 'NOEASY' |url=https://www.thelantern.com/2021/09/k-pop-group-stray-kids-embraces-noise-music-in-new-album-noeasy/ |access-date=September 4, 2021 |work=The Lantern |date=September 2, 2021}}</ref> eleventh track "Surfin'" which is sung by Lee Know, Changbin, Felix, is described as "like a glass of carbonated water" with [[Tropical music|tropical sounds]] and [[marimba]] beats and lyrics about how having occasional little adventures can heal the soul and mind, allowing one to keep one's lives on track and not solely focus on work.<ref name=surfinut/><ref name=nme/><ref name=surfinmv/> "Gone Away", the twelfth track, is a ballad that describes an unrequited love and the frustration of someone who cannot to be with their lover; it is sung by Han, Seungmin, and I.N.<ref name=goneawayut/><ref name=gwmv/>
+
+[[File:Wolfgang-amadeus-mozart 1.jpg|thumb|170px|The title "Wolfgang" was inspired by [[Wolfgang Amadeus Mozart]] (''pictured'').]]
+
+"[[Wolfgang (song)|Wolfgang]]", the hip-hop thirteenth track, describes a [[Pack (canine)|wolf pack]] making music by following [[Wolfgang Amadeus Mozart]], and compares Stray Kids to the pack-hunting behavior of wolves. It was intended to convey a cohesive and solid appearance,{{clarify|reason=what does "a cohesive and solid appearance" mean?|date=January 2023}} and unstoppable will to pursue a goal.<ref name=wolfgang>{{cite news |last1=Hwang |first1=Hye-jin |title='파죽지세' 스트레이 키즈, 파이널 음원도 상위권 안착 '우승 청신호' |trans-title='Irresistible Force' Stray Kids, also Settles in the Top Tier of the Final Song 'Green Light to Victory' |url=https://entertain.naver.com/read?oid=609&aid=0000447433 |access-date=June 3, 2021 |work=Naver |agency=Newsen |publisher=Naver Corp. |date=May 28, 2021 |language=ko}}</ref> The album concludes with  "[[Mixtape: Oh]]", a mid-tempo electropop song from the Mixtape Project; it has a [[reggaeton]] rhythm that describes the frustration of being clumsy and immature in front of the object of one's desire, and expresses feelings of resentment and frustration at those feelings.<ref name=oh>{{cite news |last1=Hong |first1=Se-young |title=스트레이 키즈, 오늘 새 디지털싱글 'Mixtape : 애' 발표 [공식] |trans-title=Stray Kids, Released New Digital Single "Mixtape: Oh" Today [Official] |url=https://n.news.naver.com/entertain/article/382/0000918607 |access-date=June 26, 2021 |agency=Sport Dong-A |work=Naver |publisher=Naver Corp. |date=June 26, 2021 |language=ko}}</ref><ref name=ohnme>{{cite news |last1=Yeo |first1=Gladys |title=Stray Kids announce the return of Hyunjin, release new song 'Mixtape: OH' |url=https://www.nme.com/news/music/stray-kids-hyunjin-return-new-single-mixtape-oh-2979699 |access-date=June 28, 2021 |work=NME |date=June 27, 2021}}</ref><ref>{{cite news |last1=Mistry |first1=Prerna |title=Stray Kids Surprise Fans with a Stirring Music Video for Their Track Titled "애" from New Mixtape! |url=https://seoulpop.co/stray-kids-drop-a-captivating-mv-for-new-mixtape-track-titled-oh/ |archive-url=https://web.archive.org/web/20210625181909/https://seoulpop.co/stray-kids-drop-a-captivating-mv-for-new-mixtape-track-titled-oh/ |url-status=usurped |archive-date=June 25, 2021 |access-date=July 2, 2021 |work=SeoulPop |date=June 26, 2021}}</ref>
+
+==Release==
+
+Stray Kids released ''Noeasy'' on August 23, 2021, on [[Compact disc|CD]] in both limited-edition and standard versions and [[Music download|download]], and on [[Streaming media|streaming]] platforms.<ref name=pns>{{cite news |last1=Jo |first1=Eun-mi |title=[팝's신곡]"할 말을 내뱉지"..스트레이키즈, 정체성에 쐐기를 박는 '소리꾼' |trans-title=[Pop's New Song] "I'll Always Say What I Have to Say" .. Stray Kids, A 'Singer' (Thunderous) Who Puts a Wedge into Identity |url=http://pop.heraldcorp.com/view.php?ud=202108231619477371551_1 |access-date=August 23, 2021 |work=Herald Pop |agency=Herald Pop |publisher=Herald |date=August 23, 2021 |language=ko}}</ref><ref name=nmerelease>{{cite news |last1=Ziwei |first1=Puah |title=Stray Kids unveil powerful music video for comeback single 'Thunderous' |url=https://www.nme.com/news/music/stray-kids-powerful-music-video-comeback-single-thunderous-noeasy-3026301 |access-date=August 23, 2021 |work=NME |date=August 23, 2021}}</ref><ref name=rsind>{{cite news |last1=Dongre |first1=Divyansha |title=Stray Kids Deliver Power-Packed Performance with 'Thunderous' |url=https://rollingstoneindia.com/stray-kids-deliver-power-packed-performance-with-thunderous/ |access-date=August 23, 2021 |work=Rolling Stone India |date=August 23, 2021}}</ref> A [[jewel case]] version of the album was released on August 30, one week after the official release date.<ref name=jewelcase/> Previewing and pre-orders for the limited-edition version began on July 22, concurrent with the trailer release,<ref name=limited>{{cite web |title=Stray Kids(스트레이 키즈) <NOEASY> LIMITED ver. ALBUM PREVIEW |url=https://straykids.jype.com/Default/NoticeView?AnSeq=2863 |website=Stray Kids Official Website |publisher=JYP Entertainment |access-date=July 22, 2021 |date=July 22, 2021}}</ref><ref>{{cite tweet |author=Stray Kids |user=Stray_Kids |number=1418049012603645957 |date=July 22, 2021 |title=Stray Kids(스트레이 키즈) <NOEASY> LIMITED ver. PRE-ORDER |access-date=August 7, 2021}}</ref> the two standard versions began one week later,<ref name=standard>{{cite web |title=Stray Kids(스트레이 키즈) <NOEASY> STANDARD ver. ALBUM PREVIEW |url=https://straykids.jype.com/Default/NoticeView?AnSeq=2867 |website=Stray Kids Official Website |publisher=JYP Entertainment |access-date=July 26, 2021 |date=July 26, 2021}}</ref><ref>{{cite tweet |author=Stray Kids |user=Stray_Kids |number=1419544408127508482 |date=July 26, 2021 |title=Stray Kids(스트레이 키즈) <NOEASY> STANDARD ver. PRE-ORDER |access-date=August 7, 2021}}</ref> and the jewel case version began on the day after the release date.<ref>{{cite tweet |author=Stray Kids |user=Stray_Kids |number=1430011194576834570 |date=August 24, 2021 |title=Stray Kids(스트레이 키즈) <NOEASY> JEWEL CASE VER. PRE-ORDER |access-date=September 23, 2021}}</ref>
+
+The album's limited and standard editions contain a [[CD-R]], a package sleeve, a [[Photo-book|photobook]], a lyrics book, a randomized member sticker, a folded poster, photo cards, and a double-sided photo card. The jewel case version, which features a member's solo cover, contains a CD-R, a sticker, and a randomized photo card. The limited version exclusively includes a randomized pop-up card and an all-member photo card set. A randomized poster, a frame photo card, and a special mini photo book are available through pre-order.<ref name=limited/><ref name=standard/><ref>{{cite web |title=Stray Kids(스트레이 키즈) <NOEASY> STANDARD ver. ALBUM DETAIL PREVIEW |url=https://straykids.jype.com/Default/NoticeView?AnSeq=2904&PgIndex=11 |website=Stray Kids Official Website |publisher=JYP Entertainment |access-date=January 14, 2022 |date=August 13, 2021}}</ref><ref name=jewelcase/>
+
+==Promotion==
+
+[[File:Stray Kids - Noeasy Thunderous Trailer.jpg|left|thumb|240px|A scene in "Thunderous" trailer shows the "sound monster", who is Stray Kids' enemy, and Korean subtitles translating to "there has been a rampage going on by people who have lost their voices."<ref>{{cite AV media |author=JYP Entertainment |date=July 22, 2021 |title=Stray Kids "NOEASY" Thunderous Trailer |medium=video |url=https://www.youtube.com/watch?v=Kpm48b7xSB4 |access-date=August 16, 2021 |publisher=JYP Entertainment |via=[[YouTube]]}}</ref>]]
+
+On July 22, 2021, Stray Kids released a two-and-half-minute-long official comeback trailer named "Thunderous" and announced their second studio album ''Noeasy'' was scheduled for release on August 23. The trailer was directed by Lee Hye-sung and produced by Sushivisual;<ref>{{cite instagram |author=스시비쥬얼 |user=sushivisual |postid=CRqJyROlEhu/ |date=July 23, 2021 |title=Stray Kids - "NOEASY" Thunderous Trailer |language=ko |access-date=September 16, 2021}}</ref> it has a [[superhero]] theme and shows the members transforming into avenger corps against the ear-shaped "sound monster" by inventing technology and weapons, and brainstorming strategies in an apocalyptic world.<ref name=trailer>{{cite news |last1=Baek |first1=Ji-eun |title=[공식] 스트레이키즈, 8월 23일 '노이지' 발표확정…'킹덤' 우승 후 첫 컴백 |trans-title=[Official] Stray Kids Confirmed to Release 'Noeasy' on August 23 … First Comeback since Winning 'Kingdom' |url=https://sports.chosun.com/news/news.htm?id=202107230100167130010559&ServiceDate=20210722 |access-date=July 22, 2021 |work=Sport Chosun |date=July 22, 2021 |language=ko}}</ref><ref name=trailernme>{{cite news |last1=Chin |first1=Carmen |title=Stray Kids announce new album 'NOEASY' with action-packed trailer |url=https://www.nme.com/news/music/stray-kids-ne-album-noeasy-trailer-teaser-tracklist-release-date-2999903 |access-date=July 22, 2021 |work=NME |date=July 22, 2021}}</ref> On August 2, they released an exclusive clip with behind-the-scenes footage of the trailer. In the clip, the members tease the undisclosed lead single; Felix appears alone and greets the group's fans.<ref>{{cite news |last1=Lee |first1=Seul |title=스트레이 키즈, 'NOEASY' 트레일러 쿠키 영상 오픈…유쾌한 예고장 |trans-title=Stray Kids Released the Post-Credits Clip … a Delightful Reminder |url=https://www.xportsnews.com/?ac=article_view&entry_id=1456079 |access-date=August 2, 2021 |work=Xportsnews |date=August 2, 2021 |language=ko}}</ref>
+
+The group released snippet videos for the eight of the twelve tracks: "Cheese",<ref name=unveilcheese>{{cite news |last1=Ji |first1=Min-kyung |title=스트레이 키즈, 정규 2집 수록곡 'CHEESE' 티저 최초 공개 |trans-title=Stray Kids Unveiled "CHEESE" Teaser from the 2nd Studio Album for the First Time |url=http://osen.mt.co.kr/article/G1111629130 |access-date=July 3, 2021 |work=Osen |date=July 3, 2021 |language=ko}}</ref><ref>{{cite news |last1=Martin |first1=Annie |title=Stray Kids tease new song 'Cheese' from 'Noeasy' |url=https://www.upi.com/Entertainment_News/Music/2021/08/02/korea-Stray-Kids-Cheese-teaser/4381627924223/ |access-date=August 5, 2021 |work=UPI |date=August 2, 2021}}</ref> "Red Lights",<ref name=unveilrl>{{cite news |last1=Hwang |first1=Hye-jin |title='컴백' 스트레이 키즈 방찬X현진 '강박' 티저 공개 '스릴감' |trans-title='Comeback' Stray Kids Bang Chan X Hyunjin Release 'Red Lights' Teaser 'Thrillingness' |url=https://newsen.com/news_view.php?uid=202108060801150410 |access-date=August 6, 2021 |work=Newsen |date=August 6, 2021 |language=ko}}</ref> "Gone Away",<ref name=goneawayut>{{cite news |last1=Lee |first1=Duk-haeng |title=스트레이 키즈, 'Gone Away' 티저 영상 공개…싱그러운 청춘美 |trans-title=Stray Kids, 'Gone Away' Teaser Video Release … A Beauty of Fresh Youth |url=https://star.mt.co.kr/stview.php?no=2021080809105051738 |access-date=August 8, 2021 |work=StarNews |date=August 8, 2021 |language=ko}}</ref> "Surfin'",<ref name=surfinut>{{cite news |last1=Mun |first1=Wan-sik |title=스트레이 키즈, 무더위 날리는 'Surfin' (리노, 창빈, 필릭스)' 티저 영상 공개 |trans-title=Stray Kids Release Cooling-the-Heat Teaser Video "Surfin'" (Lee Know, Changbin, Felix) |url=https://star.mt.co.kr/stview.php?no=2021081108015011617 |access-date=August 11, 2021 |work=StarNews |date=August 11, 2021 |language=ko}}</ref> "Domino",<ref name=utdomino>{{cite news |last1=Ji |first1=Min-kyung |title=스트레이 키즈, 수록곡 'DOMINO' 티저 영상 공개..소년들의 신나는 파티 |trans-title=Stray Kids Released B-Side "DOMINO" Teaser Video..Boy's Fun Party |url=https://www.chosun.com/entertainments/entertain_photo/2021/08/14/WHEH73AETVTRIIOJ246F6AH6MU/ |access-date=August 14, 2021 |work=The Chosun Ilbo |date=August 14, 2021}}</ref><ref name=dominomeawww/> "Sorry, I Love You",<ref name=silyut>{{cite news |last1=Lee |first1=Duk-haeng |title=스트레이 키즈, 수록곡 '좋아해서 미안' 티저 공개…감성 보컬 눈길 |trans-title=Stray Kids, B-side Track 'Sorry, I Love You' Teaser Release… Eye-Catching Emotional Vocals |url=https://star.mt.co.kr/stview.php?no=2021081608024584027 |access-date=August 16, 2021 |work=StarNews |date=August 16, 2021 |language=ko}}</ref><ref name=silyutnme>{{cite news |last1=Chin |first1=Carmen |title=Stray Kids share snippet of new song 'Sorry, I Love You' from 'NOEASY' |url=https://www.nme.com/news/music/stray-kids-share-snippet-of-new-song-sorry-i-love-you-from-noeasy-3019916 |access-date=August 17, 2021 |work=NME |date=August 16, 2021}}</ref> "The View",<ref name=tvut>{{cite news |last1=Hwang |first1=Hye-jin |title=스트레이 키즈, 정규 2집 'NOEASY' 수록곡 'The View' 티저 공개 '희망찬 힐링' |trans-title=Stray Kids, Released 2nd Album 'NOEASY' B-Side 'The View' Teaser 'Hopeful Healing' |url=https://newsen.com/news_view.php?uid=202108180802320410 |access-date=August 18, 2021 |work=Newsen |date=August 18, 2021 |language=ko}}</ref> and "Secret Secret".<ref name=ssut>{{cite news |last1=Hwang |first1=Hye-jin |title=스트레이 키즈, 신곡 '말할 수 없는 비밀' 티저 공개 '감미로운 매력' |trans-title=Stray Kids Released 'Secret Secret' New Song Teaser 'Sweet Charm' |url=https://www.newsen.com/news_view.php?uid=202108190804570410 |access-date=August 19, 2021 |work=Newsen |date=August 19, 2021 |language=ko}}</ref> The teaser images were uploaded in three sets. The first concept shows a red ''[[avant-garde]]'' outfit with a smoky background.<ref>{{cite news |last1=Lee |first1=Min-ji |title=스트레이 키즈 방찬→현진 티저 공개, 역시 콘셉트 맛집 |trans-title=Stray Kids' Bang Chan→Hyunjin Teaser Release, the Concept as Expected Is Awesome |url=https://newsen.com/news_view.php?uid=202108040802452410 |access-date=August 4, 2021 |work=Newsen |date=August 4, 2021 |language=ko}}</ref><ref>{{cite news |last1=Mun |first1=Wan-sik |title=눈빛에 빠진다..스트레이 키즈, 한-필릭스-승민-아이엔 개별 포토 공개 |trans-title=Falling into Their Gaze! Stray Kids, HAN, Felix, Seungmin, I.N Individual Photos Released" |url=https://star.mt.co.kr/stview.php?no=2021080508083355614&MS2 |access-date=August 5, 2021 |work=StarNews |date=August 5, 2021 |language=ko}}</ref><ref>{{cite web |title=Stray Kids(스트레이 키즈) <NOEASY> TEASER IMAGE |url=https://straykids.jype.com/Default/NoticeView?AnSeq=2887 |website=Stray Kids Official Website |publisher=JYP Entertainment |access-date=August 7, 2021 |date=August 7, 2021}}</ref> The second depicts a black-and-white outfit with plain white<ref>{{cite news |last1=Chun |first1=Yoon-hye |title=스트레이 키즈, 방찬X리노 개인 포토 추가 공개..뚜렷한 비주얼로 기대감 자극 |trans-title=Stray Kids, Bang Chan X LeeKnow Additional Individual Photos Release .. Creating Exciting Expectations with Distinct Visuals |url=http://pop.heraldcorp.com/view.php?ud=202108090803583246210_1 |access-date=August 9, 2021 |work=Herald Pop |date=August 9, 2021 |language=ko}}</ref><ref>{{cite news |last1=Park |first1=Seo-hyun |title='컴백' 스트레이 키즈, 신보 'NOEASY' 창빈X현진 개인 티저..흑과 백 조화 |trans-title='Comeback' Stray Kids, New Changbin X Hyunjin New Individual Teasers .. Black and White Harmony |url=http://pop.heraldcorp.com/view.php?ud=202108100808487726971_1 |access-date=August 10, 2021 |work=Herald Pop |date=August 10, 2021 |language=ko}}</ref><ref name=tlnews/><ref>{{cite news |last1=Jung |first1=Ha-eun |title='컴백' 스트레이키즈, 정규 2집 'NOEASY'로 K팝 대세 굳히기! |trans-title='Comeback' Stray Kids, 2nd Studio Album 'NOEASY' to Solidify the K-pop Trend! |url=http://www.sportsseoul.com/news/read/1057606 |access-date=August 13, 2021 |work=Sport Seoul |date=August 13, 2021 |language=ko}}</ref> or ''[[hanok]]'' background.<ref name=osen2/> The third shows pastel-colored casual outfits surrounded by neon lights.<ref>{{cite news |last1=Seon |first1=Mi-kyung |title='컴백' 스트레이 키즈, 스웨그 가득 자유분방 에너지 |trans-title='Comeback' Stray Kids, Full of Free-Spirited Energy in Swag |url=http://osen.mt.co.kr/article/G1111635137 |access-date=August 15, 2021 |work=Osen |date=August 15, 2021 |language=ko}}</ref><ref name=osen2>{{cite news |last1=Seon |first1=Mi-kyung |title='컴백' 스트레이 키즈, 팔색조 매력으로 글로벌 K팝 팬심 점령 |trans-title=Stray Kids 'Comeback', Captivating Global K-Pop Fans with Variety of Charms |url=http://osen.mt.co.kr/article/G1111636103 |access-date=August 17, 2021 |work=Osen |date=August 17, 2021 |language=ko}}</ref><ref name=meawwwcb>{{cite news |last1=K |first1=Lopa |title=Stray Kids 'NOEASY': Release date, concept and all about the Deadpool-style comeback |url=https://meaww.com/stray-kids-noeasy-release-date-concept-and-all-about-the-deadpool-esque-comeback |access-date=August 21, 2021 |work=Meaww |date=August 21, 2021}}</ref>
+
+The complete track list of ''Noeasy'' was announced on August 12, 2021, with "[[Thunderous]]" as the album's lead single, and the previous releases "Wolfgang" and "Mixtape: Oh".<ref name=tlnews>{{cite news |last1=Hwang |first1=Hye-jin |title='컴백' 스트레이 키즈 타이틀곡=소리꾼, 쓰리라차 14곡 전곡 참여 |trans-title='Comeback' Stray Kids Title Track=Thunderous, 3Racha Participates in All 14 Tracks |url=https://newsen.com/news_view.php?uid=202108120803280410 |access-date=August 12, 2021 |work=Newsen |date=August 12, 2021 |language=ko}}</ref> Two music-video teasers of"Thunderous" were released on August 20 and 21,<ref>{{cite news |last1=Hwang |first1=Hye-jin |title='컴백' 스트레이 키즈, 타이틀곡 '소리꾼' MV 티저 최초 공개 '흥의 진수' |trans-title='Comeback' Stray Kids Release 'Thunderous' First Teaser MV 'Essence of Excitement' |url=https://www.newsen.com/news_view.php?uid=202108200801310410 |access-date=August 20, 2021 |work=Newsen |date=August 20, 2021 |language=ko}}</ref><ref>{{cite news |last1=Lee |first1=Duk-haeng |title=스트레이 키즈, '소리꾼' MV 티저 추가 공개…역동적 퍼포먼스 예고 |trans-title=Stray Kids Released Additional 'Thunderous' MV Teaser…Dynamic Performance Preview |url=https://star.mt.co.kr/stview.php?no=2021082109054552815 |access-date=August 21, 2021 |work=StarNews |date=August 21, 2021 |language=ko}}</ref> and the performance-video teaser with SKZoo's costumes was released the following day.<ref>{{cite news |last1=Seon |first1=Mi-kyung |title='컴백 D-1' 스트레이 키즈, 신곡 '소리꾼' 안무 티저 영상 공개..퍼포먼스 맛집 |trans-title='Comeback D-1' Stray Kids Released the New Song 'Thunderous' Performance Teaser Video..Amazing Performance |url=http://osen.mt.co.kr/article/G1111639531 |access-date=August 22, 2021 |work=Osen |date=August 22, 2021 |language=ko}}</ref> The online cover artwork, and the 24-minute-long documentary video ''Intro: "Noeasy"'' introducing the album, were also released with the album on August 23.<ref>{{cite web |title=Stray Kids(스트레이 키즈) <NOEASY> ONLINE COVER |url=https://straykids.jype.com/Default/NoticeView?AnSeq=2936 |website=Stray Kids Official Website |publisher=JYP Entertainment |access-date=August 23, 2021 |date=August 23, 2021}}</ref><ref>{{cite web |title=Stray Kids(스트레이 키즈) [INTRO "NOEASY"] |url=https://straykids.jype.com/Default/NoticeView?AnSeq=2938 |website=Stray Kids Official Website |publisher=JYP Entertainment |access-date=August 23, 2021 |date=August 23, 2021}}</ref> To promote the album, the group held an online listening party via Stationhead on August 27 ([[Time in South Korea|KST]]),<ref>{{cite tweet |author=Stray Kids |user=Stray_Kids |number=1431104192358150150 |date=August 27, 2021 |title=Stray Kids(스트레이 키즈) NOEASY Listening Party 🔊 |access-date=January 15, 2022}}</ref> and appeared on several television and radio programs, including [[Music programs of South Korea|domestic music programs]],<ref name=mp/> ''[[Weekly Idol]]'',<ref>{{cite news |last1=Kim |first1=Hye-jeong |title='주간아' 스트레이키즈, 이 구역 댄스 맛집 |trans-title='Weekly Idol' Stray Kids, Dance Restaurant in This District |url=http://sports.khan.co.kr/entertainment/sk_index.html?art_id=202108241527003 |access-date=September 2, 2021 |work=Sport Kyunghyang |date=August 24, 2021 |language=ko}}</ref> ''[[After School Club]]'',<ref>{{cite tweet |author=After School Club |user=arirang_ASC |number=1431481669991780359 |date=August 28, 2021 |title=We all know how 'Thunderous' ASC with @Stray_Kids will be! #STRAYKIDS_ASC #arirang_ASC 210831 TUESDAY 1:00PM KST |access-date=September 2, 2021}}</ref> ''[[Kiss the Radio|Day6's Kiss the Radio]]'',<ref>{{cite news |last1=Hwang |first1=Hye-jin |title='키스더라디오' 스트레이 키즈 "신곡, 잔소리꾼들 물리치는 소리꾼 이야기" |trans-title='Kiss the Radio' Stray Kids "New Song, the Story of a Singers Who defeats Nagger" |url=https://www.newsen.com/news_view.php?uid=202108232239440410 |access-date=September 2, 2021 |work=Newsen |date=August 23, 2021 |language=ja}}</ref> and ''[[Cultwo Show]].''<ref>{{cite instagram |author=Cultwo Show |user=cultwoshow |postid=CTKLI-WpB6k |date=August 29, 2021 |title=#추적30분 / 데뷔 첫 라디오였던 #컬투쇼 에 금의환향한 #스트레이키즈 ⚡️ |trans-title=#30MinutesToChase / #StrayKids Returning Home in Glory on #CultwoShow, Which Was Their First Radio Debut ⚡️ |language=ko |access-date=September 2, 2021}}</ref> In addition to the lead single, the accompanying music videos for B-sides "The View",<ref name=theviewmv>{{cite news |last1=Dongre |first1=Divyansha |title=Stray Kids Celebrate Their Bright Future in 'The View' |url=https://rollingstoneindia.com/stray-kids-celebrate-their-bright-future-in-the-view |access-date=September 4, 2021 |work=Rolling Stone India |date=September 3, 2021}}</ref> "Cheese",<ref>{{cite news |last1=Cage |first1=Matthew |title=Stray Kids Hit Their Haters With Cheese's New MV |url=https://www.somagnews.com/stray-kids-hit-their-haters-with-cheeses-new-mv/ |archive-url=https://web.archive.org/web/20210910190309/https://www.somagnews.com/stray-kids-hit-their-haters-with-cheeses-new-mv/ |url-status=usurped |archive-date=September 10, 2021 |access-date=September 11, 2021 |work=Somag News |date=September 10, 2021}}</ref> "Red Lights",<ref name=rlmv>{{cite news |last1=Khushboo |first1=Madaan |title=WATCH: Stray Kids' Bang Chan and Hyunjin trapped in a dramatic MV for 'Red Lights' |url=https://www.pinkvilla.com/entertainment/watch-stray-kids-bang-chan-and-hyunjin-trapped-dramatic-mv-red-lights-892805 |access-date=September 13, 2021 |work=Pinkvilla |date=September 13, 2021}}</ref> "Surfin'",<ref name=surfinmv>{{cite news |last1=Khushboo |first1=Madaan |title=WATCH: Stray Kids' Lee Know, Changbin and Felix celebrate summer in Surfin' MV |url=https://www.pinkvilla.com/entertainment/watch-stray-kids-lee-know-changbin-and-felix-celebrate-summer-surfin-mv-894891 |access-date=September 16, 2021 |work=Pinkvilla |date=September 15, 2021 |archive-date=September 15, 2021 |archive-url=https://web.archive.org/web/20210915201831/https://www.pinkvilla.com/entertainment/watch-stray-kids-lee-know-changbin-and-felix-celebrate-summer-surfin-mv-894891 |url-status=dead }}</ref> and "Gone Away",<ref name=gwmv>{{cite news |last1=Khushboo |first1=Madaan |title=WATCH: Han, Seungmin and I.N narrate an unsuccessful love story in 'Gone Away' MV |url=https://www.pinkvilla.com/entertainment/watch-han-seungmin-and-narrate-unsuccessful-love-story-gone-away-mv-897036 |access-date=September 17, 2021 |work=Pinkvilla |date=September 17, 2021}}</ref> and live videos for "Sorry I Love You"<ref>{{cite news |last1=Martin |first1=Annie |title=Stray Kids perform in 'Sorry, I Love You' live music video |url=https://www.upi.com/Entertainment_News/Music/2021/09/08/korea-Stray-Kids-Sorry-I-Love-You-video/8451631117459/ |access-date=September 9, 2021 |work=UPI |date=September 8, 2021}}</ref> and "Secret Secret"<ref>{{cite news |title=Stray Kids drop rainy MV for 'Secret Secret' |url=https://www.allkpop.com/video/2021/09/stray-kids-drop-rainy-mv-for-secret-secret |access-date=September 23, 2021 |work=Allkpop |date=September 23, 2021}}</ref> were also released.
+
+===''Kingdom Week <No+>''===
+
+Stray Kids appeared on ''Kingdom Week <No+>'', a television variety show that benefits the winner of ''[[Kingdom: Legendary War]]'', which aired on Mnet for seven episodes from August 17 to 23.<ref>{{cite news |last1=Ahn |first1=Byung-gil |title='킹덤' 왕좌 스트레이 키즈, KINGDOMWEEK 설명서 |trans-title='Kingdom' Winner Stray Kids, Kingdom Week Direction |url=https://sports.khan.co.kr/entertainment/sk_index.html?art_id=202108161440003 |access-date=December 14, 2021 |work=Sport Kyunghyang |date=August 16, 2021 |language=ko}}</ref> The first and second episodes showed the group behind the scenes during ''Kingdom: Legendary War'', with commentary by Felix and Seungmin.<ref>{{cite news |last1=Kim |first1=Hee-seo |title='킹덤위크', 오늘(17일) 첫방…스트레이 키즈 필릭스·승민 코멘터리 |trans-title='Kingdom Week', Today(17th) First Episode…Stray Kids Felix&Seungmin Commentary |url=http://www.celuvmedia.com/article.php?aid=1629189000389483010 |access-date=December 14, 2021 |work=Celuv Media |date=August 17, 2021 |language=ko}}</ref> In the third, fourth, and fifth episodes, the members go to a villa to rest and play a game called "buddy catcher".<ref>{{cite news |last1=Jeong |first1=Jee-won |title='킹덤' 우승 스키즈, Mnet 리얼 버라이어티 '버디캐처' 공개 |trans-title='Kingdom' Winner SKZ, Mnet Real Variety 'Buddy Catcher' Unveil |url=https://www.joynews24.com/view/1397363 |access-date=December 14, 2021 |work=Joynews24 |date=August 19, 2021 |language=ko}}</ref> The sixth episode includes the group's best performance chosen by the group members.<ref>{{cite news |last1=Han |first1=Hae-sun |title='킹덤위크' 스트레이 키즈, '큐트→마라맛 키즈' 레전드 무대 공개 |trans-title='Kingdom Week' Stray Kids, 'Cute→Malamat Kids' Legend Stage Unveil |url=https://star.mt.co.kr/stview.php?no=2021082210375664439 |access-date=December 14, 2021 |work=StarNews |date=August 22, 2021 |language=ko}}</ref> The final episode, airing the day as the album's release, called ''Stray Kids Comeback Show "Noeasy"'', showcases the album.<ref>{{cite news |last1=Seok |first1=Jae-hyun |title='킹덤위크', 스트레이키즈 신곡 '소리꾼' 무대 최초 공개 |trans-title='Kingdom Week', Stray Kids New Song 'Thunderous' Debut Performance Unveil |url=http://www.slist.kr/news/articleView.html?idxno=279658 |access-date=December 14, 2021 |work=Single List |date=August 23, 2021 |language=ko}}</ref>
+
+===Singles===
+
+"Thunderous" is the lead single from ''Noeasy''.<ref name=tlnews/><ref name=nmerelease/><ref name=rsind/> It was accompanied by a music video that was directed by Bang Jae-yeob,<ref>{{cite AV media |author=Bang Jae-yeob |date=August 23, 2021 |title=Stray Kids - 소리꾼 |medium=video |url=https://vimeo.com/590950075 |access-date=August 23, 2021 |publisher=Bang Jae-yeob |via=[[Vimeo]]}}</ref> and posted to [[YouTube]],<ref>{{cite AV media |author=JYP Entertainment |date=August 23, 2021 |title=Stray Kids "소리꾼" M/V |medium=video |url=https://www.youtube.com/watch?v=EaswWiwMVs8 |access-date=September 1, 2021 |publisher=JYP Entertainment |via=[[YouTube]]}}</ref> [[Naver TV]],<ref>{{cite AV media |author=JYPNation |date=August 23, 2021 |title=Stray Kids "소리꾼" M/V |medium=video |url=https://tv.naver.com/v/22002565 |access-date=September 1, 2021 |publisher=JYP Entertainment |via=[[Naver TV]]}}</ref> and [[V Live]].<ref>{{cite AV media |author=Stray Kids |date=August 23, 2021 |title=Stray Kids "Thunderous" M/V |medium=video |url=https://www.vlive.tv/post/0-24928246 |access-date=September 1, 2021 |publisher=JYP Entertainment |via=[[V Live]] |archive-url=https://web.archive.org/web/20210823093223/https://www.vlive.tv/post/0-24928246 |archive-date=August 23, 2021}}</ref> Both the single and the video were released alongside the album on August 23, 2021.<ref name="pns" /><ref name="nmerelease" /><ref name="rsind" /> "Thunderous" peaked at number thirty-three on South Korea's [[Gaon Digital Chart]],<ref>{{cite web|url=https://star.mt.co.kr/stview.php?no=2021090208113675927|title=스트레이 키즈 'NOEASY' 가온 앨범차트 1위|trans-title=Stray Kids' 'NOEASY' Took First Place on Gaon Album Chart|work=Star News|language=ko|last=Mun|first=Wan-sik|date=September 2, 2021|access-date=September 2, 2021}}</ref> number three on the US [[World Digital Song Sales]],<ref name=wdss>{{cite news |last1=McIntyre |first1=Hugh |title=Stray Kids Dominate One-Quarter Of Billboard's World Songs Chart With A Wave Of New Hits |url=https://www.forbes.com/sites/hughmcintyre/2021/09/02/stray-kids-dominate-one-quarter-of-billboards-world-songs-chart-with-a-wave-of-new-hits/?sh=6541e80a2f8f |access-date=September 3, 2021 |work=Forbes |date=September 3, 2021}}</ref> and number eighty on the [[Billboard Global 200|''Billboard'' Global 200]],<ref name=wings>{{cite news |last1=Hwang |first1=Hye-jin |title=날개 단 스트레이 키즈, 자타공인 '소리꾼'들의 예견된 비상[뮤직와치] |trans-title=Stray Kids with Wings, The Predicted Emergency of Self-Proclaimed 'Singers' (Thunderous) [Music Watch] |url=https://www.newsen.com/news_view.php?uid=202109051702280410 |access-date=September 5, 2021 |work=Newsen |date=September 5, 2021 |language=ko}}</ref> and took six wins from music programs: twice on ''[[Show Champion]]'', twice on ''[[M Countdown]]'', once on ''[[Music Bank (TV program)|Music Bank]]'', and once on ''[[Inkigayo]]''.<ref>{{cite news |last1=Hwang |first1=Hye-jin |title=스트레이 키즈, JYP 최초 밀리언셀러→데뷔 첫 지상파 1위 '커리어하이 제대로' |trans-title=Stray Kids, JYP First Million-Seller→Debut First Terrestrial Win 'Career High Properly' |url=https://entertain.naver.com/read?oid=609&aid=0000488949 |access-date=September 14, 2021 |work=Naver |agency=Newsen |publisher=Naver Corp. |date=September 14, 2021 |language=ko}}</ref> The accompanying music video reached 50 million views on YouTube in six days of release<ref name=mvview>{{cite news |last1=Kim |first1=Myung-mi |title=스트레이 키즈 '소리꾼' MV, 공개 6일만 5천만뷰 돌파 |trans-title=Stray Kids' 'Thunderous' MV Surpasses 50 Million Views in 6 Days of Release |url=https://newsen.com/news_view.php?uid=202108301602330310 |access-date=August 30, 2021 |work=Newsen |date=August 30, 2021 |language=ko}}</ref> and 100 million views in fifty-five days, making it the group's fastest and fifth 100-million-view music video.<ref>{{cite news |last1=Mane |first1=Anwaya |title=Stray Kids' 'Thunderous' MV hits a new YouTube milestone; Deets Inside |url=https://www.pinkvilla.com/entertainment/stray-kids-thunderous-mv-hits-new-youtube-milestone-deets-inside-919657 |access-date=October 18, 2021 |work=Pinkvilla |date=October 18, 2021 |archive-date=October 19, 2021 |archive-url=https://web.archive.org/web/20211019194344/https://www.pinkvilla.com/entertainment/stray-kids-thunderous-mv-hits-new-youtube-milestone-deets-inside-919657 |url-status=dead }}</ref><ref>{{cite news |last1=Ji |first1=Min-kyung |title=스트레이 키즈, '소리꾼' MV 자체 최단기간 1억 뷰 달성 [공식] |trans-title=Stray Kids, 'Thunderous' MV Achieved 100 Million Views in the Shortest Time [Official] |url=http://osen.mt.co.kr/article/G1111675243 |access-date=October 19, 2021 |work=Osen |date=October 19, 2021 |language=ko}}</ref>
+
+===Live performances===
+
+Stray Kids gave the debut performance of ''Noeasy'' with a showcase, called ''Stray Kids Comeback Show "Noeasy"'', which was held on the day as the album's release as part of the final episode of ''Kingdom Week <No+>''. The group performed the lead single "Thunderous", and the B-side "The View" for the first time at the show, alongside the show's final competition song "Wolfgang", and "Grow Up" from their debut EP ''[[I Am Not]]'' (2018).<ref>{{cite news |last1=Lee |first1=Seung-hoon |title=스트레이 키즈, '킹덤위크' 화려한 피날레→'소리꾼' 무대 최초 공개..상승세 확실한 쐐기 |trans-title=Stray Kids, 'Kingdom Week' Grand Finale→'Thunderous' Debut Stage..Uptrend Definite Wedge |url=http://osen.mt.co.kr/article/G1111640558 |access-date=August 24, 2021 |work=Osen |date=August 24, 2021 |language=ko}}</ref> The group promoted "Thunderous" on South Korean music programs<ref name=mp>{{cite news |last1=Kang |first1=Bo-ra |title=스트레이 키즈, '엠카'로 음방 시작! '소리꾼' 비하인드 공개 |trans-title=Stray Kids, Start promoting with 'M Countdown'! 'Thunderous' Behind Release |url=http://www.slist.kr/news/articleView.html?idxno=280778 |access-date=August 26, 2021 |work=Single List |date=August 26, 2021 |language=ko}}</ref> ''M Countdown'',<ref name=mc>{{cite news |last1=Park |first1=Seo-yeon |title="러비들 소중하고 ♥해" '엠카' 레드벨벳 1위..스트레이 키즈-CL-권은비 컴백[종합] |trans-title="Luvlies is Precious and ♥" 'M Countdown' Red Velvet 1st Place..Stray Kids-CL-Kwon Eun-bi Comeback |url=http://pop.heraldcorp.com/view.php?ud=202108261852210669386_1 |access-date=August 27, 2021 |work=Herald Pop |publisher=Herald |date=August 26, 2021 |language=ko}}</ref><ref name=2ndwin>{{Cite web|last=Kang|first=Min-kyung|date=September 2, 2021|title='엠카' 스트레이 키즈, 1위 2관왕 "스테이의 가을, 행복하게 해줄 것" [종합]|trans-title='M Countdown' Stray Kids, 1st Place and 2nd Overall Win "STAY's Autumn, Will Make You Happy"|url=https://star.mt.co.kr/stview.php?no=2021090219234512783&VNA|access-date=September 2, 2021|website=Star News|language=ko}}</ref><ref name=6thwin>{{cite news |last1=Kim |first1=Bo-ra |title='엠카' 스트레이키즈 1위 "감사해"…현아♥︎던·이하이·영케이 컴백[종합] |trans-title='M Countdown' Stray Kids Number 1 "Thank You"…HyunA♥︎DAWN·Lee Hi·Young K Comeback [General] |url=http://osen.mt.co.kr/article/G1111651982 |access-date=September 9, 2021 |work=Osen |date=September 9, 2021 |language=ko}}</ref> ''Music Bank'',<ref name=mb>{{cite news |last1=Ji |first1=Min-kyung |title='뮤뱅' 레드벨벳, '퀸덤'으로 1위..스트레이 키즈·CL 컴백+권은비 솔로 데뷔 [종합] |trans-title='Music Bank' Red Velvet Number 1 with 'Queendom'..Stray Kids, CL Comeback+Kwon Eun-bi Solo Debut |url=http://osen.mt.co.kr/article/G1111643339 |access-date=August 27, 2021 |work=Osen |date=August 27, 2021 |language=ko}}</ref><ref name=3rdwin>{{Cite web|last=Lee|first=Seung-hoon|date=September 3, 2021|title='뮤직뱅크' 스트레이 키즈, '소리꾼'으로 1위 3관왕..비투비→프로미스나인 컴백 [종합]|trans-title='Music Bank' Stray Kids, 'Thunderous' 1st Place and 3rd Overall Wins.. BtoB→fromis_9 Comeback [General] |url=http://osen.mt.co.kr/article/G1111647706|access-date=September 3, 2021|website=Osen|language=ko}}</ref><ref>{{cite news |last1=Jin |first1=Ju-hee |title='뮤직뱅크' 이무진, 스트레이키즈 꺾고 1위 |trans-title='Music Bank' Lee Mu-jin Breaks Stray Kids and Win |url=http://mksports.co.kr/view/2021/876950/ |access-date=September 10, 2021 |work=MK Sport |date=September 10, 2021 |language=ko}}</ref> ''[[Show! Music Core]]'',<ref name=smc>{{cite news |last1=Jung |first1=Ji-hyun |title='음악중심' 레드벨벳 '퀸덤'으로 1위 "러비들 사랑해"…씨엘·스트레이키즈 컴백 [종합] |trans-title='Music Core' Red Velvet Won with 'Queendom' "We Love Luvies"…CL, Stray Kids Comeback |url=http://www.mydaily.co.kr/new_yk/html/read.php?newsid=202108281638189655 |access-date=August 28, 2021 |work=Mydaily |date=August 28, 2021 |language=ko}}</ref><ref name=smc2ndweek>{{cite news |last1=Park |first1=So-young |title=레드벨벳, 불참해도 '음중' 1위..비투비x이찬원x스트레이키즈 무대 장악[종합] |trans-title=Red Velvet, Wins in 'Music Core' without attendance..BtoB x Lee Chan-won x Stray Kids Take Over the Stage |url=http://osen.mt.co.kr/article/G1111648258 |access-date=September 4, 2021 |work=Osen |date=September 4, 2021 |language=ko}}</ref><ref>{{cite news |last1=Jeon |first1=Ye-seul |title='쇼 음악중심' 오늘(11일) 출연진은? 성민·현아&던·이하이·백아연·스테이씨·퍼플키스 컴백 |trans-title='Show Music Core' Today(11th) Guest? Sungmin·HyunA&Dawn·Lee Hi·Baek A-yeon·STAYC·Purple Kiss Comeback |url=http://www.celuvmedia.com/article.php?aid=1631323054392903007 |access-date=September 11, 2021 |work=Celuv Media |date=September 11, 2021 |language=ko}}</ref> ''Inkigayo'',<ref name=ikgy>{{cite news |last1=Heo |first1=Ji-hyung |title='인기가요' 오늘(29일) 출연진은? CL·투바투·더보이즈·레드벨벳·스트레이키즈 |trans-title='Inkigayo' Today (29th) Guest? CL·TXT·The Boyz·Red Velvet·Stray Kids |url=http://www.celuvmedia.com/article.php?aid=1630195004391086007 |access-date=August 29, 2021 |work=Celuv Media |date=August 29, 2021 |language=ko}}</ref><ref name=4thwin>{{cite news |last1=Kim |first1=Na-yeon |title=스트레이 키즈, '인가' 1위·4관왕 쾌거…비투비→프로미스나인 컴백 [종합] |trans-title=Stray Kids, 'Inkigayo' 1st Place·Overall 4th Win Splendid Achievement…BtoB→Fromis_9 Comeback [General] |url=http://osen.mt.co.kr/article/G1111648980 |access-date=September 5, 2021 |work=Osen |date=September 5, 2021 |language=ko}}</ref><ref>{{cite news |last1=Kim |first1=Min-seo |title=[인기가요 라인업] 현아&던·이하이·백아연·비투비·스트레이키즈·권은비·크래비티 등 |trans-title=[Inkigayo Line-Up] HyunA&Dawn·Lee Hi·Baek A-yeon·BtoB·Stray Kids·Kwon Eun-bi·Cravity, etc. |url=http://www.mediapen.com/news/view/662662 |access-date=September 12, 2021 |work=Mediapen |date=September 12, 2021 |language=ko}}</ref> and ''Show Champion''<ref name=sc>{{cite news |last1=Jo |first1=Eun-mi |title='쇼챔' 스트레이키즈, '소리꾼'으로 첫 1위.."스테이 항상 고마워"[종합] |trans-title='Show Champion' Stray Kids, 'Thunderous' First Win.. "Always Thank You, STAY" |url=http://pop.heraldcorp.com/view.php?ud=202109011714321171279_1 |access-date=September 1, 2021 |work=Herald Pop |publisher=Herald |date=September 1, 2021 |language=ko}}</ref><ref name=5thwin>{{cite news |last1=Yang |first1=Yu-jin |title='쇼챔피언' 스트레이 키즈, 2주 연속 1위…"스테이 덕분" [종합] |trans-title='Show Champion' Stray Kids, 2 Consecutive Weeks Win…"Thanks to STAY" [General] |url=http://www.mydaily.co.kr/new_yk/html/read.php?newsid=202109081651188060 |access-date=September 8, 2021 |work=Mydaily |date=September 8, 2021 |language=ko}}</ref> for three weeks, August 26 – September 12, along with "The View" in the first week of promotion,<ref name=mc/><ref name=smc/><ref name=ikgy/><ref name=sc/> and "Secret Secret" at ''Show! Music Core'' on September 4.<ref name=smc2ndweek/> "Domino" was also promoted and performed during September 24–26 on ''Music Bank'', ''Show! Music Core'', and ''Inkigayo''.<ref>{{cite news |last1=Seon |first1=Mi-kyung |title=스트레이 키즈, 오늘(24일) '뮤직뱅크'부터 수록곡 'DOMINO' 활동 돌입 |trans-title=Stray Kids, Begins B-Side 'DOMINO' Promotion from 'Music Bank' Today (24th) |url=http://osen.mt.co.kr/article/G1111660004 |access-date=September 24, 2021 |work=Osen |date=September 24, 2021 |language=ko}}</ref> "Sorry, I Love You" was performed for the first time at ''Unite On: Live Concert'' on November 6.<ref>{{cite AV media |author=Korea Creative Content Agency |date=November 12, 2021 |title=[2021 온:한류축제_K-Pop Concert] Unite ON: 라이브콘서트 풀버전 #한국콘텐츠진흥원 |medium=video |url=https://www.youtube.com/watch?v=MmXdwZ0agRo |time=1:50:41 |access-date=November 18, 2021 |publisher=Korea Creative Content Agency}}</ref>
+
+Stray Kids also performed songs from ''Noeasy'' at several awards ceremonies and year-end annual music shows. The group gave the debut performances of the sub-unit tracks "Red Lights", "Surfin'", and "Gone Away" as a medley alongside "Thunderous" at the 2021 [[The Fact Music Awards]] on October 2.<ref>{{cite news |last1=Jung |first1=Byung-geun |title=오마이걸·스키즈·황치열, '2021 더팩트 뮤직 어워즈'서 펼칠 '최초 무대' 기대 |trans-title=Oh My Girl·SKZ·Hwang Chi-yeul, Looking Forward to the 'Debut Performance' at the '2021 The Fact Music Awards' |url=http://news.tf.co.kr/read/entertain/1890132.htm |access-date=September 28, 2021 |work=The Fact |date=September 28, 2021 |language=ko}}</ref> They performed "Domino" and "Thunderous", and also showed Lee Know's solo dance performance and 3Racha's rap performance, at the 2021 [[Asia Artist Awards]] on December 2.<ref>{{cite news |last1=Kim |first1=Han-bin |title=스트레이 키즈, '2021 AAA' 올해의 퍼포먼스상 수상! |trans-title=Stray Kids, Received '2021 AAA' Performance of the Year! |url=http://www.onews.tv/news/articleView.html?idxno=101612 |access-date=December 19, 2021 |work=Onewsa |date=December 6, 2021 |language=ko}}</ref> "Cheese" was given its debut performance on December 11 at the [[2021 Mnet Asian Music Awards]] as part of medley titled ''Stray Kids World Domination'', alongside the "hero" version of "Thunderous" and the unreleased song "Hey, Monster", whis was performed by 3Racha.<ref>{{cite news |last1=Park |first1=Dong-sun |title=2021 MAMA, '글로벌을 새롭게 다독일 K팝의 포용력을 비추다' [종합] |trans-title=2021 MAMA, 'Illustrating the Inclusiveness of K-pop That Refreshes the Global' |url=http://www.rpm9.com/news/article.html?id=20211211090015 |access-date=December 11, 2021 |work=RPM9 |date=December 11, 2021 |language=ko}}</ref><ref>{{cite news |last1=Lee |first1=Seung-hoon |title=스트레이 키즈, 'Christmas EveL'로 가온차트 1위→美 타임 '베스트 K팝 앨범' 선정[공식] |trans-title=Stray Kids, 'Christmas EveL' topped Gaon Chart → Selected as 'Best K-pop Album' by US Time [Official] |url=http://osen.mt.co.kr/article/G1111713488 |access-date=December 13, 2021 |work=Osen |date=December 13, 2021 |language=ko}}</ref> The group performed "Thunderous" with a new arrangement at the [[36th Golden Disc Awards]] on January 8, 2022, alongside "Top" and "Wolfgang".<ref name=gda>{{cite news |last1=Ahn |first1=Byung-gil |title=스트레이 키즈, 4관왕 빛났다 |trans-title=Stray Kids, Shine with 4 Awards |url=https://sports.khan.co.kr/entertainment/sk_index.html?art_id=202201101111003&sec_id=540301&pt=nv |access-date=January 10, 2022 |work=Sport Kyunghyang |date=January 10, 2022 |language=ko}}</ref>
+
+The group performed  "Thunderous" at the 2021 ''[[KBS Song Festival]]'' on December 17 at [[Namhansanseong]]; the performance was described as a "mega performance" and "action movie-like feeling".<ref>{{cite news |last1=Kim |first1=No-eul |title="한국의 기개" 오마이걸X스트레이키즈, 전무후무 문화재 퍼포먼스 [KBS 가요대축제②] |trans-title="Korea's Spirit" Oh My Girl X Stray Kids, Unprecedented Cultural Asset Performance |url=https://www.xportsnews.com/article/1513710 |access-date=December 19, 2021 |work=Xportsnews |date=December 18, 2021 |language=ko}}</ref> They performed the Christmas version of "Thunderous" at 2021 ''[[SBS Gayo Daejeon]]'' on December 25, using canes and group dance, and parodying ''[[Squid Game]]''{{'s}} [[ttakji]], and [[dalgona]] game, alongside "[[Winter Falls (song)|Winter Falls]]" from the single album ''[[Christmas EveL]]'', and covered [[IU (entertainer)|IU]]'s "[[Merry Christmas Ahead]]" performed by the members Changbin, Han, Felix, Seungmin, and I.N, as part of Christmas carol medley with other artists.<ref>{{cite news |last1=Yeon |first1=Hwi-seon |title="'오징어 게임'이 여기 왜 나와?" 스트레이 키즈, 연말 무대가 이 정도는 돼야 [2021 SBS 가요대전] |trans-title="Why Is 'Squid Game' Here?" Stray Kids, the Year-End Stage Should Be like This [2021 SBS Gayo Daejeon] |url=http://osen.mt.co.kr/article/G1111723336 |access-date=December 25, 2021 |work=Osen |date=December 25, 2021 |language=ko}}</ref><ref>{{cite news |last1=Yeon |first1=Hwi-seon |title='2021 SBS 가요대전' 에스파→NCT, MCU 안 부러운 K팝 유니버스 [종합] |trans-title='2021 SBS Gayo Daejeon' Aespa→NCT, K-Pop Universe Not Envy MCU |url=http://osen.mt.co.kr/article/G1111723364 |access-date=December 25, 2021 |work=Osen |date=December 25, 2021 |language=ko}}</ref> They closed the year with a performance of "Thunderous" at 2021 ''[[MBC Gayo Daejejeon]]'' on December 31, adding the ringing of a New Year's bell before the New Year ceremony.<ref>{{cite news |last1=Lee |first1=Ye-seul |title='트윙클'→'스노우 프린스' ··· 'MBC 가요대제전' K-POP 레전드 무대 소환 [어저께TV] |trans-title='Twinkle'→'Snow Prince'&nbsp;... 'MBC Gayo Daejejeon' K-Pop Legend Stage Summon [Yesterday TV] |url=http://osen.mt.co.kr/article/G1111730864 |access-date=January 1, 2022 |work=Osen |date=January 1, 2022 |language=ko}}</ref>
+
+As an ambassador for the Korea Pavilion of [[Expo 2020]] in [[Dubai]], [[United Arab Emirates]], Stray Kids performed "Thunderous" as part of the opening show of the Korea Pavilion's Korea National Day with the Little Angels and K-Tigers on January 17, 2022.<ref>{{cite news |last1=Kim |first1=Han-bin |title=문재인 대통령, 두바이 엑스포 '한국의 날' 공식 행사 참석 |trans-title=President Moon Jae-in Attends the Official Event of 'Korea Day' at the Dubai Expo |url=https://www.onews.tv/news/articleView.html?idxno=108327 |access-date=January 17, 2022 |work=Onews |date=January 17, 2022 |language=ko}}</ref> The group also performed "Thunderous" alongside "Miroh", "God's Menu", and "Back Door" at the Korea National Day K-Pop Concert on the same day.<ref>{{cite news |last1=Chowdhury |first1=Farhana |title=PSY, Stray Kids mark Korea National Day at Expo 2020 Dubai |url=https://www.khaleejtimes.com/local-events/psy-stray-kids-mark-korea-national-day-at-expo-2020-dubai |access-date=January 17, 2022 |work=Khaleej Times |date=January 17, 2022}}</ref> The debut performance of "Silent Cry" was given at the group's second fan meeting on February 12 and 13 at [[Olympic Hall]].<ref>{{cite news |last1=Seon |first1=Min-kyung |title=스트레이 키즈, 3월 18일 컴백 확정..새 앨범 'ODDINARY' 발매[공식] |trans-title=Stray Kids, March 18 Comeback Confirmed..New Album 'ODDINARY' Release [Official] |url=http://osen.mt.co.kr/article/G1111763214 |access-date=February 14, 2022 |work=Osen |date=February 14, 2022 |language=ko}}</ref>
+
+==Critical reception==
+{{Music ratings
+| rev1 = ''[[NME]]''
+| rev1score = {{rating|4|5}}<ref name=nme>{{cite web |last1=C |first1=Ruby |title=Stray Kids – 'NOEASY' review: storming through the scene with their repertoire of 'noise' |url=https://www.nme.com/reviews/album/stray-kids-noeasy-review-thunderous-3030994 |website=NME |access-date=August 27, 2021 |date=August 27, 2021}}</ref>
+}}
+
+Upon its release, ''Noeasy'' received positive reviews from music critics. Writing for ''[[Rolling Stone India]]'', Divyansha Dongre said Stray Kids "keeps their identity intact as they reflect on hate directed towards their artistry", which is "centered around a powerful message of self-expression".<ref name=rsind/> Tamar Herman from ''[[South China Morning Post]]'' said the album "offers a lot of different styles to suit listeners and finds its strength in the group's creativity and storytelling", and that "Stray Kids have grown with each release".<ref name=scmp>{{cite web |last1=Herman |first1=Tamar |title=Review: Stray Kids' album Noeasy is noisy, fun and the crowning glory of their K-pop career to date |url=https://www.scmp.com/lifestyle/k-pop/bands/article/3146322/review-stray-kids-album-noeasy-noisy-fun-and-crowning-glory |website=South China Morning Post |access-date=August 26, 2021 |date=August 25, 2021}}</ref> Writing for ''[[Pinkvilla]]'', Ayushi Agrawal considered the album a "a book that can only be penned by Stray Kids" and said the album "reinstated their tag of 'self-producing idols' in a way that is above and beyond any expectations", and that it "reaffirms the group's self-made mighty footing in the music industry".<ref name=pinkvilla/> Ruby C writing for ''[[NME]]'' rated the album four stars out of five, and described the album as both claps of thunder and gradually subsiding storms, and "filled with depth, creative substance and a whole repertoire of 'noise' to boot".<ref name=nme/>
+
+Chu Seung-hyun from ''[[:ko:서울경제|Seoul Economy Daily]]'' wrote ''Noeasy'' is "full of unique bold and energetic appearance".<ref>{{cite news |last1=Chu |first1=Seung-hyun |title=[이주의 가수] 스트레이 키즈, 진짜 자신의 길을 찾은 소년들 |trans-title=[Singer of the Week] Stray Kids, Boys Who Really Found Their Way |url=https://www.sedaily.com/NewsView/22QCPBT5AC |access-date=August 30, 2021 |work=Seoul Economic Daily |date=August 28, 2021 |language=ko}}</ref> Crystal Bell of ''[[Teen Vogue]]'' described the album as "more than noise", and complimented the group, saying they were able to "perfect their ability to make even the quiet parts unabashedly loud, showing us how to live with the noise—not run away from it".<ref>{{cite news |last1=Bell |first1=Crystal |title=Stray Kids "NOEASY" Album Review: More Than Noise |url=https://www.teenvogue.com/story/stray-kids-noeasy-album-review |access-date=September 4, 2021 |work=Teen Vogue |publisher=Condé Nast |date=September 4, 2021}}</ref>
+
+===Year-end lists===
+
+{| class="wikitable plainrowheaders"
+|+ Critic lists of ''Noeasy''
+! scope="col" | Critic/Publication
+! scope="col" | Accolade
+! scope="col" | Rank
+! scope="col" class="unsortable" | {{abbr|Ref.|Reference}}
+|-
+! scope="row" | ''[[Genius (website)|Genius]]''
+| 50 Best Albums of 2021
+| style="text-align:center;" | 5
+| style="text-align:center;" | <ref>{{cite web |title=The Genius Community's 50 Best Albums of 2021 |url=https://genius.com/a/the-genius-community-s-50-best-albums-of-2021 |website=Genius |access-date=December 29, 2021 |date=December 28, 2021}}</ref>
+|-
+! scope="row" | ''[[PopCrush]]''
+| 25 Best Pop Albums of 2021
+| style="text-align:center;" | Placed
+| style="text-align:center;" | <ref>{{cite news |author1=''PopCrush'' Staff |title=25 Best Pop Albums of 2021 |url=https://popcrush.com/best-albums-of-2021/ |access-date=December 9, 2021 |work=PopCrush |date=December 8, 2021}}</ref>
+|-
+! scope="row" | ''[[Rolling Stone India]]''
+| 10 Best K-Pop Albums of 2021
+| style="text-align:center;" | 1
+| style="text-align:center;" | <ref name=rsibest>{{cite magazine |last1=Chakraborty |first1=Riddhi |last2=Dongre |first2=Divyansha |last3=Majumder |first3=Oysmita |date=December 31, 2021 |title=10 Best K-Pop Albums of 2021 |url=https://rollingstoneindia.com/10-best-k-pop-albums-of-2021/ |magazine=Rolling Stone India |access-date=December 31, 2021}}</ref>
+|-
+! scope="row" | ''[[South China Morning Post]]''
+| 25 Best K-Pop Albums of 2021
+| style="text-align:center;" | 5
+| style="text-align:center;" | <ref>{{cite news |last1=Herman |first1=Tamar |title=25 best K-pop albums of 2021: Twice, Red Velvet, NCT 127, Seventeen and Monsta X are all there, but who took the No 1 spot? |url=https://www.scmp.com/lifestyle/k-pop/article/3160655/25-best-k-pop-albums-2021-twice-red-velvet-nct-127-seventeen-and |access-date=December 29, 2021 |work=South China Morning Post |date=December 22, 2021}}</ref>
+|-
+! scope="row" | ''[[Paste (magazine)|Paste]]''
+| The 30 Greatest K-Pop Albums of All Time
+| style="text-align:center;" | 10
+| style="text-align:center;" | <ref>{{cite magazine |last1=Perez |first1=Cielo |title=The 30 Greatest K-Pop Albums of All Time |url=https://www.pastemagazine.com/music/best-albums/30-greatest-k-pop-albums-of-all-time |access-date=September 12, 2023 |magazine=[[Paste (magazine)|Paste]] |date=September 11, 2023}}</ref>
+|-
+! scope="row" | ''[[Time (magazine)|Time]]''
+| The Best K-Pop Songs and Albums of 2021
+| style="text-align:center;" | Placed
+| style="text-align:center;" | <ref>{{cite magazine |last1=Moon |first1=Kat |date=December 9, 2021 |title=The Best K-Pop Songs and Albums of 2021 |url=https://time.com/6126709/best-kpop-2021/ |magazine=Time |access-date=December 8, 2021}}</ref>
+|}
+
+{| class="wikitable plainrowheaders"
+|+ Select year-end rankings of the tracks from ''Noeasy''
+! scope="col" | Critic/Publication
+! scope="col" | Accolade
+! scope="col" | Work
+! scope="col" | Rank
+! scope="col" class="unsortable" | {{abbr|Ref.|Reference}}
+|-
+! scope="row" | ''Genius Korea''
+| 20 Best B-Sides of 2021
+| rowspan="3" | "Cheese"
+| style="text-align:center;" | 12
+| style="text-align:center;" | <ref>{{cite web |author1=Ssaa10dec |title=20 Best B-Sides of 2021 by Genius Korea |url=https://genius.com/discussions/437876-20-best-b-sides-of-2021-by-genius-korea |website=Genius |access-date=December 21, 2021 |date=November 18, 2021}}</ref>
+|-
+! scope="row" | ''[[Teen Vogue]]''
+| The 54 Best K-Pop Songs of 2021
+| style="text-align:center;" | Placed
+| style="text-align:center;" | <ref>{{cite magazine |date=December 17, 2021 |title=The 54 Best K-Pop Songs of 2021 |url=https://www.teenvogue.com/story/best-k-pop-songs-2021 |magazine=Teen Vogue |access-date=December 18, 2021}}</ref>
+|-
+! scope="row" rowspan="2" | ''[[Tonplein]]''
+| rowspan="2" | Best Songs of 2021
+| style="text-align:center;" | 41
+| style="text-align:center;" rowspan="2" | <ref>{{cite news |last1=Yang |first1=So-ha |title=2021년 케이팝 트랙 결산 by. 양소하 |trans-title=2021 K-Pop Track Settlement by Yang So-ha |url=http://www.tonplein.com/?p=962136&page=5 |access-date=January 6, 2022 |work=[[Tonplein]] |date=December 17, 2021 |language=ko}}</ref>
+|-
+| rowspan="6" | "Thunderous"
+| style="text-align:center;" | 16
+|-
+! scope="row" | ''[[Billboard (magazine)|Billboard]]''
+| 25 Best K-Pop Songs of 2021: Critics' Picks
+| style="text-align:center;" | 9
+| style="text-align:center;" | <ref>{{cite magazine |author1=''Billboard'' Staff |date=December 18, 2021 |title=25 Best K-Pop Songs of 2021: Critics' Picks |url=https://www.billboard.com/lists/best-kpop-songs-2021-year-end/stray-kids-thunderous/ |magazine=Billboard |access-date=December 18, 2021}}</ref>
+|-
+! scope="row" | [[Bollywood Hungama]]
+| 25 Korean Songs That Defined 2021
+| style="text-align:center;" | Placed
+| style="text-align:center;" | <ref>{{cite news |last1=Iyengar |first1=Nandini |title=From BTS to TWICE, SEVENTEEN to TXT, Baekhyun to IU – 25 Korean songs that defined 2021 |url=https://www.bollywoodhungama.com/news/features/bts-twice-seventeen-txt-baekhyun-iu-25-korean-songs-defined-2021/ |access-date=April 18, 2022 |work=Bollywood Hungama |date=December 31, 2021}}</ref>
+|-
+! scope="row" | ''[[Dazed]]''
+| The Best K-Pop Tracks of 2021
+| style="text-align:center;" | 12
+| style="text-align:center;" | <ref>{{cite magazine |last1=Glasby |first1=Taylor |date=December 20, 2021 |title=The best K-pop tracks of 2021 |url=https://www.dazeddigital.com/music/article/55109/1/the-best-k-pop-tracks-of-2021 |magazine=Dazed |access-date=December 27, 2021}}</ref>
+|-
+! scope="row" | [[Spotify]]
+| Best K-Pop Songs of 2021
+| style="text-align:center;" | 25
+| style="text-align:center;" | <ref>{{cite web |title=K-Pop Daebak Present… Best K-Pop Songs of 2021 |url=https://open.spotify.com/playlist/37i9dQZF1DWYlzvIAycznp |website=Spotify |access-date=January 6, 2022 |date=December 20, 2021}}</ref>
+|-
+! scope="row" | ''[[South China Morning Post#SCMP Group|Young Post]]''
+| 15 Best K-Pop Songs of 2021
+| style="text-align:center;" | 15
+| style="text-align:center;" | <ref>{{cite magazine |last1=Tamang |first1=Angelika |last2=Mook |first2=Janice |last3=Lu |first3=Clara Ki |date=December 20, 2021 |title=15 best K-pop songs of 2021: BTS' Butter, Lisa's Lalisa, IU's Celebrity, Itzy's Loco and more |url=https://www.scmp.com/yp/discover/entertainment/music/article/3160440/15-best-k-pop-songs-2021-bts-butter-lisas-lalisa |magazine=Young Post |access-date=December 27, 2021}}</ref>
+|-
+! scope="row" | ''Rolling Stone India''
+| 21 Best Korean Music Videos of 2021
+| "Red Lights"
+| style="text-align:center;" | 5
+| style="text-align:center;" | <ref>{{cite magazine |last1=Chakraborty |first1=Riddhi |last2=Dongre |first2=Divyansha |last3=Majumder |first3=Oysmita |date=January 4, 2022 |title=21 Best Korean Music Videos of 2021 |url=https://rollingstoneindia.com/21-best-korean-music-videos-of-2021/ |magazine=Rolling Stone India |access-date=January 6, 2022}}</ref>
+|}
+
+===Awards and nominations===
+
+{| class="wikitable plainrowheaders"
+|+ List of awards and nominations received by ''Noeasy''
+! scope="col" | Ceremony
+! scope="col" | Year
+! scope="col" | Category
+! scope="col" | Result
+! scope="col" class="unsortable" | {{abbr|Ref.|Reference}}
+|-
+! scope="row" | [[Gaon Chart Music Awards]]
+| [[11th Gaon Chart Music Awards|2022]]
+| Album of the Year – 3rd Quarter
+| {{nom}}
+| style="text-align:center;" | <ref>{{cite web |title=11th GAONCHART MUSIC AWARDS 올해의 가수(오프라인앨범) 후보자 |trans-title=11th Gaon Chart Music Awards Album of the Year Nominatees |url=http://gaonmusicawards.com/sub.php?sub=3&ti=2 |website=Gaon Chart Music Awards |publisher=KMCA |access-date=November 27, 2021 |archive-url=https://web.archive.org/web/20211127101059/http://gaonmusicawards.com/sub.php?sub=3&ti=2 |archive-date=November 27, 2021 |language=ko}}</ref>
+|-
+! scope="row" | [[Golden Disc Awards]]
+| [[36th Golden Disc Awards|2022]]
+| Best Album (Bonsang)
+| {{won}}
+| style="text-align:center;" | <ref>{{cite news |last1=Jang |first1=Ah-reum |title=스트레이키즈·NCT127, 음반 부문 본상 "올해도 변치 않고 열심히" [골든디스크] |trans-title=Stray Kids·NCT127 Best Album Bonsang "This Year, We Will Continue to Work Hard" [Golden Disk] |url=https://www.news1.kr/articles/?4548441 |access-date=January 8, 2022 |work=News1 |date=January 8, 2022 |language=ko}}</ref>
+|-
+! scope="row" rowspan="3" | [[Seoul Music Awards]]
+| rowspan="3" | [[31st Seoul Music Awards|2022]]
+| Main Award
+| {{nom}}
+| style="text-align:center;" rowspan="3" | <ref>{{cite news|title=The 30th High1 Seoul Music Awards|url=https://www.seoulmusicawards.com/vote.html|work=Seoul Music Awards|accessdate=December 10, 2021|archive-date=December 4, 2021|archive-url=https://web.archive.org/web/20211204011209/https://www.seoulmusicawards.com/vote.html|url-status=dead}}</ref>
+|-
+| Popularity Award
+| {{nom}}
+|-
+| K-wave Popularity Award
+| {{nom}}
+|}
+
+==Commercial performance==
+
+On August 17, 2021, it was reported pre-orders of ''Noeasy'' had surpassed 830,000 copies;<ref>{{cite news |last1=Kim |first1=Na-yool |title=스트레이 키즈, 'NOEASY' 선주문 83만 장 돌파..4세대 선두주자 입증 |trans-title=Stray Kids, 'NOEASY' Exceeded 830,000 Pre-Orders..Proven as a 4th Generation Leader |url=http://pop.heraldcorp.com/view.php?ud=202108171631205157863_1 |access-date=August 17, 2021 |work=Herald Pop |date=August 17, 2021 |language=ko}}</ref> on the day of release, August 23, pre-orders had exceeded 930,000, breaking the group's previous record of 300,000 pre-orders for ''[[In Life]]''.<ref>{{cite news |last1=Jeon |first1=Ah-ram |title=스트레이 키즈, 오늘(23일) 컴백…선주문 93만장 돌파 '자체 최고' |trans-title=Stray Kids, Today (23rd) Comeback…Pre-orders Exceed 930K 'The Best of Itself' |url=https://www.xportsnews.com/article/1464423?ac=article_view&entry_id=1464433 |access-date=August 23, 2021 |work=Xportsnews |date=August 23, 2021 |language=ko}}</ref> According to Hanteo Chart, ''Noeasy'' sold 355,946 copies on the first day,<ref name=itunes>{{cite news |last1=Lee |first1=Da-kyeom |title=스트레이 키즈, '노이지'로 美 아이튠즈 앨범 차트 1위 |trans-title=Stray Kids, 1st Place at US iTunes Album Chart with 'NOEASY' |url=https://www.mk.co.kr/star/musics/view/2021/08/816652/ |access-date=September 19, 2021 |work=Star Today |date=August 24, 2021 |language=ko}}</ref> and 641,589 copies in the first week of release.<ref name=mvview/>
+
+Upon its release, ''Noeasy'' debuted and peaked at number one on the thirty-fifth and thirty-sixth weeks of the South Korean [[Gaon Album Chart]] for the issue dates of August 22–28, and August 29–September 4, respectively,<ref>{{cite news |last1=Lee |first1=Seung-hoon |title="JYP 최초 밀리언셀러"..스트레이 키즈, 정규 2집으로 증명한 'K팝 4세대 선두주자' |trans-title="JYP First Million Seller"..Stray Kids, 'K-Pop 4th Generation Leader' Certified with 2nd Studio Album |url=http://osen.mt.co.kr/article/G1111662668 |access-date=October 4, 2021 |work=Osen |date=September 29, 2021 |language=ko}}</ref> becoming the group's fifth number-one album on the chart after ''[[Clé 1: Miroh]]'', ''[[Clé: Levanter]]'', ''[[Go Live (album)|Go Live]]'', and ''In Life''.<ref name=gaondl/> The album had sold 1,127,800 copies by the end of August,<ref>{{cite news |last1=Cheon |first1=Seol-hwa |title=이무진, 8월 가온차트 4관왕… 스트레이키즈 앨범차트 1위 |trans-title=Lee Mu-jin, Number 1 in 4 Charts of August Gaon Chart… Stray Kids Album Chart Number 1 |url=http://www.stardailynews.co.kr/news/articleView.html?idxno=307021 |access-date=September 9, 2021 |work=Star Daily News |date=September 9, 2021 |language=ko}}</ref> making it the group's first million-selling album, and that of their label, JYP Entertainment.<ref name="million">{{cite news |last1=Kim |first1=Soo-young |title=스트레이 키즈, 정규 2집 110만장 팔았다…JYP 최초 밀리언셀러 |trans-title=Stray Kids Sold 1.1M Copies for Their 2nd Studio Album… JYP First Million-Seller |url=https://www.hankyung.com/entertainment/article/202108310186H |access-date=August 31, 2021|work=Korea Economic Daily |date=August 31, 2021|language=ko}}</ref><ref>{{cite news |last1=Jo |first1=Eun-mi |title=스트레이키즈, 정규 2집 'NOEASY'로 밀리언셀러 등극..눈부신 성장ing |trans-title=Stray Kids, Become a Million-Sellers with Their 2nd Studio Album 'NOEASY'.. Brilliant Growing |url=http://pop.heraldcorp.com/view.php?ud=202109011024379003300_1 |access-date=September 1, 2021 |work=Herald Pop |publisher=Herald |date=September 1, 2021 |language=ko}}</ref> It was also the sixth South Korean million-selling album of 2021.{{efn|After [[BTS]]'s ''[[Butter (song)|Butter]]'', [[NCT Dream]]'s ''[[Hot Sauce (NCT Dream album)|Hot Sauce]]'', [[Seventeen (South Korean band)|Seventeen]]'s ''[[Your Choice]]'', [[Baekhyun]]'s ''[[Bambi (EP)|Bambi]]'', and [[Exo (group)|Exo]]'s ''[[Don't Fight the Feeling]]''<ref name="Forbes" />}}<ref name="Forbes">{{cite news |last1=McIntyre |first1=Hugh |title=Stray Kids' Latest Album Joins The List Of Million-Sellers In Korea In 2021 |url=https://www.forbes.com/sites/hughmcintyre/2021/09/12/stray-kids-latest-album-joins-the-list-of-million-sellers-in-korea-in-2021/?sh=3842fa463f41 |access-date=September 13, 2021 |work=Forbes |date=September 12, 2021}}</ref> All of the album's fourteen tracks also simultaneously entered the [[Gaon Download Chart]] for the first time, all becoming top-40 hits.<ref name=gaondl>{{cite news |last1=McIntyre |first1=Hugh |title=Stray Kids Dominate South Korea's Sales Chart With More Than A Dozen Top 40 Hits |url=https://www.forbes.com/sites/hughmcintyre/2021/09/07/stray-kids-dominate-south-koreas-sales-chart-with-more-than-a-dozen-top-40-hits/?sh=5d7c5f516cf2 |access-date=September 11, 2021 |work=Forbes |date=September 7, 2021}}</ref> 
+''Noeasy'' received a million certification by [[Korea Music Content Association]] (KMCA) on October 7.<ref>{{cite news |last1=Park |first1=Dong-sun |title=가온차트, 9월 월간결과 공개…더키드라로이X저스틴비버·NCT127 각 2관왕 |trans-title=Gaon Chart, Published September Monthly Chart…The Kid Laroi×Justin Bieber·NCT127 Both 1st Place |url=https://www.etnews.com/20211007000061 |access-date=October 7, 2021 |work=ET News |date=October 7, 2021 |language=ko}}</ref> ''Noeasy'' ranked at number eight on the 2021 year-end Gaon Album Chart, selling 1,303,106 copies as of the end of the year.<ref name=yearend/>
+
+In Japan, ''Noeasy'' peaked at number two on the [[Oricon Albums Chart]],<ref name=oricon/> and at number twenty-one on ''[[Billboard Japan]]'' Hot Albums.<ref name=bbjp/> In the United States, the album entered the ''[[Billboard (magazine)|Billboard]]'' [[Heatseekers Album]] at number four,<ref name=usheat>{{cite magazine |title=Heatseekers Albums The week of September 4, 2021 |url=https://www.billboard.com/charts/heatseekers-albums/2021-09-04 |access-date=August 31, 2021 |magazine=[[Billboard (magazine)|Billboard]]}}</ref> World Albums at number five,<ref name=usworld>{{cite magazine |title=World Albums The week of September 4, 2021 |url=https://www.billboard.com/charts/world-albums/2021-09-04 |access-date=August 31, 2021 |magazine=[[Billboard (magazine)|Billboard]]}}</ref><ref>{{cite news |last1=McIntyre |first1=Hugh |title=Stray Kids, Tomorrow X Together And Hikaru Utada: Excitement On The World Albums Chart |url=https://www.forbes.com/sites/hughmcintyre/2021/09/05/stray-kids-tomorrow-x-together-and-hikaru-utada-excitement-on-the-world-albums-chart/?sh=60ea14bffb87 |access-date=September 6, 2021 |work=Forbes |date=September 5, 2021}}</ref> [[Independent Albums]] at number thirty-eight,<ref name=usindie>{{cite magazine |title=Independent Albums The week of September 4, 2021 |url=https://www.billboard.com/charts/independent-albums/2021-09-04 |access-date=August 31, 2021 |magazine=[[Billboard (magazine)|Billboard]]}}</ref> and Top Current Album Sales at number sixty-nine<ref name=uscurrent>{{cite magazine |title=Top Current Album Sales The week of September 4, 2021 |url=https://www.billboard.com/charts/current-albums/2021-09-04 |access-date=August 31, 2021 |magazine=[[Billboard (magazine)|Billboard]]}}</ref> for the chart issue date of September 4, 2021.<ref name=wings/> Its tracks "Cheese", "Thunderous", "Domino", "Ssick", "The View", "Sorry, I Love You", "Red Lights", and "Wolfgang" simultaneously  charted in the top 25 in the [[World Digital Song Sales]].<ref name=wdss/><ref>{{cite magazine |title=World Digital Song Sales The week of September 4, 2021 |url=https://www.billboard.com/charts/world-digital-song-sales/2021-09-04 |access-date=August 31, 2021 |magazine=[[Billboard (magazine)|Billboard]]}}</ref> The album entered several national charts in [[ARIA Albums Chart|Australia]] (fourteen),<ref name=aus/><ref>{{cite magazine |last1=Brandle |first1=Lars |title=Drake Smashes Australian Chart Record as 'Certified Lover Boy Debuts' Blasts to No. 1 |url=https://www.billboard.com/articles/news/9627333/drake-certified-lover-boy-aria |access-date=September 11, 2021 |magazine=Billboard |date=September 10, 2021}}</ref> [[Ö3 Austria Top 40|Austria]] (twelve),<ref name=au/> [[Ultratop|Belgium]] (both Flanders (thirteen),<ref name=belfd/> and Wallonia (five)<ref name=belwl/>), [[Top of the Shops|Croatia]] (thirty-four),<ref name=croatia>{{cite web|url=http://www.top-lista.hr/www/lista-prodaje-strano-38-tjedan-2021/|title=Lista prodaje 38. tjedan 2021. (13.09.2021. - 19.09.2021.)|date=26 September 2021 |publisher=[[Top of the Shops|HDU]]|language=hr|access-date=September 28, 2021}}</ref> [[Hitlisten|Denmark]] (three),<ref name=da/> [[The Official Finnish Charts|Finland]] (five),<ref name=fi/> [[GfK Entertainment charts|Germany]] (sixty-four),<ref name=germany/> [[Association of Hungarian Record Companies|Hungary]] (five),<ref name=hungary/> [[AGATA (organization)|Lithuania]] (twenty-two),<ref name=lithuania/> the [[Dutch Album Top 100|Netherlands]] (eighteen),<ref name=nl/> [[VG-lista|Norway]] (twenty-seven),<ref name=nor/> [[OLiS|Poland]] (six),<ref name=pol/> [[Productores de Música de España|Spain]] (sixty-seven),<ref name=es/> and [[Swiss Hitparade|Switzerland]] (ten).<ref name=swiss/> It additionally entered the component charts of [[Syndicat National de l'Édition Phonographique|French Physical Albums]] (sixty-three),<ref name=frphysical/> [[Sverigetopplistan|Swedish Physical Albums]] (ten),<ref name=sv/> and the [[UK Album Downloads Chart|UK Album Downloads]] (twenty-six).<ref name=ukdl/>
+
+==Track listing==
+
+{{Track listing
+| headline      = ''Noeasy'' track listing
+| extra_column  = Arrangement
+
+| title_width   = 23%
+| lyrics_width  = 31%
+| music_width   = 31%
+| extra_width   = 15%
+
+| title1        = Cheese
+| lyrics1       = {{hlist|Bang Chan ([[3Racha]])|Changbin (3Racha)|Han (3Racha)}}
+| music1        = {{hlist|Bang Chan|Changbin|Han|Versachoi}}
+| extra1        = Versachoi
+| length1       = 3:02
+
+| title2        = [[Thunderous]]
+| note2         = {{lang|ko|소리꾼}}
+| lyrics2       = {{hlist|Bang Chan|Changbin|Han}}
+| music2        = {{hlist|Bang Chan|Changbin|Han|HotSauce}}
+| extra2        = {{hlist|HotSauce|Bang Chan}}
+| length2       = 3:03
+
+| title3        = Domino
+| lyrics3       = {{hlist|Bang Chan|Changbin|Han}}
+| music3        = {{hlist|Bang Chan|Changbin|Han|Versachoi}}
+| extra3        = {{hlist|Versachoi|Bang Chan}}
+| length3       = 3:19
+
+| title4        = Ssick
+| note4         = {{lang|ko|씩}}
+| lyrics4       = {{hlist|Bang Chan|Changbin|Han}}
+| music4        = {{hlist|Bang Chan|Changbin|Han|ByHVN (153/Joombas)}}
+| extra4        = {{hlist|ByHVN|Bang Chan}}
+| length4       = 3:10
+
+| title5        = The View
+| lyrics5       = {{hlist|Bang Chan|Changbin|Han|Krysta Youngs}}
+| music5        = {{hlist|Bang Chan|Changbin|Han|Telykast|Krysta Youngs}}
+| extra5        = {{hlist|Telykast|Bang Chan}}
+| length5       = 3:22
+
+| title6        = Sorry, I Love You
+| note6         = {{lang|ko|좋아해서 미안}}
+| lyrics6       = Changbin
+| music6        = {{hlist|Changbin|Millionboy}}
+| extra6        = {{hlist|Millionboy|Bang Chan}}
+| length6       = 2:58
+
+| title7        = Silent Cry
+| lyrics7       = {{hlist|Bang Chan|Changbin|Han}}
+| music7        = {{hlist|Bang Chan|Changbin|Han|Hong Ji-sang}}
+| extra7        = Hong Ji-sang
+| length7       = 3:30
+
+| title8        = Secret Secret
+| note8         = {{lang|ko|말할 수 없는 비밀}}
+| lyrics8       = Han
+| music8        = {{hlist|[[Dsign Music|JinbyJin]]|Han|[[Cazzi Opeia|Moa "Cazzi Opeia" Carlebecker]]|Gabriel Brandes}}
+| extra8        = JinbyJin
+| length8       = 3:30
+
+| title9        = Star Lost
+| lyrics9       = {{hlist|Bang Chan|Changbin|Han|Earattack|Callous}}
+| music9        = {{hlist|Earattack|DaviDior}}
+| extra9        = {{hlist|DaviDior|Earattack}}
+| length9       = 3:35
+
+| title10       = Red Lights
+| note10        = {{lang|ko|강박}}; Bang Chan, Hyunjin
+| lyrics10      = {{hlist|Bang Chan|Hyunjin}}
+| music10       = {{hlist|Bang Chan|Hyunjin}}
+| extra10       = {{hlist|Bang Chan|Versachoi}}
+| length10      = 3:10
+
+| title11       = Surfin'
+| note11        = Lee Know, Changbin, Felix
+| lyrics11      = {{hlist|Changbin|Lee Know|Felix}}
+| music11       = {{hlist|Changbin|Lee Know|Felix|Versachoi}}
+| extra11       = Versachoi
+| length11      = 3:11
+
+| title12       = Gone Away
+| note12        = Han, Seungmin, I.N
+| lyrics12      = {{hlist|Han|Seungmin|I.N}}
+| music12       = {{hlist|Han|Seungmin|I.N|Armadillo|Gump}}
+| extra12       = {{hlist|Armadillo|Gump}}
+| length12      = 4:01
+
+| title13       = [[Wolfgang (song)|Wolfgang]]
+| note13        = 
+| lyrics13      = {{hlist|Bang Chan|Changbin|Han}}
+| music13       = {{hlist|Bang Chan|Changbin|Han|Versachoi}}
+| extra13       = {{hlist|Versachoi|Bang Chan}}
+| length13      = 3:11
+
+| title14       = [[Mixtape: Oh]]
+| note14        = {{lang|ko|애}}
+| lyrics14      = {{hlist|Bang Chan|Changbin|Han}}
+| music14       = {{hlist|Bang Chan|Changbin|Han|Kobee|Holy M}}
+| extra14       = {{hlist|Kobee|Holy M}}
+| length14      = 3:33
+
+| total_length  = 46:35
+}}
+
+'''Notes'''
+* "Mixtape: Oh" is stylized as "Mixtape : OH".
+* Track titles in Korean translation:
+** Track 2 "{{lang|ko|소리꾼}}" ({{Transliteration|ko|Sori-kkun}}) means "singer" of Korean traditional music storytelling ''[[pansori]],'' and a play with the Korean word "noise" ({{Transliteration|ko|sori}}'')'' and the suffix {{Transliteration|ko|-kkun}}, an indicator that a thing is someone's profession or hobby.
+** Track 4 "{{lang|ko|씩}}" ({{Transliteration|ko|Ssik}}) means "grin smile" and play with the word "sick".
+** Track 6 "{{lang|ko|좋아해서 미안}}" ({{Transliteration|ko|Jo-ahaeseo Mi-an}}) means as same as the English title.
+** Track 8 "{{lang|ko|말할 수 없는 비밀}}" ({{Transliteration|ko|Malhal Su Eomneun Bimil}}) means "a secret that can't be told".
+** Track 10 "{{lang|ko|강박}}" ({{Transliteration|ko|Gangbak}}) means "compulsion" or "obsession".
+** Track 14 "{{lang|ko|애}}" ({{Transliteration|ko|Ae}}) means "love" or "child".
+
+==Credits and personnel==
+
+'''Musicians'''
+{{div col|colwidth=25em}}
+* [[Stray Kids]]
+** Bang Chan ([[3Racha]]) – lead vocals {{small|(except 11, 12)}}, background vocals {{small|(5, 7, 8, 9, 13, 14)}}, lyrics {{small|(except 6, 8, 11, 12)}}, composition {{small|(except 6, 8, 9, 11, 12)}}, arrangement {{small|(2, 3, 4, 5, 6, 10, 13)}}, instrumentation {{small|(3, 6)}}
+** Changbin (3Racha) – lead vocals {{small|(except 10, 12)}}, background vocals {{small|(5, 7, 13, 14)}}, lyrics {{small|(except 8, 10, 12)}}, composition {{small|(except 8, 9, 10, 12)}}
+** Han (3Racha) – lead vocals {{small|(except 10, 11)}}, background vocals {{small|(5, 7, 8, 9, 13, 14)}}, lyrics {{small|(except 6, 10, 11)}}, composition {{small|(except 6, 9, 10, 11)}}, vocal directing {{small|(8)}}
+** Lee Know – lead vocals {{small|(except 10, 12)}}, background vocals {{small|(5, 7)}}, lyrics {{small|(11)}}, composition {{small|(11)}}
+** Hyunjin – lead vocals {{small|(except 11, 12)}}, background vocals {{small|(5, 7)}}, lyrics {{small|(10)}}, composition {{small|(10)}}
+** Felix – lead vocals {{small|(except 10, 12)}}, background vocals {{small|(5, 7, 14)}}, lyrics {{small|(11)}}, composition {{small|(11)}}
+** Seungmin – lead vocals {{small|(except 10, 11)}}, background vocals {{small|(5, 7, 12)}}, lyrics {{small|(12)}}, composition {{small|(12)}}
+** I.N – lead vocals {{small|(except 10, 11)}}, background vocals {{small|(5, 7)}}, lyrics {{small|(12)}}, composition {{small|(12)}}
+* Versachoi – composition {{small|(1, 3, 11, 13)}}, arrangement {{small|(1, 3, 10, 11, 13)}}, instrumentation {{small|(1, 3, 10, 11, 13)}}
+* HotSauce – composition {{small|(2)}}, arrangement {{small|(2)}}, keyboard {{small|(2)}}, drum programming {{small|(2)}}, computer programming {{small|(2)}}
+* ByHVN (153/Joombas) – composition {{small|(4)}}, arrangement {{small|(4)}}, keyboard {{small|(4)}}, drum {{small|(4)}}, bass {{small|(4)}}
+* Krysta Youngs – lyrics {{small|(5)}}, composition {{small|(5)}}, background vocals {{small|(5)}}
+* Telykast – composition {{small|(5)}}, arrangement {{small|(5)}}, instrumentation {{small|(5)}}, drums {{small|(5)}}, keyboard {{small|(5)}}, computer programming {{small|(5)}}
+* Millionboy – composition {{small|(6)}}, arrangement {{small|(6)}}, instrumentation {{small|(6)}}
+* Hong Ji-sang – composition {{small|(7)}}, arrangement {{small|(7)}}, background vocals {{small|(7)}}, electric guitar {{small|(7)}}, bass {{small|(7)}}, keyboard {{small|(7)}}, computer programming {{small|(7)}}
+* [[Dsign Music|JinbyJin]] – composition {{small|(8)}}, arrangement {{small|(8)}}, guitar {{small|(8)}}, piano {{small|(8)}}, synthesizer {{small|(8)}}, computer programming {{small|(8)}}, vocal directing {{small|(8)}}
+* [[Cazzi Opeia|Moa "Cazzi Opeia" Carlebecker]] – composition {{small|(8)}}
+* Gabriel Brandes – composition {{small|(8)}}
+* Earattack – lyrics {{small|(9)}}, composition {{small|(9)}}, arrangement {{small|(9)}}, background vocals {{small|(9)}}, instrumentation {{small|(9)}}
+* Callous – lyrics {{small|(9)}}
+* DaviDior – composition {{small|(9)}}, arrangement {{small|(9)}}, instrumentation {{small|(9)}}
+* Nickko Young – guitar {{small|(10)}}
+* Armadillo – composition {{small|(12)}}, arrangement {{small|(12)}}, instrumentation {{small|(12)}}
+* Gump – composition {{small|(12)}}, arrangement {{small|(12)}}, instrumentation {{small|(12)}}
+* Jung So-ri – guitar {{small|(12)}}
+* Jeon Sang-min – piano {{small|(12)}}
+* Yi Sung-chan – bass {{small|(12)}}
+* Holy M – composition {{small|(14)}}, arrangement {{small|(14)}}, bass {{small|(14)}}, computer programming {{small|(14)}}
+* Kobee – composition {{small|(14)}}, arrangement {{small|(14)}}, guitar {{small|(14)}}, drum {{small|(14)}}, computer programming {{small|(14)}}
+{{div col end}}
+
+'''Technical'''
+{{div col|colwidth=25em}}
+* KayOne Lee – digital editing {{small|(except 4, 7, 9, 11, 12, 14)}}
+* HotSauce – digital editing {{small|(2)}}
+* Lee Hwa-shin – digital editing {{small|(4)}}
+* Jung Yu-ra – digital editing {{small|(9, 12)}}
+* Woo Min-jung – digital editing {{small|(11)}}
+* Lee Sang-yeop – recording {{small|(1, 2, 6, 9, 14)}}
+* Lim Hong-jin – recording {{small|(2, 7, 10)}}
+* Goo Hye-jin – recording {{small|(3, 4, 5, 7, 8, 12, 13)}}
+* Eom Se-hee – recording {{small|(6)}}
+* Hong Ji-sang – recording {{small|(7)}}
+* Park Eun-jung – recording {{small|(7, 9)}}, mixing {{small|(11)}}
+* Bang Chan (3Racha) – recording {{small|(10)}}
+* Choi Hye-jin – recording {{small|(11)}}, mixing {{small|(12)}}
+* Yoon Won-kwon – mixing {{small|(1, 3)}}
+* [[Tony Maserati]] – mixing {{small|(2, 13)}}
+* Master Key – mixing {{small|(4, 6)}}
+* Jay-P Gu – mixing {{small|(5)}}
+* Shin Bong-won – mixing {{small|(7)}}
+* Lee Tae-sub – mixing {{small|(8, 9, 12, 14)}}
+* David K. Younghyun – mix engineering {{small|(2, 13)}}
+* Kang Seo-yeon – mix engineering {{small|(5)}}
+* Kwon Nam-woo – mastering {{small|(except 13)}}
+* [[Chris Gehringer]] – mastering {{small|(13)}}
+* Will Quinnell – mastering assistant {{small|(13)}}
+{{div col end}}
+
+'''Others'''
+{{div col|colwidth=25em}}
+* [[J.Y. Park "The Asiansoul"]] – executive producer
+* Jimmy Jeong – executive producer
+* Bang Jae-yeob – video production, director
+* Jung Min-hee (Mu: Creative) – photographer
+* Kim Chan (Prod) – photographer
+* Jay – hair/makeup director
+* Seo Ji-hye – hair/makeup director
+* Jung Min-ju – hair/makeup director
+* Jeon Ji-won – hair/makeup director
+* Park Jung-ah – style director
+* Lee So-young – style director
+* Ahn Yu-na – style director
+* Hyun Seung-jae (Zesstype) – album logo design
+* Laundry Office – album design
+{{div col end}}
+
+'''Locations'''
+{{div col|colwidth=25em}}
+* [[JYP Entertainment#JYP Publishing|JYP Publishing]] ([[Korea Music Copyright Association|KOMCA]]) – original publishing {{small|(all)}}, sub-publishing {{small|(5, 8)}}
+* 153/Joombas Music Publishing – original publishing {{small|(4)}}
+* Trevor Klaiman Music ([[Broadcast Music, Inc.|BMI]]) – original publishing {{small|(5)}}
+* Kyle M T Music ([[American Society of Composers, Authors and Publishers|ASCAP]]) – original publishing {{small|(5)}}
+* Linus AK Music (ASCAP) – original publishing {{small|(5)}}
+* Petal Rock Publishing (ASCAP) – original publishing {{small|(5)}}
+* Copyright Control – original publishing {{small|(6, 9, 12)}}, sub-publishing {{small|(5)}}
+* EKKO Music Rights Europe (powered by CTGA) – original publishing {{small|(8)}}, sub-publishing {{small|(8)}}
+* Fujipacific Music Korea Inc. – sub-publishing {{small|(5)}}
+* JYPE Studios – recording {{small|(except 10)}}, mixing {{small|(8, 9, 10, 11, 12, 14)}}
+* Jisang's Studio – recording {{small|(7)}}
+* Channie's Room – recording {{small|(10)}}
+* Studio DDeepKick – mixing {{small|(1, 3)}}
+* Chapel Swing Studios ([[Valley Glen, Los Angeles|Valley Glen]]) – mixing {{small|(2, 13)}}
+* 821 Sound – mixing {{small|(4, 6)}}, mastering {{small|(except 13)}}
+* Klang Studio – mixing {{small|(5)}}
+* Glab Studios – mixing {{small|(7)}}
+* [[Sterling Sound]] – mastering {{small|(13)}}
+{{div col end}}
+
+==Charts==
+
+{{col-begin}}
+{{col 2}}
+
+===Weekly charts===
+
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+|+ Chart performance for ''Noeasy''
+! scope="col"| Chart (2021–2022)
+! scope="col"| Peak<br />position
+|-
+{{album chart|Australia|14|artist=Stray Kids|album=Noeasy|rowheader=true|access-date=September 11, 2021|refname=aus}}
+|-
+{{album chart|Austria|12|artist=Stray Kids|album=Noeasy|rowheader=true|access-date=October 6, 2021|refname=au}}
+|-
+{{album chart|Flanders|13|artist=Stray Kids|album=Noeasy|rowheader=true|access-date=September 12, 2021|refname=belfd}}
+|-
+{{album chart|Wallonia|5|artist=Stray Kids|album=Noeasy|rowheader=true|access-date=September 26, 2021|refname=belwl}}
+|-
+! scope="row"| Croatian International Albums ([[Top of the Shops|HDU]])<ref name=cro>{{cite web|url=http://www.top-lista.hr/www/lista-prodaje-strano-4-tjedan-2023/|title=Noeasy - Week 4, 2023|date=30 January 2023 |publisher=[[Top of the Shops|HDU]]|language=hr|access-date=January 31, 2023}}</ref>
+| 3
+|-
+{{album chart|Denmark|3|artist=Stray Kids|album=Noeasy|rowheader=true|access-date=September 1, 2021|refname=da}}
+|-
+{{album chart|Netherlands|18|artist=Stray Kids|album=Noeasy|rowheader=true|access-date=September 10, 2021|refname=nl}}
+|-
+{{album chart|Finland|5|artist=Stray Kids|album=Noeasy|rowheader=true|access-date=August 29, 2021|refname=fi}}
+|-
+! scope="row"| French Physical Albums ([[SNEP]])<ref name=frphysical>{{cite web|url=https://snepmusique.com/les-tops/le-top-de-la-semaine/top-albums/?categorie=Top%20Albums%20Physiques&semaine=16|title=Top Albums Physiques / Semaine du 22 avril 2022|publisher=[[Syndicat National de l'Édition Phonographique]]|access-date=April 28, 2022}}</ref>
+| 63
+|-
+{{album chart|Germany|64|id=484279|artist=Stray Kids|album=Noeasy|rowheader=true|access-date=August 28, 2021|refname=germany}}
+|-
+{{album chart|Hungary|5|year=2021|week=38|rowheader=true|access-date=September 30, 2021|refname=hungary}}
+|-
+{{album chart|Oricon|2|date=2021-09-13|rowheader=true|access-date=September 8, 2021|refname=oricon}}
+|-
+! scope="row"| Japanese Hot Albums (''[[Billboard Japan]]'')<ref name=bbjp>{{cite web|url=http://www.billboard-japan.com/charts/detail?a=hot_albums&year=2021&month=09&day=06|title=Hot Albums [2021/09/01 公開]|website=[[Billboard Japan]]|language=ja|access-date=September 1, 2021}}</ref>
+| 21
+|-
+! scope="row"| Lithuanian Albums ([[AGATA (organization)|AGATA]])<ref name=lithuania>{{cite web|url=https://www.agata.lt/lt/naujienos/34s-2/|title=2021 35-os savaitės klausomiausi (Top 100)|language=lt|publisher=[[AGATA (organization)|AGATA]]|date=September 3, 2021|access-date=September 3, 2021}}</ref>
+| 22
+|-
+{{album chart|Norway|27|artist=Stray Kids|album=Noeasy|rowheader=true|access-date=September 22, 2021|refname=nor}}
+|-
+{{album chart|Poland|6|id=1390|rowheader=true|access-date=September 9, 2021|refname=pol}}
+|-
+! scope="row"| South Korean Albums ([[Gaon Album Chart|Gaon]])<ref>{{cite web |title=Gaon Album Chart – Week 35, 2021  |url=http://www.gaonchart.co.kr/main/section/chart/album.gaon?nationGbn=T&serviceGbn=&targetTime=35&hitYear=2021&termGbn=week |website=[[Gaon Music Chart]] |access-date=September 2, 2021 |language=ko}}</ref>
+| 1
+|-
+{{album chart|Spain|67|artist=Stray Kids|album=Noeasy|rowheader=true|access-date=August 31, 2021|refname=es}}
+|-
+! scope="row"| Swedish Physical Albums ([[Sverigetopplistan]])<ref name=sv>{{cite web|url=https://www.sverigetopplistan.se/chart/234?dspy=2021&dspp=35|title=Veckolista Album Fysiskt, vecka 35|language=sv|publisher=[[Sverigetopplistan]]|access-date=September 4, 2021}}</ref>
+| 5
+|-
+{{album chart|Switzerland|10|artist=Stray Kids|album=Noeasy|rowheader=true|access-date=September 12, 2021|refname=swiss}}
+|-
+{{album chart|UKDigital|26|date=20210827|rowheader=true|access-date=August 28, 2021|refname=ukdl}}
+|-
+{{album chart|BillboardHeatseekers|4|artist=Stray Kids|rowheader=true|access-date=July 16, 2023}}
+|-
+{{album chart|BillboardIndependent|38|artist=Stray Kids|rowheader=true|access-date=July 16, 2023}}
+|-
+{{album chart|BillboardCurrentAlbums|69|artist=Stray Kids|rowheader=true|access-date=July 16, 2023}}
+|-
+{{album chart|BillboardWorld|5|artist=Stray Kids|rowheader=true|access-date=July 16, 2023}}
+|}
+{{col 2}}
+
+===Monthly charts===
+
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+|+ Monthly chart performance for ''Noeasy''
+! scope="col" | Chart (2021)
+! scope="col" | Peak<br />position
+|-
+! scope="row" | Japanese Albums (Oricon)<ref>{{cite web |title=Oricon Top 50 Albums: 2021-09 |url=https://www.oricon.co.jp/rank/ja/m/2021-09/ |publisher=[[Oricon]] |access-date=October 13, 2021 |archive-url=https://web.archive.org/web/20211014012629/https://www.oricon.co.jp/rank/ja/m/2021-09/ |archive-date=October 14, 2021}}</ref>
+| 6
+|-
+! scope="row" | South Korean Albums (Gaon)<ref name=monthly>{{cite web |title=Gaon Album Chart – August 2021  |url=http://gaonchart.co.kr/main/section/chart/album.gaon?nationGbn=T&serviceGbn=&targetTime=08&hitYear=2021&termGbn=month |website=[[Gaon Music Chart]] |access-date=September 9, 2021 |language=ko}}</ref>
+| 1
+|}
+
+===Year-end charts===
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+|+2021 year-end chart performance for ''Noeasy''
+! scope="col" | Chart (2021)
+! scope="col" | Position
+|-
+! scope="row" | Belgian Albums (Ultratop Wallonia)<ref>{{cite web|url=https://www.ultratop.be/fr/annual.asp?year=2021&cat=a|title=Rapports annuels 2021|publisher=Ultratop|access-date=January 4, 2021}}</ref>
+| 165
+|-
+! scope="row" | Hungarian Albums (MAHASZ)<ref>{{cite web |title=Összesített album- és válogatáslemez-lista - eladási darabszám alapján - 2021 |url=https://slagerlistak.hu/archivum/eves-osszesitett-listak/album_db/2021 |publisher=[[Association of Hungarian Record Companies|MAHASZ]] |access-date=February 1, 2022 |language=hu}}</ref>
+| 44
+|-
+! scope="row" | Japanese Albums (Oricon)<ref>{{cite web |title=Oricon Top 100 Albums: 2021 |url=https://www.oricon.co.jp/rank/ja/y/2021/p/6/ |publisher=[[Oricon]] |access-date=December 22, 2021 |archive-url=https://web.archive.org/web/20211222102556/https://www.oricon.co.jp/rank/js/y/2021/p/6/ |archive-date=December 22, 2021}}</ref>
+| 52
+|-
+! scope="row" | South Korean Albums (Gaon)<ref name=yearend>{{cite web |title=Gaon Album Chart – 2021 |url=http://gaonchart.co.kr/main/section/chart/album.gaon?nationGbn=T&serviceGbn=&termGbn=year&hitYear=2021&year_time=3 |website=[[Gaon Music Chart]] |access-date=January 7, 2022 |language=ko}}</ref>
+| 8
+|}
+
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+|+2022 year-end chart performance for ''Noeasy''
+! scope="col" | Chart (2022)
+! scope="col" | Position
+|-
+! scope="row"| Hungarian Albums (MAHASZ)<ref>{{cite web |title=Összesített album- és válogatáslemez-lista - eladási darabszám alapján - 2022 |url=https://slagerlistak.hu/archivum/eves-osszesitett-listak/album_db/2022 |publisher=[[Association of Hungarian Record Companies|MAHASZ]] |access-date=February 3, 2023 |language=hu}}</ref>
+| 21
+|-
+! scope="row"| South Korean Albums (Circle)<ref>{{cite web |title=Circle Album Chart – 2022 |url=https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=2022&hitYear=2022&termGbn=year&yearTime=3 |website=[[Circle Chart]] |access-date=January 13, 2023 |language=ko}}</ref>
+| 56
+|}
+
+{| class="wikitable plainrowheaders" style="text-align:center"
+|+2023 year-end chart performance for ''Noeasy''
+! scope="col"| Chart (2023)
+! scope="col"| Position
+|-
+!scope="row"| Hungarian Albums (MAHASZ)<ref>{{cite web|url=https://slagerlistak.hu/archivum/eves-osszesitett-slagerlistak/album/2023|title=Album Top 100 - digitális és fizikai értékesítés alapján - 2023|publisher=MAHASZ|access-date=January 25, 2024|url-status=live|archive-url=https://web.archive.org/web/20240125132708/https://slagerlistak.hu/archivum/eves-osszesitett-slagerlistak/album/2023|archive-date=January 25, 2024|language=hu}}</ref>
+| 39
+|-
+! scope="row"| South Korean Albums (Circle)<ref>{{cite web|url=https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=2023&hitYear=2023&termGbn=year&yearTime=3|title=Album Chart 2023|website=[[Circle Chart]]|access-date=January 12, 2024}}</ref>
+| 89
+|}
+{{col-end}}
+
+==Certifications and sales==
+{{Certification Table Top|caption=Certifications and sales figures for ''Noeasy''}}
+{{Certification Table Entry|region=Japan|nocert=yes|salesamount=53,300<!--3,217+34,774+9,167+2,550+1,800+736+1,056-->|note=Physical|salesref=<ref>Cumulative physical sales for ''Noeasy'':
+* {{cite web|url=https://www.oricon.co.jp/rank/ja/w/2021-09-06/p/2/|title=週間 アルバムランキング 2021年09月06日付|trans-title=Weekly Albums Chart September 6, 2021|website=Oricon|language=ja|archive-url=https://web.archive.org/web/20210901043702/https://www.oricon.co.jp/rank/ja/w/2021-09-06/p/2/|archive-date=September 1, 2021|access-date=September 1, 2021}}
+* {{cite web|url=https://www.oricon.co.jp/rank/ja/w/2021-09-13/|title=週間 アルバムランキング 2021年09月13日付|trans-title=Weekly Albums Chart September 13, 2021|website=Oricon|language=ja|archive-url=https://web.archive.org/web/20210908040015/https://www.oricon.co.jp/rank/ja/w/2021-09-13/|archive-date=September 8, 2021|access-date=September 8, 2021}}
+* {{cite web|url=https://www.oricon.co.jp/rank/ja/w/2021-09-20/|title=週間 アルバムランキング 2021年09月20日付|trans-title=Weekly Albums Chart September 20, 2021|website=Oricon|language=ja|archive-url=https://web.archive.org/web/20210915024320/https://www.oricon.co.jp/rank/ja/w/2021-09-20/|archive-date=September 15, 2021|access-date=September 15, 2021}}
+* {{cite web|url=https://www.oricon.co.jp/rank/ja/w/2021-09-27/p/3/|title=週間 アルバムランキング 2021年09月27日付|trans-title=Weekly Albums Chart September 27, 2021|website=Oricon|language=ja|archive-url=https://web.archive.org/web/20210922035748/https://www.oricon.co.jp/rank/ja/w/2021-09-27/p/3/|archive-date=September 22, 2021|access-date=September 22, 2021}}
+* {{cite web|url=https://www.oricon.co.jp/rank/ja/w/2021-10-04/p/3/|title=週間 アルバムランキング 2021年10月04日付|trans-title=Weekly Albums Chart October 4, 2021|website=Oricon|language=ja|archive-url=https://web.archive.org/web/20210929042746/https://www.oricon.co.jp/rank/ja/w/2021-10-04/p/3/|archive-date=September 29, 2021|access-date=September 29, 2021}}
+* {{cite web|url=https://www.oricon.co.jp/rank/ja/w/2021-10-18/p/5/|title=週間 アルバムランキング 2021年10月18日付|trans-title=Weekly Albums Chart October 18, 2021|website=Oricon|language=ja|archive-url=https://web.archive.org/web/20211013040058/https://www.oricon.co.jp/rank/ja/w/2021-10-18/p/5/|archive-date=October 13, 2021|access-date=October 13, 2021}}
+* {{cite web|url=https://www.oricon.co.jp/rank/ja/w/2021-10-25/p/4/|title=週間 アルバムランキング 2021年10月25日付|trans-title=Weekly Albums Chart October 25, 2021|website=Oricon|language=ja|archive-url=https://web.archive.org/web/20211020041928/https://www.oricon.co.jp/rank/ja/w/2021-10-25/p/4/|archive-date=October 20, 2021|access-date=October 21, 2021}}
+</ref>}}
+{{Certification Table Entry|region=Japan|nocert=yes|salesamount=869|note=Digital|salesref=<ref>{{cite web|url=https://www.oricon.co.jp/rank/dia/w/2021-09-06/|title=週間 デジタルアルバムランキング 2021年09月06日付|trans-title=Weekly Digital Albums Chart September 6, 2021|website=Oricon|language=ja|archive-url=https://web.archive.org/web/20210901043833/https://www.oricon.co.jp/rank/dia/w/2021-09-06/|archive-date=September 1, 2021|access-date=September 1, 2021}}</ref>}}
+{{Certification Table Entry|region=South Korea|type=album|title=Noeasy|artist=Stray Kids|award=Million|number=2|certyear=2025|salesamount=2,141,372<!--1,303,106+246,937+241,710+130,909+113,384+105,326-->|access-date=October 11, 2025|salesref=<ref>Cumulative sales for ''Noeasy'':
+* {{cite web|url=https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=2021&hitYear=2021&termGbn=year&yearTime=3|title=Circle Album Chart – 2021|website=[[Circle Chart]]|language=ko|access-date=July 7, 2022}}
+* {{cite web|url=https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=2022&hitYear=2022&termGbn=year&yearTime=3|title=Circle Album Chart – 2022|website=Circle Chart|language=ko|access-date=January 13, 2023}}
+* {{cite web|url=https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=2023&hitYear=2023&termGbn=year&yearTime=3|title=Circle Album Chart – 2023|website=Circle Chart|language=ko|access-date=January 12, 2024}}
+* {{cite web|url=https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=12&hitYear=2024&termGbn=month&yearTime=3|title=Circle Album Chart – December 2024|website=Circle Chart|language=ko|access-date=January 9, 2025}}
+* {{cite web|url=https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=12&hitYear=2025&termGbn=month&yearTime=3|title=Circle Album Chart – December 2025|publisher=Circle Chart|language=ko|access-date=January 8, 2026}}
+* {{cite web|url=https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=11&hitYear=2026&termGbn=month&yearTime=3|title=Circle Album Chart – November 2026|website=[[Circle Chart]]|language=ko|access-date=December 11, 2026}}</ref>
+}}
+{{Certification Table Entry|region=United States|nocert=yes|salesamount=16,100<!--1,500+3,400+4,000+3,700+3,500-->|salesref=<ref>US sales figures for ''Noeasy'':
+* {{cite magazine |title=Rolling Stone Top 200 Albums (see #166) |url=https://www.rollingstone.com/charts/albums/2021-08-26/ |magazine=Rolling Stone |access-date=August 31, 2021 |archive-date=2021-08-30 |archive-url=https://web.archive.org/web/20210830184417/https://www.rollingstone.com/charts/albums/2021-08-26/ |url-status=dead }}
+* {{cite magazine |title=Rolling Stone Top 200 Albums (see #117) |url=https://www.rollingstone.com/charts/albums/2021-09-02/ |magazine=Rolling Stone |access-date=September 9, 2021 |archive-date=2021-09-03 |archive-url=https://web.archive.org/web/20210903105602/https://www.rollingstone.com/charts/albums/2021-09-02/ |url-status=dead }}
+* {{cite magazine |title=Rolling Stone Top 200 Albums (see #132) |url=https://www.rollingstone.com/charts/albums/2021-09-09/ |magazine=Rolling Stone |access-date=September 14, 2021 |archive-date=2021-09-08 |archive-url=https://web.archive.org/web/20210908191146/https://www.rollingstone.com/charts/albums/2021-09-09/ |url-status=dead }}
+* {{cite magazine |title=Rolling Stone Top 200 Albums (see #192) |url=https://www.rollingstone.com/charts/albums/2021-09-23/ |magazine=Rolling Stone |access-date=September 26, 2021 |archive-date=2021-09-26 |archive-url=https://web.archive.org/web/20210926060650/https://www.rollingstone.com/charts/albums/2021-09-23/ |url-status=dead }}
+* {{cite magazine |title=Rolling Stone Top 200 Albums (see #197) |url=https://www.rollingstone.com/charts/albums/2021-09-30/ |magazine=Rolling Stone |access-date=October 7, 2021 |archive-date=2021-10-05 |archive-url=https://web.archive.org/web/20211005231306/https://www.rollingstone.com/charts/albums/2021-09-30/ |url-status=dead }}</ref>}}
+{{end}}
+
+==Release history==
+
+{| class="wikitable plainrowheaders"
+|+ Release dates and formats for ''Noeasy''
+! scope="col" | Region
+! scope="col" | Date
+! scope="col" | Format
+! scope="col" | Version
+! scope="col" | Label
+! scope="col" | {{abbr|Ref.|Reference}}
+|-
+! scope="row" | Various
+| rowspan="2" | August 23, 2021
+| {{hlist|[[Music download|Digital download]]|[[Streaming media|streaming]]}}
+| {{n/a}}
+| rowspan="3" | [[JYP Entertainment|JYP]]
+| style="text-align:center" | <ref name=melon>{{cite web |author=Stray Kids |title=NOEASY |url=https://www.melon.com/album/detail.htm?albumId=10688668 |access-date=August 23, 2021 |date=August 23, 2021 |via=[[Melon (online music service)|Melon]]}}</ref><ref>Citation for various digital release formats of ''Noeasy''
+* {{cite web |title=NOEASY |url=https://music.apple.com/us/album/noeasy/1580730403 |access-date=August 23, 2021 |date=August 23, 2021 |via=[[Apple Music]] |archive-date=August 23, 2021 |archive-url=https://web.archive.org/web/20210823094212/https://music.apple.com/us/album/noeasy/1580730403 |url-status=dead }}
+* {{cite web |title=NOEASY |url=https://open.spotify.com/album/2CJBaCutKdBiFrWmdzioPS |access-date=August 23, 2021 |date=August 23, 2021 |via=[[Spotify]] }}
+* {{cite web |title=NOEASY |url=https://listen.tidal.com/album/193972184 |access-date=August 23, 2021 |date=August 23, 2021 |via=[[Tidal (service)|Tidal]] }}</ref>
+|-
+! scope="row" rowspan="2" | South Korea
+| rowspan="2" | [[Compact disc|CD]]
+| {{hlist|Limited|standard}}
+| style="text-align:center" | <ref name=limited/><ref name=standard/>
+|-
+| August 30, 2021
+| [[Jewel case]]
+| style="text-align:center" | <ref name=jewelcase>{{cite web |title=Stray Kids(스트레이 키즈) <NOEASY> JEWEL CASE VER. ALBUM PREVIEW |url=https://straykids.jype.com/Default/NoticeView?AnSeq=2945 |website=Stray Kids Official Website |publisher=JYP Entertainment |access-date=August 24, 2021 |date=August 24, 2021}}</ref>
+|}
+
+==See also==
+
+* [[List of best-selling albums in South Korea]]
+* [[List of Gaon Album Chart number ones of 2021]]
+
+==Footnotes==
+{{notelist}}
+
+==References==
+{{reflist}}
+
+{{Stray Kids}}
+
+{{Authority control}}
+
+[[Category:2021 albums]]
+[[Category:JYP Entertainment albums]]
+[[Category:2020s Korean-language albums]]
+[[Category:Stray Kids albums]]
+[[Category:Rock albums by South Korean artists]]
+[[Category:Contemporary R&B albums by South Korean artists]]

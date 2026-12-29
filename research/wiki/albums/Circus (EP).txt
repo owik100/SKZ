@@ -1,0 +1,319 @@
+{{distinguish|The Circus (EP)}}
+{{Use mdy dates|date=February 2023}}
+{{Infobox album
+| name         = Circus
+| type         = EP
+| artist       = [[Stray Kids]]
+| cover        = Stray Kids - Circus (Regular).jpeg
+| alt          = 
+| caption      = Regular and digital cover
+| released     = June 22, 2022
+| recorded     = 
+| studio       = 
+* [[JYP Entertainment|JYPE]] (Seoul)
+* Channie's "Room" (Seoul)
+* Jisang's (Seoul)
+| genre        = 
+* [[Hip-hop]]
+* [[Trap music|trap]]
+* [[Rock music|rock]]
+* [[Pop music|pop]]
+| length       = 19:11
+| language     = {{hlist|Japanese|English}}
+| label        = [[Epic Records Japan|Epic Japan]]
+| producer     = 
+* [[3Racha]]
+* Chan's
+* Darm
+* [[DallasK]]
+* Earattack
+* Hong Ji-sang
+* Jun2
+* Millionboy
+* Versachoi
+| prev_title   = [[Oddinary]]
+| prev_year    = 2022
+| next_title   = [[Maxident]]
+| next_year    = 2022
+| misc         = {{Singles
+ | name        = Circus
+ | type        = EP
+ | single1     = [[Maniac (Stray Kids song)|Maniac (Japanese ver.)]]
+ | single1date = May 18, 2022
+ | single2     = [[Your Eyes (Stray Kids song)|Your Eyes]]
+ | single2date = June 1, 2022
+ | single3     = [[Circus (Stray Kids song)|Circus]]
+ | single3date = June 10, 2022
+}}
+}}
+
+'''''Circus''''' is the second Japanese-language extended play (EP) ({{tooltip|tenth overall|When combined with Korean-language EP, pre-debut EP, and special EP}}) by South Korean boy band [[Stray Kids]]. It was released on June 22, 2022, through [[Epic Records Japan]]. Centered on a [[circus]] concept with [[hip-hop]], [[Trap music|trap]], [[Rock music|rock]], and [[Pop music|pop]] elements, the EP consists of six tracks, preceded by the Japanese version of "[[Maniac (Stray Kids song)|Maniac]]", "[[Your Eyes (Stray Kids song)|Your Eyes]]", and the [[Circus (Stray Kids song)|title track]]. Commercially, ''Circus'' debuted at number two on the [[Oricon Albums Chart]], and atop ''[[Billboard Japan]]'' Hot Albums, and was certified platinum by [[Recording Industry Association of Japan]] (RIAJ), surpassing 250,000 copies.
+
+==Background and release==
+
+On April 4, 2022, two weeks after the group's sixth Korean extended play (EP) ''[[Oddinary]]'' release, Stray Kids announced their second Japanese EP, scheduled for release on June 22, after their first Japan leg of their [[Maniac World Tour]] ends.<ref name=announcement>{{cite news |title=Stray Kids、来日する6月に日本2ndミニアルバムをリリース |trans-title=Stray Kids Will Release Japan 2nd Mini Album in June When They Come to Japan |url=https://natalie.mu/music/news/472538 |access-date=May 16, 2022 |work=[[Music Natalie]] |date=April 4, 2022 |language=ja}}</ref> Pre-orders for the EP began on the same date, coming in four editions on CD–limited A, limited B, regular, and FC. The limited A edition additionally includes DVD, while the limited B SpecialZine.<ref>{{cite web |title=Stray Kids、2022年6月22日(水)に待望のJAPAN 2nd Mini Albumのリリースが決定！ |trans-title=Stray Kids Will Release the Long-Awaited Japan 2nd Mini Album on June 22, 2022 (Wed)!|url=https://www.straykidsjapan.com/info/archive/?539709 |website=Stray Kids Japan Official Website |access-date=May 16, 2022 |language=ja |date=April 4, 2022}}</ref> In a ''[[:ja:ぴあ|Pia Music Complex]]'' magazine interview on April 21, Bang Chan stated that the EP will give the group's "refreshing power" and "blow away all the heat of summer", while Changbin said that they will show both "unique" and "different" side of the EP.<ref>{{cite magazine |title=6月22日発売のJAPAN 2nd Mini Albumに寄せて、Stray Kidsメンバーからコメントが到着！ |trans-title=Comments from Stray Kids members have arrived for the JAPAN 2nd Mini Album released on June 22! |url=https://lp.p.pia.jp/article/series/202961/227233/index.html |access-date=May 16, 2022 |magazine=Pia |date=April 21, 2022 |language=ja}}</ref>
+
+From May 12 to 16, Stray Kids posted individual and group teaser images, depicting a concept of [[circus]].<ref>{{cite web |title=Stray Kids、JAPAN 2nd Mini Albumのビジュアル解禁スケジュールが公開! |trans-title=Stray Kids, JAPAN 2nd Mini Album Schedule Release! |url=https://www.straykidsjapan.com/info/archive/?540926 |work=Stray Kids Japan Official Website |publisher=Epic JYP |access-date=May 16, 2022 |language=ja |date=May 12, 2022}}</ref><ref name=hp>{{cite news |last1=Park |first1=Seo-yeon |title=스트레이 키즈, 6월 22일 日 새 앨범 'CIRCUS' 발매..현지 인기몰이 예고 |trans-title=Stray Kids, New Japan Album 'CIRCUS' Release on June 22…Local Popularity Forecast |url=http://www.heraldpop.com/view.php?ud=202205161302396552374_1 |access-date=May 16, 2022 |work=[[Herald Pop]] |date=May 16, 2022 |language=ko}}</ref> On May 16, the EP's title was revealed, named ''Circus'', alongside the cover artworks for each edition, and the track listing, containing three new tracks, and the Japanese versions of "Venom" and "[[Maniac (Stray Kids song)|Maniac]]" from ''Oddinary'' (2022), and "Silent Cry" from ''[[Noeasy]]'' (2021). Additionally, the limited A edition includes the music video of the previous-release single "[[Scars (Stray Kids song)|Scars]]", and its behind-the-scene.<ref name=oriconcircus>{{cite news |title=Stray Kids、日本2ndミニアルバム名は『CIRCUS』 アートワーク&収録曲一挙公開 |trans-title=Stray Kids, Japan 2nd Mini-Album title is "CIRCUS", Artwork & Recorded Songs Released at Once |url=https://www.oricon.co.jp/news/2234902/full/ |access-date=May 16, 2022 |work=[[Oricon]] |date=May 16, 2022 |language=ja}}</ref><ref name=hp/><ref>{{cite news |last1=Yang |first1=Haley |title=Stray Kids to drop new EP 'Circus' in Japan on June 22 |url=https://www.koreajoongangdaily.com/entertainment/stray-kids-to-drop-new-ep-circus-in-japan-on-june-22/10406420 |access-date=May 16, 2022 |work=[[Korea JoongAng Daily]] |date=May 16, 2022}}</ref> The EP was preceded by three single: "Maniac (Japanese ver.)", released on May 18,<ref>{{cite news |title=Stray Kids、中毒性の強い「MANIAC -Japanese ver.-」先行配信スタート |trans-title=Stray Kids Launches Pre-Release of Highly Addictive "MANIAC -Japanese ver.-" |url=https://www.billboard-japan.com/d_news/detail/112252/2 |access-date=May 18, 2022 |work=[[Billboard Japan]] |date=May 18, 2022 |language=ja}}</ref> "[[Your Eyes (Stray Kids song)|Your Eyes]]" on June 1,<ref name=yemv>{{cite news |title=Stray Kids 恋人目線で描く、バーチャルデートMV「Your Eyes」を公開 |trans-title=Stray Kids Released Virtual Date MV "Your Eyes", Drawn from a Lover's Perspective |url=https://spice.eplus.jp/articles/303546 |access-date=June 1, 2022 |work=Spice |date=June 1, 2022 |language=ja}}</ref> and the [[Circus (Stray Kids song)|title track]] on June 10.<ref name=circuspre>{{cite web |title=Stray Kids、「CIRCUS」の先行配信＆Music Videoの公開がスタート! |trans-title=Stray Kids Pre-Delivered "CIRCUS" from the Mini Album "CIRCUS" & Released MV |url=https://www.thefirsttimes.jp/news/0000133765/ |website=The First Time |access-date=June 10, 2022 |language=ja |date=June 10, 2022}}</ref> The latter two were released alongside their accompanying music videos.<ref name=yemv/><ref name=circuspre/>
+
+==Music and lyrics==
+
+''Circus'' is nineteen minutes and eleven seconds long, consisting of six tracks.<ref name=oriconcircus/> It opens with the title track, "[[Circus (Stray Kids song)|Circus]]", a [[hip-hop]]-dance track centered on the circus theme, featuring "vaulting" [[Plucked string instrument|pluck]] bass, "addictive" vocal chops, and "solid" drums, which make sounds like elephant footsteps in the circus".<ref name=circuspre/> It is followed by the second track "Fairytale", based on the theme "the ideal love of the world is all like a fairy tale".<ref name=melon/> The final track, "Your Eyes", is a [[sentimental ballad|ballad]] love song driven by piano about the lover's gaze with the feeling of anxiousness sometimes but still wishing to be happy in the relationship.<ref name=yemv/>
+
+==Promotion==
+
+To promote ''Circus'', Stray Kids appeared on the covers and gave interviews for the July–October 2022 issue of Japanese magazines ''[[CanCam]]''.<ref>{{cite news |title=Stray Kids「CanCam」初表紙 メンバーの中で一番"理想の恋人"イメージが強いのは? |trans-title=Stray Kids "CanCam" First Cover, What Is the Strongest Image of "Ideal Lover" Among the Members? |url=https://mdpr.jp/k-enta/detail/3150361 |access-date=May 16, 2022 |work=Modelpress |date=May 13, 2022 |language=ja}}</ref> ''[[:ja:Mini (雑誌)|Mini]]'',<ref>{{cite news |title=Stray Kidsを盛りだくさんに撮り下ろし 『mini』2パターン表紙&付録も超充実 |trans-title=A Lot of Stray Kids Are Taken Down "mini" 2 Pattern Cover & Appendix Is Also Super Fulfilling |url=https://www.oricon.co.jp/news/2235883/ |access-date=May 24, 2022 |work=[[Oricon]] |date=May 24, 2022 |language=ja}}</ref> ''[[:ja:日経エンタテインメント!|Nikkei Entertainment!]]'',<ref>{{cite news |title=Stray Kids、デビューから現在までの歩みに迫る BE:FIRST・RYOKIらが"推す理由"も |trans-title=Stray Kids, "Reason to Recommend" by BE:FIRST ・ RYOKI, Who Approaching the Steps from Debut to the Present |url=https://mdpr.jp/k-enta/detail/3172866 |access-date=May 26, 2022 |work=Modelpress |date=May 26, 2022 |language=ja}}</ref> ''Pia Music Complex'',<ref>{{cite magazine |title=Stray Kidsが6月21日発売のPMCに登場。来日目前! 必ずスーツケースに入れるものは? |trans-title=Stray Kids will appear at PMC on June 21. Immediately Before Coming to Japan! What Should I Put in My Suitcase? |url=https://lp.p.pia.jp/article/series/202961/232993/index.html |access-date=June 9, 2022 |magazine=Pia |date=June 9, 2022 |language=ja}}</ref><ref>{{cite news |title=Stray Kids日本の音楽誌初の対面取材&撮影。『PMC Vol.24』 7月28日（木）発売決定。表紙ビジュアル解禁！ 読者アンケート募集も！ |trans-title=Stray Kids' First Face-to-Face Interview and Shooting for a Japanese Music Magazine. "PMC Vol.24" Will Be released on Thursday, July 28. Cover Visual Was Unveiled! Recruitment of Reader Questionnaires! |url=https://lp.p.pia.jp/article/series/202961/236458/index.html |access-date=July 8, 2022 |work=Pia |date=July 8, 2022 |language=ja}}</ref> ''[[Vivi (magazine)|Vivi]]'',<ref>{{cite news |title=Stray Kids、7月23日発売「ViVi」9月号の特別版表紙に初登場！対談やユニットトークも |trans-title=Stray Kids First Appearance on the Special Edition Cover of the September Issue of "ViVi", Released on July 23! Dialogues and Unit Talks |url=https://news.kstyle.com/article.ksn?articleNo=2197302 |access-date=July 18, 2022 |work=Kstyle |date=July 16, 2022 |language=ja}}</ref> ''[[:ja:smart (雑誌)|Smart]]'',<ref>{{cite news |title=Stray Kidsファン(STAY)必読! "スキズ大特集号"のsmart10月号がすごい |trans-title=Stray Kids Fans (STAY) Must Read! Smart October Issue of "SKZ Special Issue" Is Amazing |url=https://smartmag.jp/archives/14735/ |access-date=August 20, 2022 |work=Smart |date=August 20, 2022 |language=ja}}</ref> and ''[[Rolling Stone Japan]]'' (only interview).<ref>{{cite magazine |title=矢沢永吉と今市隆二のW表紙、RSJ次号でフジロック・サマソニ大特集 |trans-title=Eikichi Yazawa and Ryuji Imaichi's W cover, Fuji Rock Summer Sonic special feature in the next issue of RSJ |url=https://rollingstonejapan.com/articles/detail/37815 |access-date=June 22, 2022 |magazine=[[Rolling Stone Japan]] |date=June 16, 2022 |language=ja}}</ref> The group appeared for televised interview at ''[[:ja:Venue101|Venue101]]'' on May 12,<ref>{{cite tweet |author=Venue101 |user=nhk_venue101 |number=1524585157017190400 |date=May 12, 2022 |title=📢今週土曜23:00～ #Venue101 生放送 / Stray Kids VTR出演決定👏 |language=ja |access-date=May 28, 2022}}</ref> as well as the five-hour-special ''Kami Oto: Kamigata Otomatsuri'' on May 28,<ref>{{cite news |title=5時間生放送「カミオト」にJO1、BE:FIRST、なにわ男子、SCANDAL、BiSH、岡崎体育ら |trans-title=JO1, BE:FIRST, Naniwa Danshi, SCANDAL, BiSH, Taiiku Okazaki, etc. on the 5-Hour Live Broadcast "Kami Oto" |url=https://natalie.mu/music/news/477560 |access-date=May 16, 2022 |work=[[Music Natalie]] |date=May 14, 2022 |language=ja}}</ref> ''[[:ja:THE TIME,|The Time]]'' on June 21,<ref>{{cite tweet |author=TBS "THE TIME." |user=THETIME_TBS |number=1538831527957565441 |date=June 20, 2022 |title=📢明日のエンタメ情報📺 // JAPAN 2nd Mini Album 『 #CIRCUS 』をリリース / Stray Kidsにインタビュー🐥🎤 // 曲の注目ポイントとは一体⁉️ / また 雨の日に聴きたい一曲って?👀 |language=ja |access-date=June 22, 2022}}</ref> ''[[Mezamashi TV]]'' on June 23,<ref>{{cite news |author1=Mezamashi TV |author1-link=Mezamashi TV |title=Stray Kidsぶっちゃけトーク「メンバーの中で彼氏にするなら？」【めざまし未公開インタビュー】 |trans-title=Stray Kids Frank Talk "If You Want to Be a Boyfriend Among the Members?" [Mezamashi Undisclosed Interview] |url=https://www.fujitv-view.jp/article/post-603871/ |access-date=August 11, 2022 |work=[[Fuji TV|FujiTV-View]] |date=July 10, 2022 |language=ja}}</ref> and ''[[:ja:アサデス。|Asadesu]]'' on June 29.<ref>{{cite tweet |author=Asadesu |user=asadesu0600 |number=1541716490902470657 |date=June 28, 2022 |title=6月29日(水)① // ▽#StrayKids / #スキズ からメッセージが届きました✨ / アサデスポーズもばっちりです🙋‍♂️ |language=ja |access-date=June 29, 2022}}</ref> [[FamilyMart]], [[HEP Five]], and [[FuRyu]] partnered with Stray Kids for several campaigns to commemorate the release of ''Circus'' in June.<ref>{{cite web |title=Stray Kids、JAPAN 2nd Mini Album『CIRCUS』発売記念 「Stray Kids×ファミマ」キャンペーン開催決定！ |trans-title=Stray Kids, JAPAN 2nd Mini Album "CIRCUS" Release Commemoration "Stray Kids x FamilyMart" Campaign Will Be Held! |url=https://www.straykidsjapan.com/info/archive/?541654 |website=Stray Kids Japan Official Website |publisher=Epic JYP |access-date=June 3, 2022 |language=ja |date=June 3, 2022}}</ref><ref>{{cite news |title=Stray Kids、大阪・梅田"HEP FIVE"をジャック |url=https://www.barks.jp/news/?id=1000220631 |access-date=June 7, 2022 |work=Barks |date=June 7, 2022 |language=ja}}</ref><ref>{{cite news |author1=FuRyu |author1-link=FuRyu |title=今話題のボーイズグループ「Stray Kids(ストレイキッズ)」をフリューが初プライズ化！"推し活"アイテムや豪華キャンペーンを6月から3か月連続で展開 |trans-title=Flue will be the first to give the popular boy group Stray Kids! Starting in June, we will launch promotional items and luxurious campaigns for three consecutive months |url=https://prtimes.jp/main/html/rd/p/000001760.000005167.html |access-date=June 23, 2022 |work=PR Times |date=June 23, 2022 |language=ja}}</ref>
+
+Stray Kids gave the debut performance of "Circus" at the first [[Kobe]] show of the Maniac World Tour in Japan on June 11.<ref>{{cite news |title=Stray Kids、2年7ヵ月ぶり来日公演に感激「本当に幸せ」世界初披露の楽曲も |trans-title=Stray Kids Was Thrilled to be Performing in Japan for the First Time in 2 Years and 7 Months |url=https://mdpr.jp/k-enta/detail/3201002 |access-date=June 12, 2022 |work=Modelpress |date=June 12, 2022 |language=ja}}</ref> On the same day, they performed "Maniac (Japanese ver.)" at ''Venue 101'', broadcast from [[World Memorial Hall]], where they held the concert.<ref>{{cite news |title=SEVENTEEN、Stray Kids、NCT DREAM、今夜放送「Venue101」出演を控え日本語でメッセージ！神戸から生出演も (動画あり) |trans-title=SEVENTEEN, Stray Kids, and NCT DREAM send Messages in Japanese Ahead of the Appearance of Tonight's Broadcast "Venue 101"! Live Appearance from Kobe (with video) |url=https://news.kstyle.com/article.ksn?articleNo=2194828 |access-date=June 11, 2022 |work=Kstyle |date=June 11, 2022 |language=ja}}</ref> The group appeared on the morning show ''[[:ja:スッキリ (テレビ番組)|Sukkiri]]'' on June 14, to perform "Circus".<ref>{{cite news |title=Stray Kids「スッキリ」で流暢な日本語トークを披露！新曲「CIRCUS」の生パフォーマンスも…ウエンツ瑛士との記念ショットを公開 |trans-title=Stray Kids Show Off their Fluent Japanese Talk at "Sukkiri"! Live Performance of the New Song "CIRCUS"…Showing a Commemorative Shot with Eiji Wentz |url=https://news.kstyle.com/article.ksn?articleNo=2194995 |access-date=June 14, 2022 |work=Kstyle |date=June 14, 2022 |language=ja}}</ref> Following the EP release, Stray Kids held the pre-recorded livestream event to introduced the EP via YouTube, [[TikTok]], and [[Abema]].<ref>{{cite news |title=Stray Kids、トーク／CD開封／MVリアクションなど実施の番組配信 |trans-title=Stray Kids, Talk/CD Review/MV Reaction, etc. Program Distribution |url=https://www.billboard-japan.com/d_news/detail/113584/2 |access-date=June 22, 2022 |work=[[Billboard Japan]] |date=June 22, 2022 |language=ja}}</ref> The group performed "Circus", along with "Back Door", at ''[[:ja:バズリズム|Buzz Rhythm 02]]'' on July 9,<ref>{{cite news |title=「バズリズム02」トークにStray Kids初登場！ バンチャンの部屋はきれいすぎて「何もありません」 |trans-title=Stray Kids First Appearance in "Buzz Rhythm 02" Talk! Bang Chan's Room Is Too Clean and "Nothing"  |url=https://natalie.mu/music/news/484715 |access-date=July 8, 2022 |work=[[Music Natalie]] |date=July 8, 2022 |language=ja}}</ref> and the two-hour special ''[[Music Station]]'' on August 5.<ref>{{cite news |title=「Mステ」2時間SPにNiziU、ジャニーズWEST、King Gnu、スキズ、大黒摩季、ポルノら |trans-title=NiziU, Johnny's WEST, King Gnu, Stray Kids, Maki Oguro, Porno Graffitti, etc. in "Music Station" 2 Hours SP |url=https://natalie.mu/music/news/487548 |access-date=July 30, 2022 |work=[[Music Natalie]] |date=July 29, 2022 |language=ja}}</ref>
+
+==Commercial performance==
+
+According to [[Oricon]], ''Circus'' has sold 97,804 copies on June 21, 2022, the [[wikt:フライングゲット|flying get]] date.<ref>{{cite news |title=Stray Kids、日本2ndミニアルバムでオリコンチャートのトップに！日本での存在感ますます上昇中 |trans-title=Stray Kids Topped the Oricon Charts with Their Japan 2nd Mini Album! Japan's Presence Is Increasing |url=https://sportsseoulweb.jp/star_topic/id=53107 |access-date=June 23, 2022 |work=Sportsseoul |date=June 23, 2022 |language=ja}}</ref><ref>{{cite news |last1=Lee |first1=Sung-mi |title=스트레이 키즈, 日 미니 2집 'CIRCUS' 오리콘 일간 앨범 차트 1위 '뜨거운 인기' |trans-title=Stray Kids Topped the Oricon Daily Albums Chart with their Japan 2nd Mini Album 'CIRCUS' 'Hot Popularity' |url=http://enter.etoday.co.kr/view/news_view.php?varAtcId=227010 |access-date=June 23, 2022 |work=BizEnter |date=June 23, 2022 |language=ko}}</ref> The EP entered [[Oricon Albums Chart]] at number two with 131,921 CD copies in its first week, behind only [[Tatsuro Yamashita]]'s 2022 album ''[[Softly (Tatsuro Yamashita album)|Softly]]''.<ref>{{cite news |author1=imdkm |title=山下達郎、11年ぶりオリジナルアルバムがチャート首位 現在とこれからに思いを馳せたくなる"現役"の一作 |trans-title=Tatsuro Yamashita First Original Album in 11 Years Topped the Chart, An "Active" Work That Makes You Want to Think About the Present and Future |url=https://realsound.jp/2022/07/post-1067721.html |access-date=July 2, 2022 |work=Real Sound |date=July 2, 2022 |language=ja}}</ref> It also debuted at number one on the ''[[Billboard Japan]]'' Hot Albums,<ref>{{cite news |title=【ビルボード】Stray Kids『CIRCUS』が総合アルバム首位 山下達郎／二宮和也が続く |trans-title=[Billboard] Stray Kids "CIRCUS" Is the Leader of Combined Albums, followed by Tatsuro Yamashita / Kazunari Ninomiya |url=https://www.billboard-japan.com/d_news/detail/113816/2 |access-date=June 29, 2022 |work=[[Billboard Japan]] |date=June 29, 2022 |language=ja}}</ref> selling 198,239 physical copies (number one on the Top Album Sales),<ref>{{cite news |title=【ビルボード】Stray Kids『CIRCUS』が初週19万枚を売り上げてアルバム・セールス首位 |trans-title=[Billboard] Stray Kids "CIRCUS" Sold 190,000 Copies in the First Week and Became the Top Album Sales |url=https://www.billboard-japan.com/d_news/detail/113735/2 |access-date=June 27, 2022 |work=[[Billboard Japan]] |date=June 27, 2022 |language=ja}}</ref> and 986 downloads (number eight on the Download Chart) on the first week.<ref>{{cite news |title=【ビルボード】二宮和也による初のカバーアルバム『〇〇と二宮と』がDLアルバム首位 |trans-title=Kazunari Ninomiya's First Cover Album "○○ and Ninomiya and" Tops the DL Albums |url=https://www.billboard-japan.com/d_news/detail/113810/2 |access-date=June 29, 2022 |work=[[Billboard Japan]] |date=June 29, 2022 |language=ja}}</ref> The album also charted on the [[Australian Recording Industry Association|ARIA]] Physical Albums at number 12,<ref name=aus/> and the Croatian [[Top of the Shops|HDU]] International Albums at number 28.<ref name=cro/>
+
+==Track listing==
+
+{{Track listing
+| headline      = ''Circus'' track listing
+| extra_column  = Arrangement
+
+| title_width   = 25%
+| lyrics_width  = 25%
+| music_width   = 25%
+| extra_width   = 25%
+
+| title1        = [[Circus (Stray Kids song)|Circus]]
+| lyrics1       = {{hlist|Bang Chan ([[3Racha]])|Changbin (3Racha)|Han (3Racha)|[[KM-Markit]]}}
+| music1        = {{hlist|Bang Chan|Changbin|Han|Earattack|Chan's|Darm}}
+| extra1        = {{hlist|Bang Chan|Earattack|Chan's|Darm}}
+| length1       = 3:14
+
+| title2        = Fairytale
+| lyrics2       = {{hlist|Han|KM-Markit}}
+| music2        = {{hlist|Han|Millionboy}}
+| extra2        = {{hlist|Millionboy|Bang Chan}}
+| length2       = 2:52
+
+| title3        = Venom
+| note3         = {{lang|ja|蜘蛛の糸}}; Japanese version
+| lyrics3       = {{hlist|Bang Chan|Changbin|Han|Yohei}}
+| music3        = {{hlist|Bang Chan|Changbin|Han|[[DallasK]]}}
+| extra3        = {{hlist|DallasK|Bang Chan}}
+| length3       = 3:15
+
+| title4        = [[Maniac (Stray Kids song)|Maniac]]
+| note4         = Japanese version
+| lyrics4       = {{hlist|Bang Chan|Changbin|Han|KM-Markit}}
+| music4        = {{hlist|Bang Chan|Changbin|Han|Versachoi}}
+| extra4        = {{hlist|Versachoi|Bang Chan}}
+| length4       = 3:03
+
+| title5        = Silent Cry
+| note5         = Japanese version
+| lyrics5       = {{hlist|Bang Chan|Changbin|Han|KM-Markit}}
+| music5        = {{hlist|Bang Chan|Changbin|Han|Hong Ji-sang}}
+| extra5        = Hong Ji-sang
+| length5       = 3:31
+
+| title6        = [[Your Eyes (Stray Kids song)|Your Eyes]]
+| note6         = 
+| lyrics6       = {{hlist|Bang Chan|Changbin|KM-Markit}}
+| music6        = {{hlist|Bang Chan|Changbin|Jun2}}
+| extra6        = {{hlist|Jun2}}
+| length6       = 3:16
+
+| total_length  = 19:11
+
+}}
+
+{{Track listing
+| headline      = Limited A {{nobold|– DVD}}
+| extra_column  = Director(s)
+
+| title1        = Jacket shooting making movie
+| length1       = 8:19
+
+| title2        = Jacket shooting making movie
+| note2         = relay cam version
+| length2       = 8:26
+
+| title3        = [[Scars (Stray Kids song)|Scars]]
+| note3         = music video
+| extra3        = Bang Jae-yeob
+| length3       = 3:49
+
+| title4        = Scars
+| note4         = music video making movie
+| length4       = 6:26
+
+| total_length  = 27:00
+}}
+
+'''Notes'''
+* The Japanese title of track 3 "{{lang|ja|蜘蛛の糸}}" (''Kumo no Ito'') means a [[spider web|spider's thread]].
+
+==Credits and personnel==
+
+'''Musicians'''
+{{div col}}
+* [[Stray Kids]] – vocals, background vocals
+** Bang Chan ([[3Racha]]) – lyrics {{small|(except 2)}}, composition {{small|(except 2)}}, arrangement {{small|(except 5, 6)}}, all instruments {{small|(1, 3, 6)}}, [[Programming (music)|computer programming]] {{small|(1, 3, 6)}}, vocal directing {{small|(except 2, 5)}}
+** Changbin (3Racha) – lyrics {{small|(except 2)}}, composition {{small|(except 2)}}, vocal directing {{small|(except 2, 5)}}
+** Han (3Racha) – lyrics {{small|(except 6)}}, composition {{small|(except 6)}}, vocal directing {{small|(except 5)}}
+* [[KM-Markit]] – Japanese lyrics {{small|(except 3)}}
+* Yohei – Japanese lyrics {{small|(3)}}
+* Earattack – background vocals {{small|(1)}}, composition {{small|(1)}}, arrangement {{small|(1)}}, all instruments {{small|(1)}}, computer programming {{small|(1)}}, vocal directing {{small|(1)}}
+* Chan's – composition {{small|(1)}}, arrangement {{small|(1)}}, all instruments {{small|(1)}}, computer programming {{small|(1)}}
+* Darm – composition {{small|(1)}}, arrangement {{small|(1)}}, all instruments {{small|(1)}}, computer programming {{small|(1)}}
+* Millionboy – composition {{small|(2)}}, arrangement {{small|(2)}}, all instruments {{small|(2)}}, computer programming {{small|(2)}}, vocal directing {{small|(2)}}
+* [[DallasK]] – composition {{small|(3)}}, arrangement {{small|(3)}}, all instruments {{small|(3)}}, computer programming {{small|(3)}}
+* Versachoi – composition {{small|(4)}}, arrangement {{small|(4)}}, all instruments {{small|(4)}}, computer programming {{small|(4)}}
+* Hong Ji-sang – composition {{small|(5)}}, arrangement {{small|(5)}}, all instruments {{small|(5)}}, electric guitar {{small|(5)}}, bass {{small|(5)}}, keyboards {{small|(5)}}, computer programming {{small|(5)}}, vocal directing {{small|(5)}}
+* Jun2 – composition {{small|(6)}}, arrangement {{small|(6)}}, all instruments {{small|(6)}}, vocal directing {{small|(6)}}
+{{div col end}}
+'''Technical'''
+{{div col}}
+* Goo Hye-jin – [[Sound recording and reproduction|recording]] {{small|(except 2, 6)}}
+* Park Eun-jung – recording {{small|(2, 5)}}
+* Bang Chan (3Racha) – recording {{small|(4)}}, [[digital editing]] {{small|(3, 6)}}
+* Lim Hong-jin – recording {{small|(5)}}, [[Audio mixing (recorded music)|mixing]] {{small|(3, 6)}}
+* Eom Se-hee – recording {{small|(5)}}
+* Hong Ji-sang – recording {{small|(5)}}, digital editing {{small|(5)}}
+* Lee Sang-yeop – recording {{small|(6)}}
+* Lee Kyeong-won – digital editing {{small|(1, 3, 4)}}
+* Park Nam-jun – digital editing {{small|(2)}}, mixing assistant {{small|(2, 5)}}
+* Lee Tae-sub – mixing {{small|(1)}}
+* Shin Bong-won – mixing {{small|(2, 5)}}
+* [[Manny Marroquin]] – mixing {{small|(4)}}
+* Kwon Nam-woo – [[Mastering (audio)|mastering]] {{small|(except 4)}}
+* Dave Kutch – mastering {{small|(4)}}
+{{div col end}}
+'''Locations'''
+{{div col}}
+* [[Sony Music Entertainment Japan|Sony Music Publishing (Japan) Inc.]] – [[Music publisher|publishing]]
+* [[JYP Entertainment|JYP Publishing]] ([[KOMCA]]) – publishing
+* Music Cube Inc. – publishing {{small|(1)}}
+* [[Cube Entertainment|Cube Entertainment Inc.]] – publishing {{small|(1)}}
+* Fujipacific Music Korea Inc. – publishing {{small|(1)}}
+* [[Prescription Songs]] ([[American Society of Composers, Authors and Publishers|ASCAP]]) – publishing {{small|(3)}}
+* [[JYP Entertainment|JYPE Studios]] – recording, mixing {{small|(1, 3, 6)}}
+* Channie's "Room" – recording {{small|(4)}}
+* Jisang's Studio – recording {{small|(5)}}
+* KayOne Sounds – digital editing {{small|(1, 3, 4)}}
+* Glab Studio – digital editing {{small|(2)}}, mixing {{small|(2, 5)}}
+* [[Larrabee Studios]] – mixing {{small|(4)}}
+* 821 Sound Mastering – mastering {{small|(except 4)}}
+* The Mastering Palace – mastering {{small|(4)}}
+{{div col end}}
+
+==Charts==
+{{col-begin}}
+{{col 2}}
+
+===Weekly charts===
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+|+ Weekly chart performance for ''Circus''
+! scope="col"| Chart (2022)
+! scope="col"| Peak<br />position
+|-
+! scope="row"| Australian Physical Albums ([[ARIA Charts|ARIA]])<ref name=aus>{{cite magazine|title=The ARIA Report: Week Commencing 11 July 2022|magazine=The ARIA Report|publisher=[[Australian Recording Industry Association]]|issue=1688|page=7|date=July 11, 2022}}</ref>
+| 12
+|-
+! scope="row"| Croatian International Albums ([[Top of the Shops|HDU]])<ref name=cro>{{cite web|url=http://www.top-lista.hr/www/lista-prodaje-strano-31-tjedan-2022/|title=Circus – Week 31, 2022|publisher=[[Top of the Shops|HDU]]|language=hr|access-date=August 10, 2022}}</ref>
+| 28
+|-
+{{album chart|Oricon|2|date=2022-07-04|rowheader=true|access-date=June 29, 2022|refname=oricon}}
+|-
+! scope="row"| Japanese Combined Albums ([[Oricon]])<ref>{{cite web |title=Oricon Top 50 Combined Albums: 2022-07-04 |url=https://www.oricon.co.jp/rank/coa/w/2022-07-04/ |publisher=[[Oricon]] |access-date=December 9, 2022|language=ja}}</ref>
+| 2
+|-
+! scope="row"| Japanese Hot Albums (''[[Billboard Japan]]'')<ref>{{cite web|url=http://billboard-japan.com/charts/detail?a=hot_albums&year=2022&month=07&day=04|title=Billboard Japan Hot Albums – Week of June 29, 2022|website=[[Billboard Japan]]|language=ja|access-date=June 29, 2022}}</ref>
+| 1
+|}
+{{col 2}}
+
+===Monthly charts===
+{| class="wikitable plainrowheaders" style="text-align:center"
+|+ Monthly chart performance for ''Circus''
+! scope="col" | Chart (2022)
+! scope="col" | Peak<br />position
+|-
+! scope="row" | Japanese Albums (Oricon)<ref>{{cite web |title=Oricon Top 50 Albums: 2022-06 |url=https://www.oricon.co.jp/rank/ja/m/2022-06/ |publisher=[[Oricon]] |access-date=July 13, 2022 |archive-url=https://web.archive.org/web/20220713033406/https://www.oricon.co.jp/rank/ja/m/2022-06/ |archive-date=July 13, 2022}}</ref>
+| 5
+|}
+
+===Year-end charts===
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+|+ Year-end chart performance for ''Circus''
+! scope="col" | Chart (2022)
+! scope="col" | Position
+|-
+! scope="row" | Japanese Albums (Oricon)<ref>{{cite web |title=Oricon Top 100 Albums: 2022 |url=https://www.oricon.co.jp/rank/ja/y/2022/p/3/ |publisher=[[Oricon]] |access-date=December 22, 2022 |archive-url=https://web.archive.org/web/20221222005734/https://www.oricon.co.jp/rank/ja/y/2022/p/3/ |archive-date=December 22, 2022}}</ref>
+| 27
+|-
+! scope="row" | Japanese Hot Albums (''Billboard Japan'')<ref>{{cite web |title=Billboard Japan Hot Albums Year-End 2022 |url=https://www.billboard-japan.com/charts/detail?a=hot_albums_year&year=2022 |website=[[Billboard Japan]] |access-date=December 9, 2022}}</ref>
+| 25
+|}
+{{col-end}}
+
+==Certifications and sales==
+
+{{Certification Table Top|caption=Certifications and sales figures for ''Circus''}}
+{{Certification Table Entry|region=Japan|type=album|artist=Stray Kids|title=Circus|award=Platinum|relyear=2022|certyear=2022|certmonth=8|access-date=September 9, 2022<!--|salesamount=150,847=131,921+18,926-->|note=Physical<!--|salesref=<ref>Cumulative physical sales for ''Circus'':
+* {{cite web |title=Monthly Albums Chart – June 2022 |url=https://www.oricon.co.jp/rank/ja/m/2022-06/ |publisher=[[Oricon]] |access-date=August 10, 2022 |archive-url=https://web.archive.org/web/20220713030738/https://www.oricon.co.jp/rank/ja/m/2022-06/ |archive-date=July 13, 2022 |language=ja}}
+* {{cite web |title=Monthly Albums Chart – July 2022 |url=https://www.oricon.co.jp/rank/ja/m/2022-07/p/3/ |publisher=[[Oricon]] |access-date=August 10, 2022 |archive-url=https://web.archive.org/web/20220810101758/https://www.oricon.co.jp/rank/ja/m/2022-07/p/3/ |archive-date=August 10, 2022 |language=ja}}
+</ref>-->}}
+{{Certification Table Entry|region=Japan|nocert=yes|salesamount=993|note=Digital|salesref=<ref>{{cite web |title=Weekly Digital Albums Chart – July 4, 2022 |url=https://www.oricon.co.jp/rank/dia/w/2022-07-04/ |publisher=[[Oricon]] |access-date=June 29, 2022 |archive-url=https://web.archive.org/web/20220629032722/https://www.oricon.co.jp/rank/dia/w/2022-07-04/ |archive-date=June 29, 2022 |language=ja}}</ref>}}
+{{Certification Table Bottom|nosales=true}}
+
+==Release history==
+
+{| class="wikitable plainrowheaders"
+|+ Release dates and formats for ''Circus''
+! scope="col" | Region
+! scope="col" | Date
+! scope="col" | Format
+! scope="col" | Version
+! scope="col" | Label
+! scope="col" | {{abbr|Ref.|Reference}}
+|-
+! scope="row" rowspan="3" | Japan
+| rowspan="5" | June 22, 2022
+| CD+DVD
+| Limited A
+| rowspan="4" | [[Epic Records Japan|Epic Japan]]
+| style="text-align:center;" rowspan="3" |<ref>{{cite web |title=Stray Kids、JAPAN 2nd Mini Albumのタイトルが『CIRCUS』に決定！ メインビジュアルやジャケット写真、収録曲も一挙解禁! |trans-title=The Title of Stray Kids JAPAN 2nd Mini Album Has Been Decided as "CIRCUS"! The Main Visuals, Cover Artwork, and Track List Was Announced at Once! |url=https://www.straykidsjapan.com/info/archive/?541033 |website=Stray Kids Japan Official Website |access-date=June 10, 2022 |language=ja |date=May 16, 2022}}</ref>
+|-
+| CD+SpecialZine
+| Limited B
+|-
+| CD
+| {{hlist|Regular|FC}}
+|-
+! scope="row" | Various
+| rowspan="2" | {{hlist|Digital download|[[Streaming media|streaming]]}}
+| rowspan="2" | Digital
+| style="text-align:center;" |<ref>{{cite web |title=Stray Kids、JAPAN 2nd Mini Album『CIRCUS』がいよいよ配信スタート! |trans-title=Stray Kids, JAPAN 2nd Mini Album "CIRCUS" Finally Release! |url=https://www.straykidsjapan.com/info/archive/?542163 |website=Stray Kids Japan Official Website |publisher=Epic JYP |access-date=June 22, 2022 |language=ja |date=June 22, 2022}}</ref>
+|-
+! scope="row" | South Korea
+| [[JYP Entertainment|JYP]]
+| style="text-align:center;" |<ref name=melon>{{cite web |author1=Stray Kids |author1-link=Stray Kids |title=[EP] CIRCUS |url=https://www.melon.com/album/detail.htm?albumId=10988148 |publisher=[[Melon (online music service)|Melon]] |access-date=June 22, 2022 |language=ko |date=June 22, 2022}}</ref>
+|}
+
+==See also==
+* [[List of Billboard Japan Hot Albums number ones of 2022|List of ''Billboard Japan'' Hot Albums number ones of 2022]]
+
+==References==
+{{reflist}}
+
+==External links==
+* {{Official website|https://www.straykidsjapan.com/circus/}} {{in lang|ja}}
+
+{{Stray Kids}}
+
+{{Authority control}}
+
+[[Category:2020s Japanese-language albums]]
+[[Category:2022 EPs]]
+[[Category:Japanese-language EPs]]
+[[Category:JYP Entertainment EPs]]
+[[Category:Sony Music Entertainment Japan EPs]]
+[[Category:Stray Kids EPs]]

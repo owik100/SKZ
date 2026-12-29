@@ -1,0 +1,43 @@
+---
+import Base from '../../layouts/Base.astro';
+import Cover from '../../components/Cover.astro';
+import Play from '../../components/Play.astro';
+import { releases, mainReleases, songBy, typeName, datePl, time, plural, type Release } from '../../lib/data';
+export function getStaticPaths() { return releases.map((r) => ({ params: { slug: r.slug }, props: { r } })); }
+const { r } = Astro.props as { r: Release };
+const i = mainReleases.indexOf(r);
+const prev = i > 0 ? mainReleases[i - 1] : undefined, next = i >= 0 ? mainReleases[i + 1] : undefined;
+const names = { KR: 'Korea', JP: 'Japonia', US: 'USA (Billboard 200)', UK: 'Wielka Brytania', DE: 'Niemcy' } as const;
+const peaks = r.peaks ? (Object.keys(names) as (keyof typeof names)[]).filter((k) => r.peaks![k] !== '—') : [];
+const total = r.tracks.reduce((a, t) => a + t.ms, 0);
+const discs = new Set(r.tracks.map((t) => t.d)).size > 1;
+---
+<Base title={r.title} description={r.blurb || undefined} tint={r.color} tintInk={r.ink}>
+  <article>
+    <header class="band"><div class="wrap">
+      <Cover art={r.art} title={r.title} color={r.color} ink={r.ink} size={600} lazy={false} />
+      <div>
+        <h1 class:list={{ long: r.title.length > 16 }}>{r.title}</h1>
+        <p class="band-m">{typeName[r.type]}{r.market === 'JP' && ' na rynek japoński'}, {datePl(r.date)}{r.artist !== 'Stray Kids' && <><br />{r.artist}</>}</p>
+        {r.blurb && <p class="band-b">{r.blurb}</p>}
+        {r.apple && <a class="btn line" href={r.apple} target="_blank" rel="noopener">Posłuchaj w Apple Music</a>}
+      </div>
+    </div></header>
+    <div class="wrap rel-b">
+      <section>
+        <div class="head"><h2>Lista utworów</h2><p>{plural(r.tracks.length, 'utwór', 'utwory', 'utworów')}{total > 0 && `, ${Math.round(total / 60000)} min`}</p></div>
+        <ol class="tracks">
+          {r.tracks.map((t) => { const s = songBy.get(t.song); return (
+            <li>
+              <span class="tn">{discs ? `${t.d}.${t.n}` : t.n}</span>
+              <Play src={t.prev} title={t.name} by={r.title} href={`/piosenki/${t.song}/`} store={t.apple} />
+              <a href={`/piosenki/${t.song}/`}><b>{t.name}</b><span>{s?.pl}{t.ver && ` (${t.ver})`}</span></a>
+              <span class="td">{time(t.ms)}</span>
+            </li>); })}
+        </ol>
+      </section>
+      {peaks.length > 0 && <aside><h2>Najwyższe miejsca</h2><dl class="peaks">{peaks.map((k) => <div><dt>{names[k]}</dt><dd>{r.peaks![k]}</dd></div>)}</dl></aside>}
+    </div>
+    {(prev || next) && <nav class="wrap pn-nav" aria-label="Sąsiednie wydania">{prev ? <a href={`/wydania/${prev.slug}/`}><span>Wcześniej</span><b>{prev.title}</b></a> : <span></span>}{next && <a href={`/wydania/${next.slug}/`}><span>Później</span><b>{next.title}</b></a>}</nav>}
+  </article>
+</Base>

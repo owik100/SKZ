@@ -1,0 +1,279 @@
+{{short description|2021 single album by Stray Kids}}
+{{Distinguish|Christmas Evil}}
+{{Infobox album
+| name           = Christmas EveL
+| type           = single album
+| artist         = [[Stray Kids]]
+| cover          = Stray Kids - Christmas EveL.jpeg
+| alt            = 
+| caption        = Digital cover
+| released       = {{Start date|2021|11|29}}
+| recorded       = 
+| studio         = 
+* [[JYP Entertainment|JYPE]] (Seoul)
+* Channie's "Room" (Seoul)
+| genre          = 
+* [[Christmas music|Christmas]]
+* [[Hip hop music|hip hop]]
+* [[Pop music|pop]]
+| length         = 13:50
+| language       = {{hlist|Korean|English}}
+| label          = [[JYP Entertainment|JYP]]
+| producer       = 
+* [[3Racha]]
+* HotSauce
+* Nickko Young
+* Earattack
+* Versachoi
+| prev_title     = [[Noeasy]]
+| prev_year      = 2021
+| next_title     = [[SKZ2021]]
+| next_year      = 2021
+| misc           = {{Singles
+ | name          = Christmas EveL
+ | type          = single album
+ | single1       = [[Christmas EveL (song)|Christmas EveL]]
+ | single1date   = {{Start date|2021|11|29}}
+ | single2       = [[Winter Falls (song)|Winter Falls]]
+ | single2date   = {{Start date|2021|11|29}}
+ }}
+}}
+
+'''''Christmas EveL''''' (pronounced "Christmas Evil") is a single album{{NoteTag|[[JYP Entertainment]] officially classified ''Christmas EveL'' as a [[Single (music)|single]],<ref name=limited/><ref name=melon/> but serves both "Christmas EveL" and "Winter Falls" as the dual [[lead single]]. Different sources described ''Christmas EveL'' as a [[single album]]<ref name=tkh/> or an [[extended play|EP]].<ref name=kjatl>{{cite news |last1=Lee |first1=Sun-min |title=Stray Kids reveals track list for upcoming EP 'Christmas EveL' |url=https://www.koreajoongangdaily.com/entertainment/stray-kids-reveals-track-list-for-upcoming-ep-christmas-evel/10563294 |access-date=November 19, 2021 |work=[[Korea JoongAng Daily]] |date=November 19, 2021}}</ref><ref name=amus/>}} by South Korean [[boy band]] [[Stray Kids]]. It was released on November 29, 2021, through [[JYP Entertainment]], and distributed by [[Dreamus]], as part of the band's Season Song project. Marketed as a "holiday special single", it consists of four tracks, including the dual lead singles "[[Christmas EveL (song)|Christmas EveL]]", and "[[Winter Falls (song)|Winter Falls]]", with a theme of "[[Christmas]] naughty boy" and a [[Christmas music|Christmas]], [[Hip hop music|hip hop]], and [[Pop music|pop]] sound. Commercially, the single album debuted atop the [[Gaon Album Chart]], was certified triple platinum by [[Korea Music Content Association]] (KMCA), selling 750,000 copies, and was nominated for Album of the Year – 4th Quarter at the [[11th Gaon Chart Music Awards]].
+
+==Background==
+
+On January 1, 2021, New Year's Day, Stray Kids released the video ''Step Out 2021'', consisting of the group's achievements in 2020, and 2021's to-do plan, including their project called Season Song.<ref>{{cite news |last1=Lee |first1=Ji-sun |title=스트레이 키즈, 2021년 대세 굳히기 목표…K팝 선두주자의 열일 예고 |trans-title=Stray Kids, Goals to Solidify the Trend…K-pop Leader's Hard Work Notice |url=http://pop.heraldcorp.com/view.php?ud=202101010825036083501_1 |access-date=November 11, 2021 |work=[[Herald Pop]] |publisher=Herald |date=January 1, 2021 |language=ko}}</ref> In 2021, the group made history after participating and won the [[Mnet (TV channel)|Mnet]] competitive reality television show ''[[Kingdom: Legendary War]]'',<ref>{{cite news |last1=Park |first1=Ha-na |title=스트레이키즈, '킹덤' 우승으로 최종 '킹' 등극…대장정 마무리(종합) |trans-title=Stray Kids Won 'Kingdom' and Became the Final 'King'... End of the Great Journey |url=https://www.news1.kr/articles/4328193 |access-date=November 19, 2021 |work=News1 |date=June 3, 2021 |language=ko}}</ref> and releasing their second studio album ''[[Noeasy]]'' on August 23 with the lead single "[[Thunderous]]", which received an important musical success. The album debuted atop the [[Gaon Album Chart]] and sold over 1.2 million copies, becoming the first million-selling album by the group and their label [[JYP Entertainment]].<ref>{{cite news |last1=Lee |first1=Seung-hoon |title="JYP 최초 밀리언셀러"..스트레이 키즈, 정규 2집으로 증명한 'K팝 4세대 선두주자' |trans-title="JYP First Million Seller"..Stray Kids, 'K-Pop 4th Generation Leader' Certified with 2nd Studio Album |url=http://osen.mt.co.kr/article/G1111662668 |access-date=November 19, 2021 |work=Osen |date=September 29, 2021 |language=ko}}</ref> On November 11, the group released a mysterious poster to promote ''Christmas EveL''.<ref name=poster/> The project was later described as a "holiday special single" for their fans as a thank-you gift,<ref name=1stteaser/> as part of the Season Song project.<ref name=teaser2/>
+
+==Music and lyrics==
+
+{{multiple image
+| align = right
+| image1 = 190824 Stray Kids Felix 01.png
+| width1 = 116
+| alt1 = 
+| caption1 = 
+| image2 = Junoflo SXSW 2018.jpg
+| width2 = 94
+| alt2 = 
+| caption2 = 
+| footer = Stray Kids member Felix (''left'') and Korean-American rapper [[Junoflo]] (''right'') co-wrote the English lyrics of "Domino"
+}}
+
+''Christmas EveL'' is thirteen minutes and fifty seconds long, consisting of four tracks, categorized as a [[Christmas music|Christmas]], [[Hip hop music|hip hop]] and [[Pop music|pop]] record<ref name=kjatl/> with the theme "[[Christmas]] naughty boy".<ref name=1stteaser/> All tracks were produced and written by 3Racha, an in-house production team of Stray Kids, consisting of Bang Chan, Changbin, and Han. The group's member Felix and Korean American rapper [[Junoflo]] co-wrote the English lyrics of "Domino", originally included on the group's second studio album, ''[[Noeasy]]'', with the original writer, Bang Chan. HotSauce, Nickko Young, Earattack, and Versachoi also participated in co-composing the tracks.<ref name=tracklist>{{cite news |last1=Kang |first1=Min-kyung |title='커리어 하이' 스트레이 키즈, 새 싱글 트랙리스트 공개...STAY에 화답 |trans-title='Career High' Stray Kids Unveiled New Single Tracklist...An Answer to STAY |url=https://tenasia.hankyung.com/music/article/2021111997874 |access-date=November 19, 2021 |work=Tenasia |date=November 19, 2021 |language=ko}}</ref>
+
+''Christmas EveL'' opens with the title track, "Christmas EveL", a [[funk]]y hip hop song,<ref name=jyp/> expressing the different points of view and downsides of Christmas, rather than romance and warmth.<ref name=teaser2/> ''[[Elite Daily]]'' described the title track as an "anti-Christmas song".<ref>{{cite news |last1=Mendez |first1=Michele |title=Stray Kids' Wild "Christmas EveL" MV Is Like A Mini Holiday Movie |url=https://www.elitedaily.com/entertainment/watch-stray-kids-christmas-evel-music-video |access-date=December 2, 2021 |work=Elite Daily |date=November 30, 2021}}</ref> The Christmas-themed [[Sentimental ballad|ballad]] second track, "24 to 25", is about wanting to spend time together from December 24 to 25, especially with their fans, called Stay, driven by a "calm" guitar sound.<ref name=24to25ut/> "Winter Falls", the third [[ballad]] pop track, details a person who tries to erase the complicated thoughts about a former relationship that come to mind during winter and the end of the year.<ref name=jyp/><ref>{{cite news |title=Stray Kids Gifts Fans With First-Ever Holiday Release "Christmas EveL" |url=https://www.theantimagazine.com/reviews/straykids-christmasevel |access-date=December 2, 2021 |work=The Anti Magazine |date=November 30, 2021 |archive-date=December 2, 2021 |archive-url=https://web.archive.org/web/20211202051620/https://www.theantimagazine.com/reviews/straykids-christmasevel |url-status=dead }}</ref>
+
+==Release and promotion==
+
+On November 11, 2021, Stray Kids dropped a mysterious poster, titled ''Christmas EveL'' without knowing the format. The poster features a horrible, slightly off-smiley face in black, and a blood-like red background, showing 2 torn papers, the one features the red-font "Christmas Eve", and the one writes the "L" in flowing ink, as well as a release date: 2021.11.29.<ref name=poster>{{cite news |last1=Ahn |first1=Byung-gil |title=스트레이 키즈 'Christmas EveL' 포스터 깜짝 공개 |trans-title=Stray Kids 'Christmas EveL' Poster Surprise Release |url=https://sports.khan.co.kr/entertainment/sk_index.html?art_id=202111110808003 |access-date=November 11, 2021 |work=[[Sports Kyunghyang]] |date=November 11, 2021 |language=ko}}</ref><ref>{{cite news |last1=Hwang |first1=You-mee |title=[Today's K-pop] EXO's Kai to return as solo singer |url=http://www.koreaherald.com/view.php?ud=20211111000864 |access-date=November 14, 2021 |work=[[The Korea Herald]] |date=November 11, 2021}}</ref> Marketed as the group's "holiday special single", previewing and pre-orders for the limited version of the [[Compact disc|CD]] began on the same day,<ref name=limited/><ref>{{cite tweet |author=Stray Kids |user=Stray_Kids |number=1458633370632474626 |date=November 11, 2021 |title=Stray Kids(스트레이 키즈) / Holiday Special Single / <Christmas EveL> / LIMITED ver. / PRE-ORDER |access-date=November 11, 2021}}</ref> and the standard version began on November 15.<ref name=standard/><ref>{{cite tweet |author=Stray Kids |user=Stray_Kids |number=1460071378225270787 |date=November 15, 2021 |title=Stray Kids(스트레이 키즈) / Holiday Special Single / <Christmas EveL> / STANDARD ver. / PRE-ORDER |access-date=November 15, 2021}}</ref> The group announced that they would not promote the songs on any [[Music programs of South Korea|music program]], as a gift to their fans who have sent warm support and love in 2021.<ref name=1stteaser/>
+
+The individual and group teaser photos were uploaded in two sets. The first shows the members in [[tartan|tartan-patterned]] outfits in an arcade.<ref name=1stteaser>{{cite news |last1=Hwang |first1=Hye-jin |title='컴백' 스트레이 키즈 방찬X리노X창빈X현진 'Christmas EveL' 티저 공개 |trans-title='Comeback' Stray Kids Bang Chan×Lee Know×Changbin×Hyunjin Teaser Release |url=https://www.newsen.com/news_view.php?uid=202111170903240410 |access-date=November 17, 2021 |work=Newsen |date=November 17, 2021 |language=ko}}</ref><ref name=teaser2>{{cite news |last1=Kim |first1=Na-yul |title=스트레이 키즈, 'Christmas EveL' 개별 사진 공개..2021 시즌송 예고 |trans-title=Stray Kids, 'Christmas EveL' Individual Photos Released..2021 Season Song Notice |url=http://pop.heraldcorp.com/view.php?ud=202111180804213744839_1 |access-date=November 18, 2021 |work=[[Herald Pop]] |date=November 18, 2021 |language=ko}}</ref><ref>{{cite news |last1=Han |first1=Hae-sun |title=스트레이 키즈, '크리스마스 악동' 변신..'Christmas EveL' 티저 공개 |trans-title=Stray Kids, 'Christmas Bad Boy' Transformation... 'Christmas EveL' Teaser Release |url=https://star.mt.co.kr/stview.php?no=2021112108455783481 |access-date=November 21, 2021 |work=StarNews |date=November 21, 2021 |language=ko}}</ref> The second expresses the members tying a bow on their necks and wearing [[Christmas]]-themed outfits, surrounded by wrapped presents and a Christmas tree in the background.<ref>{{cite news |title=Stray Kids' Bang Chan, Changbin, Hyunjin, and Lee Know get festive in new 'Christmas EveL' concept photos |url=https://www.allkpop.com/article/2021/11/stray-kids-bang-chan-changbin-hyunjin-and-lee-know-get-festive-in-new-christmas-evel-concept-photos |access-date=November 23, 2021 |work=[[Allkpop]] |date=November 23, 2021}}</ref><ref>{{cite news |last1=Ji |first1=Min-kyung |title=스트레이 키즈, 선물 같은 비주얼..에너제틱한 연말 분위기 가득 |trans-title=Stray Kids, Gift-like Visuals.. Full of Energetic End-Of-Year Vibes |url=http://osen.mt.co.kr/article/G1111699568 |access-date=November 24, 2021 |work=Osen |date=November 24, 2021 |language=ko}}</ref><ref>{{cite news |last1=Jung |first1=Hye-yeon |title='컴백 D-3' 스트레이 키즈 "산타에게 받고 싶은 선물? 팬들 직접 만나는 기회" |trans-title='Comeback D-3' Stray Kids "A Gift You Want to Receive from Santa? Opportunity to Meet Fans in Person" |url=http://pop.heraldcorp.com/view.php?ud=202111260818517380110_1 |access-date=November 26, 2021 |work=[[Herald Pop]] |date=November 26, 2021 |language=ko}}</ref> The official track listing was posted on November 19, serving "[[Christmas EveL (song)|Christmas EveL]]" and "[[Winter Falls (song)|Winter Falls]]" as a double [[lead single]] on the record.<ref name=tracklist/> Two music video teasers of "Christmas EveL" were released on November 20 and 27,<ref>{{cite news |last1=Ahn |first1=Byung-gil |title=스트레이 키즈 'Christmas EveL' MV 티저 |trans-title=Stray Kids 'Christmas EveL' MV Teaser |url=https://sports.khan.co.kr/entertainment/sk_index.html?art_id=202111200959003&sec_id=540301&pt=nv |access-date=November 20, 2021 |work=[[Sports Kyunghyang]] |date=November 20, 2021 |language=ko}}</ref><ref>{{cite news |last1=Kim |first1=Yu-jin |title=스트레이 키즈, 겨울 산타 변신…악동 산타들의 유쾌한 크리스마스 |trans-title=Stray Kids, Winter Santa Transformation… Merry Christmas from Naughty Santas |url=https://www.xportsnews.com/article/1505405 |access-date=November 27, 2021 |work=Xportsnews |date=November 27, 2021 |language=ko}}</ref> while "Winter Falls" was released on November 22 and 28.<ref>{{cite news |last1=Kim |first1=No-eul |title=스트레이 키즈, 공허한 눈빛의 '윈터 폴스' MV 티저 첫 공개 |trans-title=Stray Kids, Empty Eyes' 'Winter Falls' MV Teaser First Release |url=https://www.xportsnews.com/article/1502996 |access-date=November 22, 2021 |work=Xportsnews |date=November 22, 2021 |language=ko}}</ref><ref name=tkh>{{cite news |last1=Hwang |first1=You-mee |title=[Today's K-pop] Twice ranks No. 3 on Billboard 200 with 3rd LP |url=http://www.koreaherald.com/view.php?ud=20211122000833 |access-date=November 23, 2021 |work=[[The Korea Herald]] |date=November 22, 2021}}</ref><ref>{{cite news |last1=Jeon |first1=Hyo-jin |title=스트레이 키즈, '윈터 폴스' MV 티저 공개 |trans-title=Stray Kids, 'Winter Falls' MV Teaser Release |url=https://sports.donga.com/article/all/20211128/110489598/1 |access-date=November 28, 2021 |work=Sports Donga |date=November 28, 2021 |language=ko}}</ref> A snippet video called "unveil: track" of "24 to 25" was uploaded on November 25,<ref name=24to25ut>{{cite news |last1=Yoon |first1=Sang-geun |title=스트레이키즈 '24 to 25' 티저 영상..로맨틱한 크리스마스 분위기 |trans-title=Stray Kids '24 to 25' Teaser Video..Romantic Christmas Vibes |url=https://star.mt.co.kr/stview.php?no=2021112508152721631 |access-date=November 25, 2021 |work=StarNews |date=November 25, 2021 |language=ko}}</ref> as well as the title track "Christmas EveL" via [[Instagram]] Reels on November 27.<ref>{{cite news |last1=Cha |first1=E. |title=Update: Stray Kids Gives A Fun Preview Of Their Holiday Single Album "Christmas EveL" |url=https://www.soompi.com/article/1497905wpp/stray-kids-surprises-fans-with-mysterious-teaser-and-date-for-christmas-evel |access-date=November 27, 2021 |work=[[Soompi]] |date=November 27, 2021 |archive-url=https://web.archive.org/web/20211127094656/https://www.soompi.com/article/1497905wpp/stray-kids-surprises-fans-with-mysterious-teaser-and-date-for-christmas-evel |archive-date=November 27, 2021}}</ref> An accompanying music video for "Christmas EveL" was premiered alongside the single album release,<ref>{{cite news |last1=Chin |first1=Carmen |title=Stray Kids save the holidays in music video for 'Christmas EveL' |url=https://www.nme.com/news/music/stray-kids-announce-upcoming-holiday-single-christmas-evel-3092749 |access-date=November 29, 2021 |work=NME |date=November 29, 2021}}</ref> "Winter Falls" the next day,<ref>{{cite news |last1=Lee |first1=Min-ji |title=스트레이 키즈 "팬들에 선물하는 첫 시즌송, 소중한 X마스 선물" |trans-title=Stray Kids "First Season Songs Giving to Fans, Precious X'Mas Gift" |url=https://www.newsen.com/news_view.php?uid=202111290809582410 |access-date=November 29, 2021 |work=Newsen |date=November 29, 2021 |language=ko}}</ref> and "24 to 25" on December 6.<ref>{{cite news |title=Stray Kids spend a fun and cozy winter's day in official MV for '24 to 25' |url=https://www.allkpop.com/video/2021/12/stray-kids-spend-a-fun-and-cozy-winters-day-in-official-mv-for-24-to-25 |access-date=December 6, 2021 |work=[[Allkpop]] |date=December 6, 2021}}</ref> Although there is no promotion at the music shows, "Winter Falls" was given a debut performance at 2021 ''[[SBS Gayo Daejeon]]'' on December 25, alongside "[[Thunderous]]", arranged in the Christmas version.<ref>{{cite news |last1=Yeon |first1=Hwi-seon |title="'오징어 게임'이 여기 왜 나와?" 스트레이 키즈, 연말 무대가 이 정도는 돼야 [2021 SBS 가요대전] |trans-title="Why Is 'Squid Game' Here?" Stray Kids, the Year-End Stage Should Be like This [2021 SBS Gayo Daejeon] |url=http://osen.mt.co.kr/article/G1111723336 |access-date=December 25, 2021 |work=Osen |date=December 25, 2021 |language=ko}}</ref><ref>{{cite news |last1=Yeon |first1=Hwi-seon |title='2021 SBS 가요대전' 에스파→NCT, MCU 안 부러운 K팝 유니버스 [종합] |trans-title='2021 SBS Gayo Daejeon' Aespa→NCT, K-Pop Universe Not Envy MCU |url=http://osen.mt.co.kr/article/G1111723364 |access-date=December 25, 2021 |work=Osen |date=December 25, 2021 |language=ko}}</ref> The next year, they performed "24 to 25", and "Christmas EveL" at its [[SBS Gayo Daejeon#2022: The Live Shout Out|2022 edition of the same program]].<ref>{{cite news |last1=Park |first1=Seo-hyun |title=[SBS 가요대전]"SHOUT OUT" 아이브·뉴진스→차준환까지..케이팝으로 하나 된 축제의 장 |trans-title=[SBS Gayo Daejeon] "SHOUT OUT" Ive, NewJeans → Cha Jun-hwan… A Venue for a Festival United by K-Pop |url=http://www.heraldpop.com/view.php?ud=202212241953021843110_1 |access-date=December 25, 2022 |work=[[Herald Pop]] |date=December 24, 2022 |language=ko}}</ref><ref>{{cite news |last1=Cha |first1=E. |title=Watch: Performances From 2022 SBS Gayo Daejeon |url=https://www.soompi.com/article/1560018wpp/watch-performances-from-2022-sbs-gayo-daejeon |access-date=January 1, 2023 |work=[[Soompi]] |date=December 25, 2022}}</ref>
+
+==Critical reception==
+
+{{Music ratings
+| rev1      = ''[[NME]]''
+| rev1score = {{rating|4|5}}<ref name=nme>{{cite web |last1=Daly |first1=Rhian |title=Stray Kids' 'Christmas EveL' is a festive flex of creativity and originality |url=https://www.nme.com/reviews/track/stray-kids-christmas-evel-review-3108633 |website=NME |access-date=December 2, 2021 |date=December 1, 2021}}</ref>
+}}
+
+Writing for ''[[NME]]'', Rhian Daly rated ''Christmas EveL'' four out of five stars, and said that aside from the English version of "Domino" that provides a "fiery end to the record", there is a "Christmassy atmosphere that runs neatly through the rest of the tracks". Daly did not see this as a negative though, commenting that "That's typical Stray Kids, though – always keeping us on our toes even when we think we've got them pegged."<ref name=nme/> ''Christmas EveL'' was nominated for Album of the Year – 4th Quarter at [[11th Gaon Chart Music Awards]].<ref>{{cite web |title=11th GAONCHART MUSIC AWARDS 올해의 가수(오프라인앨범) 후보자 |trans-title=11th Gaon Chart Music Awards Album of the Year Nominatees |url=http://gaonmusicawards.com/sub.php?sub=3&ti=2 |website=Gaon Chart Music Awards |publisher=KMCA |access-date=January 6, 2022 |archive-url=https://web.archive.org/web/20220106063136/http://gaonmusicawards.com/sub.php?sub=3&ti=2 |archive-date=January 6, 2022 |language=ko}}</ref>
+
+==Commercial performance==
+
+In South Korea, ''Christmas EveL'' debuted at number one on the [[Gaon Album Chart]] for the date issue of November 28 – December 4, 2021, selling 654,658 copies as of November 2021,<ref name="CEL Gaon">{{cite web|url=https://star.mt.co.kr/stview.php?no=2021120908441256230|script-title=ko:아이유 11월 가온차트 2관왕..스트레이키즈 'Christmas EveL' 65만장 1위|trans-title=IU wins 2 Gaon Charts in November.. Stray Kids 'Christmas EveL' tops 650,000 copies|website=Star News|last=Yoon|first=Sang-geun|language=ko|date=December 9, 2021|access-date=December 9, 2021}}</ref><ref>{{cite news |last1=Lee |first1=Seung-hoon |title=스트레이 키즈, 'Christmas EveL'로 가온차트 1위→美 타임 '베스트 K팝 앨범' 선정[공식] |trans-title=Stray Kids, 'Christmas EveL' topped Gaon Chart → Selected as 'Best K-pop Album' by US Time [Official] |url=http://osen.mt.co.kr/article/G1111713488 |access-date=December 13, 2021 |work=Osen |date=December 13, 2021 |language=ko}}</ref> making it the group's sixth number-one album after ''[[Clé 1: Miroh]]'', ''[[Clé: Levanter]]'', ''[[Go Live (album)|Go Live]]'', ''[[In Life]]'', and ''[[Noeasy]]''.<ref>{{cite news |last1=McIntyre |first1=Hugh |title=Stray Kids Land Their Sixth No. 1 Album In Korea With Their Seasonal 'Christmas EveL' |url=https://www.forbes.com/sites/hughmcintyre/2021/12/09/stray-kids-land-their-sixth-no-1-album-in-korea-with-their-seasonal-christmas-evel/?sh=183acfe49abe |access-date=December 11, 2021 |work=Forbes |date=December 9, 2021}}</ref> The lead single "Christmas EveL" and "Winter Falls" entered the [[Gaon Digital Chart]] simultaneously at numbers 114 and 151, respectively.<ref>{{cite web|url=http://gaonchart.co.kr/main/section/chart/online.gaon?nationGbn=T&serviceGbn=ALL&targetTime=49&hitYear=2021&termGbn=week|title=Digital Chart – Week 49 of 2021|website=[[Gaon Music Chart]]|language=ko|access-date=December 9, 2021}}</ref> All of the single album's four tracks also debuted simultaneously on the Gaon Download Chart, where the lead singles debuted in the top 10.<ref name=gaon>{{cite web|url=http://gaonchart.co.kr/main/section/chart/online.gaon?nationGbn=T&serviceGbn=S1020&targetTime=49&hitYear=2021&termGbn=week|title=Download Chart – Week 49 of 2021|website=[[Gaon Music Chart]]|language=ko|access-date=December 9, 2021}}</ref> In the United States, the single album landed at number 25 on the ''[[Billboard (magazine)|Billboard]]'' [[Top Heatseekers|Heatseekers Albums]],<ref name=usheat>{{cite magazine |title=Heatseekers Albums The week of December 11, 2021 |url=https://www.billboard.com/charts/heatseekers-albums/2021-12-11 |access-date=December 8, 2021 |magazine=[[Billboard (magazine)|Billboard]]}}</ref> as well as number 9 on Hungary's Album Top 40 Chart.<ref name=hungary/> ''Christmas EveL'' received a double platinum certification by [[Korea Music Content Association]] (KMCA) on February 10, 2022,<ref>{{cite news |last1=Oh |first1=Ji-won |title=김민석 '취중고백', 1월 가온차트 디지털차트 1위 |trans-title=Kim Min-seok 'Drunken Confession' Topped January Gaon Digital Chart |url=https://star.ytn.co.kr/_sn/0117_202202101344077807 |access-date=February 10, 2022 |work=[[YTN]] |date=February 10, 2022 |language=ja}}</ref> and later a triple platinum on May 12.<ref>{{cite news |last1=Jeon |first1=Hyo-jin |title=빅뱅, 4월 가온차트 디지털·스트리밍 1위…임영웅 4관왕·아이브 앨범 1위 |trans-title=Big Bang, April Digital·Streaming #1…Lim Young-woong 4 Crowns·Ive Album #1 |url=https://sports.donga.com/article/all/20220512/113357878/1 |access-date=May 12, 2022 |work=[[Sports Donga]] |date=May 12, 2022 |language=ko}}</ref>
+
+==Track listing==
+
+{{Track listing
+| headline      = ''Christmas EveL'' track listing
+| extra_column  = Arrangement
+
+| title_width   = 25%
+| lyrics_width  = 35% 
+| music_width   = 25%
+| extra_width   = 15%
+
+| title1        = [[Christmas EveL (song)|Christmas EveL]]
+| lyrics1       = {{hlist|Bang Chan ([[3Racha]])|Changbin (3Racha)|Han (3Racha)}}
+| music1        = {{hlist|Bang Chan|Changbin|Han|HotSauce}}
+| extra1        = {{hlist|HotSauce|Bang Chan}}
+| length1       = 2:59
+
+| title2        = 24 to 25
+| lyrics2       = Bang Chan
+| music2        = {{hlist|Bang Chan|Nickko Young}}
+| extra2        = {{hlist|Bang Chan|Nickko Young}}
+| length2       = 3:37
+
+| title3        = [[Winter Falls (song)|Winter Falls]]
+| lyrics3       = Han
+| music3        = {{hlist|Han|Earattack}}
+| extra3        = Earattack
+| length3       = 3:35
+
+| title4        = Domino
+| note4         = English version
+| lyrics4       = {{hlist|Bang Chan{{ref|a|[a]}}|Changbin|Han|Felix{{ref|a|[a]}}|[[Junoflo]]{{ref|a|[a]}}}}
+| music4        = {{hlist|Bang Chan|Changbin|Han|Versachoi}}
+| extra4        = {{hlist|Versachoi|Bang Chan}}
+| length4       = 3:19
+
+| total_length  = 13:50
+
+}}
+
+'''Notes'''
+
+* {{sup|{{note|a|[a]}}}} signifies an English lyricist.
+
+==Credits and personnel==
+
+Credits adapted from the official website.<ref name=jyp>{{cite web |title=Christmas EveL |url=https://straykids.jype.com/Default/DiscographyView?AamSeq=157&AmSeq=0&PgIndex=0 |website=Stray Kids Official Website |publisher=JYP Entertainment |access-date=November 30, 2021 |language=ko |date=November 29, 2021}}</ref>
+{{col-begin}}
+{{col-3}}
+'''Musicians'''
+
+* [[Stray Kids]] – lead vocals
+** Bang Chan ([[3Racha]]) – lyrics {{small|(1, 2, 4)}}, English lyrics {{small|(4)}}, composition {{small|(1, 2, 4)}}, arrangement {{small|(1, 2, 4)}}, all instruments {{small|(2, 4)}}
+** Changbin (3Racha) – lyrics {{small|(1, 4)}}, composition {{small|(1, 4)}}
+** Han (3Racha) – background vocals {{small|(3)}}, lyrics {{small|(1, 3, 4)}}, composition {{small|(1, 3, 4)}}
+** Felix – English lyrics {{small|(4)}}
+* HotSauce – composition {{small|(1)}}, arrangement {{small|(1)}}, keyboard {{small|(1)}}, drum programming {{small|(1)}}, computer programming {{small|(1)}}
+* Nickko Young – composition {{small|(2)}}, arrangement {{small|(2)}}, all instruments {{small|(2)}}
+* Shin Ye-rin – strings {{small|(2)}}
+* Earattack – composition {{small|(3)}}, arrangement {{small|(3)}}, background vocals {{small|(3)}}, all instruments {{small|(3)}}
+* Kim Jong-sung – guitar {{small|(3)}}
+* [[Junoflo]] – English lyrics {{small|(4)}}
+* Versachoi – composition {{small|(4)}}, arrangement {{small|(4)}}, all instruments {{small|(4)}}
+{{col-3}}
+'''Technical'''
+
+* KayOne Lee – digital editing {{small|(all)}}
+* Goo Hye-jin – recording {{small|(1, 3, 4)}}
+* Choi Hye-jin – recording {{small|(2, 3, 4)}}
+* Bang Chan (3Racha) – recording {{small|(2)}}
+* Manny Marroquin – mixing {{small|(1)}}
+* Jay-P Gu – mixing {{small|(2)}}
+* Lee Tae-sub – mixing {{small|(3)}}
+* Yoon Won-kwon – mixing {{small|(4)}}
+* Chris Galland – mix engineering {{small|(1)}}
+** Zach Pereyra – assistant
+** Anthony Vilchis – assistant
+* Kang Sun-young – mix engineering {{small|(2)}}
+* [[Chris Gehringer]] – mastering {{small|(1)}}
+* Kwon Nam-woo – mastering {{small|(2, 3, 4)}}
+{{col-3}}
+'''Locations'''
+
+* [[JYP Entertainment|JYP Publishing]] ([[Korea Music Copyright Association|KOMCA]]) – original publishing {{small|(all)}}
+* Copyright Control – original publishing {{small|(2, 3)}}
+* [[JYP Entertainment|JYPE Studios]] – recording {{small|(all)}}, mixing {{small|(3)}}
+* Channie's "Room" – recording {{small|(2)}}
+* [[Larrabee Sound Studios|Larrabee Studios]] – mixing {{small|(1)}}
+* Klang Studio – mixing {{small|(2)}}
+* Studio DDeepKick – mixing {{small|(4)}}
+* [[Sterling Sound]] – mastering {{small|(1)}}
+* 821 Sound Mastering – mastering {{small|(2, 3, 4)}}
+{{col-end}}
+
+==Charts==
+
+{{col-begin}}
+{{col 2}}
+
+===Weekly charts===
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+|+ Weekly chart performance for ''Christmas EveL''
+! scope="col"| Chart (2021–2022)
+! scope="col"| Peak<br />position
+|-
+! scope="row"| Croatian International Albums ([[Top of the Shops|HDU]])<ref>{{cite web|url=https://www.top-lista.hr/www/lista-prodaje-strano-50-tjedan-2022/|title=Christmas EveL – Week 50, 2022|date=19 December 2022 |publisher=[[Top of the Shops|HDU]]|language=hr|access-date=December 20, 2022}}</ref>
+| 8
+|-
+{{album chart|Hungary|5|year=2022|week=2|rowheader=true|access-date=January 20, 2022|refname=hungary}}
+|-
+! scope="row"| South Korean Albums ([[Gaon Album Chart|Gaon]])<ref>{{cite web|url=http://gaonchart.co.kr/main/section/chart/album.gaon?nationGbn=T&serviceGbn=&targetTime=49&hitYear=2021&termGbn=week|title=Gaon Album Chart – Week 49, 2021|website=[[Gaon Music Chart]]|language=ko|access-date=December 9, 2021}}</ref>
+| 1
+|-
+! scope="row"| UK Physical Singles ([[Official Charts Company|OCC]])<ref>{{cite web |title=Official Physical Singles Chart Top 100 |url=https://www.officialcharts.com/charts/physical-singles-chart/20211223/1/ |publisher=[[Official Charts Company]] |access-date=August 12, 2023}}</ref>
+| 5
+|-
+{{album chart|BillboardHeatseekers|25|artist=Stray Kids|rowheader=true|access-date=July 16, 2023}}
+|}
+{{col 2}}
+
+===Monthly charts===
+
+{| class="wikitable plainrowheaders" style="text-align:center"
+|+ Monthly chart performance for ''Christmas EveL''
+! scope="col" | Chart (2021)
+! scope="col" | Peak<br />position
+|-
+! scope="row" | South Korean Albums (Gaon)<ref>{{cite web |title=Gaon Album Chart – November 2021 |url=http://gaonchart.co.kr/main/section/chart/album.gaon?nationGbn=T&serviceGbn=&targetTime=11&hitYear=2021&termGbn=month |website=[[Gaon Music Chart]] |access-date=December 9, 2021 |language=ko}}</ref>
+| 1
+|}
+
+===Year-end charts===
+
+{| class="wikitable plainrowheaders" style="text-align:center"
+|+Year-end chart performance for ''Christmas EveL''
+! scope="col" | Chart (2021)
+! scope="col" | Position
+|-
+! scope="row" | South Korean Albums (Gaon)<ref name=yearend>{{cite web |title=Gaon Album Chart – 2021  |url=http://gaonchart.co.kr/main/section/chart/album.gaon?nationGbn=T&serviceGbn=&termGbn=year&hitYear=2021&year_time=3 |website=[[Gaon Music Chart]] |access-date=January 7, 2022 |language=ko}}</ref>
+| 17
+|-
+! scope="col" | Chart (2022)
+! scope="col" | Position
+|-
+! scope="row" | Hungarian Albums (MAHASZ)<ref>{{cite web |title=Összesített album- és válogatáslemez-lista - eladási darabszám alapján - 2022 |url=https://slagerlistak.hu/archivum/eves-osszesitett-listak/album_db/2022 |publisher=[[Association of Hungarian Record Companies|MAHASZ]] |access-date=February 3, 2023 |language=hu}}</ref>
+| 82
+|}
+{{col-end}}
+
+==Certifications==
+{{Certification Table Top|caption=Certifications for ''Christmas EveL''}}
+{{Certification Table Entry|region=South Korea|type=album|title=Christmas EveL|artist=Stray Kids|award=Million|relyear=2021|certyear=2026|access-date=August 14, 2026}}
+{{Certification Table Bottom|nosales=true}}
+
+==Release history==
+
+{| class="wikitable plainrowheaders"
+|+ Release dates and formats for ''Christmas EveL''
+! scope="col" | Region !! Date !! Format !! Version !! Label !! {{abbr|Ref.|Reference}}
+|-
+! scope="row" | Various
+| rowspan="2" | {{Start date|2021|11|29}}
+| {{hlist|[[Music download|Digital download]]|[[Streaming media|streaming]]}}
+| {{n/a}}
+| rowspan="2" | [[JYP Entertainment|JYP]]
+| style="text-align:center" | <ref name=melon>{{cite web |author1=Stray Kids |title=[싱글] Christmas EveL |url=https://www.melon.com/album/detail.htm?albumId=10794927 |website=[[Melon (online music service)|Melon]] |publisher=Kakao Entertainment Corp. |access-date=November 29, 2021 |language=ko |date=November 29, 2021}}</ref><ref name=amus>{{cite web |author1=Stray Kids |title=Christmas EveL - EP |url=https://music.apple.com/us/album/christmas-evel-ep/1595021632 |website=Apple Music (US) |publisher=Apple Inc. |access-date=November 29, 2021 |date=November 29, 2021 |archive-date=January 1, 2022 |archive-url=https://web.archive.org/web/20220101180615/https://music.apple.com/us/album/christmas-evel-ep/1595021632 |url-status=dead }}</ref>
+|-
+! scope="row" | South Korea
+| [[Compact disc|CD]]
+| {{hlist|Limited|standard}}
+| style="text-align:center" | <ref name=limited>{{cite web |title=Stray Kids(스트레이 키즈) Holiday Special Single <Christmas EveL> LIMITED ver. ALBUM PREVIEW |url=https://straykids.jype.com/Default/NoticeView?AnSeq=3194 |website=Stray Kids Official Website |publisher=JYP Entertainment |access-date=November 11, 2021 |date=November 11, 2021}}</ref><ref name=standard>{{cite web |title=Stray Kids(스트레이 키즈) Holiday Special Single <Christmas EveL> STANDARD ver. ALBUM PREVIEW |url=https://straykids.jype.com/Default/NoticeView?AnSeq=3203 |website=Stray Kids Official Website |publisher=JYP Entertainment |access-date=November 15, 2021 |date=November 15, 2021}}</ref>
+|}
+
+==See also==
+* [[List of Gaon Album Chart number ones of 2021]]
+
+==Notes==
+{{NoteFoot}}
+
+==References==
+{{reflist}}
+
+{{Stray Kids}}
+
+{{Authority control}}
+
+[[Category:2021 EPs]]
+[[Category:2020s Korean-language albums]]
+[[Category:Christmas albums by South Korean artists]]
+[[Category:JYP Entertainment single albums]]
+[[Category:Korean-language EPs]]
+[[Category:Stray Kids EPs]]
+[[Category:Christmas EPs]]
+[[Category:Pop Christmas albums]]

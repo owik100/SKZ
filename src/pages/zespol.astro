@@ -1,0 +1,48 @@
+---
+import { Image } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import Credit from '../components/Credit.astro';
+import { band, memberBy, releaseBy, releases, datePl, photoSrc } from '../lib/data';
+const rel = (t: string) => releases.find((r) => r.title === t && r.type !== 'wersja');
+const pics: Record<string, [string, string]> = {
+  '2018-03-25': ['group-3', 'Spotkanie z fanami w COEX, styczeń 2018, dwa miesiące przed debiutem. Jeszcze w dziewięciu.'],
+  '2019': ['group-4', 'The Fact Music Awards, kwiecień 2019'],
+  '2023': ['group-5', 'Minispotkanie z fanami przy programie „Music Core”, listopad 2023'],
+  '2024-07': ['group-6', 'Lotnisko Incheon, maj 2024, w drodze na Met Galę'],
+};
+void releaseBy;
+---
+<Base title="Zespół">
+  <article class="wrap">
+    <header class="title"><h1>Zespół</h1><p class="big-ko" lang="ko" aria-hidden="true">스트레이 키즈</p></header>
+    <div class="split">
+      <div class="prose lead">{band.intro.map((p) => <p>{p}</p>)}</div>
+      <dl class="facts">{band.facts.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
+    </div>
+  </article>
+  <figure class="full"><Image src={photoSrc('group-2')} widths={[700, 1200, 1800]} sizes="100vw" alt="Stray Kids na gali Golden Disc Awards, styczeń 2026" /><Credit id="group-2" /></figure>
+  <section class="wrap">
+    <h2>Trzy podgrupy</h2>
+    <div class="units">
+      {band.units.map(([n, ms, d]) => (
+        <div><h3>{n}</h3><p>{d}</p><p>{ms.map((m, i) => <>{i > 0 && ', '}<a href={`/czlonkowie/${m}/`}>{memberBy.get(m)!.name}</a></>)}</p></div>
+      ))}
+    </div>
+  </section>
+  <section class="wrap">
+    <h2>Historia</h2>
+    <ol class="time">
+      {band.timeline.map(([d, t, x]) => (
+        <li><time datetime={d}>{datePl(d)}</time><div><h3>{t}</h3><p>{x}</p>
+          {pics[d] && <figure><Image src={photoSrc(pics[d][0])} widths={[500, 900, 1400]} sizes="(max-width: 760px) 100vw, 720px" alt={pics[d][1]} /><figcaption>{pics[d][1]} <Credit id={pics[d][0]} /></figcaption></figure>}
+        </div></li>
+      ))}
+    </ol>
+  </section>
+  <section class="wrap cols3">
+    <div><h2>W liczbach</h2><ul class="nums">{band.numbers.map(([n, t]) => <li><b>{n}</b> {t}</li>)}</ul></div>
+    <div><h2>Trasy</h2><ul class="plain">{band.tours.map(([n, y]) => <li><b>{n}</b><span>{y}</span></li>)}</ul></div>
+    <div><h2>W Polsce</h2><p>Te płyty dotarły na 1. miejsce polskiej listy sprzedaży:</p><ul class="plain">{band.poland.map((t) => { const r = rel(t); return <li>{r ? <a href={`/wydania/${r.slug}/`}>{t}</a> : t}<span>{r?.date.slice(0, 4)}</span></li>; })}</ul></div>
+  </section>
+  <section class="wrap"><h2>Oficjalne kanały</h2><p class="links">{band.links.map(([n, u]) => <a class="btn line" href={u} target="_blank" rel="noopener">{n}</a>)}</p></section>
+</Base>

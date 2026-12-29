@@ -1,0 +1,160 @@
+{{Infobox album
+| name       = I Am You
+| type       = EP
+| artist     = [[Stray Kids]]
+| cover      = I Am You Album Cover.jpeg
+| alt        =
+| released   = {{Start date|2018|10|22}}
+| recorded   = 2018
+| studio     = 
+* Ji-sang's Studio
+* The Vibe Studio 
+| genre      = {{hlist|[[K-pop]]|[[Hip hop music|hip-hop]]}}
+| length     = 25:50
+| language   = {{hlist|Korean|English}}
+| label      = {{hlist|[[JYP Entertainment|JYP]]|[[Dreamus|Iriver]]}}
+| producer   =
+* [[Stray Kids|3Racha]]
+* Collapsedone
+* Doplamingo
+* Frants
+* Lee Hae-sol
+* Hong Ji-sang
+* Justin Reinstein
+* Slo
+* Song Ha-eun
+* Yong Jong-sung
+| prev_title = [[I Am Who]]
+| prev_year  = 2018
+| next_title = [[Clé 1: Miroh]]
+| next_year  = 2019
+| misc       = {{Singles
+ | name        = I Am You
+ | type        = EP
+ | single1     = I Am You
+ | single1date = October 22, 2018
+ | single2     = Get Cool
+ | single2date = November 14, 2018
+}}
+}}
+
+'''''I Am You''''' (stylized as '''''I am YOU''''') is the third [[extended play]] by South Korean boy group [[Stray Kids]]. The EP was released digitally and physically on October 22, 2018, by [[JYP Entertainment]] and distributed through [[Iriver Inc|Iriver]].<ref>{{Cite news|url=https://m.entertain.naver.com/read?oid=109&aid=0003878865|title=스트레이 키즈, 22일 미니 3집 발매..타이틀곡은 '아이 엠 유'|access-date=2018-10-09|language=ko}}</ref> A showcase titled ''Stray Kids Unveil: Op. 03: I Am You'' was held the day before the release at Olympic Hall.<ref>{{Cite web|url=http://news.jtbc.joins.com/article/article.aspx?news_id=NB11707660|title=스트레이키즈, 컴백타이틀곡은 '아이엠유'…"이번에도 전곡 자작곡"|date=2018-10-09|language=ko|access-date=2018-10-14}}</ref><ref>{{Cite news|url=http://news.kbs.co.kr/news/view.do?ncd=4045987|title=스트레이 키즈 컴백한다…미니앨범 '아이 엠 유'|work=KBS 뉴스|access-date=2018-10-14|language=ko}}</ref><ref>{{Cite news|url=http://news.hankyung.com/article/201810041581H|title=올해 최고 신인 '스트레이 키즈' 오는 22일 새 앨범 'I am YOU' 발매|date=2018-10-04|work=hankyung.com|access-date=2018-10-14|language=ko|archive-date=2018-10-14|archive-url=https://web.archive.org/web/20181014165122/http://news.hankyung.com/article/201810041581H|url-status=dead}}</ref><ref>{{Cite news|url=http://www.yonhapnews.co.kr/bulletin/2018/10/04/0200000000AKR20181004047200005.HTML|title=스트레이 키즈 컴백한다…미니앨범 '아이 엠 유'|last=박수윤|date=2018-10-04|work=연합뉴스|access-date=2018-10-14|language=ko-KR}}</ref> The album sold 76,547 physical copies in the month of October.<ref>{{Cite web|url=http://gaonchart.co.kr/main/section/chart/album.gaon?nationGbn=T&serviceGbn=&targetTime=10&hitYear=2018&termGbn=month|title=국내 대표 음악 차트 가온차트!|website=gaonchart.co.kr|access-date=2018-11-30}}</ref>
+
+The album was released in two versions''—''an “I am” version and a “YOU” version.
+
+== Track listing ==
+Credits adapted from [[Melon (online music service)|Melon]]<ref>{{cite web|title=I am YOU|url=https://www.melon.com/album/detail.htm?albumId=10214792|website=Melon|accessdate=14 November 2018|language=ko}}</ref>
+{{Track listing
+| all_writing = 
+| headline = ''I Am You'' — {{nobold|Digital EP}}
+| extra_column = Arrangement
+| title1 = You.
+| length1 = 1:19
+| lyrics1 = {{hlist|Changbin (3Racha)|Hyunjin|I.N}}
+| music1 = {{hlist|Changbin (3Racha)|Hyunjin|I.N|Hong Ji-sang}}
+| extra1 = Hong Ji-sang
+| title2 = I Am You
+| length2 = 3:25
+| lyrics2 = {{hlist|3Racha{{efn|Normally in track's credit, 3Racha is separated as Bang Chan (3Racha), Changbin (3Racha), and Han (3Racha).}}}}
+| music2 = {{hlist|3Racha|Lee Woo-min 'Collapsedone'|Justin Reinstein|KZ|Zene The Zilla}}
+| extra2 = {{hlist|Lee Woo-min 'Collapsedone'|Justin Reinstein}}
+| title3 = My Side
+| note3 = {{Korean|편|||labels=no}}{{efn|''Pyeon'' {{abbreviation|lit.|literally}} "Side"}}
+| length3 = 3:37
+| lyrics3 = {{hlist|3Racha}}
+| music3 = {{hlist|3Racha|Frants}}
+| extra3 = Frants
+| title4 = Hero's Soup
+| note4 = {{Korean|해장국|||labels=no}}{{efn|''[[Haejang-guk]]'' {{abbreviation|lit.|literally}} "Hangover soup"}}
+| length4 = 3:33
+| lyrics4 = {{hlist|3Racha}}
+| music4 = {{hlist|3Racha|Lee Hae-sol}}
+| extra4 = Lee Hae-sol
+| title5 = Get Cool
+| length5 = 3:15
+| lyrics5 = {{hlist|3Racha|Inner Child}}
+| music5 = {{hlist|Yong Jong-sung|Inner Child|Song Ha-eun|Totem|3Racha}}
+| extra5 = {{hlist|Yong Jong-sung|Song Ha-eun}}
+| title6 = N/S
+| note6 = {{Korean|극과 극|||labels=no}}{{efn|''Geukgwa geuk'' {{abbreviation|lit.|literally}} "(North) pole and (south) pole"}}
+| length6 = 3:45
+| lyrics6 = {{hlist|3Racha}}
+| music6 = {{hlist|3Racha|Slo}}
+| extra6 = Slo
+| title7 = 0325
+| length7 = 3:39
+| lyrics7 = {{hlist|3Racha}}
+| music7 = {{hlist|3Racha|Hong Ji-sang}}
+| extra7 = Hong Ji-sang
+| total_length = 22:30
+}}
+{{Track listing
+| headline = ''I Am You'' — {{nobold|Physical EP bonus track}}
+| extra_column = Arrangement
+| title8 = Mixtape #3
+| length8 = 4:20
+| lyrics8 = {{hlist|Stray Kids}}
+| music8 = {{hlist|Stray Kids}}
+| extra8 = {{hlist|Bang Chan (3Racha)|Doplamingo}}
+| total_length = 25:50
+}}
+
+==Charts==
+{{col-begin}}
+{{col-2}}
+
+===Weekly charts===
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+! scope="col"| Chart (2018–2025)
+! scope="col"| Peak<br>position
+|-
+! scope="row"| French Download Albums ([[Syndicat National de l'Édition Phonographique|SNEP]])<ref>{{cite web|url=http://www.snepmusique.com/tops-semaine/top-albums-telecharges/?ye=2018&we=32|title=Le Top de la semaine : Top Albums Téléchargés (Week 32, 2018)|publisher=[[Syndicat National de l'Édition Phonographique]]|language=fr|accessdate=October 30, 2018}}{{Dead link|date=July 2020 |bot=InternetArchiveBot |fix-attempted=yes }}</ref>
+| 124
+|-
+{{album chart|Oricon|17|date=2019-04-08|rowheader=true|accessdate=November 25, 2020}}
+|-
+{{album chart|Hungary|25|year=2020|week=34|artist=Stray Kids|album=I Am You|rowheader=true|accessdate=August 29, 2020}}
+|-
+{{album chart|Portugal|176|artist=Stray Kids|album=Karma|rowheader=true|access-date=November 15, 2025}}
+|-
+! scope="row"| South Korean Albums ([[Gaon Album Chart|Gaon]])<ref>{{cite web|url=http://gaonchart.co.kr/main/section/chart/album.gaon?nationGbn=T&serviceGbn=&targetTime=43&hitYear=2018&termGbn=week|title=Gaon Album Chart – Week 43, 2018|website=[[Gaon Music Chart|Gaon Chart]]|language=ko|accessdate=November 1, 2018}}</ref>
+| 2
+|-
+{{album chart|BillboardHeatseekers|20|artist=Stray Kids|rowheader=true|access-date=July 16, 2023}}
+|-
+{{album chart|BillboardWorld|8|artist=Stray Kids|rowheader=true|access-date=July 16, 2023}}
+|}
+{{col-2}}
+
+===Year-end charts===
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+|-
+! scope="col" | Chart (2018)
+! scope="col" | Position
+|-
+! scope="row"| South Korean Albums (Gaon)<ref>{{cite web|url=http://gaonchart.co.kr/main/section/chart/album.gaon?nationGbn=T&serviceGbn=&targetTime=2018&hitYear=2018&termGbn=year|title=2018년 Album Chart|website=Gaon|access-date=December 21, 2020}}</ref>
+| 44
+|}
+{{col-end}}
+
+==Certifications==
+
+{{Certification Table Top|caption=Certifications and sales figures for ''I Am You''}}
+{{Certification Table Entry|region=South Korea|type=album|title=I Am You|artist=Stray Kids|award=Platinum|relyear=2018|certyear=2022|access-date=May 12, 2022}}
+{{Certification Table Bottom|nosales=true}}
+
+== Notes ==
+<references group="lower-alpha" />
+
+== References ==
+{{Reflist|30em}}
+
+{{Stray Kids}}
+{{Authority control}}
+
+[[Category:2018 EPs]]
+[[Category:Dreamus EPs]]
+[[Category:JYP Entertainment EPs]]
+[[Category:Korean-language EPs]]
+[[Category:Stray Kids EPs]]
+[[Category:IRiver EPs]]

@@ -1,0 +1,467 @@
+{{Use mdy dates|date=April 2024}}
+{{Infobox album
+| name        = Rock-Star
+| type        = EP
+| artist      = [[Stray Kids]]
+| cover       = Stray Kids - Rock-Star.png
+| alt         = 
+| caption     = Digital cover
+| released    = {{Start date|2023|11|10}}
+| recorded    = 
+| studio      = 
+* [[JYP Entertainment|JYPE]] (Seoul)
+* Chan's "Room" (Seoul)
+| genre       = 
+| length      = 25:35
+| language    = {{hlist|Korean|English}}
+| label       = 
+* [[JYP Entertainment|JYP]]
+* [[Republic Records|Republic]]
+| producer    = 
+* [[3Racha]]
+* Versachoi
+* [[Cubeatz]]
+* [[William Ernest Weeks|Willie Weeks]]
+* Millionboy
+* Nickko Young
+* Jun2
+| prev_title  = [[Social Path / Super Bowl (Japanese Ver.)]]
+| prev_year   = 2023
+| next_title  = [[Ate (EP)|Ate]]
+| next_year   = 2024
+| misc        = {{Singles
+| name        = Rock-Star
+| type        = EP
+| single1     = [[Lalalala]]
+| single1date = {{Start date|2023|11|10}}
+}}
+}}
+
+'''''Rock-Star''''' (stylized as '''''{{lang|ko|樂}}-STAR''''') is the eighth Korean-language extended play ({{tooltip|thirteenth overall|When combined with the band's pre-debut EP, special EP, and Japanese-language EPs}}) by South Korean boy band [[Stray Kids]], released on November 10, 2023, through [[JYP Entertainment]] and [[Republic Records]], five months after their third studio album ''[[5-Star (Stray Kids album)|5-Star]]'' (2023). Based on Korean [[Sajaseong-eo|four-character idiom]] of emotions ''[[wikt:희로애락|huiroaerak]]'', [[3Racha]], an in-house production team of the group, worked on the EP with Versachoi, [[Cubeatz]], [[William Ernest Weeks|Willie Weeks]], Millionboy, Nickko Young, and Jun2.
+
+The EP comprises eight tracks, including "[[Lalalala]]" as [[lead single]], and the Korean version of "[[Social Path]]", featuring Japanese singer-songwriter [[Lisa (Japanese musician, born 1987)|Lisa]]. Commercially, ''Rock-Star'' topped national charts in South Korea, Austria, Greece, Hungary, Japan, Poland, and the United States, and was certified quadruple million by [[Korea Music Content Association]] (KMCA), as well as gold in France and the United States. According to [[International Federation of the Phonographic Industry]] (IFPI), ''Rock-Star'' was the ninth global best-selling album in 2023.
+
+==Background==
+On January 1, 2023, Stray Kids uploaded the video "Step Out 2023", outlining their accomplishments in 2022 and plans for the new year, including two album releases.<ref>{{cite news|title='커리어 하이' 찍은 스트레이 키즈. 2023년도 상상 이상의 활약 예고|trans-title=Stray Kids Took 'Career High', 2023 Notice of Activity Beyond Imagination|url=https://tenasia.hankyung.com/music/article/2023010251834|work=TenAsia|language=ko|last1=Woo|first1=Bin|date=January 2, 2023|access-date=October 9, 2023}}</ref> The group's first record of 2023 was their third studio album ''[[5-Star (Stray Kids album)|5-Star]]'', released on June 2.<ref>{{cite news|title=[팝's신곡]"빛깔 뻔쩍 빛깔 뻔쩍"..스트레이 키즈, 더 별나게 돌아왔다 '특'|trans-title=[Pop's New Song] "Flashy Flashy".. Stray Kids, Come Back Even More Bizarrely 'S-Class'|url=http://www.heraldpop.com/view.php?ud=202306021057163865911_1|work=[[Herald Pop]]|language=ko|last1=Park|first1=Seo-hyun|date=June 2, 2023|access-date=October 9, 2023}}</ref> The album peaked at number one on several national charts, including France, South Korea, and the United States,{{Efn-ua|See [[5-Star (Stray Kids album)#Charts|''5-Star'' (Stray Kids album) § Charts]]}} which was certified five-times Million by [[Korea Music Content Association]] (KMCA).<ref>{{cite news|title=스트레이 키즈, 정규 3집 '파이브스타' 누적 판매량 500만 돌파|trans-title=Stray Kids, 3rd Full Album '5-Star' Surpasses 5 Million Cumulative Sales|url=https://www.news1.kr/articles/5138844|work=News1|language=ko|last1=Kim|first1=Min-ji|date=August 12, 2023|access-date=October 9, 2023}}</ref> In support of the album, Stray Kids embarked on their concert tour [[5-Star Dome Tour]] in South Korea and Japan from August to October.<ref>{{cite news|title=스트레이 키즈, 'K팝 4세대 보이그룹 최초' 한일 5대 돔 투어 성료|trans-title=Stray Kids Successfully Completed 5 Major Dome Tours in South Korea and Japan, 'The First 4th Generation K-Pop Boy Group'|url=https://www.stoo.com/article.php?aid=89851479100|work=Sports Today|language=ko|last1=Yoon|first1=Hye-young|date=October 31, 2023|access-date=October 31, 2023}}</ref> During the tour, the group also released their third Japanese-language EP ''[[Social Path / Super Bowl (Japanese Ver.)]]'' on September 6.<ref>{{cite news|title=Stray Kids、LiSAとの初コラボが決定 「Social Path (feat. LiSA)を新作EPに収録【バンチャン＆LiSAからコメント到着】|trans-title=Stray Kids to Collaborate with LiSA for the First Time, "Social Path (feat. LiSA) to be Included in the New EP [Comments from Bang Chan & LiSA]|url=https://spice.eplus.jp/articles/320647|work=Spice|language=ja|date=July 27, 2023|access-date=October 9, 2023}}</ref>
+
+On September 19, 2023, news outlet ''Joynews24'' reported that Stray Kids scheduled for new album release in November.<ref>{{cite news|title=[단독] 'K팝 대세' 스트레이 키즈, 11월 가요계 컴백...성장세 입증|trans-title=[Exclusive] 'K-pop Trend' Stray Kids, Comeback to the Music Industry in November... Proof of Growth|url=https://www.joynews24.com/view/1634466|work=Joynews24|language=ko|last1=Jeong|first1=Ji-won|date=September 19, 2023|access-date=October 9, 2023}}</ref> Shortly, [[JYP Entertainment]] confirmed the news.<ref>{{cite news|title=[공식] JYP 측 "스트레이 키즈, 새 앨범 준비 중...컴백 시기 미정"|trans-title=[Official] JYP Side "Stray Kids Are Preparing a New Album... Comeback Date Undecided"|url=https://sports.khan.co.kr/entertainment/sk_index.html?art_id=202309191144003|work=[[Sports Kyunghyang]]|language=ko|last1=Kim|first1=Ha-young|date=September 19, 2023|access-date=October 9, 2023}}</ref> On October 6, the group announced ''Rock-Star'' via a one-minute-and-half long prologue video.<ref>{{cite news|title=스트레이키즈, 오는 11월 새 앨범 '락스타' 발매|trans-title=Stray Kids to Release New album 'Rock-Star' in November|url=https://www.sportsworldi.com/newsView/20231006506979|work=Sports World|language=ko|last1=Jeong|first1=Hee-won|date=October 6, 2023|access-date=October 9, 2023}}</ref> Narrated by Felix's "calming" and Bang Chan's "manic" and "theatrical" voices, the visual focuses on a boy, a [[trumpet]] player of [[marching band]], falling asleep while waiting for a performance, expressing his agitated emotion. The scenes switches to Stray Kids robbing a bank joyfully alongside a group of clowns, becoming angry [[pirate]]s on the ship, and looking up at a clock sadly. As the boy and his bandmates enter the stage, the [[Rock music|rock]]-inspired heavy [[electric guitar]] began playing, and Felix and Bang Chan shout "Let's show them how we rock!".<ref>{{cite news|title=스트레이 키즈, 11월 10일 새 앨범 '樂-STAR' 발매..5개월 만에 컴백 [공식]|trans-title=Stray Kids to Release New Album 'ROCK-STAR' on November 10... Comeback After 5 Months [Official]|url=http://www.osen.co.kr/article/G1112197907|work=Osen|language=ko|last1=Ji|first1=Min-kyung|date=October 6, 2023|access-date=October 6, 2023}}</ref><ref>{{cite news|title=Stray Kids announce details of new EP 'Rock-Star'|url=https://www.nme.com/news/music/stray-kids-rock-star-ep-3510372|work=[[NME]]|last1=Daly|first1=Rhian|date=October 6, 2023|access-date=October 9, 2023|archive-date=October 10, 2023|archive-url=https://web.archive.org/web/20231010150459/https://www.nme.com/news/music/stray-kids-rock-star-ep-3510372}}</ref>
+
+The Korean title of the EP ''{{lang|ko|樂}}-Star'' is a [[word play]] with the English title ''Rock-Star'', in which the [[Sino-Korean vocabulary|Sino-Korean]] pronunciation of {{lang|ko|[[wikt:樂#Etymology 2|樂]]}} (''rak'') is similar to ''rock''.<ref>{{cite news|title=Stray Kids to release new album 'Rock-Star' on Nov. 10|url=https://www.koreaherald.com/view.php?ud=20231006000563|work=[[The Korea Herald]]|last1=Ji-won|first1=Choi|date=October 6, 2023|access-date=October 9, 2023}}</ref> With its "close relationship" with the previous album,<ref>{{cite news|title=Stray Kids to drop 'Rock-Star' next month|url=https://www.koreajoongangdaily.com/entertainment/stray-kids-to-drop-rock-star-next-month/11715804|work=[[Korea JoongAng Daily]]|last1=Cho|first1=Yong-jun|date=October 6, 2023|access-date=October 9, 2023}}</ref> as described by members, ''Rock-Star'' shows more "untamed energy" than the "unique-colored" ''5-Star''.<ref>{{cite news|title=Billboard-topping boy band Stray Kids returns to 'rock'|url=https://www.koreaherald.com/view.php?ud=20231110000576|work=[[The Korea Herald]]|last1=Choi|first1=Ji-won|date=November 10, 2023|access-date=November 10, 2023}}</ref> The concept of ''Rock-Star'' is based on the Korean [[Sajaseong-eo|four-character idiom]] ''huiroaerak'' ({{korean|hangul=[[wikt:희로애락|희로애락]]|hanja=喜怒哀樂|lit="joy, anger, sorrow, pleasure"|labels=no}}), depicting various emotions from the group's perspective.<ref>{{cite news|title=스키즈, 컴백 신곡명 '락(樂)'...신보 트랙리스트 오픈|trans-title=SKZ, Comeback New Track 'Lalalala'... New Album Track List Open|url=http://www.slist.kr/news/articleView.html?idxno=488590|work=Single List|language=ko|last1=Kim|first1=Mi-kyung|date=October 9, 2023|access-date=October 9, 2023}}</ref>
+
+==Music and lyrics==
+[[File:LiSA on PF28 stage 20180520b (cropped) (cropped).jpg|thumb|upright=1|Japanese singer-songwriter [[Lisa (Japanese musician, born 1987)|Lisa]] features on "Social Path".]]
+
+''Rock-Star'' consists of eight tracks with a duration of 25 minutes and 27 seconds. The EP was described as a "powerful album, adding strength and energy to [Stray Kids'] spirit," aiming to "go beyond any evaluation," and showing "the rock star aspect and freedom latenting within [the group],"<ref>{{cite news|title='컴백 D-1' 스트레이 키즈 "마지막에 남는 건 樂..'헉!' 하고 놀랄 퍼포먼스"|trans-title='Comeback D-1' Stray Kids "What Remains at the End Is Music.. A 'Breathtaking' Performance"|url=https://www.osen.co.kr/article/G1112219125|work=Osen|language=ko|last1=Ji|first1=Min-kyung|date=November 9, 2023|access-date=November 9, 2023}}</ref> as well as "our pleasure continues no matter what happen."<ref>{{cite news|title=스트레이 키즈, 신곡 '락' 뮤비 고퀄리티 예고|trans-title=Stray Kids, High-Quality Preview of New Song 'Lalalala' Music Video|url=https://www.queen.co.kr/news/articleView.html?idxno=399027|work=Queen|language=ko|last1=Kim|first1=Kyung-eun|date=November 8, 2023|access-date=November 8, 2023}}</ref> [[3Racha]]—an in-house production team of Stray Kids members Bang Chan, Changbin, and Han—wrote and produced all songs on the album, and member Hyunjin co-wrote "Cover Me" with Bang Chan. Other contributors include Versachoi, [[Cubeatz]], Luis Bacque, [[William Ernest Weeks|Willie Weeks]], Millionboy, Nickko Young, and Jun2. Japanese singer-songwriter [[Lisa (Japanese musician, born 1987)|Lisa]] features on the seventh track "[[Social Path]]", recorded in Korean instead of Japanese, which was originally included on the group's Japanese EP ''Social Path / Super Bowl (Japanese Ver.)''.<ref>{{cite news|title=스트레이 키즈, 신곡 '락(樂)'트랙리스트 공개|trans-title=Stray Kids, New Track 'Lalalala' Track List Release|url=https://sports.khan.co.kr/entertainment/sk_index.html?art_id=202310090845003|work=[[Sports Kyunghyang]]|language=ko|last1=Ahn|first1=Byung-gil|date=October 9, 2023|access-date=October 9, 2023}}</ref>
+
+==Release and promotion==
+''Rock-Star'' was released on November 10, 2023.<ref>{{cite news|title=Stray Kids rock out in new 'Lalalala' music video|url=https://www.nme.com/news/music/stray-kids-rock-star-ep-3510372|work=[[NME]]|last1=Daly|first1=Rhian|date=November 10, 2023|access-date=November 10, 2023}}</ref> EP pre-orders began on the same day as the prologue's release, coming in five editions: limited "Star", and four standards "Rock", "Roll", "Postcard", and "Headliner".<ref>{{cite news|title=스트레이 키즈, 11월 10일 '樂-STAR'로 컴백|trans-title=Stray Kids, Comeback with 'ROCK-STAR' on November 10|url=https://news.tf.co.kr/read/entertain/2047657.htm|work=The Fact|language=ko|last1=Gong|first1=Mi-na|date=October 6, 2023|access-date=October 9, 2023}}</ref> The EP's track list, scheduler, and digital cover artwork were posted to social media on October 9, confirming "Lalalala" as the lead single, as well as a rock rearranged version, and including the Korean version of "Social Path".<ref>{{cite news|title=스트레이 키즈, 신곡명은 '락(樂)'..3RACHA 전곡 작업 참여 [공식]|trans-title=Stray Kids, New Track Is Titled 'Lalalala'.. 3RACHA Participated in All Tracks|url=https://www.starnewskorea.com/stview.php?no=2023100908012114003|work=StarNews|language=ko|last1=Lee|first1=Seung-hoon|date=October 9, 2023|access-date=October 9, 2023}}</ref> Two songs from the EP—"Megaverse" and "Leave"—were teased via "Unveil: Track" series on October 20 and 24, respectively.<ref>{{cite news|title=[Today's K-pop] Stray Kids float teaser for upcoming EP|url=https://www.koreaherald.com/view.php?ud=20231020000640|work=[[The Korea Herald]]|last1=You-mee|first1=Hwang|date=October 20, 2023|access-date=October 23, 2023}}</ref><ref>{{cite news|title=스트레이 키즈, 수록곡 'Leave' 티저 영상 공개...아련한 가을 감성 '기대'|trans-title=Stray Kids Releases Teaser Video for Their B-Side Song 'Leave'... Dim Autumn Feeling 'Anticipation'|url=http://enter.etoday.co.kr/news/view/249195|work=Newsen|language=ko|last1=Maeng|first1=Seon-mi|date=October 24, 2023|access-date=October 24, 2023}}</ref> Stray Kids held two shows of their 5-Star Dome Tour in Seoul, subtitled "Seoul Special (Unveil 13)" from October 21 to 22, where they first performed three tracks from ''Rock-Star'': "Megaverse", "Blind Spot", "Leave", and the Korean version of "Social Path";<ref>{{cite news|title="꿈이 현실로" 스트레이 키즈, 고척스카이돔 입성...K팝 대장주 입증|trans-title="Dreams Come True" Stray Kids Enters Gocheok Sky Dome... Proven to Be the Leader in K-pop|url=https://www.sportsworldi.com/newsView/20231023508500|work=Sports World|language=ko|last1=Choi|first1=Jung-ah|date=October 23, 2023|access-date=October 23, 2023}}</ref> the performances of "Megaverse" and "Leave" were uploaded on October 26.<ref>{{cite news|title=스트레이 키즈, '핫'한 메가급 퍼포먼스→서정적 무드까지...고척돔 달군 신보 무대 영상|trans-title=Stray Kids, 'Hot' Mega Performance → Lyrical Mood... Gocheok Dome Hot New Performance Video|url=https://www.sportsw.kr/news/newsview.php?ncode=1065578972495410|work=Sports W|language=ko|last1=Noh|first1=Yi-seul|date=October 26, 2023|access-date=October 26, 2023}}</ref>  The EP's [[Mashup (music)|mashup]] video was released on November 6.<ref>{{cite news|title=스트레이 키즈, 신곡 미리듣기 공개...빨리 컴백해 줘요, 현기증 난단 말이에요|trans-title=Stray Kids Releases Preview of New Songs... Please Make a Comeback Quickly, I'm Dizzy|url=https://www.atstar1.com/news/articleView.html?idxno=6005763|work=AtStar1|language=ko|last1=Hwang|first1=Yeon-do|date=November 6, 2023|access-date=November 6, 2023}}</ref> Stray Kids introduced the EP via the video ''Intro "Rock-Star"'', uploaded on November 9.<ref>{{cite news|title=스키즈, '樂-스타' 스포일러..."8명 열정, 헉! 하고 놀랄 것"|trans-title=SKZ, Spoilers for 'Rock-Star'... "The Passion of Octet Will Surprise You!"|url=https://www.dispatch.co.kr/2270346|work=Dispatch|language=ko|last1=Goo|first1=Min-ji|date=November 9, 2023|access-date=November 9, 2023}}</ref>
+
+A series of teaser images were released in four sets. In the first, members wear rock star outfits, posting in a bathtub full of [[amplifier]] cables and [[Vinyl record|vinyl]]s.<ref>{{cite news|title='카리스마 락스타 변신' 스키즈, '樂-STAR' 콘셉트 이미지 첫 선|trans-title='Charismatic Rock Star Transformation' SKZ Debuts '樂-STAR' Concept Image|url=https://sports.donga.com/article/all/20231023/121791552/1|work=[[Sports Donga]]|language=ko|last1=Jo|first1=Seong-woon|date=October 23, 2023|access-date=October 23, 2023}}</ref> The second depicts members, wearing [[Ballet and fashion|balletcore]] costumes, standing in front of a satellite dish and tinting blue–purple.<ref>{{cite news|title=스트레이 키즈, 차원 다른 콘셉트 담은 신보 티저 추가 공개...'콘셉트 맛집' 면모|trans-title=Stray Kids Releases Additional Teaser for New Album with a Different Concept... A 'Concept Restaurant' Aspect|url=https://www.globalepic.co.kr/view.php?ud=202310300921001695d3244b4fed_29|work=Global Epic|language=ko|last1=Yoo|first1=Byung-chul|date=October 30, 2023|access-date=October 30, 2023}}</ref> The third shows members with lion statues and head mannequins.<ref>{{cite news|title=스트레이 키즈, '제복핏 카리스마 樂-STAR'...신보 3차티저 공개|trans-title=Stray Kids, 'Uniform Fit Charisma ROCK-STAR'... New Album 3rd Teaser Released|url=https://www.etnews.com/20231101000196|work=ETNews|language=ko|last1=Park|first1=Dong-sun|date=November 1, 2023|access-date=November 1, 2023}}</ref> The fourth expresses members, wearing same looks as the first teaser images, in a magazine-style photoshoot with pink headline and interviews about choosing between "{{lang|ko|樂}}" and "rock".<ref>{{cite news|title=스트레이 키즈, 독특한 매거진 형식의 신보 티저 포토|trans-title=Stray Kids, New Album Teaser Photos in a Unique Magazine Format|url=https://news.jtbc.co.kr/article/article.aspx?news_id=NB12150957|work=[[JTBC]]|language=ko|last1=Park|first1=Sang-hoo|date=November 5, 2023|access-date=November 5, 2023}}</ref> Two music videos supported the EP. For the lead single "Lalalala", released concurrently with the album, the video expresses clash of inside emotions by Stray Kids and gigantic smoke-like creature attempts to attack a marching band of young boys during performing.<ref>{{cite AV media|title=Stray Kids [INTRO "樂-STAR"]|url=https://www.youtube.com/watch?v=8KadR_q5rSg|via=[[YouTube]]|medium=video|author=[[JYP Entertainment]]|date=November 9, 2023|access-date=November 9, 2023}}</ref><ref>{{cite news|title=Stray Kids rock out in new 'Lalalala' music video|url=https://www.nme.com/news/music/stray-kids-rock-star-ep-3510372|work=[[NME]]|last1=Daly|first1=Rhian|date=November 10, 2023|access-date=November 11, 2023}}</ref> The [[music video]] of "Megaverse" was released on November 20, showing Stray Kids knock out security guard, starring Yoon Seung-hoon.<ref>{{cite news|title=스트레이 키즈, 메가급 컴백 예고한 'MEGAVERSE' 티저|trans-title=Stray Kids, 'MEGAVERSE' Teaser Heralding a Mega Comeback|url=https://www.newsen.com/news_view.php?uid=202310200814192410|work=Newsen|language=ko|last1=Lee|first1=Min-ji|date=October 20, 2023|access-date=October 20, 2023}}</ref> At the final scene, rapper [[Tablo]] surprisingly appeared as a new security guard.<ref>{{cite magazine|title=Move Over Multiverse, Stray Kids Are Entering the 'Megaverse' in New Video|url=https://www.rollingstone.com/music/music-news/stray-kids-megaverse-new-song-video-1234887043/|magazine=[[Rolling Stone]]|last1=Mier|first1=Tomás|date=November 20, 2023|access-date=November 21, 2023}}</ref> Stray Kids performed "Lalalala" at several [[Music programs of South Korea|domestic music programs]]: ''[[Music Bank (TV program)|Music Bank]]'',<ref>{{cite news|title=[뮤직뱅크] 어떤 고민이나 역경이 와도 계속되는 스트레이 키즈 ♪락(樂)|trans-title=[Music Bank] Stray Kids Continues No Matter What Troubles or Adversity They Face ♪ Lalalala|url=https://kstar.kbs.co.kr/list_view.html?idx=288237|work=KBS Star Entertainment|language=ko|last1=Shim|first1=Min-kyung|date=November 10, 2023|access-date=November 11, 2023}}</ref><ref>{{cite news|title=스트레이 키즈, 제베원 꺾고 '뮤뱅' 1위 "스테이 사랑해요"|trans-title=Stray Kids Beat ZB1 and Won First Place on 'Music Bank', "I Love You STAYs"|url=http://www.celuvmedia.com/article.php?aid=1700216683466439007|work=Celuv Media|language=ko|last1=Park|first1=Soo-jung|date=November 17, 2023|access-date=November 17, 2023}}</ref> ''[[Show! Music Core]]'',<ref>{{cite news|title='음악중심' 태민 1위 "샤이니월드 고마워"..스트레이 키즈·에스파 컴백[종합]|trans-title=Taemin Takes First Place on 'Music Core' "Thank You, SHINee World"... Stray Kids and Aespa Comeback [Comprehensive]|url=https://www.newsen.com/news_view.php?uid=202311111541512510|work=Newsen|language=ko|last1=Lee|first1=Ha-na|date=November 11, 2023|access-date=November 11, 2023}}</ref><ref>{{cite news|title='음중' 스트레이 키즈, 정국·아이브 꺾고 1위..."스테이 감사해"|trans-title='Music Core' Stray Kids Beat Jungkook and IVE to Take First Place... "Thank You STAYs"|url=https://isplus.com/article/view/isp202311180030|work=[[Ilgan Sports]]|language=ko|last1=Kwon|first1=Hye-mi|date=November 18, 2023|access-date=November 18, 2023}}</ref> ''[[Inkigayo]]'',<ref>{{cite news|title=아이브 'Baddie' 1위→제베원·에스파·스키즈 컴백 (인기가요)[종합]|trans-title=IVE's 'Baddie' No. 1 → ZB1, aespa, SKZ Comeback (Inkigayo) [Comprehensive]|url=https://www.xportsnews.com/article/1792982|work=Xportsnews|language=ko|last1=Lee|first1=Hyo-ban|date=November 12, 2023|access-date=November 12, 2023}}</ref><ref>{{cite news|title=[TVis] '인기가요' 아이브, 활동 종료에도 1위...레드벨벳·엔하이픈·크러쉬 컴백|trans-title=[TVis] 'Inkigayo' IVE Takes First Place Even After Activities End... Red Velvet, Enhypen, Crush Comeback|url=https://isplus.com/article/view/isp202311190102|work=[[Ilgan Sports]]|language=ko|last1=Lee|first1=Se-bin|date=November 19, 2023|access-date=November 19, 2023}}</ref> and ''[[M Countdown]]''.<ref>{{cite news|title=BTS 정국, '엠카' 1위 트로피...MC 미연 "따뜻했던 둥지 떠난다" 아쉬운 작별 [종합]|trans-title=BTS Jungkook, 'M Countdown' 1st Place Trophy... MC Miyeon "I Am Leaving My Warm Nest" A Sad Farewell [Comprehensive]|url=https://mydaily.co.kr/page/view/2023111619285302177|work=Mydaily|language=ko|last1=Park|first1=Yoon-jin|date=November 16, 2023|access-date=November 16, 2023}}</ref> Additionally, the pop-up store of the EP opened in Seoul, South Korea, running from November 12 to 26.<ref>{{cite news|title=경방 타임스퀘어, '스트레이 키즈' 미니앨범 발매기념 팝업|trans-title=Kyungbang Times Square, Pop-Up Commemorating the Release of 'Stray Kids' Mini Album|url=https://www.news1.kr/articles/?5229265|work=News1|language=ko|last1=Seo|first1=Mi-seon|date=November 13, 2023|access-date=November 27, 2023}}</ref> Changbin and Felix appeared as guests at variety show ''[[Amazing Saturday]]'' on November 18.<ref>{{cite news|title=스키즈 창빈x필릭스, 귀여운 예능 데뷔→신동엽, 숙취 안 풀려 냉면 배달('놀토')[어저께TV]|trans-title=SKZ Changbin x Felix, Cute Variety Debut → Shin Dong-yeop Delivers Cold Noodles Without Getting Over Hangover ('Amazing Saturnday') [Yesterday TV]|url=https://www.osen.co.kr/article/G1112226137|work=Osen|language=ko|last1=Oh|first1=Se-jin|date=November 19, 2023|access-date=November 19, 2023}}</ref>
+
+===''SKZflix''===
+
+''SKZflix'' was first teased on the video "Step Out 2022", uploaded on January 1, 2022.<ref>{{cite news|title=스트레이 키즈, 2022년 포부와 계획 발표...더 높은 비상 예고|trans-title=Stray Kids, Their 2022 Aspirations and Plans Announcement...Higher Emergency Notice|url=https://star.mt.co.kr/stview.php?no=2022010108035247116|work=StarNews|language=ko|last1=Lee|first1=Duk-haeng|date=January 1, 2022|access-date=November 3, 2022}}</ref> Its teaser video premiered on October 21, 2023, at 5-Star Dome Tour "Seoul Special (Unveil 13)".<ref>{{cite news|title="IT'S FINALLY HAPPENING": Stray Kids reveal SKZFLIX trailer and release date at Seoul Special UNVEIL 13 concert, fans ecstatic|url=https://www.sportskeeda.com/pop-culture/news-it-s-finally-happening-stray-kids-reveal-skz-flix-trailer-release-date-seoul-special-unveil-13-concert-fans-ecstatic|work=Sportskeeda|last1=Khan|first1=Afreen|date=October 21, 2023|access-date=October 22, 2023}}</ref> ''SKZflix'' was officially released as a [[short film]] on November 3, featuring two songs from ''Rock-Star'': "Leave" and "Cover Me",<ref>{{cite news|title=Welcome To Stray Kids' 'MEGAVERSE' With ROCK-STAR|url=https://thehoneypop.com/2023/11/14/welcome-to-stray-kids-megaverse-with-rock-star/|work=The Honey Pop|author1=Juu|date=November 14, 2023|access-date=November 17, 2023}}</ref> and directed by Kim Byeong-june.<ref>{{cite news |last1=Jo |first1=Ji-young |title=[공식] 스트레이 키즈 뮤직 드라마 '?옳첩??, 亞 최대 국제 단편영화제 수상 '쾌거' |trans-title=[Official] Stray Kids Music Drama Wins the Largest International Short Film Festival in Asia |url=https://sports.chosun.com/entertainment/2024-06-07/202406070100048040006431 |access-date=June 7, 2024 |work=[[Sports Chosun]] |date=June 7, 2024 |language=ko}}</ref> The Short Shorts Film Festival & Asia chose ''SKZflix'' to be the festival's opening screening,<ref>{{cite news |title=「SSFF & ASIA 2024」オープニング上映にStray Kidsショートフィルム決定 |trans-title=Stray Kids Short Film to be Screened at the Opening of "SSFF & ASIA 2024" |url=https://www.cinemacafe.net/article/2024/05/21/91705.html |access-date=May 21, 2024 |work=Cinema Café |date=May 21, 2024 |language=ja}}</ref> and gave the Global Spotlight Award for the short film.<ref>{{cite news |title=Stray Kids、『SSFF』グローバルスポットライトアワード受賞「メンバーとの思い出にもなった作品」 |trans-title=Stray Kids Wins Global Spotlight Award at Short Shorts Film Festival: "A Work that Became a Memorable Experience for the Members" |url=https://www.oricon.co.jp/news/2330158/full/ |access-date=June 4, 2024 |work=[[Oricon]] |date=June 4, 2024 |language=ja}}</ref>
+
+The story begins with Lee Know, a university student with a scar on his face, startled by the sudden presence of Felix; they have a conversation about the dream of becoming an actor. Both are invited by Han and Seungmin to star in the short film produced by the university's film club for a film festival. The film is about a "parallel world where the main character comes to meet old friends and has to go back". On the premiere day, Lee Know asks the others about Felix, but everyone cannot remember him, so Lee Know sets out to find Felix, who has suddenly disappeared. Finally, Lee Know comes to supermarket and finds Felix, who also has a scar on his face.<ref>{{cite news|title='컴백 D-7' 스트레이 키즈, 찬란한 청춘의 순간...뮤직 드라마 공개|trans-title='Comeback D-7' Stray Kids, a Moment of Brilliant Youth...Music Drama Released|url=https://www.mk.co.kr/star/musics/view/2023/11/845142|work=Star Today|language=ko|last1=Yang|first1=So-young|date=November 3, 2023|access-date=November 3, 2023}}</ref>
+
+==Critical reception==
+{{Music ratings
+| rev1      = [[AllMusic]]
+| rev1score = {{rating|4.5|5}}<ref name="allmusic">{{cite web|title=Stray Kids – Rock-Star|url=https://www.allmusic.com/album/rock-star-mw0004109706|publisher=[[AllMusic]]|last1=Yeung|first1=Neil Z.|access-date=December 2, 2023}}</ref>
+}}
+
+Crystal Bell from ''[[Teen Vogue]]'' described that ''Rock-Star'' "finds Stray Kids broadening their creative palette while revisiting their more rebellious roots."<ref>{{cite news|title=Stray Kids' ROCK-STAR EP Review: Fame, Success, and the Reality of Being Stray Kids|url=https://www.teenvogue.com/story/stray-kids-rock-star-ep-review|work=[[Teen Vogue]]|last1=Bell|first1=Crystal|date=November 14, 2023|access-date=November 15, 2023}}</ref> Writing for [[AllMusic]], Neil Z. Yeung called the EP as a "star-making collection for a group already firing on all cylinders, bringing an almost unbearable energy with yet another collection of hybrid dance anthems that are boosted by muscular, swaggering rap attacks."<ref name="allmusic" /> ''[[Dazed]]'' named "Cover Me" the 25th best K-pop track of 2023, calling it a "glimmering pearl in the ''Rock-Star'' jewellery box, a near-ballad that chronicles being caught in soul-emptying sadness".<ref>{{cite magazine|title=The 50 best K-pop tracks of 2023|url=https://www.dazeddigital.com/music/article/61593/1/the-best-k-pop-tracks-of-2023-jung-kook-newjeans-aespa-bts|magazine=[[Dazed]]|last1=Glasby|first1=Taylor|date=December 15, 2023|access-date=December 15, 2023}}</ref>
+
+==Accolades==
+{| class="wikitable plainrowheaders"
+|+ List of awards and nominations received by ''Rock-Star''
+! scope="col" | Ceremony
+! scope="col" | Year
+! scope="col" | Category
+! scope="col" | Result
+! scope="col" class="unsortable" | {{abbr|Ref.|Reference}}
+|-
+! scope="row" | [[Billboard Music Awards|''Billboard'' Music Awards]]
+| style="text-align:center" | [[2024 Billboard Music Awards|2024]]
+| Top K-Pop Album
+| {{nom}}
+| style="text-align:center" | <ref>{{cite magazine |last1=Grein |first1=Paul |title=Zach Bryan, Taylor Swift, Morgan Wallen & Sabrina Carpenter Are Top 2024 Billboard Music Awards Finalists: Full List |url=https://www.billboard.com/music/awards/2024-billboard-music-awards-finalists-full-list-1235837820/ |access-date=November 25, 2024 |magazine=[[Billboard (magazine)|Billboard]] |date=November 25, 2024}}</ref>
+|-
+! scope="row" | [[MAMA Awards]]
+| style="text-align:center" | [[2024 MAMA Awards|2024]]
+| [[MAMA Award for Album of the Year|Album of the Year]]
+| {{nom}}
+| style="text-align:center" | <ref>{{cite news |last1=Pandey |first1=Srishti |title=2024 MAMA Awards Nominations: BTS Jungkook, SEVENTEEN, LE SSERAFIM And Other Kpop Artists Lead With Most Nods {{!}} Complete List |url=https://www.thedailyjagran.com/entertainment/2024-mama-awards-nominations-bts-jungkook-seventeen-le-sserafim-ive-zico-jennie-and-other-kpop-artists-lead-with-most-nods-complete-list-10194268 |access-date=October 14, 2024 |work=[[Jagran Prakashan|English Jagran]] |date=October 14, 2024}}</ref>
+|-
+! scope="row" | [[Melon Music Awards]]
+| style="text-align:center" | [[2024 Melon Music Awards|2024]]
+| Millions Top 10
+| {{nom}}
+| style="text-align:center" | <ref>{{cite news |last1=Kim |first1=D |title=Melon Music Awards 2024 Announces Nominees |url=https://www.soompi.com/article/1703533wpp/melon-music-awards-2024-announces-nominees |access-date=October 31, 2026 |work=[[Soompi]] |date=November 15, 2024}}</ref>
+|}
+
+==Commercial performance==
+In South Korea, according to Hanteo Chart, ''Rock-Star'' sold 1,885,065 copies on the release date.<ref>{{cite news|title=스트레이 키즈, 커리어 하이..."樂, 국내외 차트 접수"|trans-title=Stray Kids, Career High... " 'Lalalala', Received Domestic and International Charts"|url=https://www.dispatch.co.kr/2270777|work=Dispatch|language=ko|last1=Jeong|first1=Tae-yoon|date=November 13, 2023|access-date=November 16, 2023}}</ref> The EP debuted at number one on the [[Circle Album Chart]] with 3,650,904 copies for limited and standard editions and 177,901 copies for Nemo edition.<ref>{{cite news|title=45주차 써클차트, BTS 정국·아이브·스트레이 키즈 나란히 2관왕..독보적 인기|trans-title=45th Week of Circle Chart, BTS Jungkook, IVE, and Stray Kids Win 2 Awards Side by Side... Unrivaled Popularity|url=https://www.breaknews.com/998780|work=BreakNews|language=ko|last1=Park|first1=Dong-je|date=November 16, 2023|access-date=November 16, 2023}}</ref> It later topped the monthly chart, selling 4,126,466<!--3,933,334+193,132 (Nemo)--> copies,<ref>{{cite news|title=방탄소년단 정국-아이브, 11월 써클차트 나란히 2관왕|trans-title=BTS Jungkook and Ive Topped Two Charts on the Circle Chart in November|url=https://www.stardailynews.co.kr/news/articleView.html?idxno=428753|work=Star Daily News|language=ko|last1=Cheon|first1=Seol-hwa|date=December 7, 2023|access-date=December 7, 2023}}</ref> and certified four million by [[Korea Music Content Association]].<ref>{{cite news|title=Stray Kids Earns Circle Quadruple Million Certification; NCT 127 And BTS's Jungkook Go Platinum|url=https://www.soompi.com/article/1641945wpp/stray-kids-earns-circle-quadruple-million-certification-nct-127-and-btss-jungkook-go-platinum|work=[[Soompi]]|last1=Cha|first1=E.|date=February 10, 2024|access-date=February 22, 2024}}</ref> ''Rock-Star'' landed at number one on the [[Oricon Albums Chart]] and Combined Albums Chart, the third after ''[[The Sound (Stray Kids album)|The Sound]]'', and ''[[Social Path / Super Bowl (Japanese Ver.)]]'', selling 128,000 copies on its first week.<ref>{{cite news|title=Stray Kids、2作連続のアルバム1位【オリコンランキング】|trans-title=Stray Kids, 2nd Consecutive Album Ranked Number One [Oricon Ranking]|url=https://www.oricon.co.jp/news/2303318/full/|work=[[Oricon]]|language=ja|date=November 21, 2023|access-date=November 21, 2023}}</ref><ref>{{cite news|title=Stray Kids、通算3作目の合算アルバム1位【オリコンランキング】|trans-title=Stray Kids, 3rd Combined Album Ranked Number One in Total [Oricon Ranking]|url=https://www.oricon.co.jp/news/2303631/full/|work=[[Oricon]]|language=ja|date=November 24, 2023|access-date=November 24, 2023}}</ref> Internationally, the EP reached number two in Australia,<ref>{{cite web|title=LAROI's First Time but second top 3|url=https://www.aria.com.au/charts/news/larois-first-time-but-second-top-3|publisher=[[Australian Recording Industry Association]]|date=November 17, 2023|access-date=November 17, 2023}}</ref> France,<ref>{{cite tweet|author=Le SNEP|user=snep|number=1725518454550069416|date=November 17, 2023|title=En exclusivité, voici les 10 premiers du Top Albums de la semaine ! 💿 / Classement complet lundi 😉|access-date=November 17, 2023}}</ref> and Germany.<ref>{{cite web|title=Kontra K und Beatles dominieren Offizielle Deutsche Charts|trans-title=Kontra K and Beatles Dominate the Official German Charts|url=https://www.offiziellecharts.de/news/item/1313-kontra-k-und-beatles-dominieren-offizielle-deutsche-charts|website=[[Offizielle Deutsche Charts]]|language=de|date=November 17, 2023|access-date=November 17, 2023|archive-date=December 11, 2023|archive-url=https://web.archive.org/web/20231211221527/https://www.offiziellecharts.de/news/item/1313-kontra-k-und-beatles-dominieren-offizielle-deutsche-charts|url-status=dead}}</ref>
+
+In the United States, ''Rock-Star'' entered the [[Billboard 200|''Billboard'' 200]] at number one, dated November 25, 2023, for fourth consecutive album, making Stray Kids the first act to have first four chart entries debuting at number one since [[Alicia Keys]] (2001–2007),{{Efn-ua|''[[Songs in A Minor]]'' (2001), ''[[The Diary of Alicia Keys]]'' (2003), ''[[Unplugged (Alicia Keys album)|Unplugged]]'' (2005), and ''[[As I Am]]'' (2007)}} and [[One Direction]] (2012–2014).{{Efn-ua|''[[Up All Night (One Direction album)|Up All Night]]'' (2011), ''[[Take Me Home (One Direction album)|Take Me Home]]'' (2012), ''[[Midnight Memories]]'' (2013), and ''[[Four (One Direction album)|Four]]'' (2014), excluding ''iTunes Festival: London 2012''.}} The EP became the twenty-second overall non-English language album to top the chart, and the sixth in 2023, ''Rock-Star'' debuted with 224,000 [[Album-equivalent unit|equivalent album units]], comprising 213,000 pure sales, and 11,000 streaming equivalent albums, equaling 15.68 million on-demand streams.<ref name="bb200">{{cite magazine|title=Stray Kids Score Fourth No. 1 on Billboard 200 With 'ROCK-STAR'|url=https://www.billboard.com/music/chart-beat/stray-kids-rock-star-number-1-billboard-200-1235494895/|magazine=[[Billboard (magazine)|Billboard]]|last1=Caulfield|first1=Keith|date=November 19, 2023|access-date=November 20, 2023}}</ref> In 2024, ''Rock-Star'' received gold certifications from [[Recording Industry Association of America]] (RIAA),<ref>{{cite magazine|title=Stray Kids Match One Of BTS's Historic Accomplishments|url=https://www.forbes.com/sites/hughmcintyre/2024/02/21/stray-kids-match-one-of-btss-historic-accomplishments|magazine=[[Forbes]]|last1=McIntyre|first1=Hugh|date=February 21, 2024|access-date=February 22, 2024}}</ref> and French [[SNEP|Syndicat national de l'édition phonographique]].<ref>{{cite news |last1=Kang |first1=Ka-hee |title=스트레이 키즈 '樂-STAR', 프랑스음반협회 골드 인증 획득..통산 두 번째 기록 |trans-title=Stray Kids' 'ROCK-STAR' Obtains Gold Certification from the Syndicat national de l'édition phonographique... Second Record in Total |url=https://www.heraldpop.com/view.php?ud=202406121406010922225_1 |access-date=June 12, 2024 |work=[[Herald Pop]] |date=June 12, 2024}}</ref>
+
+According to the [[International Federation of the Phonographic Industry]] (IFPI)'s Global Music Report for 2023, ''Rock-Star'' was the ninth most-consumed album across all formats, and the best-selling album worldwide, having sold 4.2 million units.{{efn-ua|The IFPI Global Albums chart ranks, in order, the albums that generated the most money globally across streaming, download, and physical record sales (combined) in a calendar year. The Global Album Sales Chart measures global unit sales across all physical formats, as well as full album downloads.}}<ref name="IFPI2023">{{cite press release|url=https://www.ifpi.org/seventeens-fml-announced-by-ifpi-as-biggest-selling-global-album-of-the-year/|title=Seventeen's FML announced by IFPI as biggest-selling Global Album of the Year|author=<!--Not stated-->|date=February 27, 2024|publisher=[[International Federation of the Phonographic Industry]]|archive-url=https://web.archive.org/web/20240227151009/https://www.ifpi.org/seventeens-fml-announced-by-ifpi-as-biggest-selling-global-album-of-the-year/|archive-date=February 27, 2024|url-status=live|access-date=February 27, 2024}}</ref><ref name="IFPIGlobalAlbumSales2023">{{cite press release|url=https://www.ifpi.org/taylor-swift-seventeen-and-morgan-wallen-top-ifpi-global-album-charts/|title=Taylor Swift, Seventeen and Morgan Wallen top IFPI Global Album Charts|author=<!--Not stated-->|date=March 28, 2024|publisher=[[International Federation of the Phonographic Industry]]|archive-url=https://web.archive.org/web/20240328105657/https://www.ifpi.org/taylor-swift-seventeen-and-morgan-wallen-top-ifpi-global-album-charts/|archive-date=March 28, 2024|url-status=live|access-date=March 28, 2024}}</ref>
+
+==Track listing==
+{{Track listing
+| headline     = ''Rock-Star'' track listing
+| extra_column = Arrangement
+
+| title_width  = 25%
+| lyrics_width = 25%
+| music_width  = 25%
+| extra_width  = 25%
+
+| title1       = Megaverse
+| lyrics1      = {{hlist|Bang Chan ([[3Racha]])|Changbin (3Racha)|Han (3Racha)}}
+| music1       = {{hlist|Bang Chan|Changbin|Han|Versachoi}}
+| extra1       = {{hlist|Versachoi|Bang Chan}}
+| length1      = 3:06
+
+| title2       = [[Lalalala]]
+| note2        = {{lang|ko|락 (樂)}}
+| lyrics2      = {{hlist|Bang Chan|Changbin|Han}}
+| music2       = {{hlist|Bang Chan|Changbin|Han|Versachoi|[[Kevin Gomringer]]|[[Tim Gomringer]]|Luis Bacque}}
+| extra2       = {{hlist|Versachoi|Bang Chan|[[Cubeatz]]}}
+| length2      = 3:02
+
+| title3       = Blind Spot
+| note3        = {{lang|ko|사각지대}}
+| lyrics3      = {{hlist|Bang Chan|Changbin|Han}}
+| music3       = {{hlist|Bang Chan|Changbin|Han|[[William Ernest Weeks|Willie Weeks]]}}
+| extra3       = {{hlist|Weeks|Bang Chan}}
+| length3      = 3:21
+
+| title4       = Comflex
+| lyrics4      = {{hlist|Bang Chan|Changbin|Han}}
+| music4       = {{hlist|Bang Chan|Changbin|Han|Millionboy}}
+| extra4       = Millionboy
+| length4      = 2:52
+
+| title5       = Cover Me
+| note5        = {{lang|ko|가려줘}}
+| lyrics5      = {{hlist|Hyunjin|Bang Chan}}
+| music5       = {{hlist|Hyunjin|Bang Chan|Nickko Young}}
+| extra5       = {{hlist|Bang Chan|Young}}
+| length5      = 3:11
+
+| title6       = Leave
+| lyrics6      = {{hlist|Bang Chan|Changbin}}
+| music6       = {{hlist|Bang Chan|Changbin|Jun2}}
+| extra6       = {{hlist|Jun2|Bang Chan}}
+| length6      = 3:39
+
+| title7       = [[Social Path]]
+| note7        = featuring [[Lisa (Japanese musician, born 1987)|Lisa]]; Korean version
+| lyrics7      = {{hlist|Bang Chan|Changbin|Han}}
+| music7       = {{hlist|Bang Chan|Changbin|Han|Versachoi}}
+| extra7       = Versachoi
+| length7      = 3:17
+
+| title8       = Lalalala
+| note8        = rock version
+| lyrics8      = {{hlist|Bang Chan|Changbin|Han}}
+| music8       = {{hlist|Bang Chan|Changbin|Han|Versachoi|K. Gomringer|T. Gomringer|Bacque}}
+| extra8       = {{hlist|Versachoi|Bang Chan|Cubeatz|Young}}
+| length8      = 3:08
+
+| total_length = 25:35
+}}
+
+==Credits and personnel==
+'''Musicians'''
+{{div col}}
+* [[Stray Kids]] – lead vocals (all), background vocals (2, 7–8)
+** Bang Chan ([[3Racha]]) – background vocals (1, 3–6), all instruments (1–2, 5–6), computer programming (6)
+** Changbin (3Racha) – background vocals (1, 4)
+** Han (3Racha) – background vocals (1, 3–4)
+* Versachoi – all instruments (1–2, 7), [[Programming (music)|programming]] (1–2, 7), synthesizer (7), keyboard (7)
+* [[Cubeatz]] – all instruments (2)
+* [[William Ernest Weeks|Willie Weeks]] – all instruments (3), programming (3)
+* Millionboy – synthesizer (4), drums (4), bass guitar (4), programming (4)
+* Nickko Young – all instruments (5), guitar (6–8)
+* Jun2 – programming (6)
+* Lee Jae-myung – bass guitar (8)
+{{div col end}}
+
+'''Technical'''
+{{div col}}
+* Lee Kyeong-won – [[digital editing]] (all)
+* Goo Hye-jin – [[Sound recording and reproduction|recording]] (1–2, 4–8)
+* Bang Chan (3Racha) – recording (1, 4)
+* Lim Chan-mi – recording (3)
+* Yoon Won-kwon – [[Audio mixing (recorded music)|mixing]] (1, 3, 6)
+* Lee Tae-sub – mixing (2, 5, 8)
+* Stay Tuned – mixing (4)
+* Curtis Douglas – mixing (7)
+* Kwon Nam-woo – [[Mastering (audio)|mastering]] (1, 3–6)
+* Dave Kutch – mastering (2, 8)
+* [[Chris Gehringer]] – mastering (7)
+* Shin Bong-won – [[Dolby Atmos]] mixing (all)
+** Park Nam-joon – assistant
+{{div col end}}
+
+'''Locations'''
+{{div col}}
+* [[JYP Publishing]] ([[Korea Music Copyright Association|KOMCA]]) – original [[Music publisher|publishing]] (all), sub-publishing (all)
+* [[Universal Music Publishing Group|Songs of Universal, Inc.]] ([[Broadcast Music, Inc.|BMI]]) – original publishing (2, 8), sub-publishing (2, 8)
+* InnerV8 Musiq – original publishing (3)
+* Beyond Love – sub-publishing (3)
+* Copyright Control – original publishing (4–5, 8), sub-publishing (4–5, 8)
+* [[JYP Entertainment|JYPE Studios]] – recording (all), mixing (2, 5, 8)
+* Chan's "Room" – recording (1, 4)
+* MadMiiX – mixing (1, 3, 6)
+* Stay Tuned Studio – mixing (4)
+* 821 Sound Mastering – mastering (1, 3–6)
+* The Mastering Palace – mastering (2, 8)
+* [[Sterling Sound]] – mastering (7)
+* GLAB Studios – Dolby Atmos mixing (all)
+{{div col end}}
+
+==Charts==
+{{col-begin}}
+{{col 2}}
+
+===Weekly charts===
+{| class="wikitable plainrowheaders sortable" style="text-align:center"
+|+ Weekly chart performance for ''Rock-Star''
+! scope="col" | Chart (2023–2026)
+! scope="col" | Peak<br />position
+|-
+{{album chart|Australia|2|artist=Stray Kids|album=Rock-Star|rowheader=true|access-date=November 21, 2023}}
+|-
+{{album chart|Austria|1|artist=Stray Kids|album=Rock-Star|rowheader=true|access-date=November 23, 2023}}
+|-
+{{album chart|Flanders|6|artist=Stray Kids|album=Rock-Star|rowheader=true|access-date=November 19, 2023}}
+|-
+{{album chart|Wallonia|2|artist=Stray Kids|album=Rock-Star|rowheader=true|access-date=November 19, 2023}}
+|-
+{{album chart|BillboardCanada|21|artist=Stray Kids|rowheader=true|access-date=November 21, 2023}}
+|-
+! scope="row" | Croatian International Albums ([[Top of the Shops|HDU]])<ref>{{cite web|title=Rock-Star – Week 9, 2024|date=March 4, 2024 |url=https://www.top-lista.hr/www/lista-prodaje-strano-9-tjedan-2024/|publisher=[[Top of the Shops|HDU]]|language=hr|access-date=March 24, 2024}}</ref>
+| 1
+|-
+{{album chart|Denmark|4|artist=Stray Kids|album=Rock-Star|rowheader=true|access-date=November 23, 2023}}
+|-
+{{album chart|Netherlands|12|artist=Stray Kids|album=Rock-Star|rowheader=true|access-date=November 18, 2023}}
+|-
+{{album chart|Finland|15|artist=Stray Kids|album=Rock-Star|rowheader=true|access-date=November 18, 2023}}
+|-
+{{album chart|France|2|artist=Stray Kids|album=Rock-Star|rowheader=true|access-date=November 25, 2023}}
+|-
+{{album chart|Germany|2|id=527765|artist=Stray Kids|album=Rock-Star|rowheader=true|access-date=November 17, 2023}}
+|-
+! scope="row" | Greek Albums ([[IFPI Greece|IFPI]])<ref>{{cite web|title=Official IFPI Charts – Top-75 Albums Sales Chart (Week: 2/2024)|url=http://www.ifpi.gr/charts_en.html|publisher=[[IFPI Greece]]|access-date=January 17, 2024|archive-date=January 17, 2024|archive-url=https://web.archive.org/web/20240117204823/https://www.ifpi.gr/charts_el.html}}</ref>
+| 1
+|-
+{{album chart|Hungary|1|year=2023|week=46|rowheader=true|access-date=November 23, 2023}}
+|-
+! scope="row" | Italian Albums ([[Federazione Industria Musicale Italiana|FIMI]])<ref>{{cite web|title=Album – Classifica settimanale WK 46 (dal 10.11.2023 al 16.11.2023)|url=https://www.fimi.it/top-of-the-music/archivio-classifiche-settimanali/archivio-classifiche-per-settimana/?tipo=2&anno=2023&settimana=46|publisher=[[Federazione Industria Musicale Italiana]]|language=it|access-date=November 18, 2023}}</ref>
+| 7
+|-
+{{album chart|Oricon|1|date=2023-<!-- needs to stay YYYY-MM-DD -->11-27|rowheader=true|access-date=November 22, 2023}}
+|-
+! scope="row" | Japanese Combined Albums ([[Oricon]])<ref>{{cite web|title=Oricon Top 50 Combined Albums: 2023-11-27|url=https://www.oricon.co.jp/rank/coa/w/2023-11-27/|publisher=[[Oricon]]|language=ja|access-date=November 24, 2023|archive-date=November 24, 2023|archive-url=https://web.archive.org/web/20231124044440/https://www.oricon.co.jp/rank/coa/w/2023-11-27/}}</ref>
+| 1
+|-
+! scope="row" | Japanese Hot Albums (''[[Billboard Japan]]'')<ref>{{cite web|title=Billboard Japan Hot Albums – Week of November 15, 2023|url=http://billboard-japan.com/charts/detail?a=hot_albums&year=2023&month=11&day=20|website=[[Billboard Japan]]|language=ja|access-date=November 15, 2023}}</ref>
+| 9
+|-
+! scope="row" | Lithuanian Albums ([[AGATA (organization)|AGATA]])<ref>{{cite web|title=2023 46-os savaitės klausomiausi (Top 100)|url=https://www.agata.lt/lt/naujienos/s46-2/|publisher=[[AGATA (organization)|AGATA]]|language=lt|date=November 17, 2023|access-date=November 17, 2023}}</ref>
+| 3
+|-
+{{album chart|New Zealand|11|artist=Stray Kids|album=Rock-Star|rowheader=true|access-date=November 21, 2023}}
+|-
+{{album chart|Norway|2|M|url=https://topplista.no/charts/albums/2024-w04/|title=Album 2024 uke 04|publisher=[[VG-lista]]|artist=Stray Kids|album=Rock-Star|rowheader=true|access-date=January 27, 2024}}
+|-
+{{album chart|Poland2|1|date=10 November 2023–16 November 2023|rowheader=true|access-date=November 23, 2023}}
+|-
+{{album chart|Slovakia|93|year=2026|week=49|rowheader=true|access-date=December 8, 2026}}
+|-
+! scope="row" | South Korean Albums ([[Circle Chart|Circle]])<ref>{{cite web|title=Circle Album Chart – Week 45, 2023|url=https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=45&hitYear=2023&termGbn=week&yearTime=3|website=[[Circle Chart]]|language=ko|access-date=November 16, 2023}}</ref>
+| 1
+|-
+{{album chart|Spain|6|M|url=https://www.elportaldemusica.es/lists/top-100-albums/2023/46|title=100 Albums weekly|publisher=[[PROMUSICAE]]|artist=Stray Kids|album=Rock-Star|rowheader=true|access-date=November 21, 2023}}
+|-
+{{album chart|Sweden|31|artist=Stray Kids|album=Rock-Star|rowheader=true|access-date=November 21, 2023}}
+|-
+{{album chart|Switzerland|4|artist=Stray Kids|album=Rock-Star|rowheader=true|access-date=November 19, 2023}}
+|-
+{{album chart|UK2|69|date=20231117|rowheader=true|access-date=November 17, 2023}}
+|-
+{{album chart|UKIndependent|16|date=20231117|rowheader=true|access-date=November 17, 2023}}
+|-
+{{album chart|Billboard200|1|artist=Stray Kids|rowheader=true|access-date=November 21, 2023}}
+|-
+{{album chart|BillboardWorld|1|artist=Stray Kids|rowheader=true|access-date=November 21, 2023}}
+|}
+{{col 2}}
+
+===Monthly charts===
+{| class="wikitable plainrowheaders sortable" style="text-align:center"
+|+ Monthly chart performance for ''Rock-Star''
+! scope="col" | Chart (2023)
+! scope="col" | Position
+|-
+! scope="row" | Japanese Albums (Oricon)<ref>{{cite web|title=Oricon Top 50 Albums: 2023-11|url=https://www.oricon.co.jp/rank/ja/m/2023-11/|publisher=[[Oricon]]|language=ja|access-date=December 13, 2023|archive-date=December 13, 2023|archive-url=https://web.archive.org/web/20231213034603/https://www.oricon.co.jp/rank/ja/m/2023-11/}}</ref>
+| 4
+|-
+! scope="row" | South Korean Albums (Circle)<ref>{{cite web|title=Circle Album Chart – November 2023|url=https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=11&hitYear=2023&termGbn=month&yearTime=3|website=[[Circle Chart]]|language=ko|access-date=December 7, 2023}}</ref>
+| 1
+|}
+
+===Year-end charts===
+{| class="wikitable plainrowheaders sortable" style="text-align:center"
+|+ 2023 year-end chart performance for ''Rock-Star''
+! scope="col" | Chart (2023)
+! scope="col" | Position
+|-
+! scope="row" | Austrian Albums (Ö3 Austria)<ref>{{cite web|title=Ö3 Austria Top40 Jahrescharts 2023|date=November 8, 2019 |url=https://oe3.orf.at/charts/stories/oe3austriatop40longplay/|publisher=[[Ö3 Austria Top 40]]|language=de|access-date=December 28, 2023|archive-date=December 28, 2023|archive-url=https://web.archive.org/web/20231228085855/https://oe3.orf.at/charts/stories/oe3austriatop40longplay/|url-status=live}}</ref>
+| 51
+|-
+! scope="row" | Belgian Albums (Ultratop Wallonia)<ref>{{cite web|title=Rapports annuels 2023|url=https://www.ultratop.be/fr/annual.asp?year=2023&cat=a|publisher=[[Ultratop]]|language=fr|access-date=January 7, 2024}}</ref>
+| 186
+|-
+! scope="row" | French Albums (SNEP)<ref>{{cite web|title=2023: La dynamique de la production et de la consommation musicales en France|url=https://snepmusique.com/actualites-du-snep/2023-la-dynamique-de-la-production-et-de-la-consommation-musicales-en-france/|publisher=[[SNEP]]|language=fr|date=January 8, 2024|access-date=January 13, 2024}}</ref>
+| 135
+|-
+! scope="row" | German Albums (Offizielle Top 100)<ref>{{cite web|title=Jahrescharts 2023 Album|url=https://www.mtv.de/info/9rdbv0/jahrescharts-2023-album|publisher=[[GfK Entertainment charts]]|language=de|access-date=December 10, 2023}}</ref>
+| 91
+|-
+! scope="row" | Global Albums ([[International Federation of the Phonographic Industry|IFPI]])<ref name="IFPI2023" />
+| 9
+|-
+! scope="row" | Hungarian Albums (MAHASZ)<ref>{{cite web|title=Album Top 100 - digitális és fizikai értékesítés alapján - 2023|url=https://slagerlistak.hu/archivum/eves-osszesitett-slagerlistak/album/2023|publisher=MAHASZ|language=hu|access-date=January 25, 2024|archive-date=January 25, 2024|archive-url=https://web.archive.org/web/20240125132708/https://slagerlistak.hu/archivum/eves-osszesitett-slagerlistak/album/2023|url-status=live}}</ref>
+| 41
+|-
+! scope="row" | Japanese Albums (Oricon)<ref>{{cite web|title=Oricon Top 100 Albums: 2023|url=https://www.oricon.co.jp/rank/ja/y/2023/p/3/|publisher=[[Oricon]]|language=ja|access-date=December 20, 2023|archive-date=December 20, 2023|archive-url=https://web.archive.org/web/20231220073613/https://www.oricon.co.jp/rank/ja/y/2023/p/3/}}</ref>
+| 30
+|-
+! scope="row" | Japanese Download Albums (''Billboard Japan'')<ref>{{cite web|title=Billboard Japan Download Albums – 2023 Year-End|url=https://www.billboard-japan.com/charts/detail?a=dlalbums_year&year=2023|website=[[Billboard Japan]]|language=ja|access-date=December 8, 2023}}</ref>
+| 62
+|-
+! scope="row" | Polish Albums (ZPAV)<ref>{{cite web|title=Top 100 {{!}} OLiS – albumy {{!}} 2023|url=https://www.olis.pl/assets/OLIS_23_albumy.pdf|publisher=[[Polish music charts|OLiS]]. [[Polish Society of the Phonographic Industry]]|language=pl|access-date=February 16, 2024}}</ref>
+| 64
+|-
+! scope="row" | South Korean Albums (Circle)<ref>{{cite web|title=Album Chart 2023|url=https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=2023&hitYear=2023&termGbn=year&yearTime=3|website=[[Circle Chart]]|access-date=January 12, 2024}}</ref>
+| 4
+|}
+
+{| class="wikitable plainrowheaders sortable" style="text-align:center"
+|+ 2024 year-end chart performance for ''Rock-Star''
+! scope="col"| Chart (2024)
+! scope="col"| Position
+|-
+! scope="row"| Croatian International Albums (HDU)<ref>{{cite web|url=https://www.top-lista.hr/www/download/strana-izdanja-polugodisnja-lista-2024/?wpdmdl=75818|title=Inozemna izdanja – Godišnja lista 2024|date=2 January 2025 |publisher=HDU|language=hr|access-date=5 August 2025}}</ref>
+| 11
+|-
+! scope="row"| French Albums (SNEP)<ref>{{cite web|url=https://snepmusique.com/les-tops/le-top-de-lannee/top-albums-annee/?annee=2024|title=Tops de l'année – Top Albums 2024|publisher=[[SNEP]]|language=fr|access-date=January 11, 2025}}</ref>
+| 191
+|-
+! scope="row"| Japanese Albums (Oricon)<ref>{{cite web |title=Oricon Top 100 Albums: 2024 |url=https://www.oricon.co.jp/rank/ja/y/2024/p/10/ |publisher=[[Oricon]] |access-date=December 20, 2024|language=ja |archive-url=https://archive.today/20241220070635/https://www.oricon.co.jp/rank/ja/y/2024/p/10/ |archive-date=December 20, 2024}}</ref>
+| 97
+|-
+! scope="row"| US ''Billboard'' 200<ref>{{cite magazine|url=https://www.billboard.com/charts/year-end/2024/top-billboard-200-albums/|title=''Billboard'' 200 Albums: Year-End 2024|magazine=[[Billboard (magazine)|Billboard]]|access-date=December 14, 2024}}</ref>
+| 123
+|-
+! scope="row"| US World Albums (''Billboard'')<ref>{{cite magazine|url=https://www.billboard.com/charts/year-end/2024/world-albums/|title=World Albums – Year-End 2024|magazine=[[Billboard (magazine)|Billboard]]|access-date=December 14, 2024}}</ref>
+| 1
+|}
+{{col-end}}
+
+==Certifications and sales==
+{{Certification Table Top|caption=Certifications and sales for ''Rock-Star''}}
+{{Certification Table Entry|region=France|artist=Stray Kids|title=Rock-Star|award=Gold|certyear=2024|type=album|access-date=June 10, 2024}}
+{{Certification Table Entry|region=Japan|type=album|artist=Stray Kids|title=Rock-Star|nocert=true|salesamount=229,835<!--225,897+3,938-->|salesref={{efn-ua|Combined Japan sales for ''Rock-Star'':
+* Physical sales: 225,897<!--149,574+54,187+10,042+4,865+822+686+901+558+793+1,095+848+950+576--><ref>Cumulative physical sales for ''Rock-Star'' in Japan:
+* {{cite web |title=Oricon Top 50 Albums: 2023-11 |url=https://www.oricon.co.jp/rank/ja/m/2023-11/ |publisher=[[Oricon]] |access-date=December 13, 2023 |archive-url=https://web.archive.org/web/20231213034603/https://www.oricon.co.jp/rank/ja/m/2023-11/ |archive-date=December 13, 2023 |language=ja}}
+* {{cite web |title=Oricon Top 50 Albums: 2023-12 |url=https://www.oricon.co.jp/rank/ja/w/2023-12 |publisher=Oricon |access-date=January 10, 2024 |archive-url=https://web.archive.org/web/20240110032205/https://www.oricon.co.jp/rank/ja/m/2023-12/ |archive-date=January 10, 2024 |language=ja}}
+* {{cite web |title=Oricon Top 50 Albums: 2024-01 |url=https://www.oricon.co.jp/rank/ja/w/2024-01/p/3/ |publisher=Oricon |access-date=February 14, 2024 |archive-url=https://web.archive.org/web/20240214060337/https://www.oricon.co.jp/rank/ja/m/2024-01/p/3/ |archive-date=February 14, 2024 |language=ja}}
+* {{cite web |title=Oricon Top 50 Albums: 2024-02 |url=https://www.oricon.co.jp/rank/ja/w/2024-02/p/5/ |publisher=Oricon |access-date=March 13, 2024 |archive-url=https://web.archive.org/web/20240313032029/https://www.oricon.co.jp/rank/ja/m/2024-02/p/5/ |archive-date=March 13, 2024 |language=ja}}
+* {{cite web |title=Oricon Top 50 Albums: 2024-04-01 |url=https://www.oricon.co.jp/rank/ja/w/2024-04-01/p/5/ |publisher=Oricon |access-date=March 27, 2024 |archive-url=https://web.archive.org/web/20240327032055/https://www.oricon.co.jp/rank/ja/w/2024-04-01/p/5/ |archive-date=March 27, 2024 |language=ja}}
+* {{cite web |title=Oricon Top 50 Albums: 2024-04-15 |url=https://www.oricon.co.jp/rank/ja/w/2024-04-15/p/4/ |publisher=Oricon |access-date=April 10, 2024 |archive-url=https://web.archive.org/web/20240410050819/https://www.oricon.co.jp/rank/ja/w/2024-04-15/p/4/ |archive-date=April 10, 2024 |language=ja}}
+* {{cite web |title=Oricon Top 50 Albums: 2024-05-13 |url=https://www.oricon.co.jp/rank/ja/w/2024-05-13/p/3/ |publisher=Oricon |access-date=May 15, 2024 |archive-url=https://web.archive.org/web/20240508032709/https://www.oricon.co.jp/rank/ja/w/2024-05-13/p/3/ |archive-date=May 8, 2024 |language=ja}}
+* {{cite web |title=Oricon Top 50 Albums: 2024-05-20 |url=https://www.oricon.co.jp/rank/ja/w/2024-05-20/p/5/ |publisher=Oricon |access-date=May 15, 2024 |archive-url=https://web.archive.org/web/20240515044305/https://www.oricon.co.jp/rank/ja/w/2024-05-20/p/5/ |archive-date=May 15, 2024 |language=ja}}
+* {{cite web |title=Oricon Top 50 Albums: 2024-08-19 |url=https://www.oricon.co.jp/rank/ja/w/2024-08-19/p/5/ |publisher=Oricon |access-date=August 14, 2024 |archive-url=https://web.archive.org/web/20240814023753/https://www.oricon.co.jp/rank/ja/w/2024-08-19/p/5/ |archive-date=August 14, 2024 |language=ja}}
+* {{cite web |title=Oricon Top 50 Albums: 2024-08-26 |url=https://www.oricon.co.jp/rank/ja/w/2024-08-26/p/4/ |publisher=Oricon |access-date=August 21, 2024 |archive-url=https://web.archive.org/web/20240821025604/https://www.oricon.co.jp/rank/ja/w/2024-08-26/p/4/ |archive-date=August 21, 2024 |language=ja}}
+* {{cite web |title=Oricon Top 50 Albums: 2024-09-02 |url=https://www.oricon.co.jp/rank/ja/w/2024-09-02/p/5/ |publisher=Oricon |access-date=August 28, 2024 |archive-url=https://web.archive.org/web/20240828042132/https://www.oricon.co.jp/rank/ja/w/2024-09-02/p/5/ |archive-date=August 28, 2024 |language=ja}}
+* {{cite web |title=Oricon Top 50 Albums: 2025-01-13 |url=https://www.oricon.co.jp/rank/ja/w/2025-01-13/p/3/ |publisher=Oricon |access-date=January 8, 2025 |archive-url=https://archive.today/20250108041242/https://www.oricon.co.jp/rank/ja/w/2025-01-13/p/3/ |archive-date=January 8, 2025 |language=ja}}
+* {{cite web |title=Oricon Top 50 Albums: 2025-01-27 |url=https://www.oricon.co.jp/rank/ja/w/2025-01-27/p/5/ |publisher=Oricon |access-date=January 22, 2025 |archive-url=https://archive.today/20250122043152/https://www.oricon.co.jp/rank/ja/w/2025-01-27/p/5/ |archive-date=January 22, 2025 |language=ja}}
+</ref>
+* Digital sales: 3,938<!--3,100+526+206+106--><ref>Cumulative digital sales for ''Rock-Star'' in Japan:
+* {{cite web |title=Oricon Top 50 Digital Albums: 2023-11-20 |url=https://www.oricon.co.jp/rank/dia/w/2023-11-20/ |publisher=[[Oricon]] |access-date=November 15, 2023 |archive-url=https://web.archive.org/web/20231115041313/https://www.oricon.co.jp/rank/dia/w/2023-11-20/ |archive-date=November 15, 2023 |language=ja}}
+* {{cite web |title=Oricon Top 50 Digital Albums: 2023-11-27 |url=https://www.oricon.co.jp/rank/dia/w/2023-11-27/ |publisher=Oricon |access-date=November 22, 2023 |archive-url=https://web.archive.org/web/20231122053441/https://www.oricon.co.jp/rank/dia/w/2023-11-27/ |archive-date=November 22, 2023 |language=ja}}
+* {{cite web |title=Oricon Top 50 Digital Albums: 2023-12-04 |url=https://www.oricon.co.jp/rank/dia/w/2023-12-04/p/2/ |publisher=Oricon |access-date=November 29, 2023 |archive-url=https://web.archive.org/web/20231129051430/https://www.oricon.co.jp/rank/dia/w/2023-12-04/p/2/ |archive-date=November 29, 2023 |language=ja}}
+* {{cite web |title=Oricon Top 50 Digital Albums: 2023-12-11 |url=https://www.oricon.co.jp/rank/dia/w/2023-12-11/p/2/ |publisher=Oricon |access-date=December 6, 2023 |archive-url=https://web.archive.org/web/20231206182117/https://www.oricon.co.jp/rank/dia/w/2023-12-11/p/2/ |archive-date=December 6, 2023 |language=ja}}
+</ref>}}|access-date=April 10, 2024}}
+{{Certification Table Entry|region=South Korea|type=album|artist=Stray Kids|title=Rock-Star|award=Million|number=4|certmonth=2|certyear=2024|access-date=February 7, 2023}}
+{{Certification Table Entry|region=United States|type=album|artist=Stray Kids|title=Rock-Star|award=Gold|certyear=2023|relyear=2023|access-date=February 21, 2024}}
+{{Certification Table Summary}}
+{{Certification Table Entry|region=Worldwide ([[International Federation of the Phonographic Industry|IFPI]])|nocert=yes|salesamount=4,200,000|salesref=<ref name="IFPIGlobalAlbumSales2023" />}}
+{{Certification Table Bottom|nosales=true|streaming=true}}
+
+==Release history==
+{| class="wikitable plainrowheaders"
+|+ Release dates and formats for ''Rock-Star''
+! scope="col" | Region
+! scope="col" | Date
+! scope="col" | Format
+! scope="col" | Version
+! scope="col" | Label
+! scope="col" | {{abbr|Ref.|Reference}}
+|-
+! scope="row" | Various
+| rowspan="2" | November 10, 2023
+| {{hlist|[[Compact disc|CD]]|[[Music download|digital download]]|[[Streaming media|streaming]]}}
+| {{hlist|Limited|standard}}
+| rowspan="3" | {{hlist|[[JYP Entertainment|JYP]]|[[Republic Records|Republic]]}}
+| style="text-align:center" | <ref>Citations concerning ''Rock-Star'' release formats:
+* {{cite web|title=Stray Kids(스트레이 키즈) "樂-STAR" ALBUM PREVIEW ⋆ LIMITED STAR VER. ⋆|url=https://straykids.jype.com/Default/NoticeView?AnSeq=4951|website=Stray Kids Official Website|language=ko|date=October 6, 2023|access-date=October 6, 2023}}
+* {{cite web|title=Stray Kids(스트레이 키즈) "樂-STAR" ALBUM PREVIEW ⋆ ROCK VER. / ROLL VER. ⋆|url=https://straykids.jype.com/Default/NoticeView?AnSeq=4952|website=Stray Kids Official Website|language=ko|date=October 6, 2023|access-date=October 6, 2023}}
+* {{cite web|title=Stray Kids(스트레이 키즈) "樂-STAR" ALBUM PREVIEW ⋆ POSTCARD VER. ⋆|url=https://straykids.jype.com/Default/NoticeView?AnSeq=4953|website=Stray Kids Official Website|language=ko|date=October 6, 2023|access-date=October 6, 2023}}
+* {{cite web|title=Stray Kids(스트레이 키즈) "樂-STAR" ALBUM PREVIEW ⋆ HEADLINER VER. ⋆|url=https://straykids.jype.com/Default/NoticeView?AnSeq=4954|website=Stray Kids Official Website|language=ko|date=October 6, 2023|access-date=October 6, 2023}}
+* {{cite web|title=Stray Kids(스트레이 키즈) "樂-STAR" Released Online|url=https://straykids.jype.com/Default/NoticeView?AnSeq=5074|website=Stray Kids Official Website|language=ko|date=November 10, 2023|access-date=November 11, 2023}}
+</ref>
+|-
+! scope="row" | South Korea
+| Nemo
+| Nemo
+| style="text-align:center" | <ref>{{cite web|title=898Stray Kids(스트레이 키즈) "樂-STAR" DETAILED ALBUM PREVIEW ⋆ PLATFORM ALBUM_NEMO VER. ⋆|url=https://straykids.jype.com/Default/NoticeView?AnSeq=5039|website=Stray Kids Official Website|language=ko|date=November 1, 2023|access-date=November 16, 2023}}</ref>
+|-
+! scope="row" | United States
+| November 15, 2023
+| Digital download
+| Exclusive digital
+| style="text-align:center" | <ref>Citations concerning ''Rock-Star'' exclusive digital release formats:
+* {{cite web|title=ROCK-STAR DIGITAL ALBUM (DIGITALLY SIGNED COVER)|url=https://straykidsshop.com/products/rock-star-digital-album-digitally-signed-cover|website=Stray Kids Official Store|access-date=November 15, 2023|archive-date=November 15, 2023|archive-url=https://web.archive.org/web/20231115103127/https://straykidsshop.com/products/rock-star-digital-album-digitally-signed-cover}}
+* {{cite web|title=ROCK-STAR DIGITAL ALBUM (BLUE COVER VERSION)|url=https://straykidsshop.com/products/rock-star-digital-album-blue-cover-version|website=Stray Kids Official Store|access-date=November 15, 2023|archive-date=November 15, 2023|archive-url=https://web.archive.org/web/20231115103257/https://straykidsshop.com/products/rock-star-digital-album-blue-cover-version}}
+* {{cite web|title=ROCK-STAR DIGITAL ALBUM (GREEN COVER VERSION)|url=https://straykidsshop.com/products/rock-star-digital-album-green-cover-version|website=Stray Kids Official Store|access-date=November 15, 2023|archive-date=November 15, 2023|archive-url=https://web.archive.org/web/20231115103605/https://straykidsshop.com/products/rock-star-digital-album-green-cover-version}}</ref>
+|}
+
+==See also==
+* [[List of Billboard 200 number-one albums of 2023|List of ''Billboard'' 200 number-one albums of 2023]]
+* [[List of Circle Album Chart number ones of 2023]]
+* [[List of number-one hits of 2023 (Austria)]]
+* [[List of Oricon number-one albums of 2023]]
+
+==Notes==
+{{Notelist-ua}}
+
+==References==
+{{Reflist}}
+
+{{Stray Kids}}
+
+{{Authority control}}
+
+[[Category:2023 EPs]]
+[[Category:JYP Entertainment EPs]]
+[[Category:Korean-language EPs]]
+[[Category:2020s Korean-language albums]]
+[[Category:Republic Records EPs]]
+[[Category:Stray Kids EPs]]

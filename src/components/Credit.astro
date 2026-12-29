@@ -1,0 +1,6 @@
+---
+import { photoBy } from '../lib/data';
+const p = photoBy.get(Astro.props.id)!;
+const who = p.artist.includes('_TV10') ? 'TV10 (YouTube)' : p.artist;
+---
+<small class="credit">Fot. <a href={p.page} target="_blank" rel="noopener">{who}</a>, <a href={p.licUrl} target="_blank" rel="noopener">{p.lic}</a></small>

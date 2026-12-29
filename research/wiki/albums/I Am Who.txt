@@ -1,0 +1,162 @@
+{{Infobox album
+| name       = I Am Who
+| type       = EP
+| artist     = [[Stray Kids]]
+| cover      = Stray Kids I Am Who album cover.jpg
+| alt        =
+| released   = {{Start date|2018|08|06}}
+| recorded   = 2018
+| studio     = {{flatlist|
+* Ji-sang's Studio
+* JYPE Studios
+* The Vibe Studio
+}}
+| genre      = {{hlist|[[K-pop]]|[[Hip hop music|hip-hop]]}}
+| length     = 26:24
+| language   = {{hlist|[[Korean language|Korean]]|English}}
+| label      = {{hlist|[[JYP Entertainment|JYP]]|[[Dreamus|Iriver]]}}
+| producer   =
+* [[Stray Kids|3Racha]]
+* earattack
+* Gong-do
+* Hong Ji-sang
+* HotSauce
+* Kim Mung-e
+* Larmook
+* Space One
+* Trippy
+| prev_title = [[I Am Not]]
+| prev_year  = 2018
+| next_title = [[I Am You (EP)|I Am You]]
+| next_year  = 2018
+| misc       = {{Singles
+ | name        = I Am Who
+ | type        = EP
+ | single1     = My Pace
+ | single1date = August 6, 2018
+ | single2     = Awkward Silence
+ | single2date = August 27, 2018
+}}
+}}
+
+'''''I Am Who''''' (stylized as '''''I am WHO''''') is the second [[extended play]] by South Korean boy group [[Stray Kids]]. The EP was released digitally and physically on August 6, 2018, by [[JYP Entertainment]]. A showcase titled ''Stray Kids Unveil: Op. 02: I Am Who'' was held the day before the release.<ref>{{Cite news|url=http://news.mk.co.kr/newsRead.php?year=2018&no=491656|title=스트레이 키즈, 컴백 쇼케이스 성료…성공적인 컴백 신호탄|work=mk.co.kr|access-date=2018-08-06|language=ko}}</ref><ref>{{Cite news|url=http://www.yonhapnews.co.kr/bulletin/2018/07/12/0200000000AKR20180712133500005.HTML|title=스트레이 키즈 8월 컴백…신보 '아이 엠 후'|last=박수윤|date=2018-07-12|work=연합뉴스|access-date=2018-08-06|language=ko-KR}}</ref> The album sold 79,684 physical copies in the month of August.<ref>{{Cite web|url=http://gaonchart.co.kr/main/section/chart/album.gaon?nationGbn=T&serviceGbn=&targetTime=08&hitYear=2018&termGbn=month|title=국내 대표 음악 차트 가온차트!|website=gaonchart.co.kr|access-date=2018-11-30}}</ref>
+
+The album was released in two versions—an "I am" version and a "WHO" version.
+
+==Track listing==
+Credits adapted from [[Melon (online music service)|Melon]]<ref>{{cite web|title=I am WHO|url=https://www.melon.com/album/detail.htm?albumId=10191696|website=Melon|accessdate=14 November 2018|language=ko}}</ref>
+{{Track listing
+| headline = ''I Am Who'' — {{nobold|Digital EP}}
+| extra_column = Arrangement
+| title1 = WHO?
+| lyrics1 = {{hlist|[[Kim Woojin|Woojin]]|[[Han (musician)|Han (3Racha)]]|[[Felix (rapper)|Felix]]}}
+| music1 = {{hlist|Woojin|Han (3Racha)|Felix|Hong Ji-sang}}
+| extra1 = Hong Ji-sang
+| length1 = 1:44
+| title2 = My Pace
+| lyrics2 = {{hlist|3Racha{{efn|Normally in track's credit, 3Racha is separated as Bang Chan (3Racha), Changbin (3Racha), and Han (3Racha).}}|[[J.Y. Park|J. Y. Park "The Asiansoul"]]{{efn|signifies an additional lyricist}}}}
+| music2 = {{hlist|3Racha|earattack|Larmook}}
+| extra2 = {{hlist|earattack|Larmook|Gong-do}}
+| length2 = 3:09
+| title3 = Voices
+| lyrics3 = {{hlist|3Racha}}
+| music3 = {{hlist|3Racha|Trippy}}
+| extra3 = {{hlist|[[Bang Chan]] (3Racha)|Trippy}}
+| length3 = 3:20
+| title4 = Question
+| lyrics4 = {{hlist|3Racha}}
+| music4 = {{hlist|3Racha|HotSauce}}
+| extra4 = HotSauce
+| length4 = 3:02
+| title5 = Insomnia
+| note5 = 불면증{{efn|pronounce ''Bulmyeonjeung''}}
+| lyrics5 = {{hlist|3Racha}}
+| music5 = {{hlist|3Racha|KZ|Space One}}
+| extra5 = Space One
+| length5 = 3:26
+| title6 = M.I.A.
+| lyrics6 = {{hlist|3Racha}}
+| music6 = {{hlist|3Racha|Kim Mong-e}}
+| extra6 = {{hlist|Bang Chan (3Racha)|Kim Mong-e}}
+| length6 = 3:30
+| title7 = Awkward Silence
+| note7 = 갑자기 분위기 싸해질 필요 없잖아요{{efn|''Gapjagi Bunwigi Ssahaejil Piryo Eopjanayo'' {{abbreviation|lit.|literally}} "No need to keep awkward silence"}}
+| lyrics7 = {{hlist|3Racha}}
+| music7 = {{hlist|3Racha|Time}}
+| extra7 = Time
+| length7 = 3:13
+| total_length = 21:30
+}}
+{{Track listing
+| headline = ''I Am Who'' — {{nobold|Physical EP bonus track}}
+| extra_column = Arrangement
+| total_length = 26:24
+| title8 = Mixtape #2
+| lyrics8 = {{hlist|Stray Kids}}
+| music8 = {{hlist|Stray Kids}}
+| extra8 = Bang Chan (3Racha)
+| length8 = 4:52
+}}
+
+==Charts==
+{{col-begin}}
+{{col-2}}
+
+===Weekly charts===
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+! scope="col"| Chart (2018–25)
+! scope="col"| Peak<br>position
+|-
+! scope="row"| Croatian International Albums ([[Top of the Shops|HDU]])<ref>{{cite web|url=https://www.top-lista.hr/www/lista-prodaje-strano-19-tjedan-2025/|title=Lista prodaje (strano) 19. tjedan 2025. (05.05.2025. - 11.05.2025.) |language=hr|publisher=[[Top lista]]|date=19 May 2025|access-date=19 May 2025}}</ref>
+| 25
+|-
+! scope="row"| French Download Albums ([[Syndicat National de l'Édition Phonographique|SNEP]])<ref>{{cite web|url=http://www.snepmusique.com/tops-semaine/top-albums-telecharges/|title=Le Top de la semaine : Top Albums Téléchargés(Top Albums Downloaded)|date=August 10, 2018|accessdate=August 13, 2018|archive-url=https://web.archive.org/web/20150328184058/http://www.snepmusique.com/tops-semaine/top-albums-telecharges/|archive-date=March 28, 2015|url-status=dead}}</ref>
+|81
+|-
+{{album chart|Hungary|29|year=2020|week=28|rowheader=true|accessdate=July 17, 2020}}
+|-
+{{album chart|Oricon|34|date=2018-08-20|rowheader=true|accessdate=December 21, 2020}}
+|-
+! scope="row"| South Korean Albums ([[Gaon Album Chart|Gaon]])<ref>{{cite web|url=http://gaonchart.co.kr/main/section/chart/album.gaon?nationGbn=T&serviceGbn=&targetTime=32&hitYear=2018&termGbn=week|title=Gaon Album Chart – Week 32, 2018|website=[[Gaon Music Chart|Gaon Chart]] |language=ko |accessdate=August 16, 2018}}</ref>
+| 3
+|-
+{{album chart|BillboardHeatseekers|15|artist=Stray Kids|rowheader=true|access-date=July 16, 2023}}
+|-
+{{album chart|BillboardIndependent|36|artist=Stray Kids|rowheader=true|access-date=July 16, 2023}}
+|-
+{{album chart|BillboardWorld|5|artist=Stray Kids|rowheader=true|access-date=July 16, 2023}}
+|}
+{{col-2}}
+
+===Year-end charts===
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+|-
+! scope="col" | Chart (2018)
+! scope="col" | Position
+|-
+! scope="row"| South Korean Albums (Gaon)<ref>{{cite web|url=http://gaonchart.co.kr/main/section/chart/album.gaon?nationGbn=T&serviceGbn=&targetTime=2018&hitYear=2018&termGbn=year|title=2018년 Album Chart|website=Gaon|access-date=December 21, 2020}}</ref>
+| 52
+|}
+
+{{col-end}}
+
+==Certifications==
+
+{{Certification Table Top|caption=Certifications and sales figures for ''I Am Who''}}
+{{Certification Table Entry|region=South Korea|type=album|title=I Am Who|artist=Stray Kids|award=Platinum|relyear=2018|certyear=2022|access-date=August 11, 2022}}
+{{Certification Table Bottom|nosales=true}}
+
+==Notes==
+{{notelist}}
+
+==References==
+{{Reflist|30em}}
+
+{{Stray Kids}}
+{{Authority control}}
+
+[[Category:2018 EPs]]
+[[Category:JYP Entertainment EPs]]
+[[Category:Korean-language EPs]]
+[[Category:Stray Kids EPs]]
+[[Category:IRiver EPs]]

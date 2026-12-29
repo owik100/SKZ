@@ -1,0 +1,9 @@
+---
+import { cover } from '../lib/data';
+interface Props { art: string; title: string; color: string; ink: string; size?: number; lazy?: boolean; }
+const { art, title, color, ink, size = 400, lazy = true } = Astro.props;
+---
+<span class="cover" style={`background:${color};color:${ink}`}>
+  <span class="cover-t" aria-hidden="true">{title}</span>
+  {art && <img src={cover(art, size)} width={size} height={size} alt="" loading={lazy ? 'lazy' : 'eager'} decoding="async" crossorigin="anonymous" />}
+</span>

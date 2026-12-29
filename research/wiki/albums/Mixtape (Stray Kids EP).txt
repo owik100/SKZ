@@ -1,0 +1,179 @@
+{{Infobox album
+| name       = Mixtape
+| type       = EP
+| artist     = [[Stray Kids]]
+| cover      = Stray Kids Mixtape.jpg
+| alt        =
+| released   = {{Start date|2018|01|08}}
+| recorded   = 2017
+| studio     = JYPE Studios
+| genre      = {{hlist|[[K-pop]]|[[hip-hop]]}}
+| length     = {{duration|m=24|s=2}}
+| language   = {{hlist|Korean|English}}
+| label      = {{hlist|[[JYP Entertainment|JYP]]|[[Genie Music|Genie]]}}
+| producer   =
+* Armadillo
+* [[Stray Kids|3Racha]]
+* earattack
+* Matthew Engst
+* Garden
+* Jinjjasanai
+* Tobias Karlsson
+* Kim Sang-mi
+* Brandon Lowry
+* Rangga
+* This N That
+* Trippy
+| prev_title =
+| prev_year  =
+| next_title = [[I Am Not]]
+| next_year  = 2018
+| misc       = {{Singles
+ | name        = Mixtape
+ | type        = EP
+ | single1     = [[Stray Kids (TV series)#"Hellevator"|Hellevator]]
+ | single1date = November 1, 2017
+ | single2     = Beware
+ | single2date = January 8, 2018
+}}
+}}
+
+'''''Mixtape''''' is the pre-debut [[extended play]] (EP) by South Korean boy group [[Stray Kids]].  The EP was released digitally and physically on January 8, 2018 by [[JYP Entertainment]] and distributed through [[Genie Music]]. It consists of seven songs, all of which were performed on their [[Stray Kids (TV series)|eponymous reality show]].<ref>{{cite news|last=Jeong|first=Ah-ram|title="JYP 新 기대주" 스트레이 키즈, 오늘(8일) 전격 데뷔|url=http://entertain.naver.com/read?oid=311&aid=0000811260|website=Naver|publisher=Xports News|accessdate=January 13, 2018|language=ko}}</ref><ref>{{cite news|last=Go|first=Seung-ah|title=[팝's신곡]"JYP 신예의 첫걸음"…스트레이키즈 표 '믹스 테잎'|url=http://entertain.naver.com/read?oid=112&aid=0002991339|website=Naver|publisher=Herald Pop|accessdate=January 13, 2018|language=ko}}</ref> The album sold 45,249 physical copies in January.<ref>{{Cite web|url=http://gaonchart.co.kr/main/section/chart/album.gaon?nationGbn=T&serviceGbn=&targetTime=01&hitYear=2018&termGbn=month|title=국내 대표 음악 차트 가온차트!|website=gaonchart.co.kr|access-date=2018-11-30}}</ref>
+
+== Background and development ==
+The South Korean Boy Group [[Stray Kids]] was formed by [[JYP Entertainment]] in 2017 through a reality survival show titled <em>[[Stray Kids (TV program)|Stray Kids]]</em> broadcast by [[Mnet (TV channel)|Mnet]].<ref>{{cite news|last=Kim|first=Jin-seok|title=[단독]JYP·Mnet, 남자아이돌 프로그램 하반기 론칭|url=http://entertain.naver.com/read?oid=241&aid=0002696714|website=Naver|publisher=Ilgan Sports|accessdate=September 26, 2017|language=ko}}</ref> During the show, the contestants performed seven new songs that were co-written and co-composed by themselves. Most of the song was produced by 3Racha, Stray Kids pre-debut Hiphop and Producing Unit, but got remastered during the show.<ref name="3Racha">{{cite news|last=Yoo|first=Ji-hye|title='스트레이 키즈' 첫방, 시작된 JYP 新9인조의 '험난 데뷔길' [종합]|url=http://entertain.naver.com/read?oid=109&aid=0003640175|website=Naver|publisher=Osen|accessdate=October 17, 2017|language=ko}}</ref>
+
+''Mixtape'' was the first album released by the boy group as a pre-debut album that released before the group's official debut. On December 28, 2017, the boy group posted a track list image about the pre-debut album ''Mixtape'' release date. The image created a dark atmosphere by overlapping the [[silhouette|silhouettes]] of the nine Stray Kids members and the shape of a [[cassette tape]] reminiscent of a [[mixtape]]. The album release date was announced with the phrase ‘2018.01.08’ in the center of the cassette tape. In addition, the track list for the album 'Mixtape' was also revealed. This album contains 7 tracks of self-composed songs performed by members while going through each stage of missions on Mnet's ''Stray Kids'', which covers the debut process of Stray Kids.<ref>{{Cite news|author= |title=스트레이키즈, 1월 8일 전격 데뷔 "자작곡 수록" |trans-title=Stray Kids pre-debut "Self-produced Tracks" will be released on January 8th |date=December 28, 2017 |url=https://www.news1.kr/articles/?3192385 |language=ko |work=News1 |access-date=January 16, 2024}}</ref> 
+
+==Track listing==
+Credits adapted from [[Melon (online music service)|Melon]]<ref>{{cite web |title=Mixtape |url=https://www.melon.com/album/detail.htm?albumId=10126148 |website=www.melon.com |accessdate=14 November 2018 |language=ko}}</ref>
+{{Track listing
+| extra_column = Arrangement
+| title1 = [[Stray Kids (TV series)#"Hellevator"|Hellevator]]
+| note1 = 
+| length1 = 4:01
+| lyrics1 = {{hlist|Armadillo|3Racha{{efn|Normally in track's credit, 3Racha is separated as Bang Chan (3Racha), Seo Chang-bin (3Racha), and Han Ji-sung (3Racha).}}}}
+| music1 = {{hlist|Armadillo|3Racha|Rangga}}
+| extra1 = {{hlist|Armadillo|Bang Chan (3Racha)|Rangga}}
+| title2 = Beware
+| note2 = {{Korean|Grrr 총량의 법칙|||labels=no}}{{efn|''Grrr Chongnyang-ui Beopchik'' {{abbreviation|lit.|literally}} "Grrr Law of total quantity"}}
+| length2 = 3:09
+| lyrics2 = {{hlist|3Racha}}
+| music2 = {{hlist|3Racha|Armadillo|Trippy|1take}}
+| extra2 = {{hlist|Trippy}}
+| title3 = Spread My Wings
+| note3 = {{Korean|어린 날개|||labels=no}}{{efn|''Eorin Nalgae'' {{abbreviation|lit.|literally}} "Young wings"}}
+| length3 = 3:18
+| lyrics3 = {{hlist|3Racha}}
+| music3 = {{hlist|3Racha|Trippy}}
+| extra3 = {{hlist|Trippy}}
+| title4 = Yayaya
+| note4 = 
+| length4 = 3:21
+| lyrics4 = {{hlist|3Racha|earattack}}
+| music4 = {{hlist|earattack|3Racha}}
+| extra4 = {{hlist|earattack}}
+| title5 = Glow
+| note5 = 
+| length5 = 3:24
+| lyrics5 = {{hlist|Seo Chang-bin (3Racha)|Felix|Lee Min-ho}}
+| music5 = {{hlist|Bang Chan (3Racha)|This N That}}
+| extra5 = {{hlist|Bang Chan (3Racha)|Garden|This N That}}
+| title6 = School Life
+| note6 = 
+| length6 = 3:36
+| lyrics6 = {{hlist|3Racha|Yang Jeong-in|[[Kim Woojin]]|This N That}}
+| music6 = {{hlist|Brandon Lowry|Tobias Karlsson|Matthew Engst|Han Ji-sung (3Racha)|Kim Woojin|Kim Sang-mi|Thrice Noble}}
+| extra6 = {{hlist|Brandon Lowry|Tobias Karlsson|Matthew Engst|Kim Sang-mi|Thrice Noble}}
+| title7 = 4419
+| note7 = 
+| length7 = 3:13
+| lyrics7 = {{hlist|3Racha|Kim Seung-min|Hwang Hyun-jin}}
+| music7 = {{hlist|3Racha|Jinjjasanai}}
+| extra7 = {{hlist|Jinjjasanai}}
+| total_length = 24:02
+}}
+
+==Charts==
+{{col-begin}}
+{{col-2}}
+
+===Weekly charts===
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+! scope="col"| Chart (2018–2023)
+! scope="col"| Peak<br /> position
+|-
+{{album chart|Hungary|33|year=2023|week=1|rowheader=true|access-date=January 12, 2023}}
+|-
+{{album chart|Oricon|47|date=2018-01-22|rowheader=true|accessdate=December 21, 2020}}
+|-
+! scope="row"| New Zealand Heatseeker Albums ([[Recorded Music NZ|RMNZ]])<ref>{{cite web|url=https://nztop40.co.nz/chart/albums?chart=4441#all_records_extra|archive-url=https://web.archive.org/web/20180112100917/https://nztop40.co.nz/chart/albums?chart=4441#all_records_extra|url-status=dead|archive-date=January 12, 2018|title=NZ Heatseekers Albums Chart|website=The Official NZ Music Charts|publisher=[[Recorded Music NZ]]|date=January 15, 2018|accessdate=January 13, 2018}}</ref>
+| 9
+|-
+! scope="row"| South Korean Albums ([[Gaon Album Chart|Gaon]])<ref>{{cite web|title=Gaon Album Chart – Week 2, 2018|url=http://gaonchart.co.kr/main/section/chart/album.gaon?nationGbn=T&serviceGbn=&targetTime=02&hitYear=2018&termGbn=week|website=[[Gaon Music Chart|Gaon Chart]] |language=ko |accessdate=January 18, 2018}}</ref>
+| 2
+|-
+! scope="row"| [[UK Independent Singles and Album Breakers Charts|UK Independent Album Breakers]] ([[Official Charts Company|OCC]])<ref>{{cite web |title=Official Independent Album Breakers Chart Top 20 |url=https://www.officialcharts.com/charts/independent-albums-breakers-chart/20180118/255 |publisher=[[Official Charts Company]] |access-date=August 12, 2023}}</ref>
+| 18
+|-
+{{album chart|BillboardHeatseekers|6|artist=Stray Kids|rowheader=true|access-date=July 16, 2023}}
+|-
+{{album chart|BillboardIndependent|22|artist=Stray Kids|rowheader=true|access-date=July 16, 2023}}
+|-
+{{album chart|BillboardWorld|2|artist=Stray Kids|rowheader=true|access-date=July 16, 2023}}
+|}
+{{col-2}}
+
+===Year-end charts===
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+|-
+! scope="col" | Chart (2018)
+! scope="col" | Position
+|-
+! scope="row"| South Korean Albums (Gaon)<ref>{{cite web|url=http://gaonchart.co.kr/main/section/chart/album.gaon?nationGbn=T&serviceGbn=&targetTime=2018&hitYear=2018&termGbn=year|title=2018년 Album Chart|website=Gaon|access-date=December 21, 2020}}</ref>
+| 71
+|}
+
+{{col-end}}
+
+==Certifications==
+{{Certification Table Top|caption=Certifications for ''Mixtape''}}
+{{Certification Table Entry|region=South Korea|type=album|title=Mixtape|artist=Stray Kids|award=Platinum|relyear=2018|certyear=2024|access-date=October 10, 2024}}
+{{Certification Table Bottom|nosales=true}}
+
+==Release history==
+{| class="wikitable plainrowheaders"
+|+Release history and formats for ''Mixtape''
+! scope="col"| Region
+! scope="col"| Date
+! scope="col"| Format
+! scope="col"| Distributor
+! scope="col"| {{abbr|Ref.|Reference}}
+|-
+! scope="row" | Various
+| rowspan="3" | January 8, 2018
+| rowspan="2" | [[Music download|Digital download]]
+| rowspan="3" | {{hlist|[[JYP Entertainment]]|[[Genie Music]]}}
+| {{center|<ref>{{cite web|title=Mixtape|url=https://itunes.apple.com/album/mixtape/1332554816|archive-url=https://web.archive.org/web/20180113202939/https://itunes.apple.com/album/mixtape/1332554816|url-status=dead|archive-date=January 13, 2018|website=iTunes|publisher=Apple Inc.|accessdate=January 13, 2018}}</ref>}}
+|-
+! scope="row" rowspan="2" | South Korea
+| {{center|<ref>{{cite web|title=Mixtape|url=http://music.naver.com/album/index.nhn?albumId=2315493|website=Naver Music|publisher=[[Naver]]|accessdate=January 13, 2018|language=ko}}</ref>}}
+|-
+| [[Compact disc|CD]]
+| {{center|<ref>{{cite web|url=http://hanteo.com/search/nalbum_info2.asp?mcode=049801179|title=스트레이 키즈(Stray Kids) – Mixtape|publisher=Hanteo Information System|website=Hanteo|accessdate=January 13, 2018|language=ko}}</ref>}}
+|}
+
+==Notes==
+{{notelist}}
+
+==References==
+{{Reflist}}
+
+{{Stray Kids}}
+{{Authority control}}
+
+[[Category:2018 debut EPs]]
+[[Category:JYP Entertainment EPs]]
+[[Category:Genie Music EPs]]
+[[Category:Korean-language EPs]]
+[[Category:Stray Kids EPs]]

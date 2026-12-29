@@ -1,0 +1,447 @@
+{{Use mdy dates|date=November 2024}}
+{{Infobox album
+| name        = Hop
+| type        = mixtape
+| artist      = [[Stray Kids]]
+| cover       = Stray Kids - Hop.png
+| alt         = A typography combined "合" and "HOP"
+| caption     = Digital cover
+| released    = December 13, 2024
+| recorded    = 
+| studio      = 
+* [[JYPE]] (Seoul)
+* Channie's "Room" (Seoul)
+* Jisang's Studio (Seoul)
+| genre       = 
+| length      = 34:05
+| language    = {{hlist|Korean|English}}
+| label       =
+* [[JYP Entertainment|JYP]]
+* [[Republic Records|Republic]]
+| producer    =
+* [[3Racha]]
+* Backbear
+* Chae Gang-hae
+* Chan's
+* Helixx
+* Hong Ji-sang
+* Joha
+* Restart
+* [[Space Primates]]
+* Versachoi
+| prev_title  = [[Giant (Stray Kids album)|Giant]]
+| prev_year   = 2024
+| next_title  = [[Mixtape: Dominate]]
+| next_year   = 2025
+| misc        = {{Singles
+| name        = Hop
+| type        = mixtape
+| single1     = [[Walkin on Water]]
+| single1date = December 13, 2024
+}}
+}}
+
+'''''Hop''''' ({{korean|hangul=合|rr=Hap|lit='unity'}}) is the first [[mixtape]] by South Korean boy band [[Stray Kids]], released by [[JYP Entertainment]] and [[Republic Records]] on December 13, 2024. Marketed as the group's "special album" and first "SKZhop Hiptape" record, the mixtape features songs of "Stray Kids' only new genre", and a guest appearance from Canadian rapper [[Tablo]]. [[3Racha]], an in-house production team of the group, primarily worked on ''Hop'' with Restart, Chae Gang-hae, Versachoi, [[Space Primates]], Take a Chance's Chan's and Backbear, Joha, Vendors's Helixx, and Hong Ji-sang.
+
+''Hop'' included "[[Walkin on Water]]" as its [[lead single]] and the members' solo songs previously debuted on their [[Dominate World Tour]], which all of them contributed to the songwriting. Commercially, the album topped the national album charts in South Korea, Greece, Hungary, Japan, Poland, Portugal and the United States. The mixtape was certified double million by the [[Korea Music Content Association]] (KMCA), and gold by the [[Syndicat national de l'édition phonographique]] (SNEP) and the [[Recording Industry Association of America]] (RIAA).
+
+==Background==
+
+[[Stray Kids]] released a music video for "Megaverse" from their eighth extended play ''[[Rock-Star (EP)|Rock-Star]]'' on November 20, 2023, which Canadian rapper [[Tablo]] surprisingly appears in a crossword game at the end of the video; fans speculated online that they were preparing for a collaboration.<ref>{{cite magazine |last1=Mier |first1=Tomás |title=Move Over Multiverse, Stray Kids Are Entering the 'Megaverse' in New Video |url=https://www.rollingstone.com/music/music-news/stray-kids-megaverse-new-song-video-1234887043/ |access-date=November 19, 2024 |magazine=[[Rolling Stone]] |date=November 20, 2023}}</ref> On January 1, 2024, the group uploaded the video "Step Out 2024" to their social media, outlining their accomplishments in previous year and plans for 2024, including "one album and one special album".<ref>{{cite news |last1=Jo |first1=Seong-woon |title='글로벌 대세' 스트레이 키즈, 2024년 더 높은 비상 위한 힘찬 날갯짓 |url=https://sports.donga.com/ent/article/all/20240102/122860443/1 |access-date=November 19, 2024 |work=[[Sports Donga]] |date=January 2, 2024 |language=ko}}</ref> The "one album" became their ninth extended play, ''[[Ate (EP)|Ate]]'', released on July 19.<ref>{{cite magazine |last1=Aniftos |first1=Rania |title=Stray Kids Unveil Mini-Album 'ATE': Stream It Now |url=https://www.billboard.com/music/pop/stray-kids-mini-album-ate-stream-1235734610/ |access-date=November 19, 2024 |magazine=[[Billboard (magazine)|Billboard]] |date=July 19, 2024}}</ref> In support of the EP, Stray Kids embarked on their [[Dominate World Tour]], starting in August, where they premiered the performances of each member's unreleased solo songs: [[Han (musician)|Han]]'s "Hold My Hand", [[Lee Know]]'s "Youth", [[Seungmin]]'s "As We Are", [[Hyunjin (Stray Kids singer)|Hyunjin]]'s "So Good", [[Bang Chan]]'s "Railway", [[I.N]]'s "Hallucination", [[Felix (rapper)|Felix]]'s "Unfair", and [[Changbin]]'s "Ultra".<ref>{{cite news |last1=Ang |first1=Benson |title=8 Stray Kids, 8 solo numbers: What to expect at K-pop boy band's National Stadium concert |url=https://www.straitstimes.com/life/entertainment/8-stray-kids-8-solo-numbers-what-to-expect-at-k-pop-boy-band-s-national-stadium-concert |access-date=November 19, 2024 |work=[[The Straits Times]] |date=September 25, 2024}}</ref>
+
+On November 15, the group announced the "special album" ''Hop'' via the 24-second "logo splash" teaser video, which depicts red and blue luminous circular objects collide and merge, making strong waves above the water, being seen as a typography combined "{{lang|ko|[[:wikt:合#Korean|合]]}}" and "HOP".<ref>{{cite news |last1=Lee |first1=Seung-gil |title=스트레이 키즈, 12월 13일 '合 (HOP)' 발매...2024년 화려하게 마무리 [공식] |url=https://mydaily.co.kr/page/view/2024111508084298828 |access-date=November 19, 2024 |work=Mydaily |date=November 15, 2024 |language=ko}}</ref> [[JYP Entertainment]] described ''Hop'' as the first work of album marketed as "SKZhop Hiptape"—a combination of the group's initials "SKZ" and "[[hip-hop]]"—which would "contains 'Stray Kids' only-new-genre' songs that has not been officially defined."<ref>{{cite news |last1=Lee |first1=Gyu-lee |title=Stray Kids' 'SKZHOP HIPTAPE' to hypnotize fans |url=https://www.koreatimes.co.kr/www/art/2024/11/398_386457.html |access-date=November 19, 2024 |work=[[The Korea Times]] |date=November 15, 2024}}</ref> The title is a [[word play]] between "Hop" from hip-hop music and [[Hanja]] "{{lang|ko|合}}" ({{lit|unity}}), referring to "all Stray Kids members gathered together to complete the songs," which both pronounced ''hap'' ({{lang|ko|합}}) in Korean.<ref>{{cite news |last1=Jang |first1=Da-hee |title=스키즈, 12월 13일 '合 (HOP)' 발매 "여덟 멤버가 모여 완성한 합" |url=https://enews.imbc.com/News/RetrieveNewsInfo/437130 |access-date=November 19, 2024 |work=[[Munhwa Broadcasting Corporation|MBC Entertainment]] |date=November 15, 2024 |language=ko}}</ref>
+
+==Release and promotion==
+
+''Hop'' was released on December 13, 2024.<ref>{{cite news |last1=Hwang |first1=Hye-jin |title="거센 물살처럼 흘러" 보법 다른 스트레이 키즈 'Walkin On Water'[들어보고서] |url=https://www.newsen.com/news_view.php?uid=202412130957120410 |access-date=December 13, 2024 |work=Newsen |date=December 13, 2024 |language=ko}}</ref> Pre-orders of the mixtape began on November 15, which came in three versions: ''Hiptape'' (limited edition), ''SKZhop'', and ''Accordion'' (standard editions), as well as pre-save.<ref>{{cite news |last1=Choi |first1=Jae-hyuk |title=스트레이 키즈, 12월 스키즈만의 새 장르 SKZHOP HIPTAPE '合 (HOP)' 발매 |url=https://www.cbci.co.kr/news/articleView.html?idxno=478405 |access-date=November 19, 2024 |work=CBC News |date=November 15, 2024 |language=ko}}</ref> Stray Kids posted the mixtape's pre-released promotional itinerary the next day, featuring traditional Korean elements such as [[hanok]] door and [[taegeuk]]{{'}}s red and blue.<ref>{{cite news |last1=Ji |first1=Min-kyung |title=스트레이 키즈, 새 앨범 '合 (HOP)' 컴백..한국 고유의 美 |url=https://www.osen.co.kr/article/G1112458189 |access-date=November 19, 2024 |work=Osen |date=November 16, 2024 |language=ko}}</ref> On November 19, the group unveiled digital cover artwork and track list for ''Hop'', which confirmed "[[Walkin on Water]]" as the mixtape's [[lead single]], and included a collaboration with Tablo, "U", and each member's solo songs previously performed at the Dominate World Tour.<ref>{{cite news |last1=Park |first1=Se-yeon |title=스트레이 키즈 '합' 트랙리스트 공개...타블로 지원사격 |url=https://isplus.com/article/view/isp202411190040 |access-date=November 19, 2024 |work=[[Ilgan Sports]] |date=November 19, 2024 |language=ko}}</ref> Stray Kids teased snippets of each member's solo tracks via the series "Unveil: Track",<ref>Citations:
+* "Hallucination": {{cite news |last1=Kim |first1=Won-hee |title=스트레이 키즈 아이엔, 몽환적 매력 '합' |url=https://sports.khan.co.kr/article/202411260834003 |access-date=November 26, 2024 |work=[[Sports Kyunghyang]] |date=November 26, 2024 |language=ko}}
+* "As We Are": {{cite news |last1=Yoo |first1=Byung-chul |title=스트레이 키즈 승민, 신보 개인 티저 영상 속 빛나는 청량美 |url=https://www.globalepic.co.kr/view.php?ud=202411270803261035d3244b4fed_29 |access-date=November 27, 2024 |work=Global Epic |date=November 27, 2024 |language=ko}}
+* "Unfair": {{cite news |last1=Maeng |first1=Seon-mi |title=스트레이 키즈 필릭스, 새 앨범 '合 (HOP)' 개인 티저 영상 속 강렬 임팩트 |url=https://enter.etoday.co.kr/news/view/268823 |access-date=November 28, 2024 |work=BizEnter |date=November 28, 2024 |language=ko}}
+* "Hold My Hand": {{cite news |last1=Noh |first1=Yi-seul |title=스트레이 키즈 한, 음악 향한 깊은 애정...12월 발매 새 앨범 '合 (HOP)' 개별 티저 영상 |url=https://www.sportsw.kr/news/newsview.php?ncode=1065576299193294 |access-date=November 29, 2024 |work=Sports W |date=November 29, 2024 |language=ko}}
+* "So Good": {{cite news |last1=Jeong |first1=Jee-won |title=스트레이 키즈 현진, '合' 속 자유로운 매력&hellip;쿨한 매력+퍼포먼스 |url=https://www.joynews24.com/view/1789063 |access-date=December 2, 2024 |work=Joynews24 |date=December 2, 2024 |language=ko}}
+* "Ultra": {{cite news |last1=Lee |first1=Myung-joo |title='스키즈' 창빈, 파워풀 래핑...'울트라', 중독적인 솔로곡 |url=https://www.dispatch.co.kr/2312709 |access-date=December 3, 2024 |work=Dispatch |date=December 3, 2024 |language=ko}}
+* "Youth": {{cite news |last1=Park |first1=Seo-hyun |title=스트레이 키즈 리노, 알쏭달쏭 청춘 스토리 개별 티저..13일 발매 |url=http://www.heraldpop.com/view.php?ud=202412040948166556796_1 |access-date=December 4, 2024 |work=[[Herald Pop]] |date=December 4, 2024 |language=ko}}
+* "Railway": {{cite news |last1=Park |first1=Seung-hyun |title=스키즈 방찬, 이렇게 치명적인 드라큘라도 있나요? |url=https://www.atstar1.com/news/articleView.html?idxno=6019219 |access-date=December 5, 2024 |work=AtStar1 |date=December 5, 2024 |language=ko}}</ref> as well as "U" via [[Instagram Reels]] exclusively,<ref>{{cite news |last1=Sai |first1=Aishwarya |title="About to be the collab of the year": Fans react as Stray Kids releases a snippet of their collaborative track with Epik High Tablo's U |url=https://www.sportskeeda.com/us/k-pop/news-about-collab-year-fans-react-stray-kids-releases-snippet-collaborative-track-epik-high-tablo-s-u |access-date=December 5, 2024 |work=[[Sportskeeda]] |date=December 5, 2024}}</ref> and [[Mashup (music)|mashup]] video for "Walkin on Water", "Bounce Back", and "U".<ref>{{cite news |last1=Lee |first1=Min-ji |title=스트레이 키즈, 조금만 들어도 탁월한 새 앨범 '合 (HOP)' |url=https://www.newsen.com/news_view.php?uid=202412070823542410 |access-date=December 7, 2024 |work=Newsen |date=December 7, 2024 |language=ko}}</ref>
+
+The three sets of teaser images were uploaded, expressing a mixing and matching of [[Culture of Korea|traditional Korean]] and modern [[hip-hop culture]]s. The first, shot at a hanok, shows individual members in hip-hop-styled clothes with traditional Korean props ([[chromium]] [[Korean mask|mask]], [[janggu]], [[hand fan]], and [[Gat (hat)|gat]], etc.) and modern props symbolizing hip-hop ([[boombox]] and [[Loudspeaker|speaker]], etc.),<ref>{{cite news |last1=Jeon |first1=Hyo-jin |title=스트레이 키즈, 전통+현대 절묘한 조화 티저 |url=https://sports.donga.com/ent/article/all/20241120/130462507/1 |access-date=November 20, 2024 |work=[[Sports Donga]] |date=November 20, 2024 |language=ko}}</ref> while the group shows reinterpretation of traditional itinerant troupe [[namsadangpae]].<ref>{{cite news |last1=Go |first1=Seung-a |title=스트레이 키즈, 자유로운 힙합 에너지…힙테이프 '합' 포토 |url=https://www.news1.kr/entertain/music/5606842 |access-date=November 21, 2024 |work=News1 |date=November 21, 2024 |language=ko}}</ref> The second depicts the members wearing a suit reminiscent of [[Hip-hop culture#1990s|1990s]] and [[Hip-hop culture#2000s|2000s hip-hop]] and posing against a red, blue, or black background and [[Korean calligraphy|Korean-styled calligraphy]] on the white floor.<ref>{{cite news |last1=Kim |first1=Ji-won |title=스트레이 키즈, 강렬한 여덟 멤버의 合 |url=https://tenasia.hankyung.com/article/2024112275544 |access-date=November 22, 2024 |work=[[Ten Asia]] |date=November 22, 2024 |language=ko}}</ref><ref>{{cite news |last1=Park |first1=So-jin |title=스트레이 키즈, 시선 압도하는 범접 불가 카리스마 |url=https://star.mbn.co.kr/view.php?year=2024&no=904414 |access-date=November 23, 2024 |work=[[Maeil Broadcasting Network|MBN]] |date=November 23, 2024 |language=ko}}</ref> For the third, the group wears white costumes with silvery accessories, [[Bow and arrow|bows and arrows]], in contrast with the background of hanok.<ref>{{cite news |last1=Jeong |first1=Hyun-tae |title=스트레이 키즈, 강렬한 아우라...'合 (HOP)' 단체·개인 티저 포토 |url=https://www.slist.kr/news/articleView.html?idxno=598511 |access-date=November 25, 2024 |work=Single List |date=November 25, 2024 |language=ko}}</ref>
+
+A day before the release, Stray Kids revealed behind-the-scenes of the mixtape's production via video ''Intro "Hop"'', and posted diary-styled post-released promotional itinerary.<ref>{{cite news |last1=Noh |first1=Yi-seul |title="SKZ 표 힙합, 색다른 매력"...스트레이키즈, 新 장르 제시하는 신보 '合 (HOP)' |url=https://swtvnews.com/news/newsview.php?ncode=1065587854734415 |access-date=December 12, 2024 |work=SWTV |date=December 12, 2024 |language=ko}}</ref> On the release date, Stray Kids held live event called "SKZhop Hipclub" via [[YouTube]], aimed at introducing ''Hop'' and connecting with their fanbase.<ref>{{cite news |last1=Lee |first1=Sang-sun |title=스트레이 키즈, 신보 '합(合·HOP)' 발표…"새로운 장르 제시 앨범" |url=https://www.raonnews.com/news/article.html?no=43218 |access-date=December 13, 2024 |work=Raon News |date=December 13, 2024 |language=ko}}</ref> An accompanying music video for the lead single "Walkin on Water" premiered on December 13, in conjunction with ''Hop'',<ref>{{cite magazine |last1=Saenz |first1=Rome |title=Stray Kids Return With New Music Video For "Walkin On Water" |url=https://billboardphilippines.com/music/news/stray-kids-return-with-new-music-video-for-walkin-on-water-watch/ |access-date=December 13, 2024 |magazine=[[Billboard Philippines]] |date=December 13, 2024}}</ref> while music videos for each member's solo songs were uploaded as part of ''SKZ-Player'' series throughout December.<ref>{{cite news |last1=Lee |first1=Jeong-eun |title='신보 D-DAY' 스트레이 키즈, '合 (HOP)'으로 연말 장식 |url=https://www.newsinside.kr/news/articleView.html?idxno=3134836 |access-date=December 17, 2024 |work=Newsinside |date=December 13, 2024 |language=ko}}</ref><ref>{{cite news |last1=Lee |first1=Da-kyum |title=스키즈 솔로곡, 유튜브 뮤직비디오 트렌딩 월드와이드 톱3 석권 |url=https://www.mk.co.kr/news/musics/11198601 |access-date=December 19, 2024 |work=Star Today |date=December 19, 2024 |language=ko}}</ref> A [[pop-up store]], selling the mixtape and limited merchandise, opened at Hwigyumjae in [[Bukchon Hanok Village]] from December 14 to 22.<ref>{{cite news |last1=Kang |first1=Seo-jeong |title=스트레이 키즈, 오늘 새 앨범 '합' 발매 기념 팝업 스토어 개최 |url=https://www.osen.co.kr/article/G1112473383 |access-date=December 14, 2024 |work=Osen |date=December 14, 2024 |language=ko}}</ref> Despite no promotion on [[Music programs of South Korea|music show]]s, selected members appeared on web shows ''[[Kim Jong-kook|Gym Jong Kook]]'',<ref>{{cite news |last1=Ha |first1=Soo-na |title=김종국, 스키즈 방찬과 깜짝 인연 "공연 차 호주 갔다 부모님과 식사" (짐종국) |url=https://tvreport.co.kr/breaking/article/866447/ |access-date=December 13, 2024 |work=TV Report |date=December 12, 2024 |language=ko}}</ref> ''Public TV Dumbass'',<ref>{{cite news |last1=Nam |first1=Geum-joo |title=스키즈 필릭스, 남다른 글로벌 인맥 "루이비통 아르노 회장과 식사" ('공파새') |url=https://tvreport.co.kr/breaking/article/866899/ |access-date=December 14, 2024 |work=TV Report |date=December 13, 2024 |language=ko}}</ref> [[BuzzFeed]],<ref>{{cite web |last1=Balogun |first1=Mariam |title=Stray Kids Just Answered 30 Questions, And Here's Everything We Learned |url=https://www.buzzfeed.com/mariambalogun/stray-kids-30-questions |website=[[BuzzFeed]] |access-date=December 18, 2024 |date=December 17, 2024}}</ref> ''[[:ko:아이키|Met Through Dance]]'',<ref>{{cite news |last1=Nam |first1=Geum-joo |title=현진, 스키즈 전원 재계약 비하인드 "여기까지 올라온 게 아깝지 않나" |url=https://tvreport.co.kr/breaking/article/868577/ |access-date=December 19, 2024 |work=TV Report |date=December 19, 2024 |language=ko}}</ref> and ''Lean on Me'' etc.<ref>{{cite news |last1=Jeong |first1=Seo-hyun |title=스키즈 승민·아이엔, 열혈팬과 서프라이즈 만남 |url=https://www.newsis.com/view/NISX20241224_0003009133 |access-date=December 24, 2024 |work=[[Newsis]] |date=December 24, 2024 |language=ko}}</ref> [[Roblox]] partnered with Stray Kids for special items on the game.<ref>{{cite news |last1=Colosi |first1=Verna |title=K-pop icons Stray Kids hop over to Roblox for capsule collab |url=https://www.pockettactics.com/stray-kids-roblox-collab |access-date=December 24, 2024 |work=[[Pocket Tactics]] |date=December 24, 2024}}</ref>
+
+==Commercial performance==
+
+Hanteo reported that ''Hop'' has sold 1.42 million copies on its first day of the release,<ref>{{cite news |last1=Baek |first1=Ji-yeon |title=스트레이 키즈, 새 앨범 '合 (HOP)' 및 타이틀곡 'Walkin On Water' 글로벌 호성적 |url=https://www.stoo.com/article.php?aid=97938814610 |access-date=December 16, 2024 |work=Sports Today |date=December 16, 2024 |language=ko}}</ref> and 1.44 million in the third week of December 2024 (December 9 to 15, 2024).<ref>{{cite news |last1=Kim |first1=Ki-joo |title=로제·스트레이 키즈·에버글로우, 이번 주 3대장 등극...한터 주간차트 1위 |url=https://www.newsculture.press/news/articleView.html?idxno=559212 |access-date=December 16, 2024 |work=Newsculture |date=December 16, 2024 |language=ko}}</ref> The mixtape debuted at number one on the [[Circle Album Chart]] for the week of December 8–14, 2024, selling 1,989,508 copies, which 1,853,071 were CD and 136,437 were Nemo Platform,<ref>{{cite news |last1=Jeong |first1=Hyun-tae |title=로제, 50주차 써클 5관왕...스트레이 키즈 앨범차트 1위 |url=https://www.slist.kr/news/articleView.html?idxno=605175 |access-date=December 19, 2024 |work=Single List |date=December 19, 2024 |language=ko}}</ref> and topped for two consecutive weeks.<ref>{{cite news |last1=Jung |first1=Hyun-tae |title=로제&브루노 마스 'APT.', 51주차 써클차트 3관왕...스트레이 키즈 2관왕 |url=https://www.slist.kr/news/articleView.html?idxno=607023 |access-date=December 26, 2024 |work=Single List |date=December 26, 2024 |language=ko}}</ref> On February 6, 2025, the mixtape received double million certification from the [[Korea Music Content Association]] (KMCA).<ref>{{cite news |last1=Park |first1=Dong-je |title=2025년 1월 써클차트, 로제·지드래곤·부석순·박지현 활약..독보적 인기 |url=https://breaknews.com/1090002 |access-date=February 6, 2025 |work=BreakNews |date=February 6, 2025 |language=ko}}</ref> In Japan, ''Hop'' peaked at number one on the [[Oricon Albums Chart]] on the week of January 13, 2025.<ref>{{cite news |title=SKE48、昨年10月発売のシングルが1位 アルバム1位はStray Kids【オリコンランキング】 |url=https://www.oricon.co.jp/news/2363022/full/ |access-date=January 8, 2025 |work=[[Oricon]] |date=January 8, 2025 |language=ja}}</ref>
+
+In the United States, ''Hop'' entered the [[Billboard 200|''Billboard'' 200]] at number one dated December 28, 2024, becoming the first musical group to make their first six entries to top the chart since the chart establishment in March 1956, and the most number-ones as a group since 2000, tying with [[BTS]], [[Linkin Park]], and [[Dave Matthews Band]]. The mixtape earned 187,000 [[album-equivalent unit]]s in its first week, comprising 176,000 pure sales, 10,000 streaming equivalent units (14.83 million on-demand streams), and 1,000 track equivalent units. It is also the 27th mostly non-English-language to reach the top and fourth in 2024, following [[Twice]]'s ''[[With You-th]]'', Stray Kids' ''[[Ate (EP)|Ate]]'', and [[Ateez]]'s ''[[Golden Hour: Part.2]]''.<ref>{{cite magazine |last1=Caulfield |first1=Keith |title=Stray Kids Score Sixth No. 1 on Billboard 200 With 'HOP' |url=https://www.billboard.com/music/chart-beat/stray-kids-hop-billboard-200-number-one-1235864024/ |access-date=December 23, 2024 |magazine=[[Billboard (magazine)|Billboard]] |date=December 22, 2024}}</ref> ''Hop'' also topped [[Top Album Sales]] and [[Top Current Album Sales]] for three consecutive weeks,<ref>{{cite news |last1=Park |first1=Gi-young |title=스트레이 키즈, 미국 빌보드 두개 부문서 3주 연속 1위 |url=https://news.mt.co.kr/mtview.php?no=2025011010332134603 |access-date=January 10, 2025 |work=Moneytoday |date=January 10, 2025 |language=ko}}</ref> and [[World Albums]] for seven non-consecutive weeks.<ref>{{cite news |last1=Bakshi |first1=Peuli |title=Stray Kids, BTS' Jimin, ENHYPEN, ATEEZ and more feature in top 10 of weekly Billboard World Albums Chart |url=https://www.pinkvilla.com/entertainment/stray-kids-bts-jimin-enhypen-ateez-and-more-feature-in-top-10-of-weekly-billboard-world-albums-chart-1374064 |access-date=February 24, 2025 |work=[[Pinkvilla]] |date=February 24, 2025}}</ref> [[Recording Industry Association of America]] (RIAA) certified ''Hop'' gold for 500,000 units on March 12, 2025, making Stray Kids the most RIAA-certified gold albums by Korean act in the country.<ref>{{cite news |last1=Lee |first1=Ji-an |title=Stray Kids becomes first K-pop act with five RIAA gold albums after 'HOP' certification |url=https://www.koreajoongangdaily.com/entertainment/stray-kids-becomes-first-k-pop-act-with-five-riaa-gold-albums-after-hop-certification/11984464 |access-date=March 12, 2025 |work=[[Korea JoongAng Daily]] |date=March 12, 2025}}</ref>
+
+==Track listing==
+{{Track listing
+| headline = ''Hop'' track listing
+| extra_column = Arrangement
+| total_length = 34:05
+| title_width = 25%
+| lyrics_width = 25%
+| music_width = 25%
+| extra_width = 25%
+| title1 = [[Walkin on Water]]
+| lyrics1 = {{hlist|[[Bang Chan]] ([[3Racha]])|[[Changbin]] (3Racha)|[[Han (musician)|Han]] (3Racha)}}
+| music1 = {{hlist|Bang Chan|Changbin|Han|Restart|Chae Gang-hae}}
+| extra1 = {{hlist|Restart|Chae|Bang Chan}}
+| length1 = 2:28
+| title2 = Bounce Back
+| lyrics2 = {{hlist|Han|Bang Chan}}
+| music2 = {{hlist|Han|Bang Chan|Versachoi}}
+| extra2 = {{hlist|Bang Chan|Versachoi}}
+| length2 = 3:03
+| title3 = U
+| note3 = featuring [[Tablo]]
+| lyrics3 = {{hlist|Bang Chan|Changbin|Han|Tablo|JBach}}
+| music3 = {{hlist|Bang Chan|Changbin|Han|JBach|[[Marc Sibley]]|[[Nathan Cunningham (DJ)|Nathan Cunningham]]}}
+| extra3 = {{hlist|[[Space Primates]]|Bang Chan}}
+| length3 = 2:43
+| title4 = Walkin on Water
+| note4 = Hip version
+| lyrics4 = {{hlist|Bang Chan|Changbin|Han}}
+| music4 = {{hlist|Bang Chan|Changbin|Han|Restart|Chae}}
+| extra4 = {{hlist|Restart|Chae|Bang Chan}}
+| length4 = 2:55
+| title5 = Railway
+| note5 = Bang Chan
+| lyrics5 = Bang Chan
+| music5 = {{hlist|Bang Chan|Versachoi}}
+| extra5 = {{hlist|Versachoi|Bang Chan}}
+| length5 = 2:53
+| title6 = Unfair
+| note6 = [[Felix (rapper)|Felix]]
+| lyrics6 = Felix
+| music6 = {{hlist|Felix|Versachoi}}
+| extra6 = Versachoi
+| length6 = 2:48
+| title7 = Hallucination
+| note7 = [[I.N]]
+| lyrics7 = {{hlist|Changbin|I.N|Restart}}
+| music7 = {{hlist|Changbin|I.N|Restart|Chae}}
+| extra7 = {{hlist|Restart|Chae}}
+| length7 = 2:43
+| title8 = Youth
+| note8 = [[Lee Know]]
+| lyrics8 = {{hlist|Danke|Bang Hye-hyun|Lee Know}}
+| music8 = {{hlist|Chan's (Take a Chance)|Backbear (Take a Chance)|Celotron (Decade+)}}
+| extra8 = {{hlist|Chan's|Backbear}}
+| length8 = 2:40
+| title9 = So Good
+| note9 = [[Hyunjin (Stray Kids singer)|Hyunjin]]
+| lyrics9 = Hyunjin
+| music9 = {{hlist|Hyunjin|Joha}}
+| extra9 = Joha
+| length9 = 2:48
+| title10 = Ultra
+| note10 = Changbin
+| lyrics10 = Changbin
+| music10 = {{hlist|Changbin|Restart|Chae}}
+| extra10 = {{hlist|Restart|Chae}}
+| length10 = 2:27
+| title11 = Hold My Hand
+| note11 = Han
+| lyrics11 = Han
+| music11 = {{hlist|Han|Helixx (Vendors)}}
+| extra11 = Helixx
+| length11 = 2:59
+| title12 = As We Are
+| note12 = {{lang|ko|그렇게, 천천히, 우리}}; [[Seungmin]]
+| lyrics12 = {{hlist|Seungmin|Hong Ji-sang}}
+| music12 = {{hlist|Seungmin|Hong}}
+| extra12 = Hong
+| length12 = 3:33
+}}
+
+==Credits and personnel==
+'''Musicians'''
+{{col div}}
+* [[Stray Kids]] – lead vocals (1–4)
+** [[Bang Chan]] ([[3Racha]]) – lead vocals (5), background vocals (1–5), instruments (1–2), [[Programming (music)|computer programming]] (1–2, 5)
+** [[Lee Know]] – lead vocals (8)
+** [[Changbin (rapper)|Changbin]] (3Racha) – lead vocals (10), background vocals (1, 4, 7, 10)
+** [[Hyunjin (Stray Kids singer)|Hyunjin]] – lead vocals (9), background vocals (9)
+** [[Han (musician)|Han]] (3Racha) – lead vocals (11), background vocals (1–2, 4, 11)
+** [[Felix (rapper)|Felix]] – lead vocals (6), background vocals (1, 4)
+** [[Seungmin]] – lead vocals (12), background vocals (12)
+** [[I.N]] – lead vocals (7), background vocals (7)
+* Restart – instruments (1, 7, 10), computer programming (1)
+* Chae Gang-hae – instruments (1, 7, 10), computer programming (1)
+* Versachoi – instruments (2, 5–6), computer programming (2, 5–6)
+* [[Space Primates]] – instruments (3)
+* Chan's (Take a Chance) – drums (8), bass (8), keyboard (8), [[synthesizer]] (8), computer programming (8), vocal directing (8)
+* Backbear (Take a Chance) – drums (8), bass (8), keyboard (8), synthesizer (8), computer programming (8)
+* One.Ki – chorus (8)
+* Joha – instruments (9)
+* Zenur (Vendors) – guitar (11)
+* Lim Young-woo – [[String instrument|string]] (11)
+* Helixx (Vendors) – bass (11), drums (11)
+* Hong Ji-sang – computer programming (12), acoustic guitar (12), electric guitar (12), bass (12), keyboard (12)
+{{col div end}}
+
+'''Technical'''
+{{col div}}
+* Lee Kyeong-won – [[digital editing]] (1–4, 8–9)
+* Bang Chan (3Racha) – digital editing (1–2, 4–5), [[Sound recording and reproduction|recording]] (1–2, 4–5)
+* Riskypizza – digital editing (2)
+* Space Primates – digital editing (3)
+* Versachoi – digital editing (5–6), recording (6)
+* Restart – digital editing (7, 10), recording (7, 10)
+* Chae Gang-hae – digital editing (7, 10)
+* Lee Ji-ho – digital editing (11)
+* Hong Ji-sang – digital editing (12), recording (12)
+* Lee Chang-hoon – recording (1, 4)
+* Goo Hye-jin – recording (1, 3–4)
+* Kwak Bo-eun – recording (2)
+* Seo Eun-il – recording (8)
+* Hyunjin – recording (9)
+* Helixx (Vendors) – recording (11)
+* Eom Se-hee – recording (11)
+* [[Manny Marroquin]] – [[Audio mixing (recorded music)|mixing]] (1), mixing in [[Dolby Atmos]] (1)
+* Yoon Won-kwon – mixing (2–3, 5–7, 10)
+* 2Spade – mixing (4), remixing (4), [[Mastering (audio)|mastering]] (4)
+* MasterKey – mixing (8)
+* Stay Tuned – mixing (9)
+* Revin – mixing (11)
+* Lee Tae-sub – mixing (12)
+* Chris Galland – mix engineering (1)
+** Ramiro Fernandez-Seoane – assistant
+* Dale Becker – mastering (1)
+** Noah McCorkle – assistant
+** Katie Harvey – assistant
+** Adam Burt – assistant
+* Kwon Nam-woo – mastering (2–3, 5–12)
+* Shin Bong-won – mixing in Dolby Atmos (2–12)
+** Park Nam-joon – assistant
+{{col div end}}
+
+'''Locations'''
+{{col div}}
+* [[JYP Entertainment|JYPE Studios]] – recording (1–4, 8, 11), mixing (12)
+* Channie's "Room" – recording (1–2, 4–5)
+* Jisang's Studio – recording (12)
+* [[Larrabee Studios]] – mixing (1), mixing in Dolby Atmos (1)
+* MadMiix – mixing (2–3, 5–7, 10)
+* 821 Sound – mixing (8), mastering (2–3, 5–12)
+* Stay Tuned Studio – mixing (9)
+* Redzone Studio – mixing (11)
+* Becker Mastering – mastering (1)
+* GLAB Studios – mixing in Dolby Atmos (2–12)
+{{col div end}}
+
+==Charts==
+{{col-begin}}
+{{col-2}}
+
+===Weekly charts===
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+|+ Weekly chart performance for ''Hop''
+! scope="col"| Chart (2024–2025)
+! scope="col"| Peak<br />position
+|-
+{{album chart|Australia|4|artist=Stray Kids|album=Hop|rowheader=true|access-date=April 12, 2025}}
+|-
+{{album chart|Austria|7|artist=Stray Kids|album=Hop|rowheader=true|access-date=January 3, 2025}}
+|-
+{{album chart|Flanders|3|artist=Stray Kids|album=Hop|rowheader=true|access-date=December 22, 2024}}
+|-
+{{album chart|Wallonia|3|artist=Stray Kids|album=Hop|rowheader=true|access-date=December 22, 2024}}
+|-
+{{album chart|BillboardCanada|62|artist=Stray Kids|rowheader=true|access-date=December 24, 2024}}
+|-
+! scope="row"| Croatian International Albums ([[Top of the Shops|HDU]])<ref>{{cite web|url=https://www.top-lista.hr/www/lista-prodaje-strano-51-tjedan-2024/|title=Lista prodaje 51. tjedan 2024.|publisher=[[Top of the Shops|HDU]]|language=hr|access-date=December 31, 2024|archive-date=December 31, 2024|archive-url=https://web.archive.org/web/20241231154024/https://www.top-lista.hr/www/lista-prodaje-strano-51-tjedan-2024/|url-status=live}}</ref>
+| 4
+|-
+{{album chart|Denmark|22|artist=Stray Kids|album=Hop|rowheader=true|access-date=April 12, 2025}}
+|-
+{{album chart|Netherlands|35|artist=Stray Kids|album=Hop|rowheader=true|access-date=December 20, 2024}}
+|-
+{{album chart|Finland|28|artist=Stray Kids|album=Hop|rowheader=true|access-date=December 20, 2024}}
+|-
+{{album chart|France|3|artist=Stray Kids|album=Hop|rowheader=true|access-date=April 12, 2025}}
+|-
+{{album chart|Germany|3|id=544887|artist=Stray Kids|album=Hop|rowheader=true|access-date=December 20, 2024}}
+|-
+! scope="row"| Greek Albums ([[IFPI Greece|IFPI]])<ref>{{cite web|url=http://www.ifpi.gr/charts_en.html|title=Official IFPI Charts Top-75 Albums Sales Chart – Εβδομάδα: 10/2025|publisher=[[IFPI Greece]]|access-date=March 12, 2025|language=el|archive-date=March 12, 2025|archive-url=https://web.archive.org/web/20250312082132/https://www.ifpi.gr/charts_el.html|url-status=dead}}</ref>
+| 1
+|-
+{{album chart|Hungary|1|year=2024|week=51|rowheader=true|access-date=December 24, 2024}}
+|-
+! scope="row"| Italian Albums ([[Federazione Industria Musicale Italiana|FIMI]])<ref>{{cite web|url=https://www.fimi.it/top-of-the-music/archivio-classifiche-settimanali/archivio-classifiche-per-settimana/?tipo=2&anno=2024&settimana=51|title=Album – Classifica settimanale WK 51 (dal 13.12.2024 al 19.12.2024)|publisher=[[Federazione Industria Musicale Italiana]]|language=it|access-date=December 20, 2024}}</ref>
+| 13
+|-
+{{album chart|Oricon|1|date=2025<!-- needs to stay YYYY-MM-DD -->-01-13|rowheader=true|access-date=January 8, 2025}}
+|-
+! scope="row"| Japanese Combined Albums ([[Oricon]])<ref>{{cite web |title=Oricon Top 50 Combined Albums: 2025-01-13 |url=https://www.oricon.co.jp/rank/coa/w/2025-01-13/ |publisher=[[Oricon]] |access-date=January 9, 2025 |language=ja |archive-url=https://archive.today/20250109042455/https://www.oricon.co.jp/rank/coa/w/2025-01-13/ |archive-date=January 9, 2025}}</ref>
+| 1
+|-
+! scope="row"| Japanese Hot Albums (''[[Billboard Japan]]'')<ref>{{cite web|url=https://billboard-japan.com/charts/detail?a=hot_albums&year=2024&month=12&day=30|title=Billboard Japan Hot Albums – Week of December 25, 2024|website=[[Billboard Japan]]|language=ja|access-date=December 26, 2024}}</ref>
+| 8
+|-
+! scope="row"| Lithuanian Albums ([[AGATA (organization)|AGATA]])<ref>{{cite web|url=https://www.agata.lt/lt/naujienos/s51-3/|title=2024 51-os savaitės klausomiausi (Top 100)|publisher=[[AGATA (organization)|AGATA]]|language=lt|date=December 20, 2024|access-date=December 20, 2024}}</ref>
+| 17
+|-
+{{album chart|New Zealand|20|artist=Stray Kids|album=Hop|rowheader=true|access-date=April 12, 2025}}
+|-
+{{album chart|Poland2|1|date=13.12.2024–19.12.2024|rowheader=true|access-date=December 26, 2024}}
+|-
+! scope="row"| Portuguese Albums ([[Associação Fonográfica Portuguesa|AFP]])<ref>{{cite web|url=https://www.audiogest.pt/uploads/files/file_2024-12-26-12-26-11.pdf|title=Top 200 Álbuns: Semana 51 de 2024|language=pt|format=pdf|publisher=Audiogest.pt|access-date=31 January 2025}}</ref>
+| 1
+|-
+! scope="row"| South Korean Albums ([[Circle Album Chart|Circle]])<ref>{{cite web|url=https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=50&hitYear=2024&termGbn=week&yearTime=3|title=Circle Album Chart – Week 50 of 2024|website=[[Circle Chart]]|language=ko|access-date=December 19, 2024}}</ref>
+| 1
+|-
+{{album chart|Spain|9|artist=Stray Kids|album=Hop|rowheader=true|access-date=April 12, 2025}}
+|-
+{{album chart|Sweden|42|artist=Stray Kids|album=Hop|rowheader=true|access-date=April 12, 2025}}
+|-
+{{album chart|Switzerland|2|artist=Stray Kids|album=Hop|rowheader=true|access-date=December 22, 2024}}
+|-
+{{album chart|UK2|91|date=20241220|rowheader=true|access-date=December 21, 2024}}
+|-
+{{album chart|Billboard200|1|artist=Stray Kids|rowheader=true|access-date=December 24, 2024}}
+|-
+{{album chart|BillboardWorld|1|artist=Stray Kids|rowheader=true|access-date=December 24, 2024}}
+|}
+{{col-2}}
+
+===Monthly charts===
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+|+ Monthly chart performance for ''Hop''
+! scope="col"| Chart (2024)
+! scope="col"| Position
+|-
+! scope="row"| Japanese Albums (Oricon)<ref>{{cite web |title=Oricon Top 50 Albums: 2024-12 |url=https://www.oricon.co.jp/rank/ja/m/2024-12/ |publisher=[[Oricon]] |access-date=January 8, 2025 |archive-url=https://archive.today/20250108043002/https://www.oricon.co.jp/rank/ja/m/2024-12/ |archive-date=January 8, 2025 |language=ja}}</ref>
+| 5
+|-
+! scope="row"| South Korean Albums (Circle)<ref>{{cite web|url=https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=12&hitYear=2024&termGbn=month&yearTime=3|title=Circle Album Chart – December 2024|website=Circle Chart|language=ko|access-date=January 9, 2025}}</ref>
+| 1
+|}
+
+===Year-end charts===
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+|+ 2024 year-end chart performance for ''Hop''
+! scope="col"| Chart (2024)
+! scope="col"| Position
+|-
+! scope="row"| French Albums (SNEP)<ref>{{cite web|url=https://snepmusique.com/les-tops/le-top-de-lannee/top-albums-annee/?annee=2024|title=Tops de l'année – Top Albums 2024|publisher=[[SNEP]]|language=fr|access-date=January 11, 2025}}</ref>
+| 188
+|-
+! scope="row"| Global Album Sales ([[International Federation of the Phonographic Industry|IFPI]])<ref name=ifpi2024>{{cite web |title=Taylor Swift makes music history as IFPI's Biggest-Selling Global Recording Artist of the Year for the fifth time |url=https://www.ifpi.org/taylor-swift-makes-music-history-as-ifpis-biggest-selling-global-recording-artist-of-the-year-for-the-fifth-time/ |publisher=[[IFPI]] |access-date=February 18, 2025 |date=February 18, 2025}}</ref>
+| 6
+|-
+! scope="row"| Portuguese Albums (AFP)<ref>{{cite web|url=https://www.audiogest.pt/documents/files/Top%20Trimestral_AFP-AUDIOGEST_Sem01-52_2024_v2.pdf|title= Top 200 Álbuns fusão YTD - Semanas 01 a 52 de 2024 – De 29/12/2023 a 26/12/2024|website=Audiogest|page=3|language=pt|access-date=January 31, 2025}}</ref>
+| 123
+|-
+! scope="row"| South Korean Albums (Circle)<ref>{{cite web|url=https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=2024&hitYear=2024&termGbn=year&yearTime=3|title=Circle Album Chart – 2024|website=[[Circle Chart]]|language=ko|access-date=January 10, 2025}}</ref>
+| 6
+|}
+
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+|+ 2025 year-end chart performance for ''Hop''
+! scope="col"| Chart (2025)
+! scope="col"| Position
+|-
+! scope="row"| Belgian Albums (Ultratop Flanders)<ref>{{cite web|url=https://www.ultratop.be/nl/annual.asp?year=2025&cat=a|title=Jaaroverzichten 2025|publisher=[[Ultratop]]|language=nl|access-date=January 9, 2026}}</ref>
+| 81
+|-
+! scope="row"| Belgian Albums (Ultratop Wallonia)<ref>{{cite web|url=https://www.ultratop.be/fr/annual.asp?year=2025&cat=a|title=Rapports annuels 2025|publisher=[[Ultratop]]|language=fr|access-date=January 9, 2026}}</ref>
+| 123
+|-
+! scope="row"| Croatian International Albums (HDU)<ref>{{cite web|url=https://www.top-lista.hr/www/download/top-lista-prodaje-strano-godisnja-lista-2025/?wpdmdl=84107|title=Inozemna izdanja – Godišnja lista 2025|publisher=[[Top lista]]|access-date=February 3, 2026|language=hr}}</ref>
+| 27
+|-
+! scope="row"| French Albums (SNEP)<ref>{{cite web|url=https://snepmusique.com/wp-content/uploads/2025/12/202552-200-Albums-YTD-SNEP.xlsx-Top-200-Albums.pdf|title=200 Albums Cumul YTD (27/12/2024 – 25/12/2025)|publisher=[[Syndicat National de l'Édition Phonographique]]|language=fr|access-date=December 30, 2025}}</ref>
+| 109
+|-
+! scope="row"| German Albums (Offizielle Top 100)<ref>{{cite web|url=https://www.offiziellecharts.de/charts/album-jahr/for-date-2025|title=Offizielle Deutsche Charts – Top 100 Album-Jahrescharts – 2025|publisher=[[GfK Entertainment]]|language=de|access-date=December 14, 2025}}</ref>
+| 55
+|-
+!scope="row"| Hungarian Albums (MAHASZ)<ref>{{cite web|url=https://slagerlistak.hu/archivum/eves-osszesitett-slagerlistak/album/2025|title=Album Top 100 – digitális és fizikai értékesítés alapján – 2025|publisher=MAHASZ|access-date=January 29, 2026|url-status=live|archive-url=https://web.archive.org/web/20260129101832/https://slagerlistak.hu/archivum/eves-osszesitett-slagerlistak/album/2025|archive-date=January 29, 2026|language=hu}}</ref>
+| 55
+|-
+! scope="row"| Japanese Albums (Oricon)<ref>{{cite web |title=Oricon Top 100 Albums: 2025 |url=https://www.oricon.co.jp/rank/ja/y/2025/p/4/ |publisher=[[Oricon]] |access-date=December 17, 2025 |archive-url=https://web.archive.org/web/20251217091229/https://www.oricon.co.jp/rank/ja/y/2025/p/4/ |archive-date=December 17, 2025}}</ref>
+| 40
+|-
+! scope="row"| Japanese Download Albums (''Billboard Japan'')<ref>{{cite web|url=https://www.billboard-japan.com/charts/detail?a=dlalbums_year&year=2025|title=Billboard Japan Download Albums – 2025 Year-End|website=[[Billboard Japan]]|language=ja|access-date=December 5, 2025}}</ref>
+| 59
+|-
+! scope="row"| Swiss Albums (Schweizer Hitparade)<ref>{{cite web|url=https://hitparade.ch/charts/jahreshitparade/alben|title=Schweizer Jahreshitparade 2025|website=hitparade.ch|language=de|access-date=December 29, 2025|archive-date=December 28, 2025|archive-url=https://web.archive.org/web/20251228150741/https://hitparade.ch/charts/jahreshitparade/alben|url-status=dead}}</ref>
+| 90
+|-
+! scope="row"| US ''Billboard'' 200<ref>{{Cite web|url=https://www.billboard.com/charts/year-end/2025/top-billboard-200-albums/|title=Billboard 200 Albums – Year-End 2025|magazine=[[Billboard (magazine)|Billboard]]|access-date=December 10, 2025}}</ref>
+| 157
+|-
+! scope="row"| US World Albums (''Billboard'')<ref>{{cite magazine|url=https://www.billboard.com/charts/year-end/2025/world-albums/|title=World Albums – Year-End 2025|magazine=[[Billboard (magazine)|Billboard]]|access-date=December 11, 2025}}</ref>
+| 1
+|}
+{{col-end}}
+
+==Certifications and sales==
+{{Certification Table Top|caption=Certifications and sales for ''Hop''}}
+{{Certification Table Entry|region=France|artist=Stray Kids|title=Hop|award=Gold|certyear=2025|type=album|access-date=April 14, 2025}}
+{{Certification Table Entry|region=South Korea|type=album|artist=Stray Kids|title=Hop|award=Million|number=2|relyear=2024|certyear=2025|certmonth=1|access-date=February 6, 2025}}
+{{Certification Table Entry|region=United States|type=album|artist=Stray Kids|title=Hop|award=Gold|certyear=2025|relyear=2024|access-date=March 11, 2025}}
+{{Certification Table Summary}}
+{{Certification Table Entry|region=Worldwide ([[International Federation of the Phonographic Industry|IFPI]])|nocert=yes|salesamount=1,800,000|salesref=<ref name=ifpi2024/>}}
+{{Certification Table Bottom|nosales=true|streaming=true}}
+
+==Release history==
+{| class="wikitable plainrowheaders"
+|+ Release dates and formats for ''Hop''
+! scope="col" | Region
+! scope="col" | Date
+! scope="col" | Format
+! scope="col" | Version
+! scope="col" | Label
+! scope="col" | {{abbr|Ref.|Reference}}
+|-
+! scope="row" | Various
+| rowspan="2" | December 13, 2024
+| {{hlist|[[Compact disc|CD]]|[[Music download|digital download]]|[[Streaming media|streaming]]}}
+| {{hlist|Limited|standard}}
+| rowspan="3" | {{hlist|[[JYP Entertainment|JYP]]|[[Republic Records|Republic]]}}
+| style="text-align:center" | <ref>Citations concerning ''Hop'' physical release formats:
+* {{cite web |title=Stray Kids(스트레이 키즈) "合 (HOP)" Released Online |url=https://straykids.jype.com/Default/NoticeView?AnSeq=6223 |website=Stray Kids Official Website |access-date=December 13, 2024 |language=ko |date=December 13, 2024}}
+* {{cite web |title=Stray Kids(스트레이 키즈) "合 (HOP)" ALBUM PREVIEW HIPTAPE VER. (LIMITED) |url=https://straykids.jype.com/Default/NoticeView?AnSeq=6106 |website=Stray Kids Official Website |access-date=November 15, 2024 |language=ko |date=November 15, 2024}}
+* {{cite web |title=Stray Kids(스트레이 키즈) "合 (HOP)" ALBUM PREVIEW SKZHOP VER. |url=https://straykids.jype.com/Default/NoticeView?AnSeq=6107 |website=Stray Kids Official Website |access-date=November 15, 2024 |language=ko |date=November 15, 2024}}
+* {{cite web |title=Stray Kids(스트레이 키즈) "合 (HOP)" ALBUM PREVIEW ACCORDION VER. |url=https://straykids.jype.com/Default/NoticeView?AnSeq=6108 |website=Stray Kids Official Website |access-date=November 15, 2024 |language=ko |date=November 15, 2024}}
+</ref>
+|-
+! scope="row" | South Korea
+| Nemo
+| Nemo
+| style="text-align:center" | <ref>{{cite web |title=Stray Kids(스트레이 키즈) "合 (HOP)" ALBUM PREVIEW PLATFORM ALBUM_NEMO VER. |url=https://straykids.jype.com/Default/NoticeView?AnSeq=6109 |website=Stray Kids Official Website |access-date=November 15, 2024 |language=ko |date=November 15, 2024}}</ref>
+|-
+! scope="row" | United States
+| December 17, 2024
+| Digital download
+| Exclusive digital
+| style="text-align:center" | <ref>Citations concerning ''Hop'' exclusive digital release formats:
+* {{cite web |title=HOP - EXCLUSIVE DIGITAL VER. (BANG CHAN & HYUNJIN) |url=https://straykidsshop.com/products/hop-exclusive-digital-ver-bang-chan-hyunjin |website=Stray Kids Official Store |access-date=December 17, 2024 |archive-url=https://web.archive.org/web/20241217054204/https://straykidsshop.com/products/hop-exclusive-digital-ver-bang-chan-hyunjin |archive-date=December 17, 2024 |date=December 17, 2024}}
+* {{cite web |title=HOP - EXCLUSIVE DIGITAL VER. (LEE KNOW & SEUNGMIN) |url=https://straykidsshop.com/products/hop-exclusive-digital-ver-lee-know-seungmin |website=Stray Kids Official Store |access-date=December 17, 2024 |archive-url=https://web.archive.org/web/20241217054227/https://straykidsshop.com/products/hop-exclusive-digital-ver-lee-know-seungmin |archive-date=December 17, 2024 |date=December 17, 2024}}
+* {{cite web |title=HOP - EXCLUSIVE DIGITAL VER. (CHANGBIN & FELIX) |url=https://straykidsshop.com/products/hop-exclusive-digital-ver-changbin-felix |website=Stray Kids Official Store |access-date=December 17, 2024 |archive-url=https://web.archive.org/web/20241217054241/https://straykidsshop.com/products/hop-exclusive-digital-ver-changbin-felix |archive-date=December 17, 2024 |date=December 17, 2024}}
+* {{cite web |title=HOP - EXCLUSIVE DIGITAL VER. (HAN & I.N) |url=https://straykidsshop.com/products/hop-exclusive-digital-ver-han-i-n |website=Stray Kids Official Store |access-date=December 17, 2024 |archive-url=https://web.archive.org/web/20241217063110/https://straykidsshop.com/products/hop-exclusive-digital-ver-han-i-n |archive-date=December 17, 2024 |date=December 17, 2024}}
+</ref>
+|}
+
+==See also==
+* [[List of Billboard 200 number-one albums of 2024|List of ''Billboard'' 200 number-one albums of 2024]]
+* [[List of Circle Album Chart number ones of 2024]]
+* [[List of number-one albums of 2024 (Poland)]]
+* [[List of Oricon number-one albums of 2025]]
+
+==References==
+{{reflist}}
+
+{{Stray Kids}}
+
+{{Authority control}}
+
+[[Category:2020s Korean-language albums]]
+[[Category:2024 mixtape albums]]
+[[Category:Debut mixtape albums]]
+[[Category:JYP Entertainment albums]]
+[[Category:Republic Records mixtape albums]]
+[[Category:Stray Kids mixtape albums]]

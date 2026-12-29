@@ -1,0 +1,196 @@
+{{Use mdy dates|date=August 2026}}
+{{Infobox album
+| name         = All In
+| type         = EP
+| artist       = [[Stray Kids]]
+| cover        = Stray Kids - All In (Regular).jpg
+| alt          = 
+| caption      = Regular edition and digital cover
+| released     = November 4, 2020
+| genre        = <!--Please do not add genres without a reliable source-->
+| recorded     = 
+| studio       = 
+* JYPE (Seoul)
+* W Sound (Seoul)
+| length       = 21:20
+| language     = {{hlist|Japanese|English}}
+| label        = [[Epic Records Japan|Epic Japan]]
+| producer     = 
+* [[3Racha]]
+* [[J.Y. Park "The Asiansoul"]]
+* Lee Hae-sol
+* Versachoi
+* Lee Jun-seok
+* HotSauce
+* Armadillo
+* Rangga
+* Gwon Yeong-chan
+| prev_title   = [[Go Live (album)|In Life]]
+| prev_year    = 2020
+| next_title   = [[Noeasy]]
+| next_year    = 2021
+| misc         = {{Singles
+ | name        = All In
+ | type        = EP
+ | single1     = [[Top (Stray Kids song)|Top (Japanese ver.)]]
+ | single1date = June 3, 2020
+ | single2     = [[God's Menu|God's Menu (Japanese ver.)]]
+ | single2date = October 7, 2020
+ | single3     = Back Door (Japanese ver.)
+ | single3date = October 13, 2020
+ | single4     = All In
+ | single4date = October 20, 2020
+}}
+}}
+'''''All In''''' (stylized in [[all caps]]) is the first Japanese [[extended play]] (eighth overall) by South Korean boy group [[Stray Kids]]. It was released on October 27, 2020, digitally and November 4 physically.<ref>{{cite news|title=Stray Kids、日本1stミニアルバム「ALL IN」先行配信スタート|url=https://natalie.mu/music/news/402342|website=Natalie|date=October 27, 2020|accessdate=February 11, 2022|archive-url=https://web.archive.org/web/20250904065834/https://natalie.mu/music/news/402342|archive-date=September 4, 2025|url-status=dead}}</ref> The lead single "All In" was released on October 20.<ref>{{cite news|title=Stray KidsがJ.Y. Parkとの共作曲「ALL IN」を本日配信、ミニアルバム購入特典の詳細も|url=https://natalie.mu/music/news/401384|website=Natalie|date=October 20, 2020|accessdate=February 11, 2022|archive-url=https://web.archive.org/web/20250904070532/https://natalie.mu/music/news/401384|archive-date=September 4, 2025|url-status=dead}}</ref> This EP also includes the Japanese versions of "[[God's Menu]]", and "Back Door".<ref>{{cite web|title=Stray Kids、「神メニュー -Japanese ver.-」が10月7日(水)0時より先行配信決定！ さらに、同日21時より「神メニュー -Japanese ver.-」MVがYouTubeプレミア公開！|url=https://www.straykidsjapan.com/info/archive/?522691|website=Stray Kids Japan Official Website|publisher=Epic JYP|date=October 5, 2020|accessdate=November 2, 2020}}</ref><ref>{{cite web|title=Stray Kids、「Back Door -Japanese ver.-」が、このあと10月13日(火)0時より先行配信決定！|url=https://www.straykidsjapan.com/info/archive/?522905|website=Stray Kids Japan Official Website|publisher=Epic JYP|date=October 12, 2020|accessdate=November 2, 2020}}</ref> and previous released single, "[[Top (Stray Kids song)|Top]]".
+
+==Release==
+This extended play was released in four versions: first press limited edition A, first press limited edition B, first press limited edition C, and a regular edition.<ref name="officialsite">{{cite web|title=Stray Kids 『ALL IN』 Special Site|url=https://www.straykidsjapan.com/allin/|website=Stray Kids Japan Official Website|publisher=Epic JYP|accessdate=November 2, 2020}}</ref>
+
+==Commercial performance==
+''All In'' reached number-two on the weekly [[Oricon Albums Chart]] with 48,916 copies sold,<ref name="oricon">{{cite web|url=https://www.oricon.co.jp/rank/ja/w/2020-11-16/|title=週間 アルバムランキング 2020年11月16日付|trans-title=Weekly Albums Chart November 16, 2020|website=Oricon|language=ja|archive-url=https://web.archive.org/web/20201111041928/https://www.oricon.co.jp/rank/ja/w/2020-11-16/|archive-date=November 11, 2020|accessdate=November 11, 2020}}
+</ref> and number-two on the [[Billboard Japan#Albums|''Billboard Japan'' Hot Albums Chart]].<ref name="bb">{{cite web|url=http://www.billboard-japan.com/charts/detail?a=hot_albums&year=2020&month=11&day=16|title=Hot Albums [ 2020/11/16 付け ]|date=November 11, 2020|language=ja}}</ref>
+
+==Track listing==
+
+{{Track listing
+| headline        = ''All In'' track listing
+| extra_column    = Arrangement
+| title1          = All In
+| length1         = 3:07
+| lyrics1         = {{hlist|[[J.Y. Park "The Asiansoul"]]|Bang Chan ([[3Racha]])|Changbin (3Racha)|Han (3Racha)|[[KM-Markit]]}}
+| music1          = {{hlist|J.Y. Park|Bang Chan|Changbin|Han}}
+| extra1          = {{hlist|J.Y. Park|Lee Hae-sol}}
+| title2          = Fam
+| length2         = 3:35
+| lyrics2         = {{hlist|Bang Chan|Changbin|Han|KM-Markit}}
+| music2          = {{hlist|Bang Chan|Changbin|Han|Versachoi}}
+| extra2          = {{hlist|Bang Chan|Versachoi}}
+| title3          = One Day
+| length3         = 3:13
+| lyrics3         = {{hlist|Changbin|Lee Jun-seok|KM-Markit}}
+| music3          = {{hlist|Changbin|Bang Chan|Lee Jun-seok}}
+| extra3          = {{hlist|Bang Chan|Lee Jun-seok}}
+| title4          = [[God's Menu]]
+| note4           = {{nihongo2|神メニュー}}
+| length4         = 3:59
+| lyrics4         = {{hlist|Bang Chan|Changbin|Han|KM-Markit}}
+| music4          = {{hlist|Bang Chan|Changbin|Han|Versachoi}}
+| extra4          = Versachoi
+| title5          = Back Door
+| note5           = Japanese version
+| length5         = 3:11
+| lyrics5         = {{hlist|Bang Chan|Changbin|Han|KM-Markit}}
+| music5          = {{hlist|Bang Chan|Changbin|Han|HotSauce}}
+| extra5          = {{hlist|HotSauce|Bang Chan}}
+| title6          = [[Top (Stray Kids song)|Top]]
+| note6           = Japanese version
+| length6         = 3:08
+| lyrics6         = {{hlist|Armadillo|Bang Chan|Changbin|Han|KM-Markit}}
+| music6          = {{hlist|Armadillo|Bang Chan|Changbin|Han|Rangga|Gwon Yeong-chan}}
+| extra6          = {{hlist|Armadillo|Bang Chan|Rangga|Gwon Yeong-chan}}
+| title7          = Slump
+| note7           = Japanese version
+| length7         = 2:16
+| lyrics7         = {{hlist|Han|KM-Markit}}
+| music7          = {{hlist|Han|Bang Chan}}
+| extra7          = Bang Chan
+| total_length    = 21:20
+}}
+
+{{Track listing
+| headline        = DVD bonus track {{nobold|– First Press Limited edition A}}
+| title1          = Jacket Shooting Making Movie
+| title2          = "All In" Music Video Making Movie
+| note2           = Relay Cam version
+}}
+
+{{Track listing
+| headline        = DVD bonus track {{nobold|– First Press Limited edition B}}
+| extra_column    = Director(s)
+| title1          = "Gods Menu" (Japanese ver.) Music Video
+| extra1          = Bang Jae-yeob
+| title2          = "Gods Menu" (Japanese ver.) Music Video Making Movie
+| title3          = "Top" (Japanese ver.) Music Video
+| extra3          = Oui Kim (OUI)
+| title4          = "Top" (Japanese ver.) Music Video Making Movie
+}}
+
+'''Notes'''
+* "All In", "Fam", "Top", and "Slump" are stylized in all caps.
+* Track 4 "{{nihongo2|神メニュー}}" is pronounced as ''Kami Me'nyū''.
+
+==Charts==
+{{col-begin}}
+{{col-2}}
+
+===Weekly charts===
+
+{| class="wikitable plainrowheaders" style="text-align:center"
+|-
+! scope="col"| Chart (2020)
+! scope="col"| Peak<br>position
+|-
+{{album chart|Oricon|2|date=2020-11-16|rowheader=true|accessdate=November 11, 2020}}
+|-
+! scope="row"| Japan Hot Albums (''[[Billboard Japan]]'')<ref name="bb"/>
+| 2
+|}
+{{col-2}}
+
+===Year-end charts===
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+|-
+! scope="col" | Chart (2020)
+! scope="col" | Position
+|-
+! scope="row" | Japanese Albums (Oricon)<ref>{{Cite web|url=https://www.oricon.co.jp/rank/ja/y/2020/p/6/|title=2020 Oricon Yearly Album Chart|work=Oricon|language=ja|access-date=December 26, 2020|archive-date=December 25, 2020|archive-url=https://web.archive.org/web/20201225070559/https://www.oricon.co.jp/rank/ja/y/2020/p/7/|url-status=live}}</ref>
+| 64
+|-
+! scope="row" | Japan Hot Albums (''Billboard Japan'')<ref>{{cite web|url=http://www.billboard-japan.com/charts/detail?a=hot_albums_year&year=2020|title=Billboard Japan Hot Albums Year End|date=December 3, 2020|work=[[Billboard Japan]]|language=ja|url-status=live|archive-url=https://archive.today/20201204005637/http://www.billboard-japan.com/charts/detail?a=hot_albums_year&year=2020|archive-date=December 4, 2020|access-date=December 21, 2020}}</ref>
+| 65
+|}
+{{col-end}}
+
+==Certifications==
+{{Certification Table Top|caption=Certifications for ''All In''}}
+{{Certification Table Entry|region=Japan|type=album|artist=Stray Kids|title=All In|award=Gold|relyear=2021|certyear=2020|certmonth=11|accessdate=December 10, 2021}}
+{{Certification Table Bottom|nosales=true}}
+
+==Release history==
+{| class="wikitable plainrowheaders"
+|+ Release history and formats for ''All In''
+! scope="col" | Country
+! scope="col" | Date
+! scope="col" | Format
+! scope="col" | Label
+|-
+! scope="row" | South Korea
+| rowspan="2" | October 27, 2020
+| rowspan="2" | {{hlist|[[Music download|Digital download]]|[[Streaming media|streaming]]}}
+| [[JYP Entertainment|JYP]]
+|-
+! scope="row" | Various
+| rowspan="2" | [[Epic Records Japan|Epic Japan]]
+|-
+! scope="row" | Japan
+| November 4, 2020
+| {{hlist|[[Compact disc|CD]]|CD+[[DVD]]}}
+|}
+
+== References ==
+{{Reflist}}
+
+==External links==
+* {{Official website|https://www.straykidsjapan.com/allin/}} {{in lang|ja}}
+
+{{Stray Kids}}
+{{Authority control}}
+
+[[Category:2020 EPs]]
+[[Category:2020s Japanese-language albums]]
+[[Category:Japanese-language EPs]]
+[[Category:JYP Entertainment EPs]]
+[[Category:Sony Music Entertainment Japan EPs]]
+[[Category:Stray Kids EPs]]
+[[Category:Albums produced by Park Jin-young]]

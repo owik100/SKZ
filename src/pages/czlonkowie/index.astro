@@ -1,0 +1,19 @@
+---
+import { Image } from 'astro:assets';
+import Base from '../../layouts/Base.astro';
+import { members, photoSrc, datePl } from '../../lib/data';
+---
+<Base title="Członkowie">
+  <div class="wrap">
+    <header class="title"><h1>Członkowie</h1><p class="sub">Od najstarszego do najmłodszego.</p></header>
+    <ul class="people">
+      {members.map((m) => (
+        <li><a href={`/czlonkowie/${m.slug}/`}>
+          <Image src={photoSrc(m.photos[0])} widths={[360, 640, 900]} sizes="(max-width: 760px) 50vw, 25vw" alt="" />
+          <span class="pn"><strong>{m.name}</strong><span lang="ko">{m.hangul}</span></span>
+          <span class="pr">{m.roles.join(', ')}<br />ur. {datePl(m.born)}</span>
+        </a></li>
+      ))}
+    </ul>
+  </div>
+</Base>

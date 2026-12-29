@@ -1,0 +1,29 @@
+# Biblioteki (odtwarza je `npm install`)
+node_modules/
+
+# Wynik budowania (odtwarza go `npm run build`)
+dist/
+.astro/
+
+# Duże lub pobierane ponownie materiały robocze.
+# Reszta research/ zostaje w repozytorium, bo korzysta z niej `npm run data`.
+research/photos/
+research/art/
+research/sheet*.jpg
+
+# Sekrety i ustawienia lokalne
+.env
+.env.*
+!.env.example
+*.local
+
+# Logi
+*.log
+
+# System i edytory
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/*
+!.vscode/extensions.json

@@ -1,0 +1,223 @@
+{{Use mdy dates|date=November 2026}}
+{{about|the EP|the title track|Suiatsu (song)}}
+{{Infobox album
+| name         = Suiatsu
+| type         = EP
+| artist       = [[Stray Kids]]
+| cover        = Stray Kids - Suiatsu.png
+| alt          = 
+| caption      = Standard cover
+| released     = {{start date|2026|11|25}}
+| studio       = 
+| genre        = 
+| length       = 20:56
+| language     = {{hlist|Japanese|English}}
+| label        = [[Epic Records Japan|Epic Japan]]
+| producer     = 
+* 2Spade
+* [[3Racha]]
+* Chae Gang-hae
+* Liam K
+* Restart
+* Versachoi
+* Nickko Young
+| prev_title   = [[This & That (EP)|This & That]]
+| prev_year    = 2026
+| next_title   = [[SKZ-Replay 2026 Pt.2]]
+| next_year    = 2026
+| misc         = {{Singles
+ | name        = Suiatsu
+ | type        = EP
+ | single1     = [[Suiatsu (song)|Suiatsu]]
+ | single1date = November 9, 2026
+}}
+}}
+
+'''''Suiatsu''''' (from Japanese {{lang|ja|[[wikt:水圧|水圧]]}}, meaning "[[water pressure]]") is the fifth Japanese-language extended play{{efn-ua|''Suiatsu'' is marketed as the "fourth [[mini-album]]", which does not count the "first EP" ''[[Social Path / Super Bowl (Japanese Ver.)]]''.}} ({{tooltip|seventeenth overall|When combined with the band's pre-debut EP, special EP, and Korean-language EPs}}) by South Korean boy band [[Stray Kids]]. It was released by [[Epic Records Japan]] on November 25, 2026, one year and five months after its predecessor ''[[Hollow (Stray Kids EP)|Hollow]]'' (2025). The [[Suiatsu (song)|title track]] was released as the EP's [[lead single]]. Commercially, ''Suiatsu'' topped the [[Oricon Albums Chart]] and [[Billboard Japan Hot Albums|''Billboard Japan'' Hot Albums]] charts and was certified million for shipments by the [[Recording Industry Association of Japan]] (RIAJ).
+
+==Background and release==
+
+On August 26, 2026, [[Stray Kids]] announced their fifth Japanese-language extended play, titled ''Suiatsu'', for release on November 25, 2026. Pre-orders for the physical album began that day with 12 editions: Limited A and B, standard, and eight solo cover editions.<ref>{{cite news |title=Stray Kids、JAPAN 4thミニアルバム11.25リリース! 期間生産限定で初のソロ盤も発売 |url=https://www.crank-in.net/news/190321 |access-date=November 25, 2026 |work=Crank-in |date=August 27, 2026 |language=ja}}</ref> Series of "bold-aesthetic", "vivid-colored", and "intense-atmosphere" promotional images were uploaded later in early October.<ref>{{cite news |last1=Bhattacharjya |first1=Samhati |title=Stray Kids Unveils Bold New Teaser Photos for Japan Mini Album... |url=https://www.ibtimes.sg/stray-kids-unveils-bold-new-teaser-photos-japan-mini-album-suiatsu-ahead-november-comeback-94972 |access-date=November 25, 2026 |work=[[International Business Times]] (SG) |date=October 12, 2026}}</ref> The band posted the cover artworks for each album edition on October 16,<ref>{{cite news |title=Stray Kidsの1年半ぶり日本作品『SUIATSU』ジャケット公開、メンバーソロ盤含む全12形態 |url=https://bezzy.jp/2026/10/93704/ |access-date=October 19, 2026 |work=Bezzy |date=October 17, 2026 |language=ja}}</ref> and launched the EP's special website and revealed the track list the next three day.<ref>{{cite web |title=Stray Kids、JAPAN 4th Mini Album『SUIATSU』の収録内容を公開! 特設サイトもオープン! |url=https://www.sonymusic.co.jp/artist/StrayKids/info/587791 |website=[[Sony Music Entertainment Japan]] |access-date=November 25, 2026 |language=ja |date=October 19, 2026}}</ref> The EP's [[Suiatsu (song)|title track]] was released on November 9, ahead of the EP.<ref>{{cite news |title=Stray Kids、JAPAN 4th Mini Album 『SUIATSU』が本日発売! リード曲「SUIATSU」のMusic Videoが公開! |url=https://e.usen.com/news/news-release/stray-kidsjapan-4th-mini-album-suiatsu-suiatsumusic-video.html |access-date=November 26, 2026 |work=Encore |date=November 25, 2026 |language=ja}}</ref>
+
+==Promotion==
+
+Stray Kids collaborated with the Japanese [[ridehailing service]] [[:ja:S.RIDE|S.Ride]] for Stray Kids and ''Suiatsu''-themed special taxis throughout [[Tokyo]].<ref>{{cite news |title=S.RIDE、「Stray Kids」コラボタクシーを運行 メンバー別ラッピングは各1台限定 |url=https://www.traicy.com/posts/20261104386799/ |access-date=November 25, 2026 |work=Traicy |date=November 4, 2026 |language=ja}}</ref> From November 6 to 8, 2026, the band debuted the performances of "Suiatsu", "Lonely Night", "Christmas Love" (Party version) at the [[Tokyo Dome]] shows of the [[Run It World Tour]].<ref>{{cite news |title=Stray Kids、52万人動員のワールドツアー日本公演を東京ドームで完走 今月発売のミニアルバム「SUIATSU」収録の2曲を初披露 |url=https://www.chunichi.co.jp/article/1336657 |access-date=November 25, 2026 |work=[[Chunichi Shimbun]] |date=November 9, 2026 |language=ja}}</ref><ref>{{cite news |title=Stray Kids、ワールドツアー「Stray Kids World Tour 」追加公演開催 |url=https://barks.jp/news/1103680/ |access-date=November 25, 2026 |work=Barks |date=November 10, 2026 |language=ja}}</ref> The band collaborated with [[Spotify]] for the "Deep Dive Listening Party" on November 24,<ref>{{cite news |title=【潜入レポ】取材に来たはずが、気づけば彼らの笑顔に目が離せなくなっていた...なぜStray Kidsはこんなにも愛されるのかを体感した特別な一夜 300人限定リスニングパーティーに潜入!【写真30枚】 |url=https://news.mynavi.jp/article/20261130-5422487/ |access-date=November 30, 2026 |work=[[Mynavi Corporation|Mynavi]] |date=November 30, 2026 |language=ja}}</ref> and surprisingly visited the EP's promotional event at [[Miyashita Park|Rayard Miyashita Park]] the next day.<ref>{{cite news |title=Stray Kidsが、渋谷に降臨! JAPAN 4th Mini Album 『SUIATSU』の発売日に、RAYARD MIYASHITA PARKをサプライズ訪問! |url=https://entameclip.com/news/495379/ |access-date=November 27, 2026 |work=Entameclip |date=November 26, 2026 |language=ja}}</ref> They partnered with [[Kärcher]]'s Cleaning Project for [[reverse graffiti]] at Miyashita Park.<ref>{{cite news |title=Stray Kids「SUIATSU」×ケルヒャー、渋谷のベンチや階段周辺にSKZOOがかくれんぼ♡ |url=https://news.infoseek.co.jp/article/oshiraku_31272/ |access-date=November 27, 2026 |work=[[Rakuten Infoseek]] |date=November 26, 2026 |language=ja}}</ref>
+
+Stray Kids performed "Suiatsu" at ''[[Best Hits Kayosai|Best Hits Kayosai 2026]]'' on November 11,<ref>{{cite news |title=「ベストヒット歌謡祭2026」出演アーティスト歌唱曲発表 日本のTV初披露も |url=https://voisjp.me/news/321663/ |access-date=November 25, 2026 |work=Vois |date=November 4, 2026 |language=ja}}</ref> ''[[:ja:STAR (テレビ番組)|Star]]'' on November 19,<ref>{{cite news |title=Stray Kids、11月19日放送音楽番組「STAR」出演決定 Number_i・乃木坂46・モナキら人気アーティストの"十八番ソング"一挙公開 |url=https://mdpr.jp/k-enta/detail/4875543 |access-date=November 25, 2026 |work=Modelpress |date=November 12, 2026 |language=ja}}</ref> ''[[:ja:日テレ系音楽の祭典 ベストアーティスト|Best Artist 2026]]'' on November 28,<ref>{{cite news |title=Stray Kids、世界各国を回ってきた中で印象に残っている光景は「日本の静岡」<ベストアーティスト2026> |url=https://thetv.jp/news/detail/1462218/ |access-date=November 28, 2026 |work=The TV |date=November 28, 2026 |language=ja}}</ref> and ''[[FNS Music Festival|2026 FNS Music Festival]]'' on December 2.<ref>{{cite news |title=【FNS歌謡祭】第1夜タイムテーブル発表 桑田佳祐、ASKAら登場 豪華コラボも【歌手&曲名一覧】 |url=http://hochi.news/articles/20261202-OHT1T51093.html?page=1 |access-date=December 2, 2026 |work=[[Sports Hochi]] |date=December 2, 2026 |language=ja}}</ref> The band was guest on ''[[:ja:日曜日の初耳学|Nichiyobi no Hatsu Mimigaku]]'' on November 29<ref>{{cite news |title=Stray Kids『初耳学』に登場 J.Y. Parkの事務所潜入&知られざる苦悩と成功の秘密に迫る |url=https://voisjp.me/news/322779/ |access-date=November 29, 2026 |work=Vois |date=November 28, 2026 |language=ja}}</ref> and ''[[Shabekuri 007]]'' November 30,<ref>{{cite news |title=藤原竜也が5年ぶり『しゃべくり007』出演! 家族で推すStray Kidsもサプライズ登場 |url=https://entametalk.com/news/211148/ |access-date=November 24, 2026 |work=Entametalk |date=November 23, 2026 |language=ja}}</ref> and ''[[:ja:トークィーンズ|Talk Queens]]'' on December 2 and 9.<ref>{{cite news |title=Stray Kids : メンバー8人そろって「トークィーンズ」出演 体作り、美容のこだわり、食の好みを2週にわたって語り尽くす |url=https://mainichikirei.jp/article/20261120dog00m100031000a.html |access-date=November 25, 2026 |work=Mainichi Kirei |date=November 21, 2026 |language=ja}}</ref> Stray Kids appeared on the November 30 cover story of magazine ''[[Aera (magazine)|Aera]]''.<ref>{{cite news |title=Stray KidsがAERA表紙に登場! 東京ドーム公演を5ページで詳報/巻頭特集は「地方創生は旅から始まる」/AERA 11月24日発売 |url=https://dot.asahi.com/articles/-/298153?page=1 |access-date=November 25, 2026 |work=[[Aera (magazine)|Aera]] |date=November 20, 2026 |language=ja}}</ref>
+
+==Commercial performance==
+
+On November 25, 2026, [[Epic Records Japan]] reported that ''Suiatsu'' surpassed one million shipments.<ref>{{cite news |title=Stray Kids、最新アルバム『SUIATSU』が発売日にミリオン達成 自身過去最速で100万枚出荷を記録 |url=https://www.cdjournal.com/news/stray-kids/131457 |access-date=November 27, 2026 |work=CDJournal |date=November 26, 2026 |language=ja}}</ref> On its release day, on [[wikt:フライングゲット|flying get]] day, ''Suiatsu'' sold 571,000 copies and debuted at number one on the [[Oricon]] Daily Albums Chart.<ref>{{cite news |title=Stray Kids新アルバム『SUIATSU』、初日で50万枚超え 「デイリー」1位を記録【オリコンランキング】 |url=https://www.oricon.co.jp/news/2495189/full/ |access-date=November 25, 2026 |work=[[Oricon]] |date=November 25, 2026 |language=ja}}</ref> The EP debuted at number one on the [[Oricon Albums Chart]] and [[Oricon Combined Albums Chart|Combined Albums Chart]] dated December 7, 2026, Stray Kids' ninth number-one album in Japan.<ref>{{cite news |title=Stray Kids、「合算アルバム」自身通算9作目の1位 海外アーティスト"今年度最高PT"記録も達成【オリコンランキング】 |url=https://www.oricon.co.jp/news/2496763/full/ |access-date=December 2, 2026 |work=[[Oricon]] |date=December 2, 2026 |language=ja}}</ref> With 660,000 copies, it became the band's biggest sales week, surpassing their own 523,000 copies of ''[[Hollow (Stray Kids EP)|Hollow]]'' (2025), and by an international act in 2026, beating 547,000 copies of [[BTS]]'s ''[[Arirang (album)|Arirang]]''.<ref>{{cite news |title=Stray Kids、通算9作目のアルバム1位 自己最高&海外アーティスト今年度最高初週売上を記録【オリコンランキング】 |url=https://www.oricon.co.jp/news/2496277/full/ |access-date=December 2, 2026 |work=[[Oricon]] |date=December 1, 2026 |language=ja}}</ref>
+
+According to [[SoundScan]] Japan, ''Suiatsu'' sold 809,250 copies on November 24, 2026,<ref>{{cite news |title=【先ヨミ速報】Stray Kids『SUIATSU』フラゲ日でハーフミリオン突破 |url=https://www.billboard-japan.com/d_news/detail/167760/2 |access-date=November 25, 2026 |work=[[Billboard Japan]] |date=November 25, 2026 |language=ja}}</ref> and 833,268 in its first two days of availability.<ref>{{cite news |title=【先ヨミ】Stray Kids『SUIATSU』83.3万枚で現在アルバム1位を独走中 |url=https://www.billboard-japan.com/d_news/detail/167820/2 |access-date=November 27, 2026 |work=[[Billboard Japan]] |date=November 26, 2026 |language=ja}}</ref> The provider later reported that it surpassed one million copies on December 17.<ref>{{cite news |title=【先ヨミ速報】Stray Kids『SUIATSU』ミリオン突破 |url=https://www.billboard-japan.com/d_news/detail/168513/2 |access-date=December 17, 2026 |work=[[Billboard Japan]] |date=December 17, 2026 |language=ja}}</ref> The EP debuted atop the [[Billboard Japan Hot Albums|''Billboard Japan'' Hot Albums]] on the week of December 2, 2026. It earned 942,832 CDs and 1,796 downloads, beating the band's previous best-selling album ''Hollow'' (2025),<ref>{{cite news |title=【ビルボード】Stray Kids『SUIATSU』が総合アルバム首位 スピッツ『kettle』が3位に初登場 |url=https://www.billboard-japan.com/d_news/detail/167988/2 |access-date=December 3, 2026 |work=[[Billboard Japan]] |date=December 3, 2026 |language=ja}}</ref> topping the Top Albums Sales chart<ref>{{cite news |title=【ビルボード】Stray Kids『SUIATSU』94.3万枚でアルバム・セールス首位獲得　VOKSY DAYS/KAITO続く |url=https://www.billboard-japan.com/d_news/detail/167917/2 |access-date=December 3, 2026 |work=[[Billboard Japan]] |date=November 30, 2026 |language=ja}}</ref> and reaching number three on the Download Albums chart.<ref>{{cite news |title=【ビルボード】KAITO『SALT BOY』がDLアルバム初登場首位　スピッツ/Stray Kidsが続く |url=https://www.billboard-japan.com/d_news/detail/168019/2 |access-date=December 3, 2026 |work=[[Billboard Japan]] |date=December 3, 2026 |language=ja}}</ref> The [[Recording Industry Association of Japan]] (RIAJ) certified ''Suiatsu'' million for million shipments on December 10, 2026.<ref>{{cite news |title=11月度ゴールドディスク認定~Stray Kids「SUIATSU」がミリオン認定! |url=https://prtimes.jp/main/html/rd/p/000000695.000010908.html |access-date=December 10, 2026 |work=[[PR Times]] |date=December 10, 2026 |language=ja}}</ref>
+
+==Track listing==
+{{Track listing
+| headline = ''Suiatsu'' track listing
+| extra_column = Arrangement
+| total_length = 20:56
+| title_width = 25%
+| lyrics_width = 25%
+| music_width = 25%
+| extra_width = 25%
+| title1 = [[Suiatsu (song)|Suiatsu]]
+| lyrics1 = {{hlist|[[Bang Chan]] ([[3Racha]])|[[Changbin (rapper)|Changbin]] (3Racha)|[[Han (musician)|Han]] (3Racha)|Elvyn (No Theory)}}
+| music1 = {{hlist|Bang Chan|Changbin|Han|Nickko Young}}
+| extra1 = {{hlist|Young|Bang Chan}}
+| length1 = 2:49
+| title2 = Temple
+| lyrics2 = {{hlist|Bang Chan|Changbin|Han|Elvyn}}
+| music2 = {{hlist|Bang Chan|Changbin|Han|Restart|Chae Gang-hae}}
+| extra2 = {{hlist|Restart|Chae Gang-hae|Bang Chan}}
+| length2 = 3:06
+| title3 = Lonely Night
+| lyrics3 = {{hlist|Han|[[KM-Markit]]}}
+| music3 = {{hlist|Han|Bang Chan}}
+| extra3 = {{hlist|Bang Chan|Versachoi}}
+| length3 = 3:12
+| title4 = Last Take
+| lyrics4 = {{hlist|Han|Elvyn}}
+| music4 = {{hlist|Han|Restart|Chae Gang-hae}}
+| extra4 = {{hlist|Restart|Chae Gang-hae}}
+| length4 = 3:06
+| title5 = Christmas Love
+| note5 = Party version
+| lyrics5 = {{hlist|Bang Chan|Yohei}}
+| music5 = {{hlist|Bang Chan|Versachoi}}
+| extra5 = Versachoi
+| length5 = 3:01
+| title6 = Suiatsu
+| note6 = Deep version
+| lyrics6 = {{hlist|Bang Chan|Changbin|Han|Elvyn}}
+| music6 = {{hlist|Bang Chan|Changbin|Han|Young}}
+| extra6 = {{hlist|Young|Bang Chan|2Spade}}
+| length6 = 3:02
+| title7 = Suiatsu
+| note7 = Boost version
+| lyrics7 = {{hlist|Bang Chan|Changbin|Han|Elvyn}}
+| music7 = {{hlist|Bang Chan|Changbin|Han|Young}}
+| extra7 = {{hlist|Young|Bang Chan|Liam K}}
+| length7 = 2:39
+}}
+
+{{Track listing
+| headline = ''Suiatsu'' — Limited A bonus track (Blu-ray)
+| title_width = 50%
+| extra_width = 50%
+| extra_column = Director(s)
+| total_length = 
+| title1 = Jacket shooting making movie
+| length1 = 
+| title2 = Jacket shooting making movie
+| note2 = relay cam version
+| length2 = 
+| title3 = Suiatsu
+| note3 = recording making movie
+| length3 = 
+| title4 = [[Hollow (Stray Kids song)|Hollow]]
+| note4 = music video
+| extra4 = Novvkim
+| length4 = 
+| title5 = Hollow
+| note5 = music video making
+| length5 = 
+}}
+
+==Charts==
+{{col-begin}}
+{{col-2}}
+===Weekly charts===
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+|+ Weekly chart performance for ''Suiatsu''
+! scope="col"| Chart (2026)
+! scope="col"| Peak<br />position
+|-
+{{album chart|Oricon|1|date=2026<!-- needs to stay YYYY-MM-DD -->-12-07|rowheader=true|access-date=December 2, 2026}}
+|-
+! scope="row"| Japanese Combined Albums ([[Oricon]])<ref>{{cite web |title=Oricon Top 100 Combined Albums: 2026-12-07 |url=https://www.oricon.co.jp/rank/coa/w/2026-12-07/ |publisher=[[Oricon]] |language=ja |access-date=December 2, 2026 |archive-url=https://web.archive.org/web/20261202041354/https://www.oricon.co.jp/rank/coa/w/2026-12-07/ |archive-date=December 2, 2026}}</ref>
+| 1
+|-
+! scope="row"| Japanese Hot Albums (''[[Billboard Japan]]'')<ref>{{cite web|url=https://billboard-japan.com/charts/detail?a=hot_albums&year=2026&month=12&day=07|title=Billboard Japan Hot Albums – Week of December 2, 2026|website=[[Billboard Japan]]|language=ja|access-date=December 3, 2026}}</ref>
+| 1
+|-
+{{album chart|BillboardWorld|20|artist=Stray Kids|rowheader=true|access-date=December 1, 2026}}
+|}
+{{col-2}}
+
+===Monthly charts===
+{| class="wikitable plainrowheaders" style="text-align:center"
+|+ Monthly chart performance for ''Suiatsu''
+! scope="col"| Chart (2026)
+! scope="col"| Peak<br />position
+|-
+! scope="row"| Japanese Albums (Oricon)<ref>{{cite web |title=Oricon Top 50 Albums: 2026-11 |url=https://www.oricon.co.jp/rank/ja/m/2026-11/ |publisher=[[Oricon]] |access-date=December 10, 2026 |language=ja |archive-url=https://web.archive.org/web/20261209140448/https://www.oricon.co.jp/rank/ja/m/2026-11/ |archive-date=December 9, 2026}}</ref>
+| 1
+|}
+
+===Year-end charts===
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+|+ Year-end chart performance for ''Suiatsu''
+! scope="col"| Chart (2026)
+! scope="col"| Position
+|-
+! scope="row"| Japanese Albums (Oricon)<ref>{{cite web |title=【オリコン年間ランキング2026】Snow Manが5冠で最多年間1位獲得、米津玄師・M!LK・EBiDAN・嵐・Number_iら自身初の1位に {{!}} アルバムランキング 1位~10位 |url=https://www.oricon.co.jp/special/77107/5/ |website=[[Oricon]] |access-date=December 24, 2026 |language=ja |date=December 24, 2026}}</ref>
+| 5
+|-
+! scope="row"| Japanese Combined Albums (Oricon)<ref>{{cite web |title=【オリコン年間ランキング2026】Snow Manが5冠で最多年間1位獲得、米津玄師・M!LK・EBiDAN・嵐・Number_iら自身初の1位に {{!}} 合算アルバムランキング 1位~20位 |url=https://www.oricon.co.jp/special/77107/3/ |website=[[Oricon]] |access-date=December 24, 2026 |language=ja |date=December 24, 2026}}</ref>
+| 5
+|}
+{{col-end}}
+
+==Certifications==
+{{Certification Table Top|caption=Certifications for ''Suiatsu''}}
+{{Certification Table Entry|region=Japan|type=album|artist=Stray Kids|title=Suiatsu|award=Million|certyear=2026|certmonth=11|access-date=December 10, 2026|note=Physical}}
+{{Certification Table Bottom|nosales=true}}
+
+==Release history==
+{| class="wikitable plainrowheaders"
+|+ Release dates and formats for ''Suiatsu''
+! scope="col" | Region
+! scope="col" | Date
+! scope="col" | Format
+! scope="col" | Version
+! scope="col" | Label
+! scope="col" | {{Ref.}}
+|-
+! scope="row" rowspan="2" | Japan
+| rowspan="4" | November 25, 2026
+| [[Compact disc|CD]] + [[Blu-ray]]
+| Limited A
+| rowspan="3" | [[Epic Records Japan|Epic Japan]]
+| style="text-align:center" rowspan="2" | <ref>{{cite web |title=Stray Kids、2026年11月25日(水)に、JAPAN 4th Mini Album『SUIATSU』のリリースが決定! ティザービジュアル&店舗別購入者特典も解禁! |url=https://www.straykidsjapan.com/info/archive/?586214 |website=Stray Kids Japan Official Website |access-date=November 25, 2026 |language=ja |date=August 26, 2026}}</ref>
+|-
+| CD
+| {{hlist|Limited B|standard|solo cover}}
+|-
+! scope="row" | Various
+| rowspan="2" | {{hlist|[[Music download|Digital download]]|[[Streaming media|streaming]]}}
+| rowspan="2" | Standard
+| style="text-align:center" | <ref>{{cite web |title=Stray Kids、JAPAN 4th Mini Album『SUIATSU』がいよいよ全曲配信スタート! 各配信ストアでのキャンペーンも開催! |url=https://www.straykidsjapan.com/info/archive/?588872 |website=Stray Kids Japan Official Website |access-date=November 25, 2026 |language=it |date=November 25, 2026}}</ref>
+|-
+! scope="row" | South Korea
+| [[JYP Entertainment|JYP]]
+| style="text-align:center" | <ref>{{cite web |title=Stray Kids(스트레이 키즈) JAPAN 4th Mini Album "SUIATSU" Released Online |url=https://straykids.jype.com/notice/xbfq5j7g?NoticeNumber=1471 |website=Stray Kids Official Website |access-date=November 25, 2026 |language=ko |date=November 25, 2026}}</ref>
+|}
+
+==Notes==
+{{notelist-ua}}
+
+==References==
+{{reflist}}
+
+==External links==
+* {{Official website|https://www.straykidsjapan.com/suiatsu/}} {{in lang|ja}}
+
+{{Stray Kids}}
+{{Authority control}}
+
+[[Category:2020s Japanese-language albums]]
+[[Category:2026 EPs]]
+[[Category:Japanese-language EPs]]
+[[Category:JYP Entertainment EPs]]
+[[Category:Sony Music Entertainment Japan EPs]]
+[[Category:Stray Kids EPs]]

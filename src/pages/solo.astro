@@ -1,0 +1,21 @@
+---
+import { Image } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import Play from '../components/Play.astro';
+import { members, songs, solo, photoSrc } from '../lib/data';
+const data = members.map((m) => ({ m, own: songs.filter((s) => s.kind === 'solo' && s.members[0] === m.slug).sort((a, b) => b.date.localeCompare(a.date)), out: [...(solo[m.slug] ?? [])].reverse() }));
+---
+<Base title="Solowe projekty">
+  <div class="wrap">
+    <header class="title"><h1>Solo</h1><p class="sub">Solowe piosenki z płyt i cyklu SKZ-Replay, a obok nich single, występy gościnne i utwory do seriali poza zespołem.</p></header>
+    <nav class="chips jump" aria-label="Przejdź do członka">{members.map((m) => <a href={`#${m.slug}`}>{m.name}</a>)}</nav>
+  </div>
+  {data.map(({ m, own, out }) => (
+    <section class="wrap solo" id={m.slug}>
+      <a class="solo-p" href={`/czlonkowie/${m.slug}/`}><Image src={photoSrc(m.photos.at(-1)!)} widths={[320, 640]} sizes="(max-width: 760px) 40vw, 22vw" alt="" /></a>
+      <h2><a href={`/czlonkowie/${m.slug}/`}>{m.name}</a> <span lang="ko">{m.hangul}</span></h2>
+      <div><h3>W ramach zespołu</h3><ul class="solo-l">{own.map((s) => <li><Play src={s.prev} title={s.title} by={m.name} href={`/piosenki/${s.slug}/`} store={s.apple} /><a href={`/piosenki/${s.slug}/`}><b>{s.title}</b><span>{s.pl !== s.title && s.pl}</span></a><time>{s.year}</time></li>)}</ul></div>
+      <div><h3>Poza zespołem</h3><ul class="solo-l out">{out.map(([y, t, d]) => <li><div><b>{t}</b><span>{d}</span></div><time>{y}</time></li>)}</ul></div>
+    </section>
+  ))}
+</Base>

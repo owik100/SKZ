@@ -1,0 +1,39 @@
+---
+import { Image } from 'astro:assets';
+import Base from '../../layouts/Base.astro';
+import Credit from '../../components/Credit.astro';
+import SongRow from '../../components/SongRow.astro';
+import { members, songs, solo, photoSrc, datePl, plural, type Member } from '../../lib/data';
+export function getStaticPaths() { return members.map((m, i) => ({ params: { slug: m.slug }, props: { m, prev: members[(i + 7) % 8], next: members[(i + 1) % 8] } })); }
+const { m, prev, next } = Astro.props as { m: Member; prev: Member; next: Member };
+const own = songs.filter((s) => s.kind === 'solo' && s.members.includes(m.slug)).sort((a, b) => b.date.localeCompare(a.date));
+const shared = songs.filter((s) => s.kind === 'sub' && s.members.includes(m.slug)).sort((a, b) => b.date.localeCompare(a.date));
+const credits = songs.filter((s) => s.lyr.includes(m.name) || s.comp.includes(m.name)).length;
+---
+<Base title={m.name} description={m.lead}>
+  <article>
+    <header class="mh wrap">
+      <figure><Image src={photoSrc(m.photos[0])} widths={[500, 900, 1300]} sizes="(max-width: 900px) 100vw, 46vw" loading="eager" alt={`Portret: ${m.name}`} /><Credit id={m.photos[0]} /></figure>
+      <div>
+        <p class="mh-ko" lang="ko" aria-hidden="true">{m.hangul}</p>
+        <h1>{m.name}</h1>
+        <p class="mh-lead">{m.lead}</p>
+        <dl class="facts">
+          <div><dt>Imię i nazwisko</dt><dd>{m.full}</dd></div>
+          <div><dt>Urodziny</dt><dd>{datePl(m.born)}</dd></div>
+          <div><dt>Pochodzenie</dt><dd>{m.place}</dd></div>
+          <div><dt>W zespole</dt><dd>{m.roles.join(', ')}; {m.unit}</dd></div>
+          {m.facts.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}
+        </dl>
+      </div>
+    </header>
+    <div class="wrap split bio">
+      <div class="prose">{m.bio.map((p) => <p>{p}</p>)}<p>W tym archiwum jest współautorem słów lub muzyki {credits === 1 ? 'jednej piosenki' : `${credits} piosenek`}.</p></div>
+      <div class="pics">{m.photos.slice(1).map((p) => <figure><Image src={photoSrc(p)} widths={[400, 800]} sizes="(max-width: 900px) 50vw, 24vw" alt={`${m.name}, dodatkowe zdjęcie`} /><Credit id={p} /></figure>)}</div>
+    </div>
+    {own.length > 0 && <section class="wrap"><div class="head"><h2>Solo w ramach Stray Kids</h2><p>{plural(own.length, 'piosenka', 'piosenki', 'piosenek')}</p></div><ul class="songs">{own.map((s) => <SongRow s={s} />)}</ul></section>}
+    {solo[m.slug]?.length > 0 && <section class="wrap"><h2>Poza zespołem</h2><ul class="ext">{[...solo[m.slug]].reverse().map(([y, t, d]) => <li><span>{y}</span><b>{t}</b><p>{d}</p></li>)}</ul></section>}
+    {shared.length > 0 && <section class="wrap"><div class="head"><h2>Duety i podgrupy</h2><p>{plural(shared.length, 'piosenka', 'piosenki', 'piosenek')}</p></div><ul class="songs">{shared.map((s) => <SongRow s={s} />)}</ul></section>}
+    <nav class="wrap pn-nav" aria-label="Inni członkowie"><a href={`/czlonkowie/${prev.slug}/`}><span>Poprzedni</span><b>{prev.name}</b></a><a href={`/czlonkowie/${next.slug}/`}><span>Następny</span><b>{next.name}</b></a></nav>
+  </article>
+</Base>

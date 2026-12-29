@@ -1,0 +1,384 @@
+{{Infobox album
+| name         = SKZ-Replay
+| type         = compilation
+| artist       = [[Stray Kids]]
+| cover        = Stray Kids - SKZ-Replay.png
+| released     = December 21, 2022
+| recorded     = 
+| studio       = 
+* Channie's "Room" (Seoul)
+* [[JYP Entertainment|JYPE]] (Seoul)
+* Jisang's (Seoul)
+| genre        =
+*[[K-pop]]
+*[[hip hop]]<ref name="Newsen">{{cite news |last1=Hwang |first1=Hye-jin |title=가족이 된 스트레이 키즈, 봐도봐도 안 질리는 8인8색 매력 'FAM'[들어보고서] |trans-title=Stray Kids, Who Have Become a Family, 8 Members 8 Colors of Charm You Won't Get Tired of Even Looking at 'FAM' [Listen to It] |url=https://www.newsen.com/news_view.php?uid=202212211435350410 |access-date=December 21, 2022 |work=Newsen |date=December 21, 2022 |language=ko|archive-url=https://web.archive.org/web/20221221102910/https://www.newsen.com/news_view.php?uid=202212211435350410|archive-date=December 21, 2022|url-status=live}}</ref>
+*[[Rock music|rock]]<ref name="Newsen"/>
+| length       = 80:01
+| language     = {{hlist|Korean|English}}
+| label        = 
+* [[JYP Entertainment|JYP]]
+* [[Republic Records|Republic]]
+| producer     = 
+* [[3Racha]]
+* Versachoi
+* HotSauce
+* Millionboy
+* Nickko Young
+* Shim Eun-jee
+* Hong Ji-sang
+* Semi Kim
+* Bush
+* Nick Lee
+* Josh Wei
+| prev_title   = [[Maxident]]
+| prev_year    = 2022
+| next_title   = [[The Sound (Stray Kids album)|The Sound]]
+| next_year    = 2023
+| misc         = {{Singles
+ | name        = SKZ-Replay
+ | type        = compilation
+ | single1     = Fam (Korean ver.)
+ | single1date = {{Start date|2022|12|21}}
+ }}
+}}
+
+'''''SKZ-Replay''''' is the third compilation album by South Korean boy band [[Stray Kids]]. It was released digitally on December 21, 2022, through [[JYP Entertainment]] and [[Republic Records]]. Consisting of 25 tracks, the album split into two sides: the A-side contains ten songs, eight performed solo and two performed by the group as a whole, and the B-side includes fifteen original songs from their video series ''SKZ-Player'' and ''SKZ-Record''.
+
+==Background==
+
+Stray Kids released the video series ''SKZ-Player'' and ''SKZ-Record'' to showcase their self-written songs and [[Cover version|covers]], as well as other non-promotional projects published unofficially on various [[online video platform]]s.<ref>{{cite news |last1=Lee |first1=Jae-lim |title=K-pop boy band Stray Kids to release digital EP 'SKZ-Replay' on Dec. 21 |url=https://www.koreajoongangdaily.com/entertainment/kpop-boy-band-stray-kids-to-release-digital-ep-skzreplay-on-dec-21/11414052 |access-date=December 16, 2022 |work=[[Korea JoongAng Daily]] |date=December 15, 2022}}</ref> ''SKZ-Player'' was released as music videos,<ref>{{cite news |last1=Ji |first1=Min-kyung |title=스트레이 키즈, 팬미팅→'킹덤' 출연..2021년이 더욱 기대되는 이유 |trans-title=Stray Kids, Fan meeting → 'Kingdom' Appearance.. Reasons to Look Forward to 2021 |url=http://osen.mt.co.kr/article/G1111521134 |access-date=December 16, 2022 |work=Osen |date=February 11, 2021 |language=ko}}</ref> while ''SKZ-Record'' was released as audio-only videos.<ref>{{cite news |last1=Oh |first1=Yoon-joo |title=스트레이 키즈, 자작곡 공개로 글로벌 팬들과 소통 |trans-title=Stray Kids Communicates with Global Fans by Releasing Self-Composed Songs |url=https://www.mydaily.co.kr/new_yk/html/read.php?newsid=202103310905607639 |access-date=December 16, 2022 |work=Mydaily |date=March 31, 2021 |language=ko}}</ref> The first video from the ''SKZ-Player'' series was [[Lee Know]], Hyunjin, and [[Felix (rapper)|Felix]]'s choreography video, uploaded on August 26, 2018.<ref>{{cite news |last1=Dee |first1=Dani |title=Stray Kids' Lee Know, Hyunjin, & Felix perform original choreography in 'SKZ-PLAYER' video |url=https://www.allkpop.com/article/2018/08/stray-kids-lee-know-hyunjin-felix-perform-original-choreography-in-skz-player-dance-video |access-date=December 16, 2022 |work=[[Allkpop]] |date=August 26, 2018}}</ref> The first video of ''SKZ-Record'' was [[Kim Seung-min|Seungmin]]'s cover of "Start Over", originally performed by [[Gaho]] for the television series ''[[Itaewon Class]]'', published on May 4, 2020.<ref>{{cite AV media |author=[[Stray Kids]] |date=October 7, 2022 |title=Seungmin "시작" Cover (원곡 : 가호) {{!}} [Stray Kids : SKZ-RECORD] |medium=video |url=https://www.youtube.com/watch?v=5FpwF-v8_q0 |access-date=December 16, 2022 |via=[[YouTube]]}}</ref> "Fam" was originally recorded in Japanese and included on Stray Kids' debut Japanese-language EP ''[[All In (EP)|All In]]'', released on November 4, 2020.<ref>{{cite news |last1=Chung |first1=Hee-jung |title=[韓流] Stray Kids 11月に日本でミニアルバム発売 |trans-title=[Hallyu] Stray Kids to Release Mini-Album in Japan in November |url=https://jp.yna.co.kr/view/AJP20200928001300882 |access-date=December 16, 2022 |work=[[Yonhap News Agency]] |date=September 28, 2020 |language=ja}}</ref> The music video for the unreleased track "#LoveStay" was uploaded on December 31, 2021, as a tribute to the group's fans, collectively called "Stay".<ref>{{cite news |last1=Kucher |first1=Daniel |title=Stray Kids premieres #LoveSTAY, an emotional MV dedicated to their fandom |url=https://www.somagnews.com/stray-kids-premieres-lovestay-an-emotional-mv-dedicated-to-their-fandom/ |archive-url=https://web.archive.org/web/20211230212857/https://www.somagnews.com/stray-kids-premieres-lovestay-an-emotional-mv-dedicated-to-their-fandom/ |url-status=usurped |archive-date=December 30, 2021 |access-date=December 16, 2022 |work=Somag News |date=December 30, 2021}}</ref>
+
+==Release and promotion==
+
+On January 1, 2022, [[JYP Entertainment]] uploaded the video "Step Out 2022", which outlined Stray Kids' accomplishments in 2021 and goals for the new year, including plans for an album that collected songs from the ''SKZ-Player'' and ''SKZ-Record'' series.<ref>{{cite news |last1=Lee |first1=Duk-haeng |title=스트레이 키즈, 2022년 포부와 계획 발표…더 높은 비상 예고 |trans-title=Stray Kids, Their 2022 Aspirations and Plans Announcement... Higher Emergency Notice |url=https://star.mt.co.kr/stview.php?no=2022010108035247116 |access-date=December 16, 2022 |work=StarNews |date=January 1, 2022 |language=ko}}</ref> At their "Seoul Special (Unveil 11)" show of [[Maniac World Tour]] on September 17, the group debuted the Korean version of "Fam" during the encore.<ref>{{cite news |last1=Woo |first1=Bin |title=스트레이 키즈, KSPO DOME 입성 "꿈꿔온 순간, 현실이 됐다" |trans-title=Stray Kids, KSPO DOME Entering "The Moment I Dreamed Of, Became a Reality" |url=https://tenasia.hankyung.com/music/article/2022091988154 |access-date=December 16, 2022 |work=TenAsia |date=September 19, 2022 |language=ko}}</ref> On November 9, Stray Kids revealed the souvenirs for the third-generation official fan club recruitment, including a [[promotional CD]] for the album titled ''SKZ-Replay''. They stated that the album would be released digitally in December 2022 and consist of an A and B-side; the CD would contain only songs from the A-side.<ref>{{cite news |last1=Hwang |first1=Hye-jin |title=스트레이 키즈, 12월 미발매 자작곡 앨범 공개 "실물음반은 팬들에게만" |trans-title=Stray Kids, Unreleased Self-Composed Album Released in December "Gift Album Only for Fans" |url=https://www.newsen.com/news_view.php?uid=202211091502050410 |access-date=December 16, 2022 |work=Newsen |date=November 9, 2022 |language=ko}}</ref> One month later, on December 14, ''SKZ-Replay'' was formally announced for release on December 21.<ref>{{cite news |last1=Kim |first1=Hyun-sik |title=스트레이 키즈, 21일 디지털 앨범 '스키즈 리플레이' 발매 |trans-title=Stray Kids, Digital Album 'SKZ-REPLAY' December 21 Release |url=https://www.edaily.co.kr/news/read?newsId=01131606632558848&mediaCodeNo=258 |access-date=December 16, 2022 |work=Edaily |date=December 15, 2022 |language=ko}}</ref> The track listing was revealed over the following two days. It consists of 25 tracks, including eight new tracks performed as solos by each member, besides the previously published tracks.<ref>{{cite news |last1=Park |first1=So-young |title=역시 스트레이 키즈!..멤버 전원 '자작 솔로곡' 디지털 앨범 발표 |trans-title=As Expected, Stray Kids!.. All Members 'Self-composed Solo Songs' Digital Album Release |url=http://osen.mt.co.kr/article/G1112008732 |access-date=December 16, 2022 |work=Osen |date=December 16, 2022 |language=ko}}</ref> An accompanying music video for the Korean version of "Fam" was also uploaded on the same day as the album's release.<ref name="Newsen"/><ref>{{cite magazine |last1=Bowenbank |first1=Starr |title=Stray Kids' New Album 'SKZ-REPLAY' Is Here: Stream It Now |url=https://www.billboard.com/music/music-news/stray-kids-new-album-skz-replay-stream-it-now-1235190298/ |access-date=December 22, 2022 |magazine=[[Billboard (magazine)|Billboard]] |date=December 21, 2022}}</ref>
+
+==Track listing==
+{{Track listing
+| headline      = ''SKZ-Replay'' track listing {{nobold|– A-side}}
+| extra_column  = Arrangement
+
+| title1        = Fam
+| note1         = Korean version
+| lyrics1       = {{hlist|Bang Chan ([[3Racha]])|Changbin (3Racha)|Han (3Racha)}}
+| music1        = {{hlist|Bang Chan|Changbin|Han|Versachoi{{ref|a|[a]}}}}
+| extra1        = {{hlist|Bang Chan|Versachoi}}
+| length1       = 3:32
+
+| title2        = Connected
+| note2         = Bang Chan
+| lyrics2       = Bang Chan
+| music2        = {{hlist|Bang Chan|Versachoi}}
+| extra2        = {{hlist|Bang Chan|Versachoi}}
+| length2       = 2:51
+
+| title3        = Limbo
+| note3         = {{lang|ko|나지막이}}; Lee Know
+| lyrics3       = Lee Know
+| music3        = {{hlist|Lee Know|HotSauce}}
+| extra3        = HotSauce
+| length3       = 3:17
+
+| title4        = Doodle
+| note4         = Changbin
+| lyrics4       = Changbin
+| music4        = {{hlist|Changbin|Millionboy}}
+| extra4        = {{hlist|Millionboy|Bang Chan}}
+| length4       = 3:04
+
+| title5        = Love Untold
+| note5         = Hyunjin
+| lyrics5       = Hyunjin
+| music5        = {{hlist|Hyunjin|Bang Chan}}
+| extra5        = {{hlist|Bang Chan|Nickko Young}}
+| length5       = 3:30
+
+| title6        = Run
+| note6         = Han
+| lyrics6       = Han
+| music6        = {{hlist|Han|Bang Chan}}
+| extra6        = Bang Chan
+| length6       = 2:58
+
+| title7        = Deep End
+| note7         = Felix
+| lyrics7       = Felix
+| music7        = {{hlist|Shim Eun-jee|Felix}}
+| extra7        = Shim Eun-jee
+| length7       = 3:28
+
+| title8        = Stars and Raindrops
+| note8         = {{lang|ko|내려요}}; Seungmin
+| lyrics8       = {{hlist|Seungmin|Hong Ji-sang}}
+| music8        = {{hlist|Seungmin|Hong Ji-sang}}
+| extra8        = Hong Ji-sang
+| length8       = 3:49
+
+| title9        = Hug Me
+| note9         = {{lang|ko|안아줄게요}}; I.N
+| lyrics9       = I.N
+| music9        = {{hlist|I.N|Bang Chan|Nickko Young}}
+| extra9        = {{hlist|Bang Chan|Nickko Young}}
+| length9       = 3:00
+
+| title10       = #LoveStay
+| lyrics10      = {{hlist|Hyunjin|Felix|I.N}}
+| music10       = {{hlist|Hyunjin|Semi Kim}}
+| extra10       = {{hlist|Semi Kim|Bang Chan}}
+| length10      = 3:17
+
+| total_length  = 32:46
+
+}}
+
+{{Track listing
+| headline      = ''SKZ-Replay'' track listing {{nobold|– B-side}}
+| extra_column  = Arrangement
+
+| title1        = Zone
+| note1         = Bang Chan, Changbin, Han
+| lyrics1       = {{hlist|Bang Chan|Changbin|Han}}
+| music1        = {{hlist|Bang Chan|Changbin|Han}}
+| extra1        = {{hlist|Bang Chan}}
+| length1       = 3:32
+
+| title2        = Close
+| note2         = Han
+| lyrics2       = Han
+| music2        = {{hlist|Han|Bang Chan}}
+| extra2        = Bang Chan
+| length2       = 3:46
+
+| title3        = Streetlight
+| note3         = Changbin featuring Bang Chan
+| lyrics3       = Changbin
+| music3        = {{hlist|Changbin|Bang Chan}}
+| extra3        = Bang Chan
+| length3       = 3:09
+
+| title4        = I Hate to Admit
+| note4         = {{lang|ko|인정하기 싫어}}; Bang Chan
+| lyrics4       = Bang Chan
+| music4        = Bang Chan
+| extra4        = Bang Chan
+| length4       = 2:50
+
+| title5        = I Got It
+| note5         = Han
+| lyrics5       = Han
+| music5        = {{hlist|Han|Bang Chan}}
+| extra5        = Bang Chan
+| length5       = 2:50
+
+| title6        = Miss You
+| note6         = {{lang|ko|꼬마별}}; Hyunjin
+| lyrics6       = Hyunjin
+| music6        = {{hlist|Hyunjin|Bush}}
+| extra6        = Bush
+| length6       = 3:08
+
+| title7        = Maknae on Top
+| note7         = {{lang|ko|막내온탑}}; I.N featuring Bang Chan, Changbin
+| lyrics7       = {{hlist|I.N|Bang Chan|Changbin}}
+| music7        = {{hlist|I.N|Bang Chan}}
+| extra7        = Bang Chan
+| length7       = 2:33
+
+| title8        = Alien
+| note8         = {{lang|ko|외계인}}; Han
+| lyrics8       = Han
+| music8        = {{hlist|Han|Bang Chan}}
+| extra8        = Bang Chan
+| length8       = 3:19
+
+| title9        = Because
+| note9         = {{lang|ko|좋으니까}}; Changbin, Felix
+| lyrics9       = {{hlist|Changbin|Felix}}
+| music9        = {{hlist|Changbin|Bang Chan}}
+| extra9        = Bang Chan
+| length9       = 3:18
+
+| title10       = Piece of a Puzzle
+| note10        = {{lang|ko|조각}}; Changbin, Seungmin
+| lyrics10      = {{hlist|Changbin|Seungmin}}
+| music10       = {{hlist|Changbin|Seungmin|Bang Chan}}
+| extra10       = Bang Chan
+| length10      = 2:53
+
+| title11       = Wish You Back
+| note11        = Han
+| lyrics11      = Han
+| music11       = {{hlist|Han|Bang Chan}}
+| extra11       = Bang Chan
+| length11      = 3:18
+
+| title12       = Happy
+| note12        = Han
+| lyrics12      = Han
+| music12       = {{hlist|Han|Bang Chan}}
+| extra12       = Bang Chan
+| length12      = 3:29
+
+| title13       = Up All Night
+| note13        = {{lang|ko|오늘 밤 나는 불을 켜}}; Bang Chan, Changbin, Felix, Seungmin
+| lyrics13      = {{hlist|Bang Chan|Changbin}}
+| music13       = {{hlist|Bang Chan|Nick Lee|Josh Wei}}
+| extra13       = {{hlist|Nick Lee|Josh Wei|Bang Chan}}
+| length13      = 3:21
+
+| title14       = Drive
+| note14        = Bang Chan, Lee Know
+| lyrics14      = {{hlist|Bang Chan|Lee Know}}
+| music14       = {{hlist|Bang Chan|Taalthechoi{{ref|a|[a]}}}}
+| extra14       = Taalthechoi
+| length14      = 2:44
+
+| title15       = Ice.Cream
+| note15        = Hyunjin
+| lyrics15      = Hyunjin
+| music15       = {{hlist|Hyunjin|Bang Chan}}
+| extra15       = Bang Chan
+| length15      = 2:50
+
+| total_length  = 47:00
+}}
+
+'''Notes'''
+* {{sup|{{note|a|[a]}}}} Versachoi and Taalthechoi are different [[pseudonym]]s for the same person.<ref>{{cite web |title=Taalthechoi |url=https://www.discogs.com/artist/8196016-Versachoi?anv=Taalthechoi&filter_anv=1 |website=[[Discogs]] |access-date=December 16, 2022}}</ref>
+
+==Credits and personnel==
+
+'''Musicians'''
+{{div col|colwidth=25em}}
+* Bang Chan ([[3Racha]]) – vocals (A-side: 1, 2, 10; B-side: 1, 3, 4, 7, 13, 14), all instruments (A-side: 1, 2, 4–6, 9; B-side: 1–5, 7–12, 14, 15), [[Programming (music)|computer programming]] (A-side: 2, 4–6, 10; B-side: 1–5, 7–12, 14, 15)
+* Lee Know – vocals (A-side: 1, 3, 10; B-side: 14)
+* Changbin (3Racha) – vocals (A-side: 1, 4, 10; B-side: 1, 3, 7, 9, 10, 13)
+* Hyunjin – vocals (A-side: 1, 5, 10; B-side: 6, 15), background vocals (B-side: 6), vocal directing (B-side: 6)
+* Han (3Racha) – vocals (A-side: 1, 6, 10; B-side: 1, 2, 5, 8, 11, 12)
+* Felix – vocals (A-side: 1, 7, 10; B-side: 9, 13)
+* Seungmin – vocals (A-side: 1, 8, 10; B-side: 10, 13), background vocals (A-side: 8)
+* I.N – vocals (A-side: 1, 9, 10; B-side: 7)
+* Ekko – chorus (A-side: 3)
+* Versachoi / Taalthechoi – all instruments (A-side: 1, 2), computer programming (A-side: 1, 2, 13)
+* HotSauce – piano (A-side: 3), computer programming (A-side: 3)
+* Kim Wang-joon – bass (A-side: 3)
+* Bang In-jae – guitar (A-side: 3)
+* Millionboy – all instruments (A-side: 4), computer programming (A-side: 4)
+* Nickko Young – all instruments (A-side: 5, 9), computer programming (A-side: 9)
+* Shim Eun-jee – piano (A-side: 7), vocal directing (A-side: 7)
+* Hong Ji-sang – electric guitar (A-side: 8), bass (A-side: 8), piano (A-side: 8), computer programming (A-side: 8)
+* Semi Kim – keyboard (A-side: 10), bass (A-side: 10), [[String instrument|string]] (A-side: 10), computer programming (A-side: 10)
+* Bush – bass (B-side: 6), [[synthesizer]] (B-side: 6), computer programming (B-side: 6)
+* Ra Kyung-oe – guitar (B-side: 6)
+* Nok – piano (B-side: 6)
+* Nick Lee – all instruments (B-side: 13)
+* Josh Wei – all instruments (B-side: 13)
+{{div col end}}
+
+'''Technical'''
+{{div col|colwidth=25em}}
+* Lee Kyeong-won – [[digital editing]] (A-side: 1, 5, 9, 10)
+* Bang Chan (3Racha) – digital editing (A-side: 2, 4, 6; B-side: 1–5, 7–15), [[Sound recording and reproduction|recording]] (A-side: 1, 2, 4, 6; B-side: 1–5, 7–15), [[Audio mixing (recorded music)|mixing]] (B-side: 4)
+* HotSauce – digital editing (A-side: 3)
+* Bush – digital editing (B-side: 6)
+* Shim Eun-jee – digital editing (A-side: 7), vocal editing (A-side: 7)
+* Nick Lee – digital editing (B-side: 13)
+* Josh Wei – digital editing (B-side: 13)
+* Lee Sang-yeop – recording (A-side: 1, 9), mixing (A-side: 9)
+* Lim Chan-mi – recording (A-side: 3)
+* Park Eun-jung – recording (A-side: 5)
+* Seo Eun-il – recording (A-side: 5)
+* Goo Hye-jin – recording (A-side: 7, 10)
+* Hong Ji-sang – recording (A-side: 8)
+* Hyunjin – recording (B-side: 6)
+* Shin Bong-won – mixing (A-side: 1, 3)
+* Yoon Won-kwon – mixing (A-side: 2, 5, 7; B-side: 1, 7, 14)
+* Stay Tuned – mixing (A-side: 4; B-side: 5, 8, 12)
+* Lim Hong-jin – mixing (A-side: 6, 10; B-side: 6, 9, 10)
+* Lee Tae-sub – mixing (A-side: 8; B-side: 15)
+* Master Key – mixing (B-side: 2, 3, 11)
+* Sam Sherbin – mixing (B-side: 13)
+* Park Nam-joon – [[Audio engineer|engineering]] (A-side: 1, 3)
+* Park Jung-eon – [[Mastering (audio)|mastering]] (A-side: 1)
+* Kwon Nam-woo – mastering (A-side: 2–10; B-side: all)
+{{div col end}}
+
+'''Locations'''
+{{div col|colwidth=25em}}
+* [[JYP Publishing]] ([[Korea Music Copyright Association|KOMCA]]) – [[Music publisher|publishing]] (all), sub-publishing (B-side: 13)
+* Copyright Control – publishing (A-side: 9, 10)
+* Atlas Music Group ([[American Society of Composers, Authors and Publishers|ASCAP]]) – publishing (B-side: 13)
+* Sumowhaleboy (ASCAP) – publishing (B-side: 13)
+* Snakeweed Studios LLP – publishing (B-side: 13)
+* [[Peermusic]] (UK) – sub-publishing (B-side: 13)
+* [[Universal Music Publishing Group|Universal Music Publishing Korea]] – sub-publishing (B-side: 13)
+* Channie's "Room" – recording (A-side: 1, 2, 4, 6; B-side: 1–5, 7–15), mixing (B-side: 4)
+* [[JYP Entertainment|JYPE Studios]] – recording (A-side: 1, 3, 5, 7, 9, 10; B-side: 6, 9, 10), mixing (A-side: 6, 8–10; B-side: 6, 9, 10, 15)
+* Jisang's Studio – recording (A-side: 8)
+* GLAB Studios – mixing (A-side: 1, 3), engineering (A-side: 1, 3)
+* Studio DDeepKick – mixing (A-side: 2, 5, 7; B-side: 1, 7, 14)
+* Stay Tuned Studio – mixing (A-side: 4; B-side: 5, 8, 12)
+* 821 Sound – mixing (B-side: 2, 3, 11), mastering (A-side: 2–10; B-side: all)
+* SonicsScents Studio – mixing (B-side: 13)
+* Honey Butter Studio – mastering (A-side: 1)
+{{div col end}}
+
+==Charts==
+{{col begin}}
+{{col 2}}
+===Weekly charts===
+{| class="wikitable sortable plainrowheaders" style="text-align:center;"
+|+ Weekly chart performance for ''SKZ-Replay''
+! scope="col"| Chart (2022–2023)
+! scope="col"| Peak<br />position
+|-
+! scope="row"| Japanese Combined Albums ([[Oricon]])<ref>{{cite web |title=Oricon Top 50 Combined Albums: 2023-01-02 |url=https://www.oricon.co.jp/rank/coa/w/2023-01-02/p/4/ |publisher=[[Oricon]] |access-date=December 28, 2022|language=ja}}</ref>
+| 23
+|-
+! scope="row"| Japanese Hot Albums (''[[Billboard Japan]]'')<ref>{{cite web|url=http://billboard-japan.com/charts/detail?a=hot_albums&year=2023&month=01&day=02|title=Billboard Japan Hot Albums – Week of December 28, 2022|website=[[Billboard Japan]]|language=ja|access-date=December 28, 2022}}</ref>
+| 18
+|-
+{{album chart|UKDigital|28|date=20221223|rowheader=true|access-date=December 24, 2022}}
+|-
+{{album chart|BillboardWorld|11|artist=Stray Kids|rowheader=true|access-date=July 16, 2023}}
+|}
+{{col 2}}
+
+===Year-end charts===
+{| class="wikitable plainrowheaders" style="text-align:center"
+|+ Year-end chart performance for ''SKZ-Replay''
+! scope="col"| Chart (2023)
+! scope="col"| Position
+|-
+! scope="row"| Japanese Download Albums (''Billboard Japan'')<ref>{{cite web|url=https://www.billboard-japan.com/charts/detail?a=dlalbums_year&year=2023|title=Billboard Japan Download Albums – 2023 Year-End|website=[[Billboard Japan]]|language=ja|access-date=December 8, 2023}}</ref>
+| 75
+|}
+{{col end}}
+
+==Release history==
+{| class="wikitable plainrowheaders"
+|+ Release dates and formats for ''SKZ-Replay''
+! scope="col" | Region
+! scope="col" | Date
+! scope="col" | Format
+! scope="col" | Label
+! scope="col" | {{abbr|Ref.|Reference}}
+|-
+! scope="row" | Various
+| December 21, 2022
+| {{hlist|[[Music download|Digital download]]|[[Streaming media|streaming]]}}
+| {{hlist|[[JYP Entertainment|JYP]]|[[Republic Records|Republic]]}}
+| style="text-align:center" | <ref>{{cite web |title=Stray Kids(스트레이 키즈) <SKZ-REPLAY> 발매 안내 |trans-title=Stray Kids <SKZ-REPLAY> Release Information |url=https://straykids.jype.com/Default/NoticeView?AnSeq=4268 |website=Stray Kids Official Website |access-date=December 21, 2022 |date=December 21, 2022}}</ref>
+|}
+
+==References==
+{{reflist}}
+
+{{Stray Kids}}
+{{Authority control}}
+
+[[Category:2022 compilation albums]]
+[[Category:JYP Entertainment albums]]
+[[Category:Korean-language compilation albums]]
+[[Category:2020s Korean-language albums]]
+[[Category:Republic Records compilation albums]]
+[[Category:Stray Kids albums]]

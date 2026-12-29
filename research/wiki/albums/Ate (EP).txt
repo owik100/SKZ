@@ -1,0 +1,484 @@
+{{Use mdy dates|date=June 2024}}
+{{Infobox album
+| name        = Ate
+| type        = EP
+| artist      = [[Stray Kids]]
+| cover       = Stray Kids - Ate.png
+| alt         = A metalic dental model decorated with "STRAY KIDS"-shaped grillz with the EP title "ATE" on the top of cover
+| caption     = Digital cover
+| released    = July 19, 2024
+| recorded    =
+| studio      =
+* [[JYPE]] (Seoul)
+* Channie's "Room" (Seoul)
+| genre       =
+* [[Hip-hop]]
+* [[drum and bass]]
+| length      = 23:21
+| language    = {{hlist|Korean|English}}
+| label       =
+* [[JYP Entertainment|JYP]]
+* [[Republic Records|Republic]]
+| producer    =
+* [[3Racha]]
+* Chae Gang-hae
+* [[DallasK]]
+* Restart
+* [[Space Primates]]
+* Versachoi
+| prev_title  = [[Rock-Star (EP)|Rock-Star]]
+| prev_year   = 2023
+| next_title  = [[Giant (Stray Kids album)|Giant]]
+| next_year   = 2024
+| misc        = {{Singles
+| name        = Ate
+| type        = EP
+| single1     = [[Chk Chk Boom]]
+| single1date = July 19, 2024
+}}
+}}
+
+'''''Ate''''' is the ninth Korean-language extended play ({{tooltip|fourteenth overall|When combined with the band's pre-debut EP, special EP, and Japanese-language EPs}}) by South Korean boy band [[Stray Kids]]. It was released on July 19, 2024, through [[JYP Entertainment]] and [[Republic Records]], eight months after its predecessor ''[[Rock-Star (EP)|Rock-Star]]'' (2023). Described as "definitely" something they have not done, the in-house production team [[3Racha]] worked on the EP with collaborators including Versachoi, [[DallasK]], Restart, Chae Gang-hae, and [[Space Primates]]. "[[Chk Chk Boom]]" was promoted as ''Ate''{{'}}s [[lead single]], accompanied by a [[music video]] co-starring actors [[Ryan Reynolds]] and [[Hugh Jackman]].
+
+In support of ''Ate'', Stray Kids appeared on several television and web shows and embarked on their third worldwide concert tour [[Dominate World Tour|Dominate]], starting in August 2024. Commercially, the EP peaked at number one in South Korea, as well as Austria, Belgium, France, Hungary, Poland, Portugal, and the United States. It has sold 3 million copies, and, according to the [[International Federation of the Phonographic Industry]] (IFPI), became the tenth best-selling album globally in 2024. ''Ate'' was certified triple-million by the [[Korea Music Content Association]] (KMCA) and golds by the [[Recording Industry Association of America]] (RIAA) and the [[Syndicat national de l'édition phonographique]] (SNEP).
+
+== Background ==
+
+[[Stray Kids]] began working on ''Ate'' in October 2023, a month before the release of their previous EP ''[[Rock-Star (EP)|Rock-Star]]''.<ref>{{cite news |last1=Lee |first1=Min-ji |title="정상에서 다 씹어 먹겠다" 스트레이 키즈, 글로벌 탑 아티스트의 컴백 |trans-title="We will Eat It All Up at the Top" Stray Kids, Global Top Artist' Comeback |url=https://www.newsen.com/news_view.php?uid=202407190826062410 |access-date=July 19, 2024 |work=Newsen |date=July 19, 2024 |language=ko}}</ref> The group uploaded the video "Step Out 2024" to their social media on January 1, 2024, outlining their accomplishments in 2023 and plans for the next year, including "one album and one special album".<ref>{{cite news |last1=Jo |first1=Seong-woon |title='글로벌 대세' 스트레이 키즈, 2024년 더 높은 비상 위한 힘찬 날갯짓 |trans-title='Global Trend' Stray Kids Powerful wings for a Higher Flight in 2024 |url=https://sports.donga.com/ent/article/all/20240102/122860443/1 |access-date=June 30, 2024 |work=[[Sports Donga]] |date=January 2, 2024 |language=ko}}</ref> News outlet ''[[Ilgan Sports]]'' and [[Hana Financial Group|Hana Securities]] wrote about the expectation of the group's new album to be released in mid-2024, specified to be in June,<ref>{{cite news |last1=Park |first1=Se-yeon |title=[단독] 스트레이 키즈, 올 여름 한국 컴백... 여름 뜨겁게 달군다 |trans-title=[Exclusive] Stray Kids Korean Comeback This Summer... Heats Up the Summer |url=https://isplus.com/article/view/isp202404160038 |access-date=June 30, 2024 |work=[[Ilgan Sports]] |date=April 16, 2024 |language=ko}}</ref><ref>{{cite news |last1=Park |first1=Shi-eun |title='JYP, 불활실성 해소에도 1분기 실적 부진...목표가↓' |trans-title='JYP's First Quarter Performance was Sluggish Despite Resolving Uncertainties... Target↓' |url=https://www.sedaily.com/NewsView/2D96737ZVQ |access-date=June 30, 2024 |work=Seoul Economy Daily |date=May 13, 2024 |language=ko}}</ref> while a [[Hyundai Motor Company|Hyundai Motor Securities Researcher]] predicted it to be in June or July.<ref>{{cite news |last1=Kim |first1=Se-yeon |title=현대차證 "JYP엔터, 상반기 활동량 저하 하반기 주목···목표주가 25% 하향" |trans-title=Hyundai Motor Company, "JYP Entertainment' Lower Activity in the First Half, Pay Attention to the Second Half...Lower Target Stock Prize by 25%" |url=https://www.newsway.co.kr/news/view?ud=2024042508331246967 |access-date=June 30, 2024 |work=Newsway |date=April 25, 2024 |language=ko}}</ref> On May 9, a day before the single "[[Lose My Breath (Stray Kids song)|Lose My Breath]]"'s release, ''StarNews'' reported that the group would release a new Korean-language album on July 19.<ref>{{cite news |last1=Lee |first1=Seung-hoon |title=[단독]'대상 가수' 스트레이 키즈 온다..7월 19일 컴백 확정 |trans-title=[Exclusive]'Daesang Singer' Stray Kids Is Coming... July 19th Comeback Confirmation |url=https://www.starnewskorea.com/stview.php?no=2024050908280511883 |access-date=June 30, 2024 |work=StarNews |date=May 9, 2024 |language=ko}}</ref> Shortly after, [[JYP Entertainment]] announced that they did not confirm the date and would announce it later.<ref>{{cite news |last1=Cho |first1=Yong-jun |title=Stray Kids to release new album in July: Report |url=https://www.koreajoongangdaily.com/entertainment/stray-kids-to-release-new-album-in-july-report/11620641 |access-date=June 30, 2024 |work=[[Korea JoongAng Daily]] |date=May 9, 2024}}</ref> In May, members [[Han (musician)|Han]] and [[I.N]] were spotted in [[SoHo, Manhattan|SoHo, New York City]] during the music video filming.<ref>{{cite magazine |last1=Hwang |first1=Ki-ae |title=스트레이 키즈, 뉴욕 소호에서 뮤비를 찍다! |trans-title=Stray Kids Shot Music Video in New York Soho! |url=https://www.wkorea.com/2024/05/19/%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4-%ED%82%A4%EC%A6%88-%EB%89%B4%EC%9A%95-%EC%86%8C%ED%98%B8%EC%97%90%EC%84%9C-%EB%AE%A4%EB%B9%84%EB%A5%BC-%EC%B0%8D%EB%8B%A4/ |access-date=June 30, 2024 |magazine=[[W Korea]] |date=May 19, 2024 |language=ko}}</ref> An article written by ''[[W Korea]]'' in early June also mentioned July 19 as the upcoming album's release date.<ref>{{cite news |last1=Kim |first1=Na-rae |title=한계 없이 질주 중인 스트레이 키즈 |trans-title= Stray Kids who Runs Without Limits |url=https://www.wkorea.com/2024/06/05/%ed%95%9c%ea%b3%84-%ec%97%86%ec%9d%b4-%ec%a7%88%ec%a3%bc-%ec%a4%91%ec%9d%b8-%ec%8a%a4%ed%8a%b8%eb%a0%88%ec%9d%b4-%ed%82%a4%ec%a6%88/ |access-date=June 30, 2024 |work=[[W Korea]] |date=June 5, 2024 |language=ko}}</ref>
+
+On June 18, Stray Kids released the 56th episode of their variety web series ''SKZ-Code'', titled "Bedtime Bingo Hell #2". It included four 18-second unskippable parody commercials for a fictional [[fortune cookie]] brand named ''Ate'', with each member asking "Who ate the luck?". The next day, JYP announced the EP to be titled ''Ate'' with a release date slated for July 19.<ref>{{cite news |last1=Ji |first1=Min-kyung |title="씹어 먹겠다" 스트레이 키즈, 7월 19일 새 앨범 'ATE'로 컴백 |trans-title="Ate Up" Stray Kids New Album 'ATE' Comeback on July 19 |url=https://www.osen.co.kr/article/G1112360025 |access-date=June 30, 2024 |work=Osen |date=June 19, 2024 |language=ko}}</ref> The announcement was accompanied by a trailer that begins with the [[Felix (rapper)|Felix]] version of the commercial. The camera then pans from advertising to reality and shows the band opening the fortune cookie with the phrase "your luck no longer lasts from now on". After that, the members experience a series of unfortunate incidents, making them wandering everywhere to find the new fortune cookies to regain their luck. The video also confirmed that the [[lead single]] would be titled "[[Chk Chk Boom]]".<ref>{{cite news |last1=Choi |first1=Jae-hyuk |title=스트레이 키즈, 태풍의 핵이 온다! 7월 19일 새 앨범 'ATE'로 컴백! |trans-title=Stray Kids, the core of the typhoon is Coming! Comeback with New Album 'ATE' on July 19 |url=https://www.cbci.co.kr/news/articleView.html?idxno=469575 |access-date=June 30, 2024 |work=CBC News |date=June 19, 2024 |language=ko}}</ref> The EP's title is a [[word play]] between a past tense of "to eat", including the [[Internet slang]] for "nail it", and the number of Stray Kids' members, "eight".<ref>{{cite magazine |last1=Glasby |first1=Taylor |title=Stray Kids on their new album, pre-show rituals and dream collab |url=https://www.dazeddigital.com/music/article/63126/1/stray-kids-new-album-2024-ate-interview-hyde-park-bts-festival |access-date=July 16, 2024 |magazine=[[Dazed]] |date=July 16, 2024}}</ref><ref>{{cite news |last1=Valori |first1=Samuele |title=Con "ATE" gli Stray Kids hanno ancora fame: "Non abbiamo paura che qualcuno "mangi" la nostra fortuna" |trans-title=With "ATE" the Stray Kids are still hungry: «We are not afraid that someone will "eat" our luck» |url=https://billboard.it/interviste/stray-kids-intervista-milano/2024/07/16165544/ |access-date=July 17, 2024 |work=[[Billboard Italia]] |date=July 16, 2024 |language=it}}</ref>
+
+== Music and lyrics ==
+
+''Ate'' is 23 minutes and 21 seconds long, consisting of eight tracks. Prior to the release, Stray Kids described the EP as "definitely" something that they have not done before with a lot of "challenges" and "firsts" yet very "genuine and authentic",<ref>{{cite magazine |last1=Benjamin |first1=Jeff |title=Stray Kids Share Process Behind 'Lose My Breath,' Preparing for 'Authentic' New Music & Tour |url=https://www.billboard.com/music/pop/stray-kids-interview-lose-my-breath-2024-tour-album-1235683299/ |access-date=June 30, 2024 |magazine=[[Billboard (magazine)|Billboard]] |date=May 17, 2024}}</ref><ref>{{cite news |last1=Munson |first1=Olivia |title=Stray Kids talk new music, Lollapalooza: 'We put in our souls and minds into the music' |url=https://www.usatoday.com/story/entertainment/music/2024/05/17/stray-kids-interview/73443381007/ |access-date=June 30, 2024 |work=[[USA Today]] |date=May 17, 2024}}</ref> and they also think fans would not expect this music style.<ref>{{cite magazine |last1=Gomes |first1=Maria Letícia L. |title="We Still Have That Same Heat And Passion" Stray Kids Interviewed |url=https://www.clashmusic.com/features/we-still-have-that-same-heat-and-passion-stray-kids-interviewed/ |access-date=July 15, 2024 |magazine=[[Clash (magazine)|Clash]] |date=July 15, 2024}}</ref> Han explained in ''Ate'' press conference that the EP "convey[s] restrained and latent energy, while still keeping it engaging," and "expanded the genres of the B-side tracks to make the album more diverse," compared to the previous records which had more "explosive and exuberant energy".<ref name=koreanheralds>{{cite news |last1=Lee |first1=Jung-youn |title=Stray Kids return with 'ATE,' ambitious to broaden music |url=https://www.koreaherald.com/view.php?ud=20240719050471 |access-date=July 19, 2024 |work=[[The Korea Herald]] |date=July 19, 2024}}</ref>
+
+=== Songs ===
+
+[[File:Space Primates outside 1.jpg|thumb|200px|[[Space Primates]] (''pictured'') co-wrote and co-produced "I Like It".]]
+
+''Ate'' opens with the [[Rap rock|rap-rock]] "Mountains",<ref name=bbbestkpopalbum/> expressing introspective lyrics that reflects struggles and overcoming obstacles, which is compared to climbing to the top of a mountain. It is reminiscent of their songs such as "[[Victory Song (song)|Victory Song]]" and "[[Hall of Fame (Stray Kids song)|Hall of Fame]]".<ref name=bbsongrank>{{cite magazine |last1=Benjamin |first1=Jeff |title=Stray Kids' 'ATE': Every Song Ranked |url=https://www.billboard.com/lists/stray-kids-ate-album-review-every-song-ranked/ |access-date=August 1, 2024 |work=[[Billboard (magazine)|Billboard]] |date=July 30, 2024}}</ref><ref name=thehoneypop>{{cite news |author1=Juu |title=Stray Kids ATE With 'Chk Chk Boom' |url=https://thehoneypop.com/2024/07/22/stray-kids-ate-with-chk-chk-boom/ |access-date=August 1, 2024 |work=The Honey Pop |date=July 22, 2024}}</ref> A [[Latin music|Latin]]-styled [[hip-hop]] and [[reggaeton]] track,<ref name=bbsongrank/> "Chk Chk Boom" talks about the "confidence to aim at the desired target more perfectly than anyone else."<ref>{{cite news |last1=Lee |first1=Duk-haeng |title=라틴 음악으로 돌아온 스트레이 키즈, 무대 씹어먹을 '칙칙붐' |trans-title=Stray Kids who Comeback with Latin Music, 'Chk Chk Boom' Eats up the Stage |url=https://www.ize.co.kr/news/articleView.html?idxno=62101 |access-date=July 19, 2024 |work=Ize |date=July 19, 2024 |language=ko}}</ref> Further complementing the Latin music influence, the song includes some Spanish words and accents alongside the Korean and English lyrics.<ref name=koreanheralds/> "Jjam" is described as the group's signature hip-hop track,<ref name=bbsongrank/> showing Stray Kids having fun and joy.<ref name=thehoneypop/> It uses [[peanut butter and jelly sandwich]] imagery and Korean slang "no jam" ({{lang|ko|노잼}}), meaning "not fun".<ref name=bh>{{cite news |last1=Iyengar |first1=Nandini |title='Chk Chk Boom': Stray Kids 'ATE' it up and offer sonic feast with new EP – Album Review |url=https://www.bollywoodhungama.com/news/international/chk-chk-boom-stray-kids-ate-offer-sonic-feast-new-ep-album-review/ |access-date=August 2, 2024 |work=[[Bollywood Hungama]] |date=July 25, 2024}}</ref> Another hip-hop with [[Trap music|trap]] and [[Psychedelic music|psychedelic]]-like beats,<ref name=bh/> the [[Drill music|drill]] and [[drum and bass]] track "I Like It" is about wanting to keep and enjoy the feeling of a [[wikt:fling|fling]] relationship without the pressures of love, like a [[Situationship (slang term)|situationship]].<ref name=allmusic/><ref name=bbsongrank/><ref name=thehoneypop/>
+
+The entire English-language "Runners" is a [[cyberpunk]]-inspired<ref name=bh/> drill and drum and bass track<ref name=allmusic/> with the themes of perseverance and confidence of chasing dreams in both power and hardship's sides.<ref name=bbsongrank/><ref name=thehoneypop/> A blend of [[jazz]] and [[bossa nova]] led by piano, a "different side" to Stray Kids, "Twilight" depicts the regrets of losing a loved one,<ref name=thehoneypop/> and longing and emptiness for the other person with [[monologue]]-like manner.<ref name=melon>{{cite web |author1=Stray Kids |author1-link=Stray Kids |title=[EP] ATE |url=https://www.melon.com/album/detail.htm?albumId=11545789 |website=[[Melon (online music service)|Melon]] |access-date=August 2, 2024 |language=ko |date=July 19, 2024}}</ref> Titled after the group's name, "Stray Kids", a drum and bass song<ref name=melon/> that chronicles the musical journey in the past seven years of the group,<ref name=thehoneypop/> showcasing their [[self-esteem]], pride, and ambition. It references the group's numerous earlier songs, e.g. "Hellevator", "Miroh", "Blueprint", "Haven", "Lonely St.", etc.<ref name=bbsongrank/><ref name=teenvogue>{{cite news |last1=Bell |first1=Crystal |title=Stray Kids Are Running Toward Infinite Heights |url=https://www.teenvogue.com/story/stray-kids-continue-to-run-toward-infinite-heights-lollapalooza |access-date=August 3, 2024 |work=[[Teen Vogue]] |date=August 2, 2024}}</ref> The EP closes with the "Festival" version of "Chk Chk Boom", which was rearranged to be [[sped-up]] and include [[Electronic dance music|EDM]] elements.<ref name=bbsongrank/><ref name=teenvogue/>
+
+== Release and promotion ==
+
+''Ate'' was released on July 19, 2024.<ref name=atebb>{{cite magazine |last1=Aniftos |first1=Rania |title=Stray Kids Unveil Mini-Album 'ATE': Stream It Now |url=https://www.billboard.com/music/pop/stray-kids-mini-album-ate-stream-1235734610/ |access-date=July 19, 2024 |magazine=[[Billboard (magazine)|Billboard]] |date=July 19, 2024}}</ref> Pre-orders of the EP began on June 19, coming in five versions—''Ate'', ''Chk Chk'', ''Boom'', ''Accordion'', and ''Letter'', as well as pre-save.<ref>{{cite news |last1=Shim |first1=Sun-ah |title=Stray Kids to release new album next month |url=https://en.yna.co.kr/view/AEN20240619006200315 |access-date=June 30, 2024 |work=[[Yonhap News Agency]] |date=June 19, 2024}}</ref> Following the EP announcement, the group revealed the [[Computer animation|3D animated]] [[vending machine]]-styled promotional itinerary on June 20,<ref>{{cite news |last1=Noh |first1=Yi-seul |title=스트레이 키즈, 7월 19일 컴백...'음악 미슐랭'만의 뮤직 테이스트 예고 |trans-title=Stray Kids Comeback on July 19... Music Taste Teaser that only 'Music Michelin' Can |url=https://www.sportsw.kr/news/newsview.php?ncode=1065580281164201 |access-date=June 30, 2024 |work=Sports W |date=June 20, 2024 |language=ko}}</ref> and, the next day, flyer-styled track listing and digital cover artwork of a metallic dental model decorated with Stray Kids-shaped [[Grill (jewelry)|grills]].<ref>{{cite news |last1=Noh |first1=Kyu-min |title='컴백' 스트레이 키즈, '칙칙붐'으로 여름 씹어 먹을 작정 |trans-title='Comeback' Stray Kids Plans to Eat Up Summer with 'Chk Chk Boom' |url=https://www.newsculture.press/news/articleView.html?idxno=550083 |access-date=June 30, 2024 |work=News Culture |date=June 22, 2024 |language=ko}}</ref><ref>{{cite news |title=XG・スキズ・NCT...ド派手「グリルズ」ビジュアルが増加中 |trans-title=XG・SKZ・NCT...Flashy Visuals are on Rise |url=https://mdpr.jp/k-enta/detail/4310559 |access-date=June 30, 2024 |work=Modelpress |date=June 24, 2024 |language=ja}}</ref> The series of individual, duo, and group teaser images and videos were posted in four sets. The first shows the "wild and free" and "hip and chic" members donning in black, white, and denim, engaging in different activities.<ref>Citations:
+* {{cite news |last1=Park |first1=Han-yong |title=스트레이 키즈, '에이트' 개별 콘셉트 티저 공개 '미모 미슐랭' |trans-title=Stray Kids 'ATE' Individual Concept Teaser Reveal 'Beauty Michelin' |url=https://www.gpkorea.com/news/articleView.html?idxno=115869 |access-date=June 30, 2024 |work=GP Korea |date=June 25, 2024 |language=ko}}
+* {{cite news |last1=Kim |first1=Hyun-hee |title=스트레이 키즈 방찬˙창빈˙한, 새 앨범 티저 콘텐츠 속 무르익은 카리스마...컴백 기대감 고조 |trans-title=Stray Kids Bang Chan, Changbin, Han Ripped Charisma in the New Album Concept Teaser... High Expectations Comeback |url=https://sports.hankooki.com/news/articleView.html?idxno=6866689 |access-date=June 30, 2024 |work=Sports Hankook |date=June 26, 2024 |language=ko}}
+* {{cite news |last1=Keum |first1=Bit-na |title=스키즈 승민-아이엔, '와일드 앤 프리' 티저 이미지...타이틀곡은 'Chk Chk Boom' |trans-title=SKZ Seungmin-I.N 'Wild and Free' Teaser Image...The Title Song is 'Chk Chk Boom' |url=https://mksports.co.kr/view/2024/472120 |access-date=June 30, 2024 |work=MK Sports |date=June 27, 2024 |language=ko}}
+* {{cite news |last1=Hwang |first1=You-mee |title=[Today's K-pop] Stray Kids turn chic in album teaser |url=https://news.koreaherald.com/view.php?ud=20240627050700 |access-date=June 30, 2024 |work=[[The Korea Herald]] |date=June 27, 2024}}</ref> The second depicts the members posing in front of their portrait background, and uses cane, metallic accessories, and dreamy red lights as props.<ref>Citations:
+* {{cite news |last1=Lee |first1=Min-ji |title=스트레이 키즈, 강렬한 매력 극대화한 티저 추가 공개 |trans-title=Stray Kids Released Additional Teaser to Maximize Strong Charms |url=https://www.newsen.com/news_view.php?uid=202407010803412410 |access-date=July 2, 2024 |work=Newsen |date=July 1, 2024 |language=ko}}
+* {{cite news |last1=Yoo |first1=Byung-chul |title=스트레이 키즈, 폭발적 시너지 터뜨린 새 앨범 'ATE' 단체 & 유닛 티저 공개 |url=https://www.globalepic.co.kr/view.php?ud=202407020815118847d3244b4fed_29 |access-date=April 19, 2026 |work=Global Epic |date=July 2, 2024 |language=ko |trans-title=Stray Kids Unveil Group & Unit Teasers for New Album 'ATE' Unleashed by Explosive Synergy}}</ref> The third expresses the members at a drained swimming pool, replaced with sand and cacti.<ref>Citations:
+* {{cite news |last1=Baek |first1=Jin-ah |title=스트레이 키즈, 청량미 넘치는 'ATE' 개별 티저 공개...여름 분위기 |trans-title=Stray Kids Youthful 'ATE' Individual Teaser...Summer Vibes |url=https://www.hg-times.com/news/articleView.html?idxno=262873 |access-date=July 3, 2024 |work=Hangang Times |date=July 3, 2024 |language=ko}}
+* {{cite news |last1=Kim |first1=Young-jin |title='컴백' 스트레이 키즈, '에이트' 단체+유닛 티저 공개...키치한 매력 |trans-title='Comeback' Stray Kids, 'ATE' Group+Unit Teaser Reveal...Kitschy Charm |url=https://www.asiatoday.co.kr/view.php?key=20240704010002649 |access-date=July 4, 2024 |work=Asia Today |date=July 4, 2024 |language=ko}}</ref> The fourth shows another "hip"-style of the members wearing [[tooth gem]]s, [[nail art]]s, and bold accessories with the background of a large structure of the beast's [[fang]]s.<ref>{{cite news |last1=Jeong |first1=Tae-yoon |title="투스젬+네일아트, 독특하다"...스트레이 키즈, 콘셉트 맛집 |trans-title="Tooth Gem + Nail art are specials"...Stray Kids Concept Matjib|url=https://www.dispatch.co.kr/2297920 |access-date=July 10, 2024 |work=Dispatch |date=July 10, 2024 |language=ko}}</ref>
+
+Two tracks from ''Ate''—"Mountains" and "Stray Kids"—were teased as part of video series "Unveil: Track",<ref>{{cite news |last1=Park |first1=Jung-sun |title=스트레이 키즈, 신곡 '마운틴스' 티저 공개...스키즈식 '기세' |trans-title=Stray Kids New Song 'Mountains' Teaser Reveal... SKZ styles 'Momentum' |url=https://news.jtbc.co.kr/article/article.aspx?news_id=NB12203136 |access-date=June 30, 2024 |work=[[JTBC]] |date=June 29, 2024 |language=ko}}</ref><ref>{{cite news |last1=Kang |first1=Ka-hee |title=스트레이 키즈, 신보 수록곡 'Stray Kids' 티저 공개..그룹 행보 주마등→감동 배가 |trans-title=Stray Kids New Album's Side track 'Stray Kids' Teaser Reveal...Bright Group's Movement→Double Emotions |url=https://www.heraldpop.com/view.php?ud=202407060816024848343_1 |access-date=July 6, 2024 |work=[[Herald Pop]] |date=July 6, 2024 |language=ko}}</ref> and were included alongside other tracks on the EP's [[Mashup (music)|mashup]] video, which features visuals of Stray Kids in a CD factory.<ref>{{cite news |last1=Hyun |first1=Jeong-min |title=스트레이 키즈, 신보 'ATE' 전곡 작사·작곡...新 명반 탄생 예감 |trans-title=Stray Kids New Release 'ATE' Full Lyrics and Producing... The birth of a New Masterpiece |url=https://www.sportsworldi.com/newsView/20240711509463 |access-date=July 11, 2024 |work=Sports World |date=July 11, 2024 |language=ko}}</ref> The day before its release, the group introduced the EP via the video ''Intro: Ate''.<ref>{{cite news |last1=Myeong |first1=Hee-sook |title=스트레이 키즈, 오늘(19일) 신곡 '칙칙붐' 발매...2024년 첫 컴백 |trans-title=Stray Kids New Song 'Chk Chk Boom' Released Today (19th)...First Comeback in 2024 |url=https://www.xportsnews.com/article/1883594 |access-date=July 19, 2024 |work=Xportsnews |date=July 19, 2024 |language=ko}}</ref> Four music videos from ''Ate''{{'}}s tracks were uploaded: the lead single "Chk Chk Boom" premiered concurrently with ''Ate'', and co-starred Canadian-American actor [[Ryan Reynolds]] and Australian actor [[Hugh Jackman]] wearing [[Deadpool]] and [[Wolverine (character)|Wolverine]] costumes, respectively;<ref>{{cite magazine |last1=Lynch |first1=Jessica |title=Stray Kids Enlist Hugh Jackman and Ryan Reynolds for 'Chk Chk Boom' Video |url=https://www.billboard.com/music/pop/stray-kids-hugh-jackman-ryan-reynolds-chk-chk-boom-1235734932/ |access-date=July 19, 2024 |magazine=[[Billboard (magazine)|Billboard]] |date=July 19, 2024}}</ref> the next two are "Mountains" and "Stray Kids" as part of their commemoration of the sixth anniversary of their [[fan club]] name announcement, called "Stay";<ref>{{cite news |last1=Yoon |first1=So-yoon |title=스트레이 키즈로 꽉 채웠다...팬덤 6주년 기념 '스테이 위크' |trans-title=Filled Up with Stray Kids...Celebrating 6th Year with Fans 'Stay Week'  |url=https://sports.khan.co.kr/entertainment/sk_index.html?art_id=202407261049003 |access-date=July 29, 2024 |work=[[Sports Kyunghyang]] |date=July 26, 2024 |language=ko}}</ref> and the ''[[Ghostbusters]]''-inspired "Jjam", released on August 7.<ref>{{cite news |last1=Hwang |first1=Yeon-do |title=빌보드 씹어먹은 스트레이 키즈, '쨈'으로 또 한 번 차트인 '찜' 하나요 |trans-title=Stray Kids, Who Ate Up Billboard, Will Hit the Chart with 'Jjam' Again? |url=https://www.atstar1.com/news/articleView.html?idxno=6015692 |access-date=August 8, 2024 |work=AtStar1 |date=August 8, 2024 |language=ko}}</ref><ref>{{cite magazine |last1=Zemler |first1=Emily |title=Stray Kids Get Sticky in 'Ghostbusters'-Inspired Video for 'JJAM' |url=https://www.rollingstone.com/music/music-news/stray-kids-jjam-music-video-1235076143/ |access-date=August 8, 2024 |magazine=[[Rolling Stone]] |date=August 8, 2024}}</ref> To promote ''Ate'', the members appeared on several television and web shows, including ''[[The King of Mask Singer]]'',<ref>{{cite news |last1=Park |first1=Jin-young |title='복면가왕' 캣닢=스트레이 키즈 아이엔...회사 줄게 3라운드行 |trans-title='Masked Singer' Catnip=Stray Kids I.N...Will Give Company Passed to Round 3 |url=https://www.joynews24.com/view/1741655 |access-date=July 18, 2024 |work=Joynews24 |date=July 14, 2024 |language=ko}}</ref> ''[[LeeMujin Service]],''<ref>{{cite news |last1=Yoon |first1=Hye-young |title="씹어먹겠다" 스트레이 키즈, '로제 마라맛'으로 1위 정조준 [ST종합] |trans-title="Ate It Up" Stray Kids Aims for the First Place with 'Rose Mala Taste'|url=https://www.stoo.com/article.php?aid=94862246979 |access-date=July 19, 2024 |work=Sports Today |date=July 19, 2024 |language=ko}}</ref> ''[[Radio Star (TV series)|Radio Star]]'',<ref>{{cite news |last1=Yoo |first1=Jeong-min |title=스키즈 필릭스 "LVMH 회장과 크루즈 식사→라이언 레이놀즈가 선물까지"(라스) |trans-title=SKZ Felix "Cruise Meal with LVMH CEO→Ryan Reynolds' Gift" (Radio Star)|url=https://enews.imbc.com/News/RetrieveNewsInfo/424105 |access-date=July 18, 2024 |work=[[iMBC]] |date=July 17, 2024 |language=ko}}</ref> ''[[Amazing Saturday]]'',<ref>{{cite news |last1=Kim |first1=Hye-young |title=리노 "사기 잘 쳐" vs 승민 "남 헐뜯어" 스키즈 거침없는 폭로 (놀토) |trans-title= Lee Know "Fraudster" vs Seungmin "Slanders" SKZ Unstoppable Revelations (Amazing Saturday) |url=https://enews.imbc.com/News/RetrieveNewsInfo/424513 |access-date=July 20, 2024 |work=[[iMBC]] |date=July 20, 2024 |language=ko}}</ref> ''[[Jaejae|MMTG]]'',<ref>{{cite news |last1=Ha |first1=Soo-na |title=스키즈 현진 "우상 태양과 춤 출 때 '성공했다' 느껴...눈물 날 뻔" (문명특급)[종합] |trans-title=SKZ Hyunjin "I felt successful after dancing with Taeyang...I almost cried" (MMTG) |url=https://tvreport.co.kr/breaking/article/826564/ |access-date=July 25, 2024 |work=TV Report |date=July 25, 2024 |language=ko}}</ref> ''[[First We Feast|Heat Eaters]]'',<ref>{{cite magazine |last1=Dailey |first1=Hannah |title=Stray Kids Try Not to Get Lost in the Sauce While Eating Intensely Spicy Korean BBQ: Watch |url=https://www.billboard.com/music/music-news/stray-kids-test-out-spice-tolerances-korean-bbq-1235747064/ |access-date=August 5, 2024 |magazine=[[Billboard (magazine)|Billboard]] |date=August 5, 2024}}</ref> and ''[[Knowing Bros]]'', etc.<ref>{{cite news |last1=Lee |first1=Jin-joo |title='아는 형님' 스트레이 키즈 완전체 출격 |trans-title='Knowing Brothers' Stray Kids Full Group Appearance |url=https://www.bntnews.co.kr/article/view/bnt202409200041 |access-date=September 21, 2024 |work=BNT News |date=September 20, 2024 |language=ko}}</ref> Members [[Bang Chan]] and Felix hosted the group's own radio show ''All About Stray Kids Radio'' via [[Apple Music 1]] between July 16 and 30 for four episodes,<ref>{{cite news |last1=Lee |first1=Jae-hoon |title=스트레이 키즈 방찬·필릭스, 애플뮤직 라디오 진행...멤버들 게스트 |trans-title=Stray Kids Bang Chan·Felix as Apple Music Radio Hosts...Other Members as Guest  |url=https://www.newsis.com/view/NISX20240702_0002795008 |access-date=July 2, 2024 |work=[[Newsis]] |date=July 2, 2024 |language=ko}}</ref> and the group launched a [[pop-up store]] from July 20 to August 1 at Empty, [[Seongsu-dong]], Seoul.<ref>{{cite news |last1=Kim |first1=Yoo-young |title=눈과 귀가 즐거운 팝업, 스트레이 키즈 〈ATE〉 팝업스토어 |trans-title=Popup that satisfy Eyes and Ears, Stray Kids〈ATE〉 Popup Store |url=https://heypop.kr/n/102667/ |access-date=August 6, 2024 |work=Heypop |date=July 24, 2024 |language=ko}}</ref>
+
+The group performed "Chk Chk Boom" and "Jjam" at several [[Music programs of South Korea|music program]]s: ''[[Music Bank (TV program)|Music Bank]]'',<ref>{{cite news |last1=Han |first1=Hae-seon |title=엔하이픈, (여자)아이들 제치고 '뮤뱅' 1위..NCT127·스키즈·하성운 컴백[★밤TView] |trans-title=Enhypen Beats (G)I-dle to take the First place in 'Music Bank'...NCT127·SKZ·Ha Sungwoon Comeback  |url=https://www.starnewskorea.com/stview.php?no=2024071918061416854 |access-date=July 19, 2024 |work=StarNews |date=July 19, 2024 |language=ko}}</ref><ref>{{cite news |last1=Lee |first1=Min-soo |title=[뮤직뱅크 출연진] 엔시티 127, 엔플라잉, 스트레이 키즈, 엔하이픈...1위는 누구? |trans-title=[Music Bank Participants] NCT127, N.Flying, Stray Kids, Enhypen...Who is the Winner? |url=https://www.mhns.co.kr/news/articleView.html?idxno=616411 |access-date=July 26, 2024 |work=Munhwa News |date=July 26, 2024 |language=ko}}</ref> ''[[Show! Music Core]]'',<ref>{{cite news |last1=Lee |first1=Ha-na |title='음악중심' 이영지 3주째 1위 질주, NCT 127→스트레이 키즈 컴백[종합] |trans-title='Music Core' Lee Youngji Won for 3 Consecutive Weeks, NCT127 → Stray Kids Comeback |url=https://www.newsen.com/news_view.php?uid=202407201614162510 |access-date=July 20, 2024 |work=Newsen |date=July 20, 2024 |language=ko}}</ref><ref>{{cite news |last1=Lee |first1=Ji-eun |title=[쇼!음악중심] 제베원 김규빈, 박건욱 스페셜 MC → 뱀뱀, 전소미 컴백... 이번 주 라인업은? |trans-title=[Show! Music Core] ZB1 Kim Gyu-vin, Park Gun-wook Special MC → BamBam, Jeon Somi Comeback... What's This Week's Lineup? |url=https://www.mhns.co.kr/news/articleView.html?idxno=617235 |access-date=August 10, 2024 |work=Munhwa News |date=August 10, 2024 |language=ko}}</ref> ''[[SBS Gayo Daejeon#Summer 2024: New Generation K-pop|2024 SBS Gayo Daejeon Summer]]'',<ref>{{cite news |last1=Jeong |first1=Tae-hyun |title=스트레이 키즈 새 앨범도 인기몰이...국내외 호기록 |trans-title=Stray Kids New Album Is Also Popular...Local and Global Record |url=https://www.slist.kr/news/articleView.html?idxno=565855 |access-date=July 22, 2024 |work=Single List |date=July 22, 2024 |language=ko}}</ref> ''[[M Countdown]]'',<ref>{{cite news |last1=Park |first1=Seo-hyun |title='엠카' 전소미→뱀뱀, 무대 음방 최초 공개..뜨거운 컴백 라인업 |trans-title='M Countdown' Jeon Somi → BamBam, Music Show Stage Revealed for the First Time... Hot Comeback Line-Up |url=https://www.heraldpop.com/view.php?ud=202408081015103099273_1 |access-date=August 8, 2024 |work=[[Herald Pop]] |date=August 8, 2024 |language=ko}}</ref> and ''[[Inkigayo]]''.<ref>{{cite news |last1=Jeong |first1=Won-hee |title='인기가요' 오늘(11일) 김재중·뱀뱀·스키즈·전소미·유니스 |trans-title=Today (11th)'s 'Inkigayo' Kim Jae-joong · BamBam · SKZ · Jeon Somi · Unis |url=http://www.celuvmedia.com/article.php?aid=1723336884482691007 |access-date=August 11, 2024 |work=Celuv Media |date=August 11, 2024 |language=ko}}</ref> In support of ''Ate'', Stray Kids embarked on their third worldwide concert tour, titled [[Dominate World Tour]], starting at [[KSPO Dome]] in Seoul on August 24, and being travelling in Asia, Australia, Latin America, North America, and Europe.<ref>{{cite news |last1=Park |first1=Seo-yeon |title=스트레이 키즈, 새 월드투어 'dominATE' 개최...자체 최대 규모 [공식] |trans-title=Stray Kids Holds New World Tour 'dominATE'...Largest Scale |url=https://mydaily.co.kr/page/view/2024070908050509603 |access-date=July 9, 2024 |work=Mydaily |date=July 9, 2024 |language=ko}}</ref><ref>{{cite magazine |last1=Aswad |first1=Jem |title=Stray Kids Announce North American Stadium Dates for '<dominATE>' World Tour |url=https://variety.com/2024/music/news/stray-kids-north-american-stadium-dominate-world-tour-1236213104/ |access-date=November 19, 2024 |magazine=[[Variety (magazine)|Variety]] |date=November 18, 2024}}</ref> The group also headlined three overseas music festivals—[[Independent Days Festival|I-Days]] in [[Milan]], Italy,<ref>{{cite magazine |last1=Baroli |first1=Marianna |title=La notte in cui il K-pop si è preso l'Italia grazie agli Stray Kids |trans-title=The night K-pop took over Italy thanks to Stray Kids |url=https://www.panorama.it/lifestyle/musica/k-pop-stray-kids-milano |access-date=July 14, 2024 |magazine=[[Panorama (magazine)|Panorama]] |date=July 13, 2024 |language=it}}</ref> [[BST Hyde Park]] in [[London]], England in July,<ref>{{cite news |last1=Rantala |first1=Hanna |last2=Mulenga |first2=Natasha |title=K-pop stars Stray Kids prepare for comeback with upbeat London show |url=https://www.reuters.com/lifestyle/k-pop-stars-stray-kids-prepare-comeback-with-upbeat-london-show-2024-07-14/ |access-date=July 15, 2024 |work=[[Reuters]] |date=July 15, 2024}}</ref> and [[Lollapalooza]] in [[Chicago]], United States in August.<ref>{{cite news |last1=Jeong |first1=Bit |title=스트레이 키즈, 美 음악 페스티벌 '롤라팔루자 시카고' 초대형 무대 장식 |trans-title=Stray Kids USA Music Festival 'Lollapalooza Chicago' Extra Large Stage Decorations |url=https://sports.chosun.com/entertainment/2024-08-06/202408060100046980005977 |access-date=August 6, 2024 |work=[[Sports Chosun]] |date=August 6, 2024 |language=ko}}</ref><ref>{{cite news |last1=Siroky |first1=Mary |title=Stray Kids Took on Lollapalooza and Emerged Triumphant |url=https://consequence.net/2024/08/stray-kids-lollapalooza-recap-interview/ |access-date=August 6, 2024 |work=[[Consequence (publication)|Consequence]] |date=August 3, 2024}}</ref> Additionally, the group appeared on the covers and gave interviews for the May issue of ''AtStar1'',<ref>{{cite news |last1=Hwang |first1=Yeon-do |title=스트레이 키즈의 '줏대' 있는 성장, 꾼들의 항해는 계속된다 [스타@스타일] |url=https://www.atstar1.com/news/articleView.html?idxno=6013118 |access-date=June 30, 2024 |work=AtStar1 |date=May 31, 2024 |language=ko}}</ref> the volume six of 2024 of ''W Korea'', including one group cover and 16 solo covers, two covers per member,<ref>{{cite news |title=스트레이 키즈(Stray Kids), W Korea 2024 Vol.6 스페셜 콘텐츠 |url=https://www.wkorea.com/2024/05/13/%EB%8D%94%EB%B8%94%EC%9C%A0-%EC%BD%94%EB%A6%AC%EC%95%84-vol-6-%EC%BB%A4%EB%B2%84-%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4-%ED%82%A4%EC%A6%88/ |access-date=June 30, 2024 |work=[[W Korea]] |date=May 13, 2024 |language=ko}}</ref> and the October–November 2024 issue of ''[[Rolling Stone UK]]'',<ref>{{cite magazine |title=Stray Kids cover the next issue of Rolling Stone UK |url=https://www.rollingstone.co.uk/music/news/stray-kids-cover-the-next-issue-of-rolling-stone-uk-interview-photos-preorder-42554/ |access-date=August 28, 2024 |magazine=[[Rolling Stone UK]] |date=August 28, 2024}}</ref><ref>{{cite magazine |last1=Kocharian |first1=Joseph |title=Stray Kids: Staying Power |url=https://www.rollingstone.co.uk/music/features/stray-kids-staying-in-power-interview-rolling-stone-uk-photos-43118/ |access-date=September 18, 2024 |magazine=[[Rolling Stone UK]] |date=September 18, 2024}}</ref> the latter became the first K-pop act ever to appear on the cover.<ref>{{cite news |last1=Lee |first1=Mi-na |title=스트레이 키즈, 英 롤링스톤 표지 장식...K팝 가수 최초 |trans-title=Stray Kids on the Cover of Rolling Stone UK...First K-pop Singer |url=https://www.hankyung.com/article/2024083062977 |access-date=August 30, 2024 |work=[[The Korea Economic Daily]] |date=August 30, 2024 |language=ko}}</ref>
+
+== Critical reception ==
+{{Music ratings
+| rev1      = [[AllMusic]]
+| rev1score = {{rating|4|5}}<ref name=allmusic>{{cite web |last1=Crone |first1=David |title=ATE - Stray Kids |url=https://www.allmusic.com/album/ate-mw0004311042 |publisher=[[AllMusic]] |access-date=August 7, 2024}}</ref>
+| rev2      = ''[[IZM]]''
+| rev2score = {{rating|2.5|5}}<ref name=izm>{{cite web |last1=Jeong |first1=Ki-yeop |title=Ate - 스트레이 키즈(Stray Kids) |url=https://www.izm.co.kr/posts?id=32926 |website=[[IZM]] |access-date=November 5, 2024 |language=ko |date=October 11, 2024}}</ref>
+}}
+
+Jeong Ki-yeop from ''[[IZM]]'' gave ''Ate'' 2.5 out of five stars, commenting that "the meaning and purpose of each song is clear, but it is not a charm that leads listening. If you look at it separately as a single, it can be great. However, the grammar of one song and one album are different." Jeong summarized the EP as "The taste of the signature menu is excellent, but the side dishes are not up to par. The main songs that will lead the atmosphere of the future concerts are excellent, but it is difficult to expect more attraction than that."<ref name=allmusic/> [[AllMusic]]'s David Crone awarded 4 out of five stars and described that ''Ate'' "negotiates between the group's original sound and […] a sonic rush peppered with references across their career."<ref name=allmusic/> The track "Stray Kids" was chosen by ''[[Paste (magazine)|Paste]]'' for one of the 20 best K-pop songs of 2024.<ref>{{cite magazine |last1=Burt |first1=Kayti |title=The 20 Best K-Pop Songs of 2024 |url=https://www.pastemagazine.com/music/k-pop/the-20-best-k-pop-songs-of-2024 |access-date=December 27, 2024 |magazine=[[Paste (magazine)|Paste]] |date=December 27, 2024}}</ref>
+
+{| class="wikitable plainrowheaders" style="text-align:center"
+|+ Critics' rankings of ''Ate''
+! scope="col" | Publication
+! scope="col" | Accolade
+! scope="col" | Rank
+! scope="col" class="unsortable" | {{abbr|Ref.|Reference}}
+|-
+! scope="row" | ''[[Billboard (magazine)|Billboard]]''
+| style="text-align:left" | The 25 Best K-Pop Albums of 2024
+| 19
+| <ref name=bbbestkpopalbum>{{cite magazine |last1=Benjamin |first1=Jeff |last2=Lynch |first2=Joe |last3=Unterberger |first3=Andrew |last4=Webster |first4=Abby |title=The 25 Best K-Pop Albums of 2024: Staff Picks |url=https://www.billboard.com/lists/best-kpop-albums-2024/ |access-date=December 8, 2024 |magazine=[[Billboard (magazine)|Billboard]] |date=December 6, 2024}}</ref>
+|-
+! scope="row" | ''[[Teen Vogue]]''
+| style="text-align:left" | 15 Best Non-English Albums of 2024
+| {{n/a}}
+| <ref>{{cite magazine |last1=Delgado |first1=Sara |title=15 Best Non-English Albums of 2024 |url=https://www.teenvogue.com/story/best-non-english-albums-2024 |access-date=December 30, 2024 |magazine=[[Teen Vogue]] |date=December 29, 2024 |language=ja}}</ref>
+|}
+
+== Commercial performance ==
+
+According to Hanteo Chart, ''Ate'' sold 1,654,332 copies on its release date, becoming Stray Kids' fourth album to reach this milestone, following ''[[Maxident]]'' (2022), ''5-Star'', and ''Rock-Star'' (both 2023).<ref>{{cite news |last1=Seon |first1=Min-kyung |title=스트레이 키즈, 'Chk Chk Boom' 인기몰이 시작됐다 |trans-title=Stray Kids' 'Chk Chk Boom' Popularity Has Started |url=https://www.osen.co.kr/article/G1112381417 |access-date=July 22, 2024 |work=Osen |date=July 22, 2024 |language=ko}}</ref>  In South Korea, the EP debuted at number one and the Nemo format at number four on the [[Circle Album Chart]], selling 2,654,572 and 199,840 copies, respectively.<ref>{{cite news |last1=Park |first1=Dong-je |title=에스파·스트레이 키즈, 29주차 써클차트 3관왕...이클립스 2관왕 |trans-title=Aespa and Stray Kids, 29th Week Circle Chart Triple Crown... Eclipse Double Crown |url=https://www.slist.kr/news/articleView.html?idxno=566675 |access-date=July 25, 2024 |work=Single List |date=July 25, 2024 |language=ko}}</ref> It sold 2,723,327 CDs and 210,794 Nemo copies in July,<ref>{{cite news |last1=Park |first1=Dong-je |title=7월 써클차트, 에스파 3관왕·스트레이 키즈 2관왕..뜨거운 인기 입증 |trans-title=July Circle Chart, Aespa 3 Crowns, Stray Kids 2 Crowns.. Proving Hot Popularity |url=https://www.breaknews.com/1049440 |access-date=August 10, 2024 |work=BreakNews |date=August 10, 2024 |language=ko}}</ref> and later surpassed 3 million cumulative copies as of early August.<ref>{{cite news |last1=Yoon |first1=Gi-back |title=스트레이 키즈 '에이트', 누적 판매량 300만장 '트리플 밀리언셀러' |trans-title=Stray Kids 'ATE', Cumulative Sales are 3 Million copies, 'Triple Million Seller' |url=https://www.edaily.co.kr/news/read?newsId=01289046638987976&mediaCodeNo=258 |access-date=August 16, 2024 |work=Edaily |date=August 16, 2024 |language=ko}}</ref> ''Ate'' received three-million certification in April 2026.<ref>{{cite news |last1=Park |first1=Han-yong |title=BTS, 475만 장 팔고 '6관왕' 싹쓸이... 하츠투하츠·온유도 정상 |url=https://www.gpkorea.com/news/articleView.html?idxno=141677 |access-date=April 9, 2026 |work=GP Korea |date=April 9, 2026 |language=ko}}</ref> Internationally, ''Ate'' topped the French [[SNEP]] Top Albums for two non-consecutive weeks with 17,992 and 4,760 [[album-equivalent unit]]s, respectively,<ref>{{cite tweet |author=[[SNEP|Le SNEP]] |user=snep |number=1816816274367799396 |date=July 26, 2024 |title=À la première place du Top Albums de la semaine, « ATE » de Stray Kids avec 17 992 équivalents ventes 👏 |trans-title=In first place in the Top Albums of the week, "ATE" by Stray Kids with 17,992 equivalent sales 👏 |access-date=July 27, 2024}}</ref><ref>{{cite tweet |author=[[SNEP|Le SNEP]] |user=snep |number=1821888434299883534 |date=August 9, 2024 |title=À la première place du Top Albums de la semaine, « ATE » de Stray Kids avec 4 796 équivalents ventes 👏 |trans-title=In first place in the Top Albums of the week, "ATE" by Stray Kids with 4,796 equivalent sales 👏 |access-date=August 10, 2024}}</ref> Belgian [[Ultratop]] Albums Top 200 in both Flanders and Wallonia regions,<ref name=top2>{{cite news |last1=Seo |first1=Hyung-woo |title=스키즈 '칙칙붐', 美 '빌보드 200' 정상? 유럽도 홀렸다 |trans-title=SKZ 'Chk Chk Boom' Tops 'Billboard 200'? Europe was Also Captivated |url=https://sports.khan.co.kr/entertainment/sk_index.html?art_id=202407291634003 |access-date=July 29, 2024 |work=[[Sports Kyunghyang]] |date=July 29, 2024 |language=ko}}</ref> and Greek Top Albums Sales for seven consecutive weeks, etc.<ref>{{cite news |last1=Lee |first1=Jin-wook |title=올해 美서 가장 많이 팔린 K팝 앨범 주인공을 소개합니다 |trans-title=Introducing the Stars of This Year's Best-Selling K-pop Albums in the US |url=https://nocutnews.co.kr/news/6222741 |access-date=October 5, 2024 |work=Nocut News |date=October 5, 2024 |language=ko}}</ref> The EP reached number two on the [[Australian Recording Industry Association|Australian]],<ref>{{cite web |title=Eminem does it again |url=https://www.aria.com.au/charts/news/eminem-does-it-again |publisher=[[Australian Recording Industry Association|ARIA]] |access-date=July 27, 2024 |date=July 26, 2024}}</ref> [[GfK Entertainment charts|German]],<ref>{{cite web |title=Album-Charts: Deep Purple zum Zehnten |url=https://www.offiziellecharts.de/news/1432-album-charts-deep-purple-zum-zehnten |website=[[Offizielle Deutsche Charts]] |access-date=July 27, 2024 |language=de |date=July 26, 2024}}</ref> [[Oricon Albums Chart|Japanese]],<ref>{{cite news |title=8/5付週間アルバムランキング1位はNiziU『RISE UP』 |trans-title=NiziU's "RISE UP" ranked first on the weekly album ranking as of August 5th. |url=https://www.oricon.co.jp/news/2338413/full/ |access-date=August 6, 2024 |work=[[Oricon]] |date=August 2, 2024 |language=ja}}</ref> and [[Swiss Hitparade|Swiss]] album charts, etc.<ref name=top2/> In December 2024, ''Ate'' received gold certification from the [[Syndicat national de l'édition phonographique]] (SNEP).<ref>{{cite news |last1=Lee |first1=Sang-sun |title=스트레이 키즈 '에이트', 프랑스음반협회 골드 인증...통산 세 번째 |trans-title=Stray Kids' 'Ate', Gold Certification by the Syndicat national de l'édition phonographique... Third Time in Total |url=https://www.raonnews.com/news/article.html?no=42982 |access-date=December 4, 2024 |work=Raon News |date=December 4, 2024 |language=ko}}</ref>
+
+In the United States, ''Ate'' entered [[Billboard 200|''Billboard'' 200]] at number one, becoming the first musical group to top the chart with their first five-consecutive charted albums,{{efn-ua|''[[Oddinary]]'', ''[[Maxident]]'' (both 2022), ''[[5-Star (Stray Kids album)|5-Star]]'', and ''[[Rock-Star (EP)|Rock-Star]]'' (both 2023)}} and the second overall act to do so after [[DMX]].{{efn-ua|''[[It's Dark and Hell Is Hot]]'' (1998), ''[[Flesh of My Flesh, Blood of My Blood]]'' (1999), ''[[... And Then There Was X]]'' (2000), ''[[The Great Depression (DMX album)|The Great Depression]]'' (2001) and ''[[Grand Champ]]'' (2003).}}<ref>{{cite news |last1=Caulfield |first1=Keith |title=Stray Kids Become First Group to Debut at No. 1 on Billboard 200 With First Five Chart Entries |url=https://www.billboard.com/music/chart-beat/stray-kids-billboard-200-first-group-number-one-debut-five-chart-entries-1235741992/ |access-date=July 29, 2024 |work=[[Billboard (magazine)|Billboard]] |date=July 28, 2024}}</ref> It was also the 25th mostly non-English-language album to top the chart and the second in 2024 after labelmate [[Twice]]'s ''[[With You-th]]''. According to [[Luminate (company)|Luminate]], the EP sold 232,000 album-equivalent units—the biggest sales week by a Korean act, and the sixth overall of 2024—comprising 218,000 pure copies and 19.05 million on-demand streams; the former making the EP the K-pop largest sales week and the second overall, following 1.91-million copies of [[Taylor Swift]]'s ''[[The Tortured Poets Department]]''.<ref>{{cite magazine |last1=Caulfield |first1=Keith |title=Stray Kids & Jimin Debut at Nos. 1 & 2 on Billboard 200 — K-Pop Has Top Two Albums for First Time |url=https://www.billboard.com/music/chart-beat/stray-kids-jimin-debut-billboard-200-chart-k-pop-top-two-albums-first-time-1235741972/ |access-date=July 28, 2024 |magazine=[[Billboard (magazine)|Billboard]] |date=July 28, 2024}}</ref> It resulted in Stray Kids re-topping the [[Artist 100]] for fourth week.<ref>{{cite magazine |last1=Zellner |first1=Xander |title=K-Pop Acts Rank at Nos. 1 & 2 on Artist 100 for Second Time Thanks to Stray Kids & Jimin |url=https://www.billboard.com/music/chart-beat/stray-kids-jimin-number-1-2-artist-100-chart-1235742891/ |access-date=July 30, 2024 |magazine=[[Billboard (magazine)|Billboard]] |date=July 30, 2024}}</ref> The EP also topped three other charts: [[Top Album Sales]] and [[Top Current Album Sales]] for two consecutive weeks,<ref>{{cite news |last1=Jeong |first1=Ha-eun |title=스키즈, 美 빌보드 씹어 먹었다! '빌보드 200' 정상→'핫 100' 커리어 하이 |trans-title=SKZ Ate Up USA Billboard! Topped 'Billboard 200'→'Hot 100' Career High |url=https://sportsseoul.com/news/read/1450429 |access-date=July 31, 2024 |work=Sports Seoul |date=July 31, 2024 |language=ko}}</ref><ref>{{cite news |last1=Maeng |first1=Seon-mi |title=스트레이 키즈, 'JJAM' 뮤직비디오 공개...강렬 퍼포먼스 '기대' |trans-title=Stray Kids, 'JJAM' Music Video Released... 'Expectations' for Powerful Performance |url=https://enter.etoday.co.kr/news/view/263228 |access-date=August 9, 2024 |work=BizEnter |date=August 8, 2024 |language=ko}}</ref> and [[World Albums]] for eight non-consecutive weeks.<ref>{{cite news |last1=Cha |first1=E |title=Stray Kids' "ATE" Returns To Top 90 Of Billboard 200 In 13th Week On Chart |url=https://www.soompi.com/article/1697716wpp/stray-kids-ate-returns-to-top-90-of-billboard-200-in-13th-week-on-chart |access-date=October 23, 2024 |work=[[Soompi]] |date=October 23, 2024}}</ref> The EP charted on the latter chart for 100 weeks as of 2026.<ref>{{cite news |last1=Park |first1=Seung-hyun |title="10억 스트리밍 다음은 100주 차트인" 스트레이 키즈, 글로벌 롱런 클래스 |url=http://www.atstar1.com/news/articleView.html?idxno=6036326 |access-date=July 3, 2026 |work=AtStar1 |date=July 3, 2026 |language=ko}}</ref> Four tracks from the EP: "Chk Chk Boom", "Mountains", "Jjam", and "Twilight", entered [[World Digital Song Sales]] at number one, seven, nine, and ten, respectively.<ref>{{cite magazine |last1=McIntyre |first1=Hugh |title=Stray Kids Own Half Of A Billboard Chart This Week |url=https://www.forbes.com/sites/hughmcintyre/2024/08/01/stray-kids-own-half-of-a-billboard-chart-this-week/ |access-date=August 2, 2024 |magazine=[[Forbes]] |date=August 1, 2024}}</ref> In October, JYP reported that ''Ate'' becoming the best-selling Korean-language and fourth overall pure album in the United States as of September,<ref>{{cite news |last1=Cheon |first1=Seol-hwa |title=스트레이 키즈 미니 앨범 'ATE', 2024년 K팝 앨범 기준 美 최다 음반 판매량 기록 |trans-title=Stray Kids' Mini Album 'ATE' Sets the Record for Highest-Selling K-Pop Album in the US in 2024 |url=https://www.stardailynews.co.kr/news/articleView.html?idxno=461400 |access-date=October 5, 2024 |work=Star Daily News |date=October 5, 2024 |language=ko}}</ref> and the [[Recording Industry Association of America]] (RIAA) certified the EP [[RIAA certification|gold]], surpassing 500,000 units in the country.<ref>{{cite news |last1=Choi |first1=Na-ra |title=스트레이 키즈 '에이트', 美 레코드산업협회 '골드' 인증 |trans-title=Stray Kids' 'ATE', Certified 'Gold' by the Recording Industry Association of America |url=https://biz.sbs.co.kr/article/20000197040 |access-date=October 19, 2024 |work=[[Seoul Broadcasting System|SBS Biz]] |date=October 19, 2024 |language=ko}}</ref>
+
+== Accolades ==
+{| class="wikitable plainrowheaders"
+|+ List of awards and nominations received by ''Ate''
+! scope="col" | Ceremony
+! scope="col" | Year
+! scope="col" | Category
+! scope="col" | Result
+! scope="col" class="unsortable" | {{abbr|Ref.|Reference}}
+|-
+! scope="row" rowspan="2" | [[Asian Pop Music Awards]]
+| style="text-align:center" rowspan="2" | 2024
+| Best Album of the Year (Overseas)
+| {{nom}}
+| style="text-align:center" rowspan="2" | <ref>{{cite web |title=【APMA 2024】亚洲流行音乐大奖2024年度入围名单 |trans-title=Asian Pop Music Awards 2024 Nominees |url=https://weibo.com/7305169762/5107105375715865 |access-date=December 2, 2024 |language=zh |date=December 2, 2024 |via=[[Weibo]]}}</ref>
+|-
+| Best Group (Overseas)
+| {{nom}}
+|-
+! scope="row" | [[Billboard Music Awards|''Billboard'' Music Awards]]
+| style="text-align:center" | [[2024 Billboard Music Awards|2024]]
+| Top K-Pop Album
+| {{nom}}
+| style="text-align:center" | <ref>{{cite magazine |last1=Grein |first1=Paul |title=Zach Bryan, Taylor Swift, Morgan Wallen & Sabrina Carpenter Are Top 2024 Billboard Music Awards Finalists: Full List |url=https://www.billboard.com/music/awards/2024-billboard-music-awards-finalists-full-list-1235837820/ |access-date=November 25, 2024 |magazine=[[Billboard (magazine)|Billboard]] |date=November 25, 2024}}</ref>
+|-
+! scope="row" | [[Golden Disc Awards]]
+| style="text-align:center" | [[39th Golden Disc Awards|2025]]
+| Best Album (Bonsang)
+| {{won}}
+| style="text-align:center" | <ref>{{cite news |last1=Park |first1=Se-hyun |title='골든디스크어워즈', 세븐틴→에스파 대상...나란히 2관왕 |url=https://www.starnewsk.com/news/articleView.html?idxno=43525 |access-date=January 6, 2025 |work=Kstarnews |date=January 6, 2025 |language=ko}}</ref>
+|-
+! scope="row" | [[iHeartRadio Music Awards]]
+| style="text-align:center" | [[2025 iHeartRadio Music Awards|2025]]
+| K-pop Album of the Year
+| {{won}}
+| style="text-align:center" | <ref>{{cite web |last1=Fisher |first1=Kelly |title=2025 iHeartRadio Music Award Winners Revealed — See The List |url=https://www.iheart.com/content/2025-03-17-2025-iheartradio-music-award-winners-revealed-see-the-list/ |website=[[iHeartRadio]] |access-date=March 18, 2025 |date=March 18, 2025}}</ref>
+|}
+
+== Track listing ==
+{{Track listing
+| headline = ''Ate'' track listing
+| extra_column = Arrangement
+| total_length = 23:21
+| title_width = 25%
+| lyrics_width = 25%
+| music_width = 25%
+| extra_width = 25%
+| title1 = Mountains
+| lyrics1 = {{hlist|[[Bang Chan]] ([[3Racha]])|[[Changbin (rapper)|Changbin]] (3Racha)|[[Han (musician)|Han]] (3Racha)}}
+| music1 = {{hlist|Bang Chan|Changbin|Han|Versachoi}}
+| extra1 = {{hlist|Versachoi|Bang Chan}}
+| length1 = 3:07
+| title2 = [[Chk Chk Boom]]
+| lyrics2 = {{hlist|Bang Chan|Changbin|Han}}
+| music2 = {{hlist|Bang Chan|Changbin|Han|[[Dallas Koehlke]]|Ronnie Icon|BB Elliot}}
+| extra2 = {{hlist|[[DallasK]]|Bang Chan|Restart|Chae Gang-hae}}
+| length2 = 2:28
+| title3 = Jjam
+| lyrics3 = {{hlist|Bang Chan|Changbin}}
+| music3 = {{hlist|Bang Chan|Changbin|Restart|Chae}}
+| extra3 = {{hlist|Restart|Chae|Bang Chan}}
+| length3 = 3:05
+| title4 = I Like It
+| lyrics4 = {{hlist|Bang Chan|Changbin|Han|JBach}}
+| music4 = {{hlist|Bang Chan|Changbin|Han|[[Space Primates|Nathan Cunningham]]|[[Space Primates|Marc Sibley]]|JBach}}
+| extra4 = {{hlist|[[Space Primates]]|Bang Chan}}
+| length4 = 2:28
+| title5 = Runners
+| lyrics5 = {{hlist|Bang Chan|[[Felix (rapper)|Felix]]}}
+| music5 = {{hlist|Bang Chan|Felix|Versachoi}}
+| extra5 = Versachoi
+| length5 = 3:16
+| title6 = Twilight
+| note6 = {{lang|ko|또 다시 밤}}
+| lyrics6 = Han
+| music6 = {{hlist|Han|Restart|Chae}}
+| extra6 = {{hlist|Restart|Chae}}
+| length6 = 3:12
+| title7 = Stray Kids
+| lyrics7 = {{hlist|Bang Chan|Changbin|Han}}
+| music7 = {{hlist|Bang Chan|Changbin|Han|Koehlke|Ronnie Icon}}
+| extra7 = DallasK
+| length7 = 3:09
+| title8 = Chk Chk Boom
+| note8 = festival version
+| lyrics8 = {{hlist|Bang Chan|Changbin|Han}}
+| music8 = {{hlist|Bang Chan|Changbin|Han|Koehlke|Ronnie Icon|BB Elliot}}
+| extra8 = {{hlist|DallasK|Bang Chan|Restart|Chae}}
+| length8 = 2:33
+}}
+
+== Credits and personnel ==
+'''Musicians'''
+{{col div}}
+* [[Stray Kids]] – lead vocals
+** [[Bang Chan]] ([[3Racha]]) – background vocals (1–5, 7–8), instruments (1–2, 8), [[Programming (music)|computer programming]] (1)
+** [[Changbin (rapper)|Changbin]] (3Racha) – background vocals (1–4, 7–8)
+** [[Han (musician)|Han]] (3Racha) – background vocals (1–2, 4, 6–8)
+** [[Felix (rapper)|Felix]] – background vocals (1–2, 5, 8)
+** [[Seungmin]] – background vocals (3)
+** [[I.N]] – background vocals (3)
+* Versachoi – instruments (1, 5), computer programming (1, 5)
+* [[DallasK]] – instruments (2, 7–8)
+* Restart – instruments (2, 3, 6, 8)
+* Chae Gang-hae – instruments (2, 3, 6, 8)
+* [[Space Primates]] – instruments (4)
+{{col div end}}
+
+'''Technical'''
+{{col div}}
+* Lee Kyeong-won – [[digital editing]] (1–3, 5, 7–8)
+* Bang Chan (3Racha) – digital editing (1–2, 4, 8), [[Sound recording and reproduction|recording]] (2–5, 7–8)
+* Restart – digital editing (3)
+* Goo Hye-jin – recording (all)
+* Lim Chan-mi – recording (3)
+* Yoon Won-kwon – [[Audio mixing (recorded music)|mixing]] (1, 3, 5, 7)
+* [[Manny Marroquin]] – mixing (2), mixing in [[Dolby Atmos]] (2)
+* Space Primates – mixing (4)
+* Stay Tuned – mixing (6)
+* Shin Bong-won – mixing in Dolby Atmos (1, 3–8)
+** Park Nam-joon – assistant
+* Chris Galland – mix engineering (2)
+** Ramiro Fernandez-Seoane – assistant
+* Kevin Madigan – mix engineering in Dolby Atmos (2)
+** Anthony Vilchis – assistant
+** Trey Station – assistant
+* DallasK – [[remix]]ing (8)
+* [[Dave Kutch]] – [[Mastering (audio)|mastering]] (all)
+{{col div end}}
+
+'''Locations'''
+{{col div}}
+* [[JYP Entertainment|JYPE Studios]] – recording (all)
+* Channie's "Room" – recording (2–5, 7–8)
+* MadMiix – mixing (1, 3, 5, 7)
+* [[Larrabee Studios]] – mixing (2), mixing in Dolby Atmos (2)
+* Stay Tuned Studio – mixing (6)
+* The Mastering Palace – mastering (all)
+* GLAB Studios – Dolby Atmos mixing (all)
+{{col div end}}
+
+== Charts ==
+{{col-begin}}
+{{col-2}}
+
+=== Weekly charts ===
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+|+ Weekly chart performance for ''Ate''
+! scope="col"| Chart (2024)
+! scope="col"| Peak<br />position
+|-
+{{album chart|Australia|2|artist=Stray Kids|album=Ate|rowheader=true|access-date=August 21, 2024}}
+|-
+{{album chart|Austria|1|artist=Stray Kids|album=Ate|rowheader=true|access-date=July 31, 2024}}
+|-
+{{album chart|Flanders|1|artist=Stray Kids|album=Ate|rowheader=true|access-date=July 28, 2024}}
+|-
+{{album chart|Wallonia|1|artist=Stray Kids|album=Ate|rowheader=true|access-date=July 28, 2024}}
+|-
+{{album chart|BillboardCanada|21|artist=Stray Kids|rowheader=true|access-date=July 30, 2024}}
+|-
+! scope="row"| Croatian International Albums ([[Top of the Shops|HDU]])<ref>{{cite web |url=https://www.top-lista.hr/www/lista-prodaje-strano-32-tjedan-2024/|title=Lista prodaje 32. tjedan 2024.|publisher=[[Top of the Shops|HDU]] |language=hr|access-date=September 2, 2024|archive-date=August 15, 2024|archive-url=https://web.archive.org/web/20240815161540/https://www.top-lista.hr/www/lista-prodaje-strano-32-tjedan-2024/|url-status=live}}</ref>
+| 1
+|-
+{{album chart|Czech|92|year=2024|week=30|rowheader=true|access-date=July 30, 2024}}
+|-
+{{album chart|Denmark|6|artist=Stray Kids|album=Ate|rowheader=true|access-date=August 15, 2024}}
+|-
+{{album chart|Netherlands|7|artist=Stray Kids|album=Ate|rowheader=true|access-date=July 27, 2024}}
+|-
+{{album chart|Finland|9|artist=Stray Kids|album=Ate|rowheader=true|access-date=August 24, 2024}}
+|-
+{{album chart|France|1|artist=Stray Kids|album=Ate|rowheader=true|access-date=September 11, 2024}}
+|-
+{{album chart|Germany|2|id=538522|artist=Stray Kids|album=Ate|rowheader=true|access-date=July 26, 2024}}
+|-
+! scope="row"| Greek Albums ([[IFPI Greece|IFPI]])<ref>{{cite web|url=https://www.ifpi.gr/charts_en.html|title=Official IFPI Charts – Top-75 Albums Sales Chart (Week: 31/2024)|publisher=[[IFPI Greece]]|access-date=August 7, 2024|archive-date=August 7, 2024|archive-url=https://web.archive.org/web/20240807062734/https://www.ifpi.gr/charts_el.html|url-status=dead}}</ref>
+| 1
+|-
+{{album chart|Hungary|1|year=2024|week=30|rowheader=true|access-date=July 31, 2024}}
+|-
+! scope="row"| Icelandic Albums ([[Tónlistinn]])<ref>{{cite web |url=https://plotutidindi.is/tonlistinn/ | title = Tónlistinn – Plötur – Vika 30 – 2024 | publisher = Plötutíðindi | language = is|trans-title=The Music – Albums – Week 30 – 2024|access-date=July 30, 2024|archive-date=July 30, 2024|archive-url=https://web.archive.org/web/20240730182457/https://plotutidindi.is/tonlistinn/|url-status=live}}</ref>
+| 17
+|-
+! scope="row"| Italian Albums ([[Federazione Industria Musicale Italiana|FIMI]])<ref>{{cite web|url=https://www.fimi.it/top-of-the-music/archivio-classifiche-settimanali/archivio-classifiche-per-settimana/?tipo=2&anno=2024&settimana=30|title=Album – Classifica settimanale WK 30 (dal 19 July 2024 al 25 July 2024)|publisher=[[Federazione Industria Musicale Italiana]]|language=it|access-date=July 27, 2024}}</ref>
+| 6
+|-
+{{album chart|Oricon|2|date=2024-<!-- needs to stay YYYY-MM-DD -->08-05|rowheader=true|access-date=July 31, 2024}}
+|-
+! scope="row"| Japanese Combined Albums ([[Oricon]])<ref>{{cite web |title=Oricon Top 50 Combined Albums: 2024-08-05 |url=https://www.oricon.co.jp/rank/coa/w/2024-08-05/ |publisher=[[Oricon]] |access-date=August 1, 2024 |language=ja |archive-url=https://web.archive.org/web/20240801043341/https://www.oricon.co.jp/rank/coa/w/2024-08-05/ |archive-date=August 1, 2024}}</ref>
+| 2
+|-
+! scope="row"| Japanese Hot Albums (''[[Billboard Japan]]'')<ref>{{cite web|url=https://www.billboard-japan.com/charts/detail?a=hot_albums&year=2024&month=08&day=26|title=Billboard Japan Hot Albums – Week of August 21, 2024|website=[[Billboard Japan]]|language=ja|access-date=August 22, 2024}}</ref>
+| 5
+|-
+! scope="row"| Lithuanian Albums ([[AGATA (organization)|AGATA]])<ref>{{cite web|url=https://www.agata.lt/lt/naujienos/s30-3/|title=2024 30-os savaitės klausomiausi (Top 100)|publisher=[[AGATA (organization)|AGATA]]|language=lt|date=July 26, 2024|access-date=July 26, 2024}}</ref>
+| 6
+|-
+{{album chart|New Zealand|9|artist=Stray Kids|album=Ate|rowheader=true|access-date=September 6, 2024}}
+|-
+{{album chart|Poland2|1|date=19.07.2024–25.07.2024|rowheader=true|access-date=August 1, 2024}}
+|-
+{{album chart|Portugal|1|artist=Stray Kids|album=Ate|rowheader=true|access-date=August 20, 2024}}
+|-
+! scope="row"| South Korean Albums ([[Circle Album Chart|Circle]])<ref>{{cite web|url=https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=29&hitYear=2024&termGbn=week&yearTime=3|title=Circle Album Chart – Week 29 of 2024|website=[[Circle Chart]]|language=ko|access-date=July 25, 2024}}</ref>
+| 1
+|-
+! scope="row"| Slovak Albums ([[International Federation of the Phonographic Industry|IFPI]])<ref>{{cite web|url=https://ifpicr.cz/hitparada/36?weekId=2914|title=Top 100 Slovak Albums|publisher=[[International Federation of the Phonographic Industry]]|access-date=July 30, 2024}}</ref>
+| 60
+|-
+{{album chart|Spain|6|artist=Stray Kids|album=Ate|rowheader=true|access-date=August 21, 2024}}
+|-
+{{album chart|Sweden|12|artist=Stray Kids|album=Ate|rowheader=true|access-date=August 15, 2024}}
+|-
+{{album chart|Switzerland|2|artist=Stray Kids|album=Ate|rowheader=true|access-date=July 28, 2024}}
+|-
+{{album chart|UK2|62|date=20240726|rowheader=true|access-date=July 26, 2024}}
+|-
+{{album chart|Billboard200|1|artist=Stray Kids|rowheader=true|access-date=July 30, 2024}}
+|-
+{{album chart|BillboardWorld|1|artist=Stray Kids|rowheader=true|access-date=July 30, 2024}}
+|}
+{{col-2}}
+
+=== Monthly charts ===
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+|+ Monthly chart performance for ''Ate''
+! scope="col"| Chart (2024)
+! scope="col"| Position
+|-
+! scope="row"| Japanese Albums (Oricon)<ref>{{cite web |title=Oricon Top 50 Albums: 2024-07 |url=https://www.oricon.co.jp/rank/ja/m/2024-07/ |publisher=[[Oricon]] |access-date=August 14, 2024 |archive-url=https://web.archive.org/web/20240814030852/https://www.oricon.co.jp/rank/ja/m/2024-07/ |archive-date=August 14, 2024 |language=ja}}</ref>
+| 4
+|-
+! scope="row"| South Korean Albums (Circle)<ref>{{cite web|url=https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=07&hitYear=2024&termGbn=month&yearTime=3|title=Circle Album Chart – July 2024|website=[[Circle Chart]]|language=ko|access-date=August 8, 2024}}</ref>
+| 1
+|}
+
+=== Year-end charts ===
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+|+ 2024 year-end chart performance for ''Ate''
+! scope="col"| Chart (2024)
+! scope="col"| Position
+|-
+! scope="row"| Austrian Albums (Ö3 Austria)<ref>{{cite web|url=https://austriancharts.at/year.asp?cat=a&id=2024|title=Jahreshitparade Alben 2024|website=austriancharts.at|language=de|access-date=January 3, 2025}}</ref>
+| 34
+|-
+! scope="row"| Belgian Albums (Ultratop Flanders)<ref>{{cite web|url=https://www.ultratop.be/nl/annual.asp?year=2024&cat=a|title=Jaaroverzichten 2024|publisher=[[Ultratop]]|language=nl|access-date=January 1, 2025}}</ref>
+| 76
+|-
+! scope="row"| Belgian Albums (Ultratop Wallonia)<ref>{{cite web|url=https://www.ultratop.be/fr/annual.asp?year=2024&cat=a|title=Rapports annuels 2024|publisher=[[Ultratop]]|language=fr|access-date=January 1, 2025}}</ref>
+| 143
+|-
+! scope="row"| French Albums (SNEP)<ref>{{cite web|url=https://snepmusique.com/les-tops/le-top-de-lannee/top-albums-annee/?annee=2024|title=Tops de l'année – Top Albums 2024|publisher=[[SNEP]]|language=fr|access-date=January 11, 2025}}</ref>
+| 65
+|-
+! scope="row"| Croatian International Albums (HDU)<ref>{{cite web|url=https://www.top-lista.hr/www/download/strana-izdanja-polugodisnja-lista-2024/?wpdmdl=75818|title=Inozemna izdanja – Godišnja lista 2024|date=2 January 2025 |publisher=HDU|language=hr|access-date=5 August 2025}}</ref>
+| 13
+|-
+! scope="row"| German Albums (Offizielle Top 100)<ref>{{cite web|url=https://www.offiziellecharts.de/charts/album-jahr/for-date-2024|title=Top 100 Album-Jahrescharts|publisher=[[GfK Entertainment charts]]|language=de|access-date=December 9, 2024}}</ref>
+| 88
+|-
+! scope="row"| Global Albums ([[International Federation of the Phonographic Industry|IFPI]])<ref name=ifpi2024>{{cite web |title=Taylor Swift makes music history as IFPI's Biggest-Selling Global Recording Artist of the Year for the fifth time |url=https://www.ifpi.org/taylor-swift-makes-music-history-as-ifpis-biggest-selling-global-recording-artist-of-the-year-for-the-fifth-time/ |publisher=[[IFPI]] |access-date=February 18, 2025 |date=February 18, 2025}}</ref>
+| 10
+|-
+! scope="row"| Hungarian Albums (MAHASZ)<ref>{{cite web|url=https://slagerlistak.hu/archivum/eves-osszesitett-slagerlistak/album/2024|title=Album Top 100 - digitális és fizikai értékesítés alapján - 2024|publisher=MAHASZ|access-date=January 29, 2025|url-status=live|archive-url=https://web.archive.org/web/20250129072729/https://slagerlistak.hu/archivum/eves-osszesitett-slagerlistak/album/2024|archive-date=January 29, 2025|language=hu}}</ref>
+| 26
+|-
+! scope="row"| Japanese Albums (Oricon)<ref>{{cite web |title=Oricon Top 100 Albums: 2024 |url=https://www.oricon.co.jp/rank/ja/y/2024/p/2/ |publisher=[[Oricon]] |access-date=December 20, 2024|language=ja |archive-url=https://web.archive.org/web/20241220040338/https://www.oricon.co.jp/rank/ja/y/2024/p/2/ |archive-date=December 20, 2024}}</ref>
+| 15
+|-
+! scope="row"| Japanese Download Albums (''Billboard Japan'')<ref>{{cite web|url=https://www.billboard-japan.com/charts/detail?a=dlalbums_year&year=2024|title=Billboard Japan Download Albums – 2024 Year-End|website=[[Billboard Japan]]|language=ja|access-date=December 6, 2024}}</ref>
+| 37
+|-
+! scope="row"| Polish Albums (ZPAV)<ref>{{cite web|url=https://www.olis.pl/summary/podsumowania/roczne-albumy|title=Podsumowanie roku 2024 – albumy|publisher=[[Polish music charts|OLiS]]. [[Polish Society of the Phonographic Industry]]|language=pl|access-date=February 17, 2025}}</ref>
+| 60
+|-
+! scope="row"| Portuguese Albums (AFP)<ref>{{cite web|url=https://www.audiogest.pt/documents/files/Top%20Trimestral_AFP-AUDIOGEST_Sem01-52_2024_v2.pdf|title= Top 200 Álbuns fusão YTD - Semanas 01 a 52 de 2024 – De 29/12/2023 a 26/12/2024|website=Audiogest|page=3|language=pt|access-date=January 31, 2025}}</ref>
+| 45
+|-
+! scope="row"| South Korean Albums (Circle)<ref>{{cite web|url=https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=2024&hitYear=2024&termGbn=year&yearTime=3|title=Circle Album Chart – 2024|website=[[Circle Chart]]|language=ko|access-date=January 10, 2025}}</ref>
+| 3
+|-
+! scope="row"| Swiss Albums (Schweizer Hitparade)<ref>{{cite web|url=https://hitparade.ch/charts/jahreshitparade/2024/alben|title=Schweizer Jahreshitparade 2024|website=hitparade.ch|language=de|access-date=December 30, 2024|archive-date=December 29, 2024|archive-url=https://web.archive.org/web/20241229195649/https://hitparade.ch/charts/jahreshitparade/2024/alben|url-status=live}}</ref>
+| 75
+|-
+! scope="row"| US ''Billboard'' 200<ref>{{cite magazine|url=https://www.billboard.com/charts/year-end/2024/top-billboard-200-albums/|title=''Billboard'' 200 Albums: Year-End 2024|magazine=[[Billboard (magazine)|Billboard]]|access-date=December 14, 2024}}</ref>
+| 139
+|-
+! scope="row"| US World Albums (''Billboard'')<ref>{{cite magazine|url=https://www.billboard.com/charts/year-end/2024/world-albums/|title=World Albums – Year-End 2024|magazine=[[Billboard (magazine)|Billboard]]|access-date=December 14, 2024}}</ref>
+| 2
+|}
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+|+ 2025 year-end chart performance for ''Ate''
+! scope="col"| Chart (2025)
+! scope="col"| Position
+|-
+! scope="row"| US World Albums (''Billboard'')<ref>{{cite magazine|url=https://www.billboard.com/charts/year-end/2025/world-albums/|title=World Albums – Year-End 2025|magazine=[[Billboard (magazine)|Billboard]]|access-date=December 11, 2025}}</ref>
+| 11
+|}
+{{col-end}}
+
+==Certifications and sales==
+{{Certification Table Top|caption=Certifications and sales for ''Ate''}}
+{{Certification Table Entry|region=France|artist=Stray Kids|title=Ate|award=Gold|certyear=2024|type=album|access-date=December 3, 2024}}
+{{Certification Table Entry|region=South Korea|type=album|artist=Stray Kids|title=Ate|award=Million|number=3|relyear=2024|certmonth=4|certyear=2026|access-date=April 9, 2026}}
+{{Certification Table Entry|region=United States|type=album|artist=Stray Kids|title=Ate|award=Gold|certyear=2024|relyear=2024|access-date=October 18, 2024}}
+{{Certification Table Summary}}
+{{Certification Table Entry|region=Worldwide ([[International Federation of the Phonographic Industry|IFPI]])|nocert=yes|salesamount=2,900,000|salesref=<ref name=ifpi2024/>}}
+{{Certification Table Bottom|nosales=true|streaming=true}}
+
+== Release history ==
+{| class="wikitable plainrowheaders"
+|+ Release dates and formats for ''Ate''
+! scope="col" | Region
+! scope="col" | Date
+! scope="col" | Format
+! scope="col" | Version
+! scope="col" | Label
+! scope="col" | {{abbr|Ref.|Reference}}
+|-
+! scope="row" | Various
+| rowspan="2" | July 19, 2024
+| {{hlist|[[Compact disc|CD]]|[[Music download|digital download]]|[[Streaming media|streaming]]}}
+| {{hlist|Limited|standard}}
+| rowspan="3" | {{hlist|[[JYP Entertainment|JYP]]|[[Republic Records|Republic]]}}
+| style="text-align:center" | <ref>Citations concerning ''Ate'' release formats:
+* {{cite magazine |last1=Aniftos |first1=Rania |title=Stray Kids Unveil Mini-Album 'ATE': Stream It Now |url=https://www.billboard.com/music/pop/stray-kids-mini-album-ate-stream-1235734610/ |access-date=July 19, 2024 |magazine=[[Billboard (magazine)|Billboard]] |date=July 19, 2024}}
+* {{cite web |title=Stray Kids(스트레이 키즈) "ATE" ALBUM PREVIEW ATE Ver. |url=https://straykids.jype.com/Default/NoticeView?AnSeq=5603 |website=Stray Kids Official Website |access-date=June 30, 2024 |language=ko |date=June 19, 2024}}
+* {{cite web |title=Stray Kids(스트레이 키즈) "ATE" ALBUM PREVIEW Chk Chk Ver. / Boom Ver. |url=https://straykids.jype.com/Default/NoticeView?AnSeq=5604 |website=Stray Kids Official Website |access-date=June 30, 2024 |language=ko |date=June 19, 2024}}
+* {{cite web |title=Stray Kids(스트레이 키즈) "ATE" ALBUM PREVIEW Accordion Ver. |url=https://straykids.jype.com/Default/NoticeView?AnSeq=5605 |website=Stray Kids Official Website |access-date=June 30, 2024 |language=ko |date=June 19, 2024}}
+* {{cite web |title=Stray Kids(스트레이 키즈) "ATE" ALBUM PREVIEW Letter Ver. |url=https://straykids.jype.com/Default/NoticeView?AnSeq=5606 |website=Stray Kids Official Website |access-date=June 30, 2024 |language=ko |date=June 19, 2024}}</ref>
+|-
+! scope="row" | South Korea
+| Nemo
+| Nemo
+| style="text-align:center" | <ref>{{cite web |title=Stray Kids(스트레이 키즈) "ATE" ALBUM PREVIEW Platform Album_NEMO Ver. |url=https://straykids.jype.com/Default/NoticeView?AnSeq=5607 |website=Stray Kids Official Website |access-date=June 30, 2024 |language=ko |date=June 19, 2024}}</ref>
+|-
+! scope="row" | United States
+| July 23, 2024
+| Digital download
+| Exclusive digital
+| style="text-align:center" | <ref>Citations concerning ''Ate'' exclusive digital release formats:
+* {{cite web |title=ATE – EXCLUSIVE DIGITAL VER. (BANG CHAN & FELIX) |url=https://straykidsshop.com/products/ate-exclusive-digital-ver-bang-chan-felix |website=Stray Kids Official Store |access-date=July 23, 2024 |archive-url=https://web.archive.org/web/20240723042251/https://straykidsshop.com/products/ate-exclusive-digital-ver-bang-chan-felix |archive-date=July 23, 2024 |date=July 23, 2024}}
+* {{cite web |title=ATE – EXCLUSIVE DIGITAL VER. (HAN & SEUNGMIN) |url=https://straykidsshop.com/products/ate-exclusive-digital-ver-han-seungmin |website=Stray Kids Official Store |access-date=July 23, 2024 |archive-url=https://web.archive.org/web/20240723042304/https://straykidsshop.com/products/ate-exclusive-digital-ver-han-seungmin |archive-date=July 23, 2024 |date=July 23, 2024}}
+* {{cite web |title=ATE – EXCLUSIVE DIGITAL VER. (LEE KNOW & HYUNJIN) |url=https://straykidsshop.com/products/ate-exclusive-digital-ver-lee-know-hyunjin |website=Stray Kids Official Store |access-date=July 23, 2024 |archive-url=https://web.archive.org/web/20240723042307/https://straykidsshop.com/products/ate-exclusive-digital-ver-lee-know-hyunjin |archive-date=July 23, 2024 |date=July 23, 2024}}
+* {{cite web |title=ATE – EXCLUSIVE DIGITAL VER. (CHANGBIN & I.N) |url=https://straykidsshop.com/products/ate-exclusive-digital-ver-changbin-i-n |website=Stray Kids Official Store |access-date=July 23, 2024 |archive-url=https://web.archive.org/web/20240723044526/https://straykidsshop.com/products/ate-exclusive-digital-ver-changbin-i-n |archive-date=July 23, 2024 |date=July 23, 2024}}</ref>
+|}
+
+== See also ==
+* [[List of Billboard 200 number-one albums of 2024|List of ''Billboard'' 200 number-one albums of 2024]]
+* [[List of Circle Album Chart number ones of 2024]]
+* [[List of number-one albums of 2024 (Belgium)]]
+* [[List of number-one albums of 2024 (Poland)]]
+* [[List of number-one albums of 2024 (Portugal)]]
+* [[List of number-one hits of 2024 (Austria)]]
+* [[List of number-one hits of 2024 (France)]]
+
+== Notes ==
+{{notelist-ua}}
+
+== References ==
+{{reflist}}
+
+{{Stray Kids}}
+
+{{Authority control}}
+
+[[Category:2020s Korean-language albums]]
+[[Category:2024 EPs]]
+[[Category:JYP Entertainment EPs]]
+[[Category:Korean-language EPs]]
+[[Category:Republic Records EPs]]
+[[Category:Stray Kids EPs]]

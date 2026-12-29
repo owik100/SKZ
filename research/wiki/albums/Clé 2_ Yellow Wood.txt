@@ -1,0 +1,184 @@
+{{Infobox album
+| name       = Clé 2: Yellow Wood
+| type       = EP
+| artist     = [[Stray Kids]]
+| cover      = Stray Kids Yellow Wood.jpg
+| alt        =
+| released   = {{Start date|2019|06|19}}
+| recorded   = 2018–19
+| studio     = {{flatlist|
+* The Vibe Studio
+* Prelude Studio
+* JYPE Studios
+}}
+| genre      =
+* [[Hip hop music|Hip-hop]]
+* [[Electronic dance music|EDM]]
+* [[K-pop]]
+| length     = 25:31
+| language   = {{hlist|Korean|English}}
+| label      =
+* [[JYP Entertainment|JYP]]
+* [[Dreamus]]
+| producer   =
+* [[Stray Kids|3Racha]]
+* 1Take
+* Crash Cove
+* collapsedone
+* Doplamingo
+* Grvvity
+* Tak
+* Time
+* [[Matthew Tishler]]
+* Versachoi
+| prev_title = [[Clé 1: Miroh]]
+| prev_year  = 2019
+| next_title = [[Clé: Levanter]]
+| next_year  = 2019
+| misc       = {{Singles
+ | name        = Clé 2: Yellow Wood
+ | type        = single album
+ | single1     = Side Effects
+ | single1date = June 19, 2019
+}}
+}}
+
+'''''Clé 2: Yellow Wood''''' is the first special album and fifth extended play by South Korean boy group [[Stray Kids]]. It was released digitally and physically on June 19, 2019, by [[JYP Entertainment]] and distributed through [[Iriver Inc|Dreamus]]. The album consists of three new songs, including the single "부작용 (Side Effects)", alongside all four "Mixtape" songs, available previously only on the physical CD releases of their previous four EPs. This is the last release to feature former member [[Kim Woojin|Woojin]], who departed the band months after its release.
+
+== Track listing ==
+{{Track listing
+| extra_column = Arrangement
+
+| title1 = Road Not Taken
+| note1 = 밟힌 적 없는 길{{efn|''Balbhin jeok omneun gil'' {{abbreviation|lit.|literally}} "A road that has never been trampled on"}}
+| lyrics1 = {{hlist|3Racha{{efn|Normally in track's credit, 3Racha is separated as Bang Chan (3Racha), Changbin (3Racha), and Han (3Racha).}}}}
+| music1 = {{hlist|[[Matthew Tishler]]|Andrew Underberg|Crash Cove}}
+| extra1 = {{hlist|Matthew Tishler|Crash Cove}}
+| length1 = 1:36
+
+| title2 = Side Effects 
+| note2 = 부작용{{efn|Pronounce ''Bujagyong''}}
+| lyrics2 = {{hlist|3Racha}}
+| music2 = {{hlist|3Racha|Tak|1Take}}
+| extra2 = {{hlist|Tak|1Take}}
+| length2 = 3:14
+
+| title3 = TMT
+| note3 = 별생각{{efn|''Byeolsaenggak'' {{abbreviation|lit.|literally}} "Particular thought" or "Many thoughts"}}
+| lyrics3 = {{hlist|3Racha}}
+| music3 = {{hlist|3Racha|Time|Grvvity}}
+| extra3 = {{hlist|Time|Grvvity}}
+| length3 = 3:27
+
+| title4 = Mixtape #1
+| lyrics4 = {{hlist|Stray Kids}}
+| music4 = {{hlist|3Racha}}
+| extra4 = collapsedone
+| length4 = 4:13
+
+| title5 = Mixtape #2
+| lyrics5 = {{hlist|Stray Kids}}
+| music5 = {{hlist|Stray Kids}}
+| extra5 = Bang Chan (3Racha)
+| length5 = 4:52
+
+| title6 = Mixtape #3
+| lyrics6 = {{hlist|Stray Kids}}
+| music6 = {{hlist|Stray Kids}}
+| extra6 = {{hlist|Bang Chan (3Racha)|Doplamingo}}
+| length6 = 4:18
+
+| title7 = Mixtape #4
+| lyrics7 = {{hlist|Stray Kids}}
+| music7 = {{hlist|Stray Kids}}
+| extra7 = {{hlist|Bang Chan (3Racha)|Versachoi}}
+| length7 = 3:51
+
+| total_length = 25:31
+}}
+
+==Charts==
+{{col-begin}}
+{{col-2}}
+===Weekly charts===
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+! scope="col"| Chart (2019)
+! scope="col"| Peak<br>position
+|-
+! scope="row"| French Download Albums ([[Syndicat National de l'Édition Phonographique|SNEP]])<ref>{{cite web|url=http://www.snepmusique.com/tops-semaine/top-albums-telecharges/?ye=2019&we=25|title=Le Top de la semaine : Top Albums Téléchargés (Week 25, 2019)|publisher=[[Syndicat National de l'Édition Phonographique]]|language=fr|accessdate=June 21, 2019}}{{Dead link|date=July 2020 |bot=InternetArchiveBot |fix-attempted=yes }}</ref>
+| 69
+|-
+{{album chart|Oricon|17|date=2019-07-01|rowheader=true|accessdate=June 26, 2019}}
+|-
+! scope="row"| Japanese Combined Albums ([[Oricon]])<ref>{{cite web |title=Stray Kidsの合算アルバム売上 |url=https://www.oricon.co.jp/prof/715375/rank/coa/ |publisher=[[Oricon]] |access-date=August 12, 2023 |language=ja}}</ref>
+| 23
+|-
+! scope="row"| Japanese Download Albums ([[Billboard (magazine)|''Billboard'']])<ref>{{cite web|url=http://www.billboard-japan.com/charts/detail?a=dlalbums&year=2019&month=07&day=1|title=Download Albums [ 2019/07/01 付け ]|website=Billboard Japan|language=ja|accessdate=November 4, 2020}}</ref>
+|86
+|-
+{{album chart|Poland|12|id=1219|rowheader=true|accessdate=July 11, 2019}}
+|-
+! scope="row"| South Korean Albums ([[Gaon Album Chart|Gaon]])<ref>{{cite web|url=http://gaonchart.co.kr/main/section/chart/album.gaon?nationGbn=T&serviceGbn=&targetTime=25&hitYear=2019&termGbn=week|title=Gaon Album Chart – Week 25, 2019|website=[[Gaon Music Chart|Gaon Chart]]|language=ko|accessdate=June 27, 2019}}</ref>
+| 2
+|-
+{{album chart|Spain|93|artist=Stray Kids|album=Clé 2: Yellow Wood|rowheader=true|access-date=July 16, 2023}}
+|-
+! scope="row"| [[UK Independent Singles and Album Breakers Charts|UK Independent Album Breakers]] ([[Official Charts Company|OCC]])<ref>{{cite web |title=Official Independent Album Breakers Chart Top 20 |url=https://www.officialcharts.com/charts/independent-albums-breakers-chart/20190808/255 |publisher=[[Official Charts Company]] |access-date=August 12, 2023}}</ref>
+| 17
+|-
+{{album chart|BillboardHeatseekers|17|artist=Stray Kids|rowheader=true|access-date=July 16, 2023}}
+|-
+{{album chart|BillboardIndependent|50|artist=Stray Kids|rowheader=true|access-date=July 16, 2023}}
+|-
+{{album chart|BillboardWorld|9|artist=Stray Kids|rowheader=true|access-date=July 16, 2023}}
+|}
+{{col-2}}
+
+===Year-end charts===
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+|-
+! scope="col" | Chart (2019)
+! scope="col" | Position
+|-
+! scope="row"| South Korean Albums (Gaon)<ref>{{cite web|url=http://gaonchart.co.kr/main/section/chart/album.gaon?nationGbn=T&serviceGbn=&termGbn=year&hitYear=2019|title=2019년 Album Chart|website=Gaon|access-date=December 21, 2020|url-status=live|archive-url=https://web.archive.org/web/20200808094159/http://www.gaonchart.co.kr:80/main/section/chart/album.gaon?nationGbn=T&serviceGbn=&termGbn=year&hitYear=2019 |archive-date=2020-08-08 }}</ref>
+| 38
+|}
+{{col-end}}
+
+==Certifications==
+{{Certification Table Top|caption=Certifications for ''Clé 2: Yellow Wood''}}
+{{Certification Table Entry|region=South Korea|type=album|title=Clé 2: Yellow Wood|artist=Stray Kids|award=Platinum|relyear=2019|certyear=2022|accessdate=July 7, 2022}}
+{{Certification Table Bottom|nosales=true}}
+
+==Accolades==
+{| class="sortable wikitable" style="text-align:center"
+|+Year-end lists
+!Critic/Publication
+!List
+!Song
+!Rank
+!class="unsortable"|Ref.
+|-
+| ''[[Dazed (magazine)|Dazed]]''
+| The 20 best K-pop songs of 2019
+| "Side Effects"
+| 1
+| <ref>{{cite web |last=Glasby|first=Taylor|title=The 20 best K-pop songs of 2019 |url=https://www.dazeddigital.com/music/article/47023/1/the-20-best-k-pop-songs-of-2019 |work=[[Dazed (magazine)|Dazed]] |accessdate=December 6, 2019 |date=December 6, 2019}}</ref>
+|-
+|}
+
+== Notes ==
+<references group="lower-alpha" />
+
+== References ==
+{{reflist}}
+
+{{Stray Kids}}
+{{Authority control}}
+
+[[Category:2019 EPs]]
+[[Category:JYP Entertainment EPs]]
+[[Category:IRiver EPs]]
+[[Category:Korean-language EPs]]
+[[Category:Sequel albums]]
+[[Category:Stray Kids EPs]]

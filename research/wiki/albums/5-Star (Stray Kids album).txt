@@ -1,0 +1,589 @@
+{{Use mdy dates|date=April 2024}}
+{{Infobox album
+| name        = 5-Star
+| type        = studio
+| artist      = [[Stray Kids]]
+| cover       = Stray Kids - 5-Star.png
+| alt         = 
+| caption     = Digital cover
+| released    = June 2, 2023
+| recorded    = 
+| studio      = 
+* [[JYP Entertainment|JYPE]] (Seoul)
+* Channie's "Room" (Seoul)
+* [[Feel Ghood Music|Feel Ghood]] (Seoul)
+| genre       = 
+* [[Hip-hop]]
+* [[Pop music|pop]]
+* [[electronica]]
+| length      = 36:35
+| language    = {{hlist|Korean|English}}
+| label       = 
+* [[JYP Entertainment|JYP]]
+* [[Republic Records|Republic]]
+| producer    = 
+* [[3Racha]]
+* Versachoi
+* Chae Gang-hae
+* Restart
+* Zack Djurich
+* Millionboy
+* Trippy
+* Nickko Young
+* Kyle Reynolds
+* [[Chris LaRocca]]
+* Jun2
+| prev_title  = [[The Sound (Stray Kids album)|The Sound]]
+| prev_year   = 2023
+| next_title  = [[Social Path / Super Bowl (Japanese Ver.)]]
+| next_year   = 2023
+| misc        = {{Singles
+| name        = 5-Star
+| type        = studio
+| single1     = [[S-Class (song)|S-Class]]
+| single1date = June 2, 2023
+}}
+}}
+
+'''''5-Star''''' (stylized as '''''★★★★★''''') is the third Korean-language studio album (fourth overall) by South Korean boy band [[Stray Kids]]. It was released on June 2, 2023, through [[JYP Entertainment]] and [[Republic Records]], following their seventh EP ''[[Maxident]]'' (2022). A combination of [[hip-hop]], [[Pop music|pop]], and [[electronica]] elements, ''5-Star'' lyrically addresses themes of uniqueness, confidence, and aspirations.
+
+On the album, [[3Racha]] worked with songwriters and producers Versachoi, Chae Gang-hae, Restart, Zack Djurich, Millionboy, Trippy, Nickko Young, Kyle Reynolds, [[Chris LaRocca]], and Jun2, as well as member Felix. It comprises twelve tracks, including the lead single "[[S-Class (song)|S-Class]]", the Korean version of "[[The Sound (Stray Kids song)|The Sound]]", originally from the group's [[The Sound (Stray Kids album)|Japanese album of the same name]] and "[[Mixtape: Time Out]]" from the Mixtape Project, and features a [[guest appearance]] from [[Tiger JK]] on the track "Topline".
+
+''5-Star'' generally received generally positive reviews from music critics. Commercially, the album peaked at number one in South Korea, Austria, Belgium, France, Greece, Hungary, Poland, Portugal, and the United States. It was certified quintuple million by [[Korea Music Content Association]] (KMCA), and gold in France, Poland, and the United States, and became the second global best-selling album in 2023, according to the [[International Federation of the Phonographic Industry]] (IFPI). The album won Top K-Pop Album at the [[2023 Billboard Music Awards|2023 ''Billboard'' Music Awards]], Artist of the Year – Album from [[13th Circle Chart Music Awards]], and Best Album (Bonsang) at the [[38th Golden Disc Awards]].
+
+==Background==
+Stray Kids' follow-up Korean-language album to ''[[Maxident]]'' was first mentioned in an interview with the news outlet ''The Fact'' in October 2022, after the group won the Artist of the Year (Bonsang) and Fan N Star Four Star Award at [[The Fact Music Awards]] in 2022. Member Seungmin stated that they would return with an "amazing" album the following year, possibly including new sub-unit combinations and exploring new [[music genre]]s.<ref>{{cite news|title=[TMA 인터뷰] 스트레이 키즈 "꾸준한 성장 비결? 끈끈한 팀워크와 스테이"|trans-title=[TMA Interview] Stray Kids "The Secret to Steady Growth? Sticky Teamwork and STAY"|url=http://news.tf.co.kr/read/entertain/1971093.htm|work=The Fact|language=ko|last=Park|first=Ji-yoon|date=October 13, 2022|access-date=October 13, 2022}}</ref> On New Year's Day in 2023, the group uploaded the video "Step Out 2023" to their social media, outlining their accomplishments in 2022 and plans for the new year, including two album releases.<ref>{{cite news|title='커리어 하이' 찍은 스트레이 키즈. 2023년도 상상 이상의 활약 예고|trans-title=Stray Kids Took 'Career High', 2023 Notice of Activity Beyond Imagination|url=https://tenasia.hankyung.com/music/article/2023010251834|work=TenAsia|language=ko|last=Woo|first=Bin|date=January 2, 2023|access-date=January 2, 2023}}</ref>
+
+In early March 2023, ''[[Hankook Ilbo]]'' first reported that Stray Kids had already finished filming a music video for the new album's lead single and that it was scheduled for release in April.<ref>{{cite news|title=[단독] 스트레이 키즈, 4월 컴백 확정..."뮤비 촬영 완료"|trans-title=[Exclusive] Stray Kids, April Comeback Confirm..."Music Video Filming Completed"|url=https://www.hankookilbo.com/News/Read/A2023030610010003360|work=[[Hankook Ilbo]]|language=ko|last=Hong|first=Hye-min|date=March 6, 2023|access-date=March 6, 2023}}</ref> On the same day, [[JYP Entertainment]] subsequently confirmed the music video filming, although not the release date.<ref>{{cite news|title=스트레이키즈, 신곡 MV 촬영 완료 "컴백 시기 미정"(공식)|trans-title=Stray Kids, New Song MV Filming Completed "Comeback Period Undecided" (Official)|url=https://www.joynews24.com/view/1572727|work=Joynews24|language=ko|last=Jeong|first=Jee-won|date=March 6, 2023|access-date=March 6, 2023}}</ref> [[Financial analyst]]s and researchers also estimated that the group's new album would come in the second quarter of 2023.<ref>{{cite news|title=JYP엔터, 탄탄한 아티스트 라인업으로 성장 지속...목표가↑ [삼성증권]|trans-title=JYP Entertainment Continues to Grow with a Solid Artist Lineup... Target Price↑ [Samsung Securities]|url=https://www.ajunews.com/view/20230327082523792|work=[[Aju Business Daily]]|language=ko|last=Jang|first=Soo-young|date=March 27, 2023|access-date=March 27, 2023}}</ref><ref>{{cite news|title=[특징주] JYP엔터, 52주 신고가 경신..."기획사 본업 역량 측면에서 가장 우월"|trans-title=[Featured Stock] JYP Entertainment, 52-Week Report Price Renewal... "The Most Superior in Terms of the Company's Main Business Capabilities"|url=https://magazine.hankyung.com/business/article/202304172237b|work=[[The Korea Economic Daily|Magazine Hankyung]]|language=ko|last=Jeong|first=Chae-hee|date=April 17, 2023|access-date=April 17, 2023}}</ref><ref>{{cite news|title="JYP Ent, 기존라인업도 신규라인업도 균형잡힌 사업자" - NH투자|trans-title="JYP Ent, a Company with a Balanced Lineup of Existing and New Lineups" - NHQV|url=http://www.biztribune.co.kr/news/articleView.html?idxno=280097|work=Biztribune|language=ko|last=Jang|first=Chae-rin|date=April 20, 2023|access-date=April 20, 2023}}</ref> In late April, after the group concluded their [[Maniac World Tour]], ''SpoTV News'' reported that the group would release a new album in early June.<ref>{{cite news|title=[단독]스트레이 키즈, 6월 초 컴백...역대급 성적 기대|trans-title=[Exclusive] Stray Kids, Comeback in Early June... Unprecedented Performance Expectations|url=https://www.spotvnews.co.kr/news/articleView.html?idxno=601878|work=SpoTV News|language=ko|last=Gong|first=Mi-na|date=April 24, 2023|access-date=April 24, 2023}}</ref> JYP Entertainment confirmed the news.<ref>{{cite news|title='스트레이 키즈 측 "컴백 준비 중...정확한 날짜 추후 공개" [공식입장]|trans-title=Stray Kids Side "Preparing for a Comeback... Exact Date to be Announced Later" [Official Position]|url=https://www.xportsnews.com/article/1716098|work=Xportsnews|language=ko|last=Lee|first=Seul|date=April 24, 2023|access-date=April 24, 2023}}</ref> Titled ''5-Star'', the album was formally announced via a trailer on April 28, set to be released on June 2.<ref>{{cite news|title=스트레이 키즈, 6월 2일 컴백...정규 '★★★★★ (5-STAR)' 발매|trans-title=Stray Kids, June 2 Comeback... Full-Length '★★★★★ (5-STAR)' Release|url=https://www.munhwa.com/news/view.html?no=2023042801039912069002|work=[[Munhwa Ilbo]]|language=ko|last=Ahn|first=Jin-yong|date=April 28, 2023|access-date=April 28, 2023}}</ref> The title refers to the lead single "[[S-Class (song)|S-Class]]", playing around two words "special" and "star".<ref name="bbinterview">{{cite magazine|title=Stray Kids Break Down Their Billboard 200 No. 1 Album '5-STAR' Track-by-Track: Exclusive|url=https://www.billboard.com/lists/stray-kids-5-star-album-interview-track-by-track-exclusive/|magazine=[[Billboard (magazine)|Billboard]]|last=Benjamin|first=Jeff|date=June 14, 2023|access-date=June 14, 2023}}</ref>
+
+==Music and lyrics==
+[[File:181202 드렁큰타이거 AK플라자 분당점 팬싸인회 2.jpg|thumb|upright=1|[[Tiger JK]] (''pictured'') features on the fifth track "Topline".]]
+
+''5-Star'' is 36 minutes and 35 seconds long, consisting of twelve tracks in the genres of [[hip-hop]], [[Pop music|pop]], and [[electronica]].<ref>{{cite news|title=스스로 한정판이 되다...스트레이 키즈, 어김없이 기발한 '특' class 컴백[들어보고서]|trans-title=Become a Limited Edition... Stray Kids, Unmistakably Ingenious 'S-Class' Comeback [Listen to It]|url=https://www.newsen.com/news_view.php?uid=202306020751490410|work=Newsen|language=ko|last1=Hwang|first1=Hye-jin|date=June 2, 2023|access-date=June 3, 2023}}</ref><ref>{{cite magazine|title=Friday Music Guide: New Music From The Weeknd, Madonna & Playboi Carti, Foo Fighters and More|url=https://www.billboard.com/music/pop/friday-music-guide-the-weeknd-madonna-playboi-carti-foo-fighters-1235344799/|magazine=[[Billboard (magazine)|Billboard]]|last1=Lipshutz|first1=Jason|date=June 2, 2023|access-date=June 3, 2023}}</ref> [[3Racha]]—an in-house production team of Stray Kids members Bang Chan, Changbin, and Han—wrote and produced all songs on the album. Other contributors include Versachoi, Chae Gang-hae, Restart, Zack Djurich, Millionboy, Trippy, Nickko Young, Kyle Reynolds, Chris LaRocca, and Jun2, as well as member Felix who participated in two tracks, "[[Super Bowl (song)|Super Bowl]]" and "FNF". Korean-American rapper [[Tiger JK]] features on and co-wrote the fifth track "Topline".<ref>{{cite news|title=스트레이 키즈, 신곡명은 '특'..6월 2일 8개월만 컴백(공식)|trans-title=Stray Kids, New Title Track 'S-Class'.. Comeback After 8 Months on June 2 (Official)|url=http://www.heraldpop.com/view.php?ud=202305010843037253736_1|work=[[Herald Pop]]|language=ko|last1=Park|first1=Seo-hyun|date=May 1, 2023|access-date=May 1, 2023}}</ref> A "strange yet special" release, the album centered on the theme of the group's uniqueness, confidence, aspirations, and achieving their goal, based on their discourse of growth and identity.<ref name="ize">{{cite magazine|title=미완성은 우리의 힘, 스트레이 키즈 '파이브 스타'|trans-title=Incompleteness Is Our Strength, Stray Kids '5-Star'|url=https://www.ize.co.kr/news/articleView.html?idxno=56979|magazine=Ize|language=ko|last1=Kim|first1=Sung-dae|date=June 6, 2023|access-date=June 7, 2023}}</ref><ref name="bbinterview" />
+
+===Songs===
+
+The opening track, "Hall of Fame", is a fusion of [[Contemporary R&B|R&B]] and [[trap metal]],<ref name="genius">{{cite news|title=[REVIEW] Stray Kids Take a Risk to Prove their S-Class Status|url=https://genius.com/discussions/469444-Review-stray-kids-take-a-risk-to-prove-their-s-class-status|work=[[Genius (company)|Genius]]|date=June 7, 2023|access-date=June 7, 2023}}</ref> expressing Stray Kids' ambition to make their own history and engrave their names on the [[hall of fame]].<ref name="bbinterview" /> It includes lyrical references to American inventor and businessman [[Thomas Edison]] and astronaut [[Neil Armstrong]], English playwright and poet [[William Shakespeare]] and [[Theoretical physics|theoretical physicist]] [[Stephen Hawking]], Italian astronomer and physicist [[Galileo Galilei]], and South Korean professional ''[[League of Legends]]'' player [[Faker (gamer)|Faker]].<ref>{{cite news|title=Faker gets a special mention in Hall of Fame by Stray Kids {{!}} ONE Esports|url=https://www.oneesports.gg/culture/faker-hall-of-fame-by-stray-kids-k-pop/|work=One Esports|last1=Tuting|first1=Kristine|date=June 14, 2023|access-date=June 14, 2023}}</ref> "S-Class" is a hip-hop track with elements of [[boom bap]], [[Old-school hip-hop|old school]], and pop,<ref>{{cite news|title=[D-eye] "음악을 갖고 논다는 것"...SKZ가 구축한 특★한 K팝|trans-title=[D-eye] "Playing with Music"... Special K-Pop Built by SKZ|url=https://www.dispatch.co.kr/2252149|work=Dispatch|language=ko|last1=Park|first1=Hye-jin|date=June 3, 2023|access-date=June 3, 2023}}</ref> expressing Stray Kids' confidence and "emphasiz[ing] their specialness",<ref>{{cite news|title="별난 놈" 스트레이 키즈, 'K팝 최고' 선주문 513만 장 증명할 '특' (쥬크박스)[종합]|trans-title="Special Guy" Stray Kids, 'S-Class' to Prove 5.13 Million Pre-Orders for 'K-Pop Best' (Jukebox) [Comprehensive]|url=https://www.xportsnews.com/article/1730997|work=Xportsnews|language=ko|last1=Lee|first1=Seul|date=June 2, 2023|access-date=June 2, 2023}}</ref> and containing a message of being "the most eccentric among the unusual kids, and the brightest among the special kids".<ref>{{cite news|title=[일문일답]'선주문 513만장' 스키즈 "'특', 스테이 기 살려줄 노래"|trans-title=[Q&A] 'Pre-Order 5.13 Million Copies' SKZ "'S-Class', a Song That Will Save Your Stay"|url=https://www.nocutnews.co.kr/news/5953797|work=[[No Cut News]]|language=ja|last1=Kim|first1=Soo-jung|date=June 2, 2023|access-date=June 2, 2023}}</ref> "Item", a [[video game]]-themed hip-hop track,<ref name="genius" /> displays their confidence of synergy and ability on [their] own without any special items.<ref name="bbinterview" />
+
+Originally titled "God's Menu" and intended to be the lead single from their first studio album ''[[Go Live (album)|Go Live]]'' (2020), the fully English-language track "Super Bowl", showing homage to [[Super Bowl|the American football championship game of the same name]], compares Stray Kids' music as cooking and a food dish,<ref name="bbinterview" /> driven by [[techno]] sound,<ref name="genius" /> and including whispering in a manner similar to [[ASMR]].<ref name="honeypop">{{cite news|title=Stray Kids Are On A Tier Of Their Own With 5-STAR|url=https://thehoneypop.com/2023/06/04/stray-kids-are-on-a-tier-of-their-own-with-5-star/|work=The Honey Pop|author1=Juu|date=June 4, 2023|access-date=June 5, 2023}}</ref> "Topline" is a minimalistic boom bap, old-school and [[East Coast hip-hop|East-Coast]] hip-hop track,<ref name="genius" /> comparing their ambition to drawing a line on the top,<ref name="bbinterview" /> while "DLC", short for "Dance Like Crazy", is a  [[moombahton]], [[deep house]], and [[tropical house]] song with [[Eurodance]] influences, driven by piano, flute-like synth, and brass.<ref name="genius" /><ref name="nme" /> The song expresses a feeling of leaving any worries behind and dancing like crazy.<ref>{{cite news|title=스트레이 키즈, 정규 3집 수록곡 'DLC' 티저 영상 공개|trans-title=Stray Kids, 3rd Studio Album Side Track 'DLC' Teaser Video Released|url=http://www.celuvmedia.com/article.php?aid=1683508405452089007|work=Celuv Media|language=ko|last1=Jung|first1=Won-hee|date=May 8, 2023|access-date=May 8, 2023}}</ref><ref name="bbinterview" /> "Get Lit", a mix of moombahton and [[Bounce music|bounce]] [[Electronic dance music|EDM]],<ref name="genius" /> depicts an "escape from cramped daily life and dying today",<ref name="melon">{{cite web|title=★★★★★ (5-STAR) - Stray Kids (스트레이 키즈)|url=https://www.melon.com/album/detail.htm?albumId=11254160|website=[[Melon (online music service)|Melon]]|language=ko|access-date=June 5, 2023}}</ref> while "Collision" is a [[jazz]]y R&B track featuring [[saxophone]] sample,<ref name="nme" /><ref name="genius" /> conveying the theme of relationship conflict as the collision of two planets.<ref name="bbinterview" />
+
+A tribute to the [[2019–20 Australian bushfire season|bushfire season from 2019 to 2020 in Australia]], "FNF", shortened for "[[flora]] and [[fauna]]",<ref name="honeypop" /> expresses a feeling of regret and longing felt by seeing animals and plants lose their lives due to the wildfire with EDM sound.<ref name="nme" /><ref>{{cite news|title=스트레이 키즈, 수록곡 'FNF' 티저 영상 공개|trans-title=Stray Kids, Side Track 'FNF' Teaser Video Released|url=https://sports.donga.com/article/all/20230512/119257770/1|work=[[Sports Donga]]|language=ko|last1=Jeon|first1=Hyo-jin|date=May 12, 2023|access-date=May 12, 2023}}</ref> The piano-and-guitar [[Sentimental ballad|ballad]], "Youtiful", a [[portmanteau]] of "you" and "beautiful", talks about [[self-esteem]],<ref name="bbinterview" /> intending to show "warm and comfortable support and consolation" of how everyone is beautiful and amazing as they are.<ref>{{cite news|title=스트레이 키즈, 응원의 편지 '유티풀'...방찬 작사·작곡 참여|trans-title=Stray Kids, A letter of Encouragement 'Youtiful'... Bang Chan Writing · Composition Participation|url=https://www.xportsnews.com/article/1726594|work=Xportsnews|language=ko|last1=Lee|first1=Seul|date=May 22, 2023|access-date=May 22, 2023}}</ref><ref name="genius" /> "[[The Sound (Stray Kids song)|The Sound]]" is an [[electronic rock]] track,<ref>{{cite news|title=Let's Celebrate 'THE SOUND' Of Stray Kids|url=https://thehoneypop.com/2023/02/24/lets-celebrate-the-sound-of-stray-kids/|work=The Honey Pop|author1=Juu|date=February 24, 2023|access-date=June 5, 2023}}</ref> depicting the group's confidence and attitude toward their music.<ref>{{cite news|title=Stray Kids、日本1stアルバム「THE SOUND」がついに発売！リリース記念オンラインパーティが21時より開催|trans-title=Stray Kids to Release Their 1st Japanese Album "THE SOUND"! Release Commemoration Online Party Will Be Held at 21:00|url=https://news.kstyle.com/article.ksn?articleNo=2212275|work=Kstyle|language=ja|date=February 22, 2023|access-date=June 5, 2023}}</ref> The album closes with "[[Mixtape: Time Out]]", a [[punk rock|punk]]—[[pop rock]] track, reminiscing about Stray Kids' trip to [[Gangwon Province, South Korea|Gangwon-do]] before beginning the promotion of their EP ''[[Oddinary]]''.<ref>{{cite news|title=스트레이키즈, 1일 신곡 'Time Out' 깜짝 공개...팬 향한 선물|trans-title=Stray Kids, Surprise-Release New Song 'Time Out' on the 1st... Gift for Fans|url=https://www.joynews24.com/view/1505875|work=Joynews24|language=ko|last1=Lee|first1=Mi-young|date=August 1, 2022|access-date=June 5, 2023}}</ref>
+
+==Release and promotion==
+On April 28, 2023, Stray Kids uploaded a three-minute trailer to announce ''5-Star''.<ref>{{cite news|title=Stray Kids to release full-length album '5-STAR' early June|url=https://www.koreajoongangdaily.com/entertainment/stray-kids-to-release-fulllength-album-5star-early-june/10814012|work=[[Korea JoongAng Daily]]|last1=Cho|first1=Yong-jun|date=April 28, 2023|access-date=April 28, 2023}}</ref> Based on Korean game ''I Am Ground'', the trailer sees the members each introducing themselves with their chosen nickname in individual shots before uniting in the same scene.<ref>{{cite news|title=스트레이 키즈, 6월 2일 컴백 확정...2년만 정규앨범 발매 [공식]|trans-title=Stray Kids, June 2 Comeback Confirmed... Full-Length Album Release After 2 Years [Official]|url=https://www.newsen.com/news_view.php?uid=202304280704082410|work=Newsen|language=ko|last1=Lee|first1=Min-ji|date=April 28, 2023|access-date=April 28, 2023}}</ref><ref>{{cite news|title=Stray Kids announce June comeback with '5-Star' album in trippy trailer|url=https://www.nme.com/news/music/stray-kids-comeback-5-star-album-music-video-release-date-trailer-3436842|work=[[NME]]|last1=Yeo|first1=Gladys|date=April 28, 2023|access-date=April 28, 2023}}</ref> Pre-orders of album opened on the same day as the trailer's release, being made available in five versions with 12 different covers: limited, standard A, B and C, and eight [[digipack]]s.<ref name="version" /> The album's [[Solar System]]-styled track listing, [[constellation]]-styled scheduler, and digital cover artwork were posted to social media on April 30. The track listing confirmed "S-Class" as the [[lead single]], and included the Korean version of "The Sound", originally from their [[The Sound (Stray Kids album)|Japanese album of the same name]] and the 2022 single "Mixtape: Time Out" from the Mixtape Project as part of the album.<ref>{{cite news|title=[공식] 6월 2일 컴백...스트레이 키즈, 타이틀곡 '특'|trans-title=[Official] June 2 Comeback... Stray Kids, Title Track 'S-Class'|url=https://sports.khan.co.kr/entertainment/sk_index.html?art_id=202305011056003|work=[[Sports Kyunghyang]]|language=ko|last1=Kim|first1=Ha-young|date=May 1, 2023|access-date=May 1, 2023}}</ref>
+
+Prior to the release, the group teased snippets of five tracks of ''5-Star'' via the series "Unveil: Track": "DLC",<ref>{{cite news|title=스트레이 키즈 정규 3집 수록곡 'DLC' 티저 영상 공개... '흥 돋우는 에너지리드미컬 사운드'|trans-title=Stray Kids, 3rd Studio Album Side Track 'DLC' Teaser Video Released... 'Exciting Energy + Rhythmic Sound'|url=https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202305080028|work=[[Korea Economic Daily|Hankyung]]|language=ko|last1=Yoo|first1=Byung-chul|date=May 8, 2023|access-date=May 8, 2023}}</ref> "FNF",<ref>{{cite news|title=스트레이 키즈, 신보 수록곡 'FNF' 티저 공개...애틋 감정 담았다|trans-title=Stray Kids, New Side Track 'FNF' Teaser Release... I Put in My Heartfelt Feelings|url=https://www.news1.kr/articles/5044368|work=News1|language=ko|last1=Ahn|first1=Tae-hyun|date=May 12, 2023|access-date=May 12, 2023}}</ref> "Get Lit",<ref>{{cite news|title=스트레이 키즈, 정규 3집 수록 신곡 '죽어보자' 티저 공개...호쾌 박력 매력|trans-title=Stray Kids Released Teaser for New Side Track 'Get Lit' from 3rd Studio Album... Bold Force Charm|url=https://www.newsen.com/news_view.php?uid=202305150801230410|work=Newsen|language=ko|last1=Hwang|first1=Hye-jin|date=May 15, 2023|access-date=May 15, 2023}}</ref> "Topline",<ref>{{cite news|title=스트레이 키즈·타이거JK의 특급 만남...'TOPLINE'|trans-title=Stray Kids · Tiger JK's Special Meeting... 'TOPLINE'|url=http://www.sportsworldi.com/newsView/20230519508051|work=Sports World|language=ko|last1=Jeong|first1=Ga-young|date=May 19, 2023|access-date=May 19, 2023}}</ref> and "Youtiful",<ref>{{cite news|title=스트레이 키즈, 응원과 위로 담은 '유티풀' 티저 공개|trans-title=Stray Kids Unveils Teaser for 'Youtiful' Containing Support and Consolation|url=http://www.slist.kr/news/articleView.html?idxno=452028|work=Single List|language=ko|last1=Kang|first1=Bo-ra|date=May 22, 2023|access-date=May 22, 2023}}</ref> as well as the other tracks via the [[live action]]-and-[[comics]]-fusion [[Mashup (music)|mashup]] video.<ref>{{cite news|title='컴백' 스트레이 키즈, 전곡 매시업 하이라이트 영상 공개..보는 맛 극대화|url=http://osen.mt.co.kr/article/G1112112269|work=Osen|language=ko|last1=Seon|first1=Min-kyung|date=May 26, 2023|access-date=May 26, 2023}}</ref> 
+The album's teaser photos were revealed in four sets. The first depicts <!--the group's "determination to express their unique personality and taste to their heart", showing -->the members wearing colorful outfits and posing in front of 1980s-styled backgrounds combining [[Korean art|Korean traditional art]]<!--(such as [[Siberian tiger|tiger]] dolls, [[nacre]] tables, white [[Korean pottery and porcelain|porcelain]] [[celadon]]s, and folding fans)--> and everyday life items.<!--(such as [[puffed rice cakes]], supermarket flyers, and convenience store chairs)--><ref>{{cite news|title='컴백' 스트레이 키즈, 특이하고도 별난 정규 3집 티저 최초 공개|trans-title='Comeback' Stray Kids Unveils First Teaser for Their Unique and Quirky 3rd Studio Album|url=http://osen.mt.co.kr/article/G1112100941|work=Osen|language=ko|last1=Seon|first1=Mi-kyung|date=May 10, 2023|access-date=May 10, 2023}}</ref><ref>{{cite news|title=[Today's K-pop] NCT's Lucas quits NCT, WayV|url=http://www.koreaherald.com/view.php?ud=20230510000755|work=[[The Korea Herald]]|last1=You-mee|first1=Hwang|date=May 10, 2023|access-date=May 10, 2023}}</ref> The second, alongside accompanying mood films, shows the melancholy-eyed members, wearing "mix-and-matched" outfits, posting on the street at night illuminated by street light<!-- where the city lights illuminate the darkness in a faint atmosphere-->.<ref>{{cite news|title=스트레이 키즈, 정규 3집 티저 포토 속 스타일리시한 비주얼|trans-title=Stray Kids, Stylish Visuals in the 3rd Studio Album Teaser Photos|url=http://enter.etoday.co.kr/news/view/241762|work=BizEnter|language=ko|last1=Maeng|first1=Seon-mi|date=May 17, 2023|access-date=May 17, 2023}}</ref><ref>{{cite news|title="스트레이 키즈=콘셉트 맛집"...쓰리라차 작업한 타이틀곡 '특'에 박은 인장|trans-title="Stray Kids=Concept Restaurant"...The Seal on the Title Track 'S-Class', Produced by 3Racha|url=https://www.sportsw.kr/news/newsview.php?ncode=1065582815260582|work=Sports W|language=ko|last1=Noh|first1=Yi-seul|date=May 18, 2023|access-date=May 18, 2023}}</ref> The third expresses the members, wearing the same outfits as the trailer, posting with various music instruments and loudspeakers,<ref>{{cite news|title=스트레이 키즈 콘셉트 포토...비주얼도 '특'|trans-title=Stray Kids Concept Photo... The Visual Is also 'S-Class'|url=https://www.mk.co.kr/star/musics/view/2023/05/396005/|work=스타투데이|language=ko|last1=Park|first1=Se-yeon|date=May 24, 2023|access-date=May 24, 2023}}</ref> while the fourth shows the members in black clothes with the [[vintage cars]] background, adding [[History of Asian art#East Asian art|oriental]]-styled "[[kitsch]]" illustrations of [[Pine|pine trees]], clouds, tigers, and [[Crane (bird)|crane]]s.<ref>{{cite news|title=스트레이 키즈, 티저 오픈..."(특)별한 포즈, ★★★★★"|trans-title=Stray Kids, Teaser Open... "Special Pose, ★★★★★"|url=https://www.dispatch.co.kr/2250917|work=Dispatch|language=ko|last1=Gu|first1=Min-ji|date=May 24, 2023|access-date=May 24, 2023}}</ref>
+
+''5-Star'' was released on June 2, 2023, in conjunction with the music video for "S-Class",<ref>{{cite news|title=[팝's신곡]"빛깔 뻔쩍 빛깔 뻔쩍"..스트레이 키즈, 더 별나게 돌아왔다 '특'|trans-title=[Pop's New Song] "Flashy Flashy".. Stray Kids, Come Back Even More Bizarrely 'S-Class'|url=http://www.heraldpop.com/view.php?ud=202306021057163865911_1|work=[[Herald Pop]]|language=ko|last1=Park|first1=Seo-hyun|date=June 2, 2023|access-date=June 2, 2023}}</ref> preceded by two music video teasers.<ref>{{cite news|title=스트레이키즈, '특' MV 티저 공개...예측 불가 서사|trans-title=Stray Kids, 'S-Class' MV Teaser Released... An Unpredictable Narrative|url=https://mksports.co.kr/view/2023/407869|work=MK Sports|language=ko|last1=Son|first1=Jin-ah|date=May 29, 2023|access-date=May 29, 2023}}</ref><ref>{{cite news|title=스트레이 키즈, 신곡 '특' 두 번째 MV 티저 공개...중독성 강한 사운드|trans-title=Stray Kids Released Second MV Teaser for New Song 'S-Class'... Addictive Sound|url=https://star.mbn.co.kr/view.php?year=2023&no=408853|work=[[Maeil Broadcasting Network]]|language=ko|last1=Lee|first1=Nam-kyung|date=May 30, 2023|access-date=May 30, 2023}}</ref> The documentary series ''Intro "5-Star"'', consisting of three episodes, was released between June 1 and 11.<ref>{{cite news|title=스트레이 키즈 "신보 '★★★★★', 자신감 담긴 앨범"|trans-title=Stray Kids "New Album '★★★★★', an Album Full of Confidence"|url=https://www.asiatoday.co.kr/view.php?key=20230601010000362|work=Asia Today|language=ko|last1=Kim|first1=Young-jin|date=June 1, 2023|access-date=June 1, 2023}}</ref> Starting on the release date, Stray Kids promoted the album and performed the lead single at several [[Music programs of South Korea|music programs]], such as ''[[Music Bank (TV program)|Music Bank]]'',<ref>{{cite news|title=[뮤직뱅크] 빛나는 애들 중 가장 빛나는 스트레이 키즈의 '특'별한 무대 ♪특|trans-title=[Music Bank] Stray Kids' Special Stage Shining the Most Among the Shining Kids ♪ S-Class|url=https://kstar.kbs.co.kr/list_view.html?idx=265411|work=[[Korean Broadcasting System|KBS Star Entertainment]]|language=ko|last1=Shim|first1=Min-kyung|date=June 2, 2023|access-date=June 2, 2023}}</ref><ref>{{cite news|title='뮤직뱅크' 스트레이 키즈, 압도적인 점수로 1위 "겸손하게 활동할 것" [TV캡처]|trans-title='Music Bank' Stray Kids, No. 1 with an Overwhelming Score "I Will Work Humbly" [TV Capture]|url=http://www.stoo.com/article.php?aid=87561867884|work=Sports Today|language=ko|last1=Im|first1=Shi-ryeong|date=June 9, 2023|access-date=June 9, 2023}}</ref> ''[[Show! Music Core]]'',<ref>{{cite news|title=(여자)아이들, '퀸카'로 '음중' 2주 연속 1위...화려한 활동 피날레|trans-title=(G)I-DLE, Won for 2 Weeks in a Row on 'Music Core' with 'Queencard'... Colorful Action Finale|url=https://www.edaily.co.kr/news/read?newsId=01603926635638112&mediaCodeNo=258|work=Edaily|language=ko|last1=Kim|first1=Bo-young|date=June 3, 2023|access-date=June 3, 2023}}</ref><ref>{{cite news|title=[음악중심 가수 라인업] 태용·스트레이키즈·경서·김도아 출격|trans-title=[Music Core Line Up] Taeyong · Stray Kids · Kyoungseo · Kim Do-ah Participation|url=https://www.gukjenews.com/news/articleView.html?idxno=2738554|work=Gukje News|language=ko|last1=Kim|first1=Hyun-jung|date=June 10, 2023|access-date=June 10, 2023}}</ref> ''[[Inkigayo]]'',<ref>{{cite news|title='인기가요' (여자)아이들, 에스파·아이브 제치고 1위...스트레이 키즈 컴백 [종합]|trans-title='Inkigayo' (G)I-DLE Beats Aespa and IVE to Win... Stray Kids Comeback [Comprehensive]|url=https://mydaily.co.kr/new_yk/html/read.php?newsid=202306041658628125|work=Mydaily|language=ko|last1=Oh|first1=Yoon-joo|date=June 4, 2023|access-date=June 4, 2023}}</ref><ref>{{cite news|title='인기가요' (여자)아이들 트리플 크라운 1위, 음방 10관왕|trans-title='Inkigayo' (G)I-DLE Triple Crown, 10 Music Show Wins|url=https://www.joynews24.com/view/1601662|work=Joynews24|language=ko|last1=Jeong|first1=Ji-won|date=June 11, 2023|access-date=June 11, 2023}}</ref> and ''[[M Countdown]]''.<ref>{{cite news|title='엠카' 오늘(8일) 800회 특집...스트레이 키즈·태용·프로미스나인·퀸덤퍼즐|trans-title='M Countdown' Today (8th) 800th Special... Stray Kids · Taeyong · Fromis_9 · Queendom Puzzle|url=http://www.celuvmedia.com/article.php?aid=1686202747454290007|work=Celuv Media|language=ko|last1=Jeong|first1=Won-hee|date=June 8, 2023|access-date=June 8, 2023}}</ref> To commemorate the release, Stray Kids partnered with Soundwave for launching a [[pop-up store]] from June 3 to 18 at [[Seongdong-gu]], Seoul,<ref>{{cite news|title=팬心으로 후끈, 전시회로 만난 스트레이 키즈 [가봤더니]|trans-title=Stray Kids Met at an Exhibition, Warmed Up with Fan Hearts [I Went There]|url=https://www.kukinews.com/newsView/kuk202306050235|work=Kuki News|language=ko|last1=Kim|first1=Ye-seul|date=June 5, 2023|access-date=June 5, 2023}}</ref> as well as launching SKZoo characters' [[Sticker (messaging)|sticker]] set for [[KakaoTalk]] on June 27.<ref>{{cite news|title=스트레이 키즈, 동물캐릭터 SKZOO 카톡 이모티콘 출시|trans-title=Stray Kids Releases Animal Character SKZOO KakaoTalk Emoticon|url=http://www.slist.kr/news/articleView.html?idxno=461650|work=Single List|language=ko|last1=Kim|first1=Mi-kyung|date=June 27, 2023|access-date=June 27, 2023}}</ref> Stray Kids' space-themed third fan meeting ''Pilot: For 5-Star'' supported the album, held at [[KSPO Dome]] from July 1 to 2, which they previously specified as a mysterious "What's Next" on the promotional scheduler,<ref>{{cite news|title='K팝 대세' 스트레이 키즈, 오는 7월 KSPO DOME서 팬미팅 개최|trans-title='K-Pop Trend' Stray Kids to Hold fan meeting at KSPO DOME in July|url=http://www.atstar1.com/news/articleView.html?idxno=6000819|work=AtStar1|language=ko|last1=Seo|first1=Seung-ah|date=May 23, 2023|access-date=May 23, 2023}}</ref> and debuted the performance of "Item".<ref>{{cite news|title="스키즈 존재 이유는 스테이"..스트레이 키즈, 팬미팅 성공적 개최|trans-title="The Reason for SKZ's Existence is STAY".. Stray Kids Successfully Held Fan Meeting|url=https://www.starnewskorea.com/stview.php?no=2023070309020695547|work=StarNews|language=ko|last1=Lee|first1=Seung-hoon|date=July 3, 2023|access-date=July 3, 2023}}</ref> The group headlined the [[Lollapalooza]] music festival in [[Paris]] on July 21, performing songs from ''5-Star'': "S-Class", "Topline", "Item", and "Super Bowl",<ref>{{cite magazine|title=À Lollapalooza, Stray Kids déroule son menu 5 étoiles|trans-title=In Lollapalooza, Stray Kids Unrolls Its 5-Star Menu|url=https://www.parismatch.com/culture/musique/lollapalooza-stray-kids-deroule-son-menu-5-etoiles-227572|magazine=[[Paris Match]]|language=fr|last1=Roger|first1=Séraphine|date=July 22, 2023|access-date=July 23, 2023}}</ref> and embarked on their all-dome [[concert tour]] [[5-Star Dome Tour]] in South Korea and Japan from August to October.<ref>{{cite news|title=스트레이 키즈, 日 4대 돔투어+서울 스페셜 콘서트 개최 [공식]|trans-title=Stray Kids, Hold Japan 4 Dome Tour + Seoul Special Concert [Official]|url=http://www.mydaily.co.kr/new_yk/html/read.php?newsid=202306131134248681|work=Mydaily|language=ko|last1=Kang|first1=Da-yoon|date=June 13, 2023|access-date=June 13, 2023}}</ref>
+
+==Critical reception==
+{{Music ratings
+| rev1      = [[AllMusic]]
+| rev1score = {{rating|4|5}}<ref name="allmusic">{{cite web|title=Stray Kids - 5-Star Album Review|url=https://www.allmusic.com/album/5-star-mw0003980581|publisher=[[AllMusic]]|last1=Young|first1=Neil Z.|access-date=June 23, 2023}}</ref>
+| rev2 = ''[[IZM]]''
+| rev2score = {{rating|3|5}}<ref name="izm">{{cite web|title=★★★★★ (5-Star)|url=http://izm.co.kr/contentRead.asp?idx=32018|website=[[IZM]]|language=ko|last1=Jeong|first1=Da-yeol|date=July 2023|access-date=July 24, 2023|archive-url=https://web.archive.org/web/20230724071103/http://izm.co.kr/contentRead.asp?idx=32018|archive-date=July 24, 2023|url-status=dead}}</ref>
+| rev3 = ''[[NME]]''
+| rev3score = {{Rating|5|5}}<ref name="nme">{{cite web|title=Stray Kids – ''5-Star'' review: cementing their superstar status|url=https://www.nme.com/reviews/album/stray-kids-5-star-review-cementing-their-superstar-status-3451712|website=[[NME]]|last1=Bell|first1=Crystal|date=June 5, 2023|access-date=June 5, 2023}}</ref>
+}}
+
+South Korean [[music critic]] Kim Do-heon praised the album as "a clever piece of work" and "a well-thought-out [[K-pop]] [[Blockbuster (entertainment)|blockbuster]]", because of "the performance shown by the members who claim to be madmen, the spectacular production, and the mature narrative of growth."<ref>{{cite news|title=한계 넘어 새 길로... 더 '특'별해진 스트레이 키즈|trans-title=Beyond the Limits on a New Path... Stray Kids Became More 'S-Class'|url=https://www.kukinews.com/newsView/kuk202306020197|work=Kuki News|language=ko|last1=Kim|first1=Ye-seul|date=June 3, 2023|access-date=June 3, 2023}}</ref> Crystal Bell from ''[[NME]]'' awarded the album five out of five stars, writing that it "will make you feel like you arrived at a party that's already in full-swing. [...] ''5-Star'' is disorienting in that way. But once your senses adapt to the frenzy and your body syncs to the rhythm, you lose yourself in its [[luminescence]]."<ref name="nme" />
+
+Writing for ''[[:ko:아이즈 (잡지)|Ize]]'', Kim Sung-dae revealed that he "does not want to give [''5-Star''] five stars as the title", and questioned, "Isn't it a blessing in some way that incompleteness can be a compliment?" He summarized that "to critics, five stars mean a perfect score, but to Stray Kids, ''5-Star'' just means 'weird and brilliant.'"<ref name="ize" /> Lee Jae-hoon of ''[[Newsis]]'' dubbed the album as a "K-pop adventure".<ref>{{cite news|title="K팝의 블록버스터"...스트레이 키즈, 특이함이 특별함이 되다|trans-title="K-Pop's Blockbuster"... Stray Kids, Singularity Becomes Special|url=https://newsis.com/view/?id=NISX20230610_0002333880|work=[[Newsis]]|language=ko|last1=Lee|first1=Jae-hoon|date=June 11, 2023|access-date=June 11, 2023}}</ref> [[AllMusic]]'s Neil Z. Young described that the album "wild ride[s] through genres and emotions," and "playing out like a hit to the head with a dozen anthems that only briefly allow for a breather."<ref name="allmusic" /> Jeong Da-yeol from ''[[IZM]]'' commented the album "although the instrumental source and composition of each section with irregularities in the genre may take on a crude appearance, it took a familiar ride, arranged addictive repetitions, and hit the listeners' brains safely."<ref name="izm" />
+
+{| class="wikitable plainrowheaders" style="text-align:center"
+|+ Critics' rankings of ''5-Star''
+! scope="col" | Publication
+! scope="col" | Accolade
+! scope="col" | Rank
+! scope="col" class="unsortable" | {{abbr|Ref.|Reference}}
+|-
+! scope="row" | ''[[Billboard (magazine)|Billboard]]''
+| style="text-align:left" | The 25 Best K-Pop Albums of 2023
+| 9
+| <ref>{{cite magazine|title=The 25 Best K-Pop Albums of 2023|url=https://www.billboard.com/lists/best-k-pop-albums-2023/enhypen-orange-blood/|magazine=[[Billboard (magazine)|Billboard]]|last1=Benjamin|first1=Jeff|last2=Oak|first2=Jessica|date=December 29, 2023|access-date=December 30, 2023}}</ref>
+|-
+! scope="row" | ''[[Paste (magazine)|Paste]]''
+| style="text-align:left" | The 20 Best K-pop Albums of 2023
+| 5
+| <ref>{{cite magazine|title=The 20 Best K-pop Albums of 2023|url=https://www.pastemagazine.com/music/best-albums/the-20-best-k-pop-albums-of-2023|magazine=[[Paste (magazine)|Paste]]|last1=Opie|first1=David|date=December 21, 2023|access-date=December 21, 2023}}</ref>
+|}
+
+==Accolades==
+{| class="wikitable plainrowheaders"
+|+ List of awards and nominations received by ''5-Star''
+! scope="col" | Ceremony
+! scope="col" | Year
+! scope="col" | Category
+! scope="col" | Result
+! scope="col" class="unsortable" | {{abbr|Ref.|Reference}}
+|-
+! scope="row" | Asia Star Entertainer Awards
+| 2024
+| Album of the Year
+| {{won}}
+| style="text-align:center" | <ref>{{cite news |last1=Grover |first1=Ashima |title=BTS' Jungkook, Twice's Jihyo, Stray Kids and more win at 2024 Asia Star Entertainer Awards. Check full list |url=https://www.hindustantimes.com/entertainment/music/bts-jungkook-twices-jihyo-stray-kids-and-more-win-at-2024-asia-star-entertainer-awards-check-full-list-101712753311996.html |access-date=April 10, 2024 |work=[[Hindustan Times]] |date=April 10, 2024}}</ref>
+|-
+! scope="row" rowspan="4" | [[Asian Pop Music Awards]]
+| rowspan="4" | 2023
+| Best Album of the Year – Overseas
+| {{nom}}
+| rowspan="4" style="text-align:center" | <ref>{{cite news|title=From BTS' V to Straykids: A complete list of KPop nominations at Asian Pop Music Awards 2023|url=https://www.sportskeeda.com/pop-culture/from-bts-v-straykids-a-complete-list-kpop-nominations-asian-pop-music-awards-2023|work=Sportskeeda|last1=Sai|first1=Aishwarya|date=November 30, 2023|access-date=December 1, 2023}}</ref><br /><ref>{{cite news|title=2023 Asian Pop Music Awards Winners (Kpop) List: SEVENTEEN, Jisoo, Jungkook and Others Crowned Leading Titles {{!}} Leisurebyte|url=https://www.leisurebyte.com/2023-asian-pop-music-awards-winners-kpop/|work=Leisure Byte|last1=Grover|first1=Ashima|date=December 27, 2023|access-date=December 28, 2023}}</ref>
+|-
+| Best Group – Overseas
+| {{won}}
+|-
+| Record of the Year – Overseas
+| {{nom}}
+|-
+| Top 20 Albums of the Year
+| {{won}}
+|-
+! scope="row" | [[Billboard Music Awards|''Billboard'' Music Awards]]
+| [[2023 Billboard Music Awards|2023]]
+| Top K-Pop Album
+| {{won}}
+| style="text-align:center" | <ref>{{cite magazine|title=''Billboard'' Music Awards 2023 Winners: Full List|url=https://www.billboard.com/music/awards/2023-billboard-music-awards-bbmas-winners-list-1235491435/|magazine=[[Billboard (magazine)|Billboard]]|last1=Atkinson|first1=Katie|date=November 20, 2023|access-date=November 20, 2023}}</ref>
+|-
+! scope="row" | [[Circle Chart Music Awards]]
+| [[13th Circle Chart Music Awards|2024]]
+| Artist of the Year – Album
+| {{won}}
+| style="text-align:center" | <ref>{{cite news|title=NCT 드림→TXT, 앨범 부문 올해의 가수상 수상 "올해도 멋지게 질주하겠다"[써클차트어워즈2023]|trans-title=NCT Dream → TXT Won the Artist of the Year in the Album Category, "We Will Run Great This Year Too" [Circle Chart Awards 2023]|url=https://www.spotvnews.co.kr/news/articleView.html?idxno=652367|work=SpoTV News|language=ko|last1=Jeong|first1=Hye-won|date=January 10, 2024|access-date=January 10, 2024}}</ref>
+|-
+! scope="row" | [[Golden Disc Awards]]
+| [[38th Golden Disc Awards|2024]]
+| Best Album (Bonsang)
+| {{won}}
+| style="text-align:center" | <ref>{{cite news|title=세븐틴·뉴진스, '제38회 골든디스크' 주인공|trans-title=Seventeen and NewJeans, Main Characters of '38th Golden Disc Awards'|url=https://www.newsis.com/view/?id=NISX20240107_0002583423|work=[[Newsis]]|language=ko|last1=Lee|first1=Jae-hoon|date=January 7, 2024|access-date=January 7, 2024}}</ref>
+|-
+! scope="row" | [[iHeartRadio Music Awards]]
+| [[2024 iHeartRadio Music Awards|2024]]
+| K-Pop Album of the Year
+| {{won}}
+| style="text-align:center" | <ref>{{cite web|title=2024 iHeartRadio Music Awards: See The Full List Of Winners|url=https://www.iheart.com/content/2024-03-31-2024-iheartradio-music-awards-see-the-full-list-of-winners/|website=[[iHeartRadio]]|last1=Centeno|first1=Tony M.|date=April 2, 2024|access-date=April 2, 2024}}</ref>
+|-
+! scope="row" | [[MAMA Awards]]
+| [[2023 MAMA Awards|2023]]
+| [[MAMA Award for Album of the Year|Album of the Year]]
+| {{nom}}
+| style="text-align:center" | <ref>{{cite magazine|title=Jimin & Tomorrow X Together Lead Nominations for 2023 MAMA Awards (Full List)|url=https://www.billboard.com/lists/2023-mama-awards-nominees-full-list-jung-kook/|magazine=[[Billboard (magazine)|Billboard]]|last1=Grein|first1=Paul|date=October 19, 2023|access-date=October 20, 2023}}</ref>
+|-
+! scope="row" | [[Melon Music Awards]]
+| [[2023 Melon Music Awards|2023]]
+| Millions Top 10
+| {{nom}}
+| style="text-align:center" | <ref>{{cite web|title=MMA2023: 부문별 투표|url=https://www.melon.com/mma/vote2.htm|website=[[Melon (online music service)|Melon]]|language=ko|access-date=November 17, 2023|archive-date=November 17, 2023|archive-url=https://web.archive.org/web/20231117044013/https://www.melon.com/mma/vote2.htm}} Note: tap or click on each subheading to view nominees in the various categories e.g. tap or click on "밀리언 TOP10" to view nominees for Millions Top 10.</ref>
+|}
+
+==Commercial performance==
+On May 30, 2023, two days before the release, JYP Entertainment reported that ''5-Star'' had exceeded 4.93 million pre-orders, and 5.13 million two days later.<ref>{{cite news|title=스트레이 키즈, 정규 3집 '파이브스타' 선주문 513만장 돌파..K팝 새 지평|trans-title=Stray Kids, 3rd Studio Album '5-Star Pre-Orders Exceeded 5.13 Million... K-Pop New Horizon|url=https://www.breaknews.com/968305|work=BreakNews|language=ko|last1=Park|first1=Dong-je|date=June 1, 2023|access-date=June 1, 2023}}</ref> It became the most pre-ordered release in [[K-pop]] history, breaking the record of [[Seventeen (South Korean band)|Seventeen]]'s ''[[FML (EP)|FML]]'' (2023) with 4.64 million copies.<ref>{{cite news|title=스트레이 키즈 정규 3집, 선주문 493만장...K팝 역대 최다|trans-title=Stray Kids 3rd Studio Album, 4.93 Million Pre-Orders... K-Pop All-Time High|url=https://www.yna.co.kr/view/AKR20230530113100005|work=[[Yonhap News Agency]]|language=ko|last1=Im|first1=Ji-woo|date=May 30, 2023|access-date=May 30, 2023}}</ref> Later, it was surpassed by [[Seventeen (South Korean band)|Seventeen]]'s EP ''[[Seventeenth Heaven]]'' in October.<ref>{{cite news|title=세븐틴, 신보 선주문량 520만장 돌파...K-팝 역대 최고 기록 [공식]|trans-title=Seventeen's New Album Pre-Orders Exceed 5.2 Million Copies... Highest K-pop Record Ever [Official]|url=https://mydaily.co.kr/page/view/2023102307252245314|work=Mydaily|language=ko|last1=Kang|first1=Da-yoon|date=October 23, 2023|access-date=October 23, 2023}}</ref> According to the Hanteo Chart, the album sold 2,392,666 copies on its first day of release,<ref>{{cite news|title=스트레이 키즈 정규 3집, 첫날 판매량 239만장...역대 초동 4위|trans-title=Stray Kids' 3rd Studio Album, Sold 2.39 Million Copies on the First Day... 4th in All-time Initial Chodong|url=https://newsis.com/view/?id=NISX20230603_0002326668&cID=10601&pID=10600|work=[[Newsis]]|language=ko|last1=Lee|first1=Jae-hoon|date=June 3, 2023|access-date=June 3, 2023}}</ref> and later 4,617,499 in its first week, becoming [[Lists of fastest-selling albums#South Korea|the fastest first-week selling album in South Korea]], besting ''FML''.<ref>{{cite news|title=스트레이키즈, 놀라운 음반 파워...'461만장' K팝 초동판매량 신기록|trans-title=Stray Kids, Amazing Album Power... '4.61 Million Copies' K-Pop Record in Initial Chodong Sales|url=https://www.raonnews.com/news/article.html?no=14178|work=Raon News|language=ko|last1=Jang|first1=Seul-gi|date=June 9, 2023|access-date=June 9, 2023}}</ref> ''5-Star'' debuted at number one on the [[Circle Album Chart]] for the issue dated May 28 – June 3, 2023, and topped for two consecutive weeks.<ref>{{cite news|title=임영웅, 23주차 써클차트 5관왕|trans-title=Lim Young-woong, Won 5 Charts on the 23rd Week of Circle Chart|url=http://www.stardailynews.co.kr/news/articleView.html?idxno=416478|work=Star Daily News|language=ko|last1=Cheon|first1=Seol-hwa|date=June 15, 2023|access-date=June 15, 2023}}</ref> It sold 4,330,039 copies in its first week,<ref>{{cite news|title=피프티피프티·아이브·에스파·임영웅, 5월 써클차트 정상...(여자)아이들·스키즈 주간 1위|trans-title=Fifty Fifty, IVE, aespa, Lim Young-woong Topped the Circle Chart in May... (G)I-DLE and Stray Kids Weekly Winner|url=https://www.etnews.com/20230608000111|work=ETNews|language=ko|last1=Park|first1=Dong-sun|date=June 8, 2023|access-date=June 8, 2023}}</ref> and 5,242,486 copies in June,<ref>{{cite news|title=(여자)아이들·스트레이 키즈·임영웅, 6월 써클차트서 활약...피프티 피프티도 '눈길'|trans-title=(G)I-DLE · Stray Kids · Lim Young-woong, Active on the Circle Chart in June... Fifty Fifty also 'Eyes Catching'|url=https://www.asiatoday.co.kr/view.php?key=20230706010003793|work=Asia Today|language=ko|last1=Kim|first1=Young-jin|date=July 7, 2023|access-date=July 8, 2023}}</ref> certified quintuple million by [[Korea Music Content Association]] (KMCA).<ref>{{cite news|title=스트레이 키즈, 정규 3집 '파이브스타' 누적 판매량 500만 돌파|trans-title=Stray Kids, 3rd Full Album '5-Star' Surpasses 5 Million Cumulative Sales|url=https://www.news1.kr/articles/5138844|work=News1|language=ko|last1=Kim|first1=Min-ji|date=August 12, 2023|access-date=August 12, 2023}}</ref>
+
+''5-Star'' debuted at number one on the [[Billboard 200|''Billboard'' 200]] for the issue dated June 17, 2023, becoming the group's third entry and third consecutive number-one album in the United States. With 249,500 [[equivalent album units]], it marks the fourth-largest week by any album released in 2023, including 235,000 pure album sales—231,000 CDs and 4,000 digital albums—the biggest sales week of 2023 and since [[Taylor Swift]]'s ''[[Midnights]]'' (2022), opened with over 1.1 million units. ''5-Star'' is also the 19th overall non-English-language number-one album, and the third of 2023, following [[Karol G]]'s ''[[Mañana Será Bonito]]'', and [[Tomorrow X Together]]'s ''[[The Name Chapter: Temptation]]''.<ref>{{cite magazine|title=Stray Kids' '5-STAR' Debuts at No. 1 on Billboard 200 Albums Chart|url=https://www.billboard.com/music/chart-beat/stray-kids-5-star-number-one-debut-billboard-200-albums-chart-1235351204/|magazine=[[Billboard (magazine)|Billboard]]|last1=Caulfield|first1=Keith|date=June 11, 2023|access-date=June 12, 2023}}</ref> It also topped the specific-genre [[World Albums]].<ref>{{cite news|title=스키즈, 美 빌보드 앨범 차트 3주째 차트인...피원하모니 첫 입성|trans-title=SKZ, the 3rd week of the US Billboard Album Chart... First Entry of P1Harmony|url=http://news.heraldcorp.com/view.php?ud=20230622000126|work=[[Herald Business]]|language=ko|last1=Go|first1=Seung-hee|date=June 22, 2023|access-date=June 22, 2023}}</ref> The album reached number 82 on the 2023 ''Billboard'' 200 year-end chart, the highest charted K-pop album in the year.<ref>{{cite news |last1=Kwon |first1=Hye-mi |title=스트레이 키즈, 美 '빌보드 200'서 K팝 최고 성적 기록 |url=https://isplus.com/article/view/isp202311230112 |access-date=October 8, 2025 |work=[[Ilgan Sports]] |date=November 23, 2023 |language=ko}}</ref> ''5-Star'' received [[RIAA certification|gold certification]] from [[Recording Industry Association of America]] (RIAA) on October 27, their first album to do so.<ref>{{cite news|title=Jimin, Jung Kook, And Stray Kids Earned Their First RIAA Certifications In 2023|url=https://www.forbes.com/sites/hughmcintyre/2023/12/13/jimin-jung-kook-and-stray-kids-earned-their-first-riaa-certifications-in-2023/|work=[[Forbes]]|last1=McIntyre|first1=Hugh|date=December 13, 2023|access-date=December 15, 2023}}</ref>
+
+In Japan, ''5-Star'' peaked at number two on the [[Oricon Albums Chart]],<ref>{{cite news|title=6/19付週間アルバムランキング 1位はSexy Zone『Chapter II』|trans-title=Sexy Zone's "Chapter II" Topped the Weekly Album Ranking on 6/19|url=https://www.oricon.co.jp/news/2282868/full/|work=[[Oricon]]|language=ja|date=June 16, 2023|access-date=June 18, 2023}}</ref> and number six on the [[Billboard Japan Hot Albums|''Billboard Japan'' Hot Albums]].<ref>{{cite news|title=【ビルボード】IVE『WAVE』総合アルバム首位獲得 『THE FIRST SLAM DUNK』／Snow Manが続く|trans-title=[Billboard] IVE's "WAVE" Topped Overall Albums, Followed by "THE FIRST SLAM DUNK" / Snow Man|url=https://www.billboard-japan.com/d_news/detail/126159/2|work=[[Billboard Japan]]|language=ja|date=June 7, 2023|access-date=June 18, 2023}}</ref> The album also topped in several national charts in Europe: [[Ö3 Austria Top 40|Austria]], [[Ultratop|Belgium]] (both Flanders and Wallonia regions), [[SNEP|France]], [[IFPI Greece|Greece]], [[MAHASZ|Hungary]], [[OLiS|Poland]],<ref>{{cite news|title=Dwie nowości na podium Olisu|trans-title=Two New Products on the Podium of Olis|url=https://www.cgm.pl/news/dwie-nowosci-na-podium-olisu-2/|work=CGM|language=pl|date=June 16, 2023|access-date=June 19, 2023}}</ref> and [[Associação Fonográfica Portuguesa|Portugal]],<ref>{{cite magazine|title=Stray Kids' New Album Sold 5 Million In Just Its First Month|url=https://www.forbes.com/sites/hughmcintyre/2023/07/07/stray-kids-new-album-sold-more-than-5-million-in-just-one-month/|magazine=[[Forbes]]|last1=McIntyre|first1=Hugh|date=July 7, 2023|access-date=July 8, 2023}}</ref> as well as peaking at number two in [[GfK Entertainment charts|Germany]],<ref>{{cite web|title="Friesenjung" und Silbermond übernehmen die Offiziellen Deutschen Charts|trans-title="Friesenjung" and Silbermond take over the Official German Charts|url=https://www.offiziellecharts.de/news/item/1250-friesenjung-und-silbermond-uebernehmen-die-offiziellen-deutschen-charts|publisher=[[Offizielle Deutsche Charts]]|language=de|date=June 9, 2023|access-date=June 9, 2023}}</ref> and [[Swiss Hitparade|Switzerland]], and top ten in [[Hitlisten|Denmark]], [[Musiikkituottajat|Finland]],<ref>{{cite web|title=Viikolla 23 Listaykköseksi nousee Isac Elliot!|trans-title=In Week 23, Isac Elliot Becomes Number One on the Chart!|url=https://www.ifpi.fi/uutiset/2023/06/viikolla-23-listaykkoseksi-nousee-isac-elliot/|publisher=[[Musiikkituottajat]]|language=fi|date=June 9, 2023|access-date=June 11, 2023}}</ref> [[Federazione Industria Musicale Italiana|Italy]], [[AGATA (organization)|Lithuania]], and the [[Dutch Album Top 100|Netherlands]]. For the [[UK Albums Chart]], it became their first top-40 album in the country, debuted at number 40.<ref>{{cite web|title=Foo Fighters pip Noel Gallagher's High Flying Birds to Number 1 after intense race|url=https://www.officialcharts.com/chart-news/foo-fighters-pip-noel-gallagher-s-high-flying-birds-to-number-1-with-but-here-we-are-after-intense-race__39526/|publisher=[[Official Charts Company]]|last=Smith|first=Carl|date=June 9, 2023|access-date=June 9, 2023}}</ref><ref>{{cite magazine|title=Stray Kids Invade The U.K. Charts|url=https://www.forbes.com/sites/hughmcintyre/2023/06/09/stray-kids-invade-the-uk-charts/|magazine=[[Forbes]]|last=McIntyre|first=Hugh|date=June 9, 2023|access-date=June 9, 2023}}</ref> In Australia, the album peaked at number two on the [[ARIA Albums Chart]]; it is the group's highest peak and their third top-50 entry after ''[[Noeasy]]'' (2021), and ''Maxident'' (2022),<ref>{{cite news|title=Foo Fighters score ninth #1 album|url=https://www.aria.com.au/charts/news/foo-fighters-score-ninth-1-album|publisher=[[Australian Recording Industry Association]]|date=June 9, 2023|access-date=June 9, 2023}}</ref><ref>{{cite magazine|title=Foo Fighters Punch-In With Ninth No. 1 In Australia|url=https://www.billboard.com/music/chart-beat/foo-fighters-dave-central-cee-no-1-aria-australia-1235349922/|magazine=[[Billboard (magazine)|Billboard]]|last=Brandle|first=Lars|date=June 9, 2023|access-date=June 9, 2023}}</ref>
+
+According to the [[International Federation of the Phonographic Industry]] (IFPI)'s Global Music Report for 2023, ''5-Star'' was the second most-consumed album across all formats, and the second best-selling album worldwide, having sold 5.3 million units.{{efn|The IFPI Global Albums chart ranks, in order, the albums that generated the most money globally across streaming, download, and physical record sales (combined) in a calendar year. The Global Album Sales Chart measures global unit sales across all physical formats, as well as full album downloads.}}<ref name="IFPI2023">{{cite press release|url=https://www.ifpi.org/seventeens-fml-announced-by-ifpi-as-biggest-selling-global-album-of-the-year/|title=Seventeen's FML announced by IFPI as biggest-selling Global Album of the Year|author=<!--Not stated-->|date=February 27, 2024|publisher=[[International Federation of the Phonographic Industry]]|archive-url=https://web.archive.org/web/20240227151009/https://www.ifpi.org/seventeens-fml-announced-by-ifpi-as-biggest-selling-global-album-of-the-year/|archive-date=February 27, 2024|url-status=live|access-date=February 27, 2024}}</ref><ref name="IFPIGlobalAlbumSales2023">{{cite press release|url=https://www.ifpi.org/taylor-swift-seventeen-and-morgan-wallen-top-ifpi-global-album-charts/|title=Taylor Swift, Seventeen and Morgan Wallen top IFPI Global Album Charts|author=<!--Not stated-->|date=March 28, 2024|publisher=[[International Federation of the Phonographic Industry]]|archive-url=https://web.archive.org/web/20240328105657/https://www.ifpi.org/taylor-swift-seventeen-and-morgan-wallen-top-ifpi-global-album-charts/|archive-date=March 28, 2024|url-status=live|access-date=March 28, 2024}}</ref>
+
+==Track listing==
+{{Track listing
+| headline     = ''5-Star'' track listing
+| extra_column = Arrangement
+
+| title_width  = 25%
+| lyrics_width = 25%
+| music_width  = 25%
+| extra_width  = 25%
+
+| title1       = Hall of Fame
+| note1        = {{lang|ko|위인전}}
+| lyrics1      = {{hlist|Bang Chan ([[3Racha]])|Changbin (3Racha)|Han (3Racha)}}
+| music1       = {{hlist|Bang Chan|Changbin|Han|Versachoi}}
+| extra1       = {{hlist|Versachoi|Bang Chan}}
+| length1      = 2:51
+
+| title2       = [[S-Class (song)|S-Class]]
+| note2        = {{lang|ko|특}}
+| lyrics2      = {{hlist|Bang Chan|Changbin|Han}}
+| music2       = {{hlist|Bang Chan|Changbin|Han|Chae Gang-hae|Restart}}
+| extra2       = {{hlist|Chae|Restart|Bang Chan}}
+| length2      = 3:16
+
+| title3       = Item
+| lyrics3      = {{hlist|Bang Chan|Changbin|Han}}
+| music3       = {{hlist|Bang Chan|Changbin|Han|Versachoi}}
+| extra3       = {{hlist|Versachoi|Bang Chan}}
+| length3      = 3:12
+
+| title4       = [[Super Bowl (song)|Super Bowl]]
+| lyrics4      = {{hlist|Bang Chan|Changbin|Han|Felix}}
+| music4       = {{hlist|Bang Chan|Changbin|Han|Zack Djurich}}
+| extra4       = {{hlist|Djurich|Bang Chan}}
+| length4      = 3:03
+
+| title5       = Topline
+| note5        = featuring [[Tiger JK]]
+| lyrics5      = {{hlist|Bang Chan|Changbin|Han|Tiger JK}}
+| music5       = {{hlist|Bang Chan|Changbin|Han|Versachoi}}
+| extra5       = Versachoi
+| length5      = 3:24
+
+| title6       = DLC
+| lyrics6      = {{hlist|Changbin|Restart}}
+| music6       = {{hlist|Changbin|Restart}}
+| extra6       = {{hlist|Restart|Changbin}}
+| length6      = 3:06
+
+| title7       = Get Lit
+| note7        = {{lang|ko|죽어보자}}
+| lyrics7      = Han
+| music7       = {{hlist|Han|Chae|Restart}}
+| extra7       = {{hlist|Chae|Restart}}
+| length7      = 2:51
+
+| title8       = Collision
+| note8        = {{lang|ko|충돌}}
+| lyrics8      = Han
+| music8       = {{hlist|Han|Millionboy}}
+| extra8       = Millionboy
+| length8      = 2:38
+
+| title9       = FNF
+| lyrics9      = {{hlist|Bang Chan|Felix}}
+| music9       = {{hlist|Bang Chan|Felix|Trippy}}
+| extra9       = {{hlist|Trippy|Bang Chan}}
+| length9      = 2:52
+
+| title10      = Youtiful
+| lyrics10     = Bang Chan
+| music10      = {{hlist|Bang Chan|Nickko Young}}
+| extra10      = Nickko Young
+| length10     = 3:29
+
+| title11      = [[The Sound (Stray Kids song)|The Sound]]
+| note11       = Korean version
+| lyrics11     = {{hlist|Bang Chan|Changbin|Han}}
+| music11      = {{hlist|Bang Chan|Changbin|Han|Djurich|Kyle Reynolds|Chris LaRocca}}
+| extra11      = {{hlist|Djurich|Reynolds|Bang Chan|LaRocca}}
+| length11     = 2:58
+
+| title12      = [[Mixtape: Time Out]]
+| lyrics12     = {{hlist|Bang Chan|Changbin|Han}}
+| music12      = {{hlist|Bang Chan|Changbin|Han|Versachoi|Jun2}}
+| extra12      = {{hlist|Versachoi|Bang Chan|Jun2}}
+| length12     = 2:55
+
+| total_length = 36:35
+
+}}
+
+==Credits and personnel==
+'''Musicians'''
+{{div col}}
+* [[Stray Kids]] – vocals (all), background vocals (2, 4, 11)
+** Bang Chan ([[3Racha]]) – background vocals (1, 3, 5–6, 9–10, 12), all instruments (2, 4, 10), [[Programming (music)|computer programming]] (1–4, 9–10), bass (9), synthesizer (9), drum (9), vocal directing (10)
+** Changbin (3Racha) – background vocals (1, 3, 5–6), vocal directing (10)
+** Han (3Racha) – background vocals (1, 3, 5–8), vocal directing (10)
+** Felix – background vocals (5, 9)
+** Seungmin – background vocals (6)
+* Versachoi – [[synthesizer]] (1, 3, 5), drum (1, 3, 5, 12), bass (1, 3, 5), computer programming (1, 3, 5, 12)
+* Chae Gang-hae – all instruments (2, 7), computer programming (2, 7)
+* Restart – all instruments (2, 5, 7), computer programming (2, 5, 7)
+* Zack Djurich – all instruments (4, 10), computer programming (4, 10)
+* Millionboy – all instruments (8)
+* Trippy – bass (9), synthesizer (9), drum (9), piano (9), computer programming (9)
+* Nickko Young – guitar (10, 12), piano (10), drum (10)
+* Kim Hong-seo – bass (10)
+* Lee Jae-myung – bass (12)
+{{div col end}}
+
+'''Technical'''
+{{div col}}
+* Lee Kyeong-won – [[digital editing]] (1, 3–5, 8–12)
+* Restart – digital editing (2, 6–7)
+* Bang Chan (3Racha) – digital editing (2, 11), [[Sound recording and reproduction|recording]] (12)
+* Lee Sang-yeop – recording (1, 10)
+* Goo Hye-jin – recording (2–3, 5–7, 9, 11)
+* Lim Chan-mi – recording (4, 7–8)
+* Park Jae-seon – recording (5)
+* Yoon Won-kwon – [[Audio mixing (recorded music)|mixing]] (1, 3–5, 7–9)
+* [[Manny Marroquin]] – mixing (2)
+* Jay-P Gu – mixing (6, 10)
+* Curtis Douglas – mixing (11)
+* MasterKey – mixing (12)
+* Chris Galland – mix engineering (2)
+** Ramiro Fernandez-Seoane – assistant
+* Kwon Nam-woo – [[Mastering (audio)|mastering]] (1, 3–10, 12)
+* Dave Kutch – mastering (2, 11)
+* Shin Bong-won – [[Dolby Atmos]] mixing (all)
+** Park Nam-joon – assistant
+{{div col end}}
+
+'''Locations'''
+{{div col}}
+* [[JYP Publishing]] ([[Korea Music Copyright Association|KOMCA]]) – original [[Music publisher|publishing]] (all), sub-publishing (all)
+* Copyright Control – original publishing (2, 4, 6–7, 10–11), sub-publishing (2, 4, 6–7, 10–11)
+* [[Feel Ghood Music]] (KOMCA) – original publishing (5), sub-publishing (5)
+* Mixed Metaphor Music ([[Broadcast Music, Inc.|BMI]]) – original publishing (11)
+* Kyle Reynolds Music (BMI) – original publishing (11)
+* Kilometre Music Group B / Little Italy Music Inc. ([[Society of Composers, Authors and Music Publishers of Canada|SOCAN]]) – original publishing (11)
+* [[JYP Entertainment|JYPE Studios]] – recording (1–11)
+* [[Feel Ghood Music|Feel Ghood Studio]] – recording (5)
+* Channie's "Room" – recording (12)
+* Studio DDeepKick – mixing (1, 3–5, 7–9)
+* [[Larrabee Sound Studios|Larrabee Studios]] – mixing (2)
+* Klang Studio – mixing (6, 10)
+* 821 Sound – mixing (12), mastering (1, 3–10, 12)
+* The Mastering Palace – mastering (2, 11)
+* Glab Studios – Dolby Atmos mixing (all)
+{{div col end}}
+
+==Charts==
+{{col-begin}}
+{{col 2}}
+
+===Weekly charts===
+{| class="wikitable plainrowheaders sortable" style="text-align:center"
+|+ Weekly chart performance for ''5-Star''
+! scope="col" | Chart (2023)
+! scope="col" | Peak<br />position
+|-
+{{album chart|Australia|2|artist=Stray Kids|album=5-Star|rowheader=true|access-date=June 15, 2023}}
+|-
+{{album chart|Austria|1|artist=Stray Kids|album=5-Star|rowheader=true|access-date=June 14, 2023}}
+|-
+{{album chart|Flanders|1|artist=Stray Kids|album=5-Star|rowheader=true|access-date=June 11, 2023}}
+|-
+{{album chart|Wallonia|1|artist=Stray Kids|album=5-Star|rowheader=true|access-date=June 11, 2023}}
+|-
+{{album chart|BillboardCanada|10|artist=Stray Kids|rowheader=true|access-date=July 16, 2023}}
+|-
+! scope="row" | Croatian International Albums ([[Top of the Shops|HDU]])<ref>{{cite web|title=5-Star – Week 26, 2023|url=https://www.top-lista.hr/www/lista-prodaje-strano-26-tjedan-2023/|publisher=[[Top of the Shops|HDU]]|language=hr|date=June 19–25, 2023|access-date=July 7, 2023}}</ref>
+| 3
+|-
+{{album chart|Denmark|4|artist=Stray Kids|album=5-Star|rowheader=true|access-date=June 15, 2023}}
+|-
+{{album chart|Netherlands|3|artist=Stray Kids|album=5-Star|rowheader=true|access-date=June 10, 2023}}
+|-
+{{album chart|Finland|7|artist=Stray Kids|album=5-Star|rowheader=true|access-date=June 10, 2023}}
+|-
+{{album chart|France|1|artist=Stray Kids|album=5-Star|rowheader=true|access-date=July 1, 2023}}
+|-
+{{album chart|Germany|2|id=518706|artist=Stray Kids|album=5-Star|rowheader=true|access-date=June 9, 2023}}
+|-
+! scope="row" | Greek Albums ([[IFPI Greece|IFPI]])<ref>{{cite web|title=Official IFPI Charts – Top-75 Albums Sales Chart (Combined) Week: 22/2023|url=https://www.ifpi.gr/charts_el.html|publisher=[[IFPI Greece]]|language=el|access-date=June 8, 2023|archive-date=June 7, 2023|archive-url=https://web.archive.org/web/20230607210951/https://www.ifpi.gr/charts_en.html|url-status=dead}}</ref>
+| 1
+|-
+{{album chart|Hungary|1|year=2023|week=23|rowheader=true|access-date=June 15, 2023}}
+|-
+{{album chart|Ireland2|76|artist=Stray Kids|rowheader=true|access-date=July 9, 2023}}
+|-
+! scope="row" | Italian Albums ([[Federazione Industria Musicale Italiana|FIMI]])<ref>{{cite web|title=Album – Classifica settimanale WK 23 (dal 02.06.2023 al 08.06.2023)|url=https://www.fimi.it/top-of-the-music/archivio-classifiche-settimanali/archivio-classifiche-per-settimana/?tipo=2&anno=2023&settimana=23|publisher=[[Federazione Industria Musicale Italiana]]|language=it|access-date=June 10, 2023}}</ref>
+| 10
+|-
+{{album chart|Oricon|2|date=2023-<!-- YYYY-MM-DD -->06-19|rowheader=true|access-date=June 14, 2023}}
+|-
+! scope="row" | Japanese Combined Albums ([[Oricon]])<ref>{{cite web|title=Oricon Top 50 Combined Albums: 2023-06-19|url=https://www.oricon.co.jp/rank/coa/w/2023-06-19/|publisher=[[Oricon]]|language=ja|access-date=June 16, 2023|archive-date=August 15, 2023|archive-url=https://web.archive.org/web/20230815150835/https://www.oricon.co.jp/rank/coa/w/2023-06-19/}}</ref>
+| 2
+|-
+! scope="row" | Japanese Hot Albums (''[[Billboard Japan]]'')<ref>{{cite web|title=Billboard Japan Hot Albums – Week of June 7, 2023|url=https://billboard-japan.com/charts/detail?a=hot_albums&year=2023&month=06&day=12|website=[[Billboard Japan]]|language=ja|access-date=June 7, 2023}}</ref>
+| 6
+|-
+! scope="row" | Lithuanian Albums ([[AGATA (organization)|AGATA]])<ref>{{cite web|title=2023 23-os savaitės klausomiausi (Top 100)|url=https://www.agata.lt/lt/naujienos/s23-2/|publisher=[[AGATA (organization)|AGATA]]|language=lt|date=June 9, 2023|access-date=June 9, 2023}}</ref>
+| 4
+|-
+{{album chart|New Zealand|7|artist=Stray Kids|album=5-Star|rowheader=true|access-date=July 1, 2023}}
+|-
+{{album chart|Norway|25|artist=Stray Kids|album=5-Star|rowheader=true|access-date=June 15, 2023}}
+|-
+{{album chart|Poland2|1|date=2 June 2023–08.06.2023|rowheader=true|access-date=June 15, 2023}}
+|-
+{{album chart|Portugal|1|artist=Stray Kids|album=5-Star|rowheader=true|access-date=June 30, 2023}}
+|-
+! scope="row" | South Korean Albums ([[Circle Chart|Circle]])<ref>{{cite web|title=Circle Album Chart – Week 22, 2023|url=https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=22&hitYear=2023&termGbn=week&yearTime=3|website=[[Circle Chart]]|language=ko|access-date=June 8, 2023}}</ref>
+| 1
+|-
+{{album chart|Spain|5|artist=Stray Kids|album=5-Star|rowheader=true|access-date=June 20, 2023}}
+|-
+{{album chart|Sweden|11|artist=Stray Kids|album=5-Star|rowheader=true|access-date=June 29, 2023}}
+|-
+{{album chart|Switzerland|2|artist=Stray Kids|album=5-Star|rowheader=true|access-date=June 11, 2023}}
+|-
+{{album chart|UK2|40|date=20230609|rowheader=true|access-date=June 9, 2023}}
+|-
+{{album chart|Billboard200|1|artist=Stray Kids|rowheader=true|access-date=July 16, 2023}}
+|-
+{{album chart|BillboardWorld|1|artist=Stray Kids|rowheader=true|access-date=July 16, 2023}}
+|}
+{{col 2}}
+
+===Monthly charts===
+{| class="wikitable plainrowheaders sortable" style="text-align:center"
+|+ Monthly chart performance for ''5-Star''
+! scope="col" | Chart (2023)
+! scope="col" | Position
+|-
+! scope="row" | Japanese Albums (Oricon)<ref>{{cite web|title=Oricon Top 50 Albums: 2023-06|url=https://www.oricon.co.jp/rank/ja/m/2023-06/|publisher=[[Oricon]]|language=ja|access-date=July 12, 2023|archive-date=July 12, 2023|archive-url=https://web.archive.org/web/20230712031029/https://www.oricon.co.jp/rank/ja/m/2023-06/}}</ref>
+| 4
+|-
+! scope="row" | South Korean Albums (Circle)<ref>{{cite web|title=Circle Album Chart – June 2023|url=https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=06&hitYear=2023&termGbn=month&yearTime=3|website=[[Circle Chart]]|language=ko|access-date=July 6, 2023}}</ref>
+| 1
+|}
+
+===Year-end charts===
+{| class="wikitable plainrowheaders sortable" style="text-align:center"
+|+ 2023 year-end chart performance for ''5-Star''
+! scope="col" | Chart (2023)
+! scope="col" | Position
+|-
+! scope="row" | Austrian Albums (Ö3 Austria)<ref>{{cite web|title=Ö3 Austria Top40 Jahrescharts 2023|url=https://oe3.orf.at/charts/stories/oe3austriatop40longplay/|publisher=[[Ö3 Austria Top 40]]|language=de|date=November 8, 2019|access-date=December 28, 2023|archive-date=December 28, 2023|archive-url=https://web.archive.org/web/20231228085855/https://oe3.orf.at/charts/stories/oe3austriatop40longplay/|url-status=live}}</ref>
+| 48
+|-
+! scope="row" | Belgian Albums (Ultratop Flanders)<ref>{{cite web|title=Jaaroverzichten 2023|url=https://www.ultratop.be/nl/annual.asp?year=2023&cat=a|publisher=[[Ultratop]]|language=nl|access-date=January 7, 2024}}</ref>
+| 46
+|-
+! scope="row" | Belgian Albums (Ultratop Wallonia)<ref>{{cite web|title=Rapports annuels 2023|url=https://www.ultratop.be/fr/annual.asp?year=2023&cat=a|publisher=[[Ultratop]]|language=fr|access-date=January 7, 2024}}</ref>
+| 84
+|-
+! scope="row" | French Albums (SNEP)<ref>{{cite web|title=2023: La dynamique de la production et de la consommation musicales en France|url=https://snepmusique.com/actualites-du-snep/2023-la-dynamique-de-la-production-et-de-la-consommation-musicales-en-france/|publisher=[[SNEP]]|language=fr|date=January 8, 2024|access-date=January 13, 2024}}</ref>
+| 52
+|-
+! scope="row" | German Albums (Offizielle Top 100)<ref>{{cite web|title=Jahrescharts 2023 Album|url=https://www.mtv.de/info/9rdbv0/jahrescharts-2023-album|publisher=[[GfK Entertainment charts]]|language=de|access-date=December 10, 2023}}</ref>
+| 26
+|-
+! scope="row" | Global Albums ([[International Federation of the Phonographic Industry|IFPI]])<ref name="IFPI2023" />
+| 2
+|-
+! scope="row" | Hungarian Albums (MAHASZ)<ref>{{cite web|title=Album Top 100 - digitális és fizikai értékesítés alapján - 2023|url=https://slagerlistak.hu/archivum/eves-osszesitett-slagerlistak/album/2023|publisher=MAHASZ|language=hu|access-date=January 25, 2024|archive-date=January 25, 2024|archive-url=https://web.archive.org/web/20240125132708/https://slagerlistak.hu/archivum/eves-osszesitett-slagerlistak/album/2023|url-status=live}}</ref>
+| 5
+|-
+! scope="row" | Japanese Albums (Oricon)<ref>{{cite web|title=Oricon Top 100 Albums: 2023|url=https://www.oricon.co.jp/rank/ja/y/2023/p/3/|publisher=[[Oricon]]|language=ja|access-date=December 20, 2023|archive-date=December 20, 2023|archive-url=https://web.archive.org/web/20231220073613/https://www.oricon.co.jp/rank/ja/y/2023/p/3/}}</ref>
+| 23
+|-
+! scope="row" | Japanese Download Albums (''Billboard Japan'')<ref>{{cite web|title=Billboard Japan Download Albums – 2023 Year-End|url=https://www.billboard-japan.com/charts/detail?a=dlalbums_year&year=2023|website=[[Billboard Japan]]|language=ja|access-date=December 8, 2023}}</ref>
+| 43
+|-
+! scope="row" | Polish Albums (ZPAV)<ref>{{cite web|title=Top 100 {{!}} OLiS – albumy {{!}} 2023|url=https://www.olis.pl/assets/OLIS_23_albumy.pdf|publisher=[[Polish music charts|OLiS]]. [[Polish Society of the Phonographic Industry]]|language=pl|access-date=February 16, 2024}}</ref>
+| 33
+|-
+! scope="row"| Portuguese Albums (AFP)<ref>{{cite web|url=https://www.audiogest.pt/documents/files/TOP%20acumulado%2052%20imp%20%281%29.pdf|title= Top 100 Álbuns (TOP 100 A) - Semanas 01 a 52 de 2023 – De 30/12/2022 a 28/12/2023|website=Audiogest|page=2|language=pt|access-date=January 29, 2025}}</ref>
+| 6
+|-
+! scope="row" | South Korean Albums (Circle)<ref>{{cite web|title=Album Chart 2023|url=https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=2023&hitYear=2023&termGbn=year&yearTime=3|website=[[Circle Chart]]|access-date=January 12, 2024}}</ref>
+| 2
+|-
+! scope="row" | Swiss Albums (Schweizer Hitparade)<ref>{{cite web|title=Schweizer Jahreshitparade 2023|url=https://hitparade.ch/charts/jahreshitparade/2023/alben|website=hitparade.ch|access-date=December 31, 2023}}</ref>
+| 46
+|-
+! scope="row" | US ''Billboard'' 200<ref>{{cite magazine|title=Billboard 200 Albums – Year-End 2023|url=https://www.billboard.com/charts/year-end/2023/top-billboard-200-albums/|magazine=[[Billboard (magazine)|Billboard]]|access-date=November 21, 2023}}</ref>
+| 82
+|-
+! scope="row" | US World Albums (''Billboard'')<ref>{{cite magazine|title=World Albums – Year-End 2023|url=https://www.billboard.com/charts/year-end/2023/world-albums/|magazine=[[Billboard (magazine)|Billboard]]|access-date=November 23, 2023}}</ref>
+| 1
+|}
+
+{| class="wikitable plainrowheaders sortable" style="text-align:center"
+|+ 2024 year-end chart performance for ''5-Star''
+! scope="col" | Chart (2024)
+! scope="col" | Position
+|-
+! scope="row"| Croatian International Albums (HDU)<ref>{{cite web|url=https://www.top-lista.hr/www/download/strana-izdanja-polugodisnja-lista-2024/?wpdmdl=75818|title=Inozemna izdanja – Godišnja lista 2024|date=2 January 2025 |publisher=HDU|language=hr|access-date=5 August 2025}}</ref>
+| 35
+|}
+{{col-end}}
+
+==Certifications and sales==
+{{Certification Table Top|caption=Certifications and sales for ''5-Star''}}
+{{Certification Table Entry|region=France|artist=Stray Kids|title=5-Star|award=Gold|certyear=2023|certmonth=8|type=album|access-date=September 5, 2023}}
+{{Certification Table Entry|region=Japan|nocert=yes|salesamount=207,554<!--205,735+1,039+780-->|note=Physical|salesref=<ref>Cumulative physical sales for ''5-Star'' in Japan:
+* {{cite news|title=【オリコン年間ランキング2023】King & Prince、「シングル」「アルバム」ともにミリオン達成で「音楽」3ジャンルで首位 YOASOBI「アイドル」が3冠 {{!}} アルバムランキング 1位~25位|url=https://www.oricon.co.jp/special/66026/3/|work=[[Oricon]]|language=ja|date=December 20, 2023|access-date=December 20, 2023}}
+* {{cite web|title=Oricon Top 50 Albums: 2024-01-15|url=https://www.oricon.co.jp/rank/ja/w/2024-01-15/p/3/|publisher=Oricon|language=ja|access-date=January 10, 2024|archive-date=January 10, 2024|archive-url=https://web.archive.org/web/20240110024225/https://www.oricon.co.jp/rank/ja/w/2024-01-15/p/3/}}
+* {{cite web|title=Oricon Top 50 Albums: 2024-01-22|url=https://www.oricon.co.jp/rank/ja/w/2024-01-22/p/5/|publisher=Oricon|language=ja|access-date=January 17, 2024|archive-date=January 17, 2024|archive-url=https://web.archive.org/web/20240117024625/https://www.oricon.co.jp/rank/ja/w/2024-01-22/p/5/}}
+</ref>}}
+{{Certification Table Entry|region=Japan|nocert=yes|salesamount=4,122<!--2,775+581+229+186+151+115+85-->|note=Digital|salesref=<ref>Cumulative digital sales for ''5-Star'' in Japan:
+* {{cite web|title=Oricon Top 50 Digital Albums: 2023-06-12|url=https://www.oricon.co.jp/rank/dia/w/2023-06-12/|publisher=[[Oricon]]|language=ja|access-date=June 7, 2023|archive-date=June 7, 2023|archive-url=https://web.archive.org/web/20230607042235/https://www.oricon.co.jp/rank/dia/w/2023-06-12/}}
+* {{cite web|title=Oricon Top 50 Digital Albums: 2023-06-19|url=https://www.oricon.co.jp/rank/dia/w/2023-06-19/|publisher=Oricon|language=ja|access-date=June 14, 2023|archive-date=June 14, 2023|archive-url=https://web.archive.org/web/20230614030357/https://www.oricon.co.jp/rank/dia/w/2023-06-19/}}
+* {{cite web|title=Oricon Top 50 Digital Albums: 2023-06-26|url=https://www.oricon.co.jp/rank/dia/w/2023-06-26/p/2/|publisher=Oricon|language=ja|access-date=June 21, 2023|archive-date=June 21, 2023|archive-url=https://web.archive.org/web/20230621034113/https://www.oricon.co.jp/rank/dia/w/2023-06-26/p/2/}}
+* {{cite web|title=Oricon Top 50 Digital Albums: 2023-07-03|url=https://www.oricon.co.jp/rank/dia/w/2023-07-03/p/2/|publisher=Oricon|language=ja|access-date=June 28, 2023|archive-date=June 28, 2023|archive-url=https://web.archive.org/web/20230628023614/https://www.oricon.co.jp/rank/dia/w/2023-07-03/p/2/}}
+* {{cite web|title=Oricon Top 50 Digital Albums: 2023-07-10|url=https://www.oricon.co.jp/rank/dia/w/2023-07-10/p/3/|publisher=Oricon|language=ja|access-date=July 5, 2023|archive-date=July 5, 2023|archive-url=https://web.archive.org/web/20230705030742/https://www.oricon.co.jp/rank/dia/w/2023-07-10/p/3/}}
+* {{cite web|title=Oricon Top 50 Digital Albums: 2023-07-17|url=https://www.oricon.co.jp/rank/dia/w/2023-07-17/p/4/|publisher=Oricon|language=ja|access-date=July 12, 2023|archive-date=July 12, 2023|archive-url=https://web.archive.org/web/20230712042144/https://www.oricon.co.jp/rank/dia/w/2023-07-17/p/4/}}
+* {{cite web|title=Oricon Top 50 Digital Albums: 2023-08-28|url=https://www.oricon.co.jp/rank/dia/w/2023-07-17/p/4/|publisher=Oricon|language=ja|access-date=August 23, 2023|archive-date=August 23, 2023|archive-url=https://web.archive.org/web/20230823031023/https://www.oricon.co.jp/rank/dia/w/2023-08-28/p/5/}}
+</ref>}}
+{{Certification Table Entry|region=Poland|artist=Stray Kids|title=5-Star|award=Gold|type=album|relyear=2023|certyear=2023|access-date=December 28, 2023}}
+{{Certification Table Entry|region=South Korea|type=album|artist=Stray Kids|title=5-Star|award=Million|number=5|access-date=August 10, 2023|salesamount=5,258,829<!--5,246,998+11,831-->|salesref=<ref>Cumulative sales for ''5-Star'':
+* {{cite web|title=Circle Album Chart – 2023|url=https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=2023&hitYear=2023&termGbn=year&yearTime=3|website=Circle Chart|language=ko|access-date=January 12, 2024}}
+* {{cite web|title=Circle Album Chart – February 2024|url=https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=02&hitYear=2024&termGbn=month&yearTime=3|website=Circle Chart|language=ko|access-date=March 9, 2024}}
+</ref>}}
+{{Certification Table Entry|region=United States|type=album|artist=Stray Kids|title=5-Star|award=Gold|certyear=2023|relyear=2023|salesamount=526,000|salesref=<ref>{{cite magazine|title=Morgan Wallen's 'One Thing at a Time' Is Luminate's Top Album of 2023 in U.S.|url=https://www.billboard.com/music/chart-beat/2023-us-year-end-music-report-luminate-top-album-morgan-wallen-taylor-swift-1235579214/|magazine=[[Billboard (magazine)|Billboard]]|last=Caulfield|first=Keith|date=January 10, 2024|access-date=January 10, 2024}}</ref>|access-date=October 27, 2023}}
+{{Certification Table Summary}}
+{{Certification Table Entry|region=Worldwide ([[International Federation of the Phonographic Industry|IFPI]])|nocert=yes|salesamount=5,300,000|salesref=<ref name="IFPIGlobalAlbumSales2023" />}}
+{{Certification Table Bottom|streaming=true|nosales=true|noshipments=true}}
+
+==Release history==
+{| class="wikitable plainrowheaders"
+|+ Release dates and formats for ''5-Star''
+! scope="col" | Region
+! scope="col" | Date
+! scope="col" | Format
+! scope="col" | Version
+! scope="col" | Label
+! scope="col" | {{abbr|Ref.|Reference}}
+|-
+! scope="row" | Various
+| rowspan="2" | June 2, 2023
+| {{hlist|[[Compact disc|CD]]|[[Music download|digital download]]|[[Streaming media|streaming]]}}
+| {{hlist|Limited|A|B|C}}
+| rowspan="4" | {{hlist|[[JYP Entertainment|JYP]]|[[Republic Records|Republic]]}}
+| style="text-align:center" | <ref>{{cite web|title=5-STAR Digital Album|url=https://straykidsshop.com/products/5-star-digital-album|website=Stray Kids Official Store|access-date=April 28, 2023}}</ref><ref name="version">Citations:
+* {{cite web|title=Stray Kids(스트레이 키즈) "★★★★★ (5-STAR)" ALBUM PREVIEW ⋆ LIMITED VER. ⋆|url=https://straykids.jype.com/Default/NoticeView?AnSeq=4515|website=Stray Kids Official Website|language=ko|date=April 28, 2023|access-date=April 28, 2023}}
+* {{cite web|title=Stray Kids(스트레이 키즈) "★★★★★ (5-STAR)" ALBUM PREVIEW ⋆ VER. A / VER. B / VER. C ⋆|url=https://straykids.jype.com/Default/NoticeView?AnSeq=4516|website=Stray Kids Official Website|language=ko|date=April 28, 2023|access-date=April 28, 2023}}</ref>
+|-
+! scope="row" | South Korea
+| CD
+| [[Digipack]]
+| style="text-align:center" | <ref>{{cite web|title=Stray Kids(스트레이 키즈) "★★★★★ (5-STAR)" ALBUM PREVIEW ⋆ DIGIPACK VER. ⋆|url=https://straykids.jype.com/Default/NoticeView?AnSeq=4520|website=Stray Kids Official Website|language=ko|date=April 28, 2023|access-date=April 28, 2023}}</ref>
+|-
+! scope="row" rowspan="2" | United States
+| June 6, 2023
+| Digital download
+| Exclusive digital
+| style="text-align:center" | <ref>Citations:
+* {{cite web|title=5-STAR - EXCLUSIVE DIGITAL VER. (BANG CHAN & FELIX)|url=https://straykidsshop.com/products/5-star-exclusive-digital-ver-bang-chan-felix|website=Stray Kids Official Store|access-date=June 6, 2023|archive-date=June 6, 2023|archive-url=https://web.archive.org/web/20230606040941/https://straykidsshop.com/products/5-star-exclusive-digital-ver-bang-chan-felix}}
+* {{cite web|title=5-STAR - EXCLUSIVE DIGITAL VER. (LEE KNOW & CHANGBIN)|url=https://straykidsshop.com/products/5-star-exclusive-digital-ver-lee-know-changbin|website=Stray Kids Official Store|access-date=June 6, 2023|archive-date=June 6, 2023|archive-url=https://web.archive.org/web/20230606040955/https://straykidsshop.com/products/5-star-exclusive-digital-ver-lee-know-changbin}}
+* {{cite web|title=5-STAR - EXCLUSIVE DIGITAL VER. (HYUNJIN & I.N)|url=https://straykidsshop.com/products/5-star-exclusive-digital-ver-hyunjin-i-n|website=Stray Kids Official Store|access-date=June 6, 2023|archive-date=June 6, 2023|archive-url=https://web.archive.org/web/20230606041012/https://straykidsshop.com/products/5-star-exclusive-digital-ver-hyunjin-i-n}}
+* {{cite web|title=5-STAR - EXCLUSIVE DIGITAL VER. (HAN & SEUNGMIN)|url=https://straykidsshop.com/products/5-star-exclusive-digital-ver-han-seungmin|website=Stray Kids Official Store|access-date=June 6, 2023|archive-date=June 6, 2023|archive-url=https://web.archive.org/web/20230606041031/https://straykidsshop.com/products/5-star-exclusive-digital-ver-han-seungmin}}
+</ref>
+|-
+| July 7, 2023
+| CD
+| Digipack
+| style="text-align:center" | <ref>{{cite web|title=5-STAR DIGIPACK VER.|url=https://straykidsshop.com/products/5-star-digipack-ver|website=Stray Kids Official Store|access-date=June 2, 2023|archive-date=June 2, 2023|archive-url=https://web.archive.org/web/20230602120902/https://straykidsshop.com/products/5-star-digipack-ver}}</ref>
+|}
+
+==See also==
+* [[List of Billboard 200 number-one albums of 2023|List of ''Billboard'' 200 number-one albums of 2023]]
+* [[List of Circle Album Chart number ones of 2023]]
+* [[List of number-one albums of 2023 (Belgium)]]
+* [[List of number-one albums of 2023 (Poland)]]
+* [[List of number-one albums of 2023 (Portugal)]]
+* [[List of number-one hits of 2023 (Austria)]]
+* [[List of number-one hits of 2023 (France)]]
+
+==Notes==
+{{Notelist}}
+
+==References==
+{{Reflist}}
+
+{{Stray Kids}}
+
+{{Authority control}}
+
+[[Category:2023 albums]]
+[[Category:JYP Entertainment albums]]
+[[Category:2020s Korean-language albums]]
+[[Category:Republic Records albums]]
+[[Category:Stray Kids albums]]
+[[Category:Pop albums by South Korean artists]]
+[[Category:Hip-hop albums by South Korean artists]]
+[[Category:Electronica albums by South Korean artists]]

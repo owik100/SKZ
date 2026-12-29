@@ -1,0 +1,3 @@
+import fs from 'node:fs';
+export function strip(t){t=t.replace(/<!--[\s\S]*?-->/g,'').replace(/<ref[^>]*\/>/g,'').replace(/<ref[\s\S]*?<\/ref>/g,'');t=t.replace(/\[\[(?:File|Image):[^\]]*(?:\[\[[^\]]*\]\][^\]]*)*\]\]/g,'');t=t.replace(/\{\{(?:efn|sfn|r|refn)[^{}]*\}\}/g,'').replace(/\[\[(?:[^\]|]*\|)?([^\]]*)\]\]/g,'$1').replace(/\[https?:\S+ ([^\]]*)\]/g,'$1').replace(/'''?/g,'');return t.replace(/\n{3,}/g,'\n\n')}
+if(process.argv[1]?.endsWith("strip.mjs")&&process.argv[2]){const t=strip(fs.readFileSync(process.argv[2],'utf8'));const a=+process.argv[3]||0,b=+process.argv[4]||1e9;console.log(t.length);console.log(t.slice(a,b))}

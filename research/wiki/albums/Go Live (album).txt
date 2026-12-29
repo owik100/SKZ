@@ -1,0 +1,592 @@
+{{For|the EP of the same name by ONF|Go Live (EP)}}
+{{Use mdy dates|date=November 2022}}
+{{Infobox album
+| name         = Go Live
+| type         = studio
+| artist       = [[Stray Kids]]
+| cover        = Stray Kids - Go Live.png
+| border       = yes
+| alt          = 
+| caption      = Digital cover
+| released     = {{start date|2020|06|17}}
+| recorded     = 
+| studio       =
+* JYPE (Seoul)
+* W Sound (Seoul)
+* 821 Sound (Seoul)
+| genre        =
+* [[Hip hop music|Hip-hop]]
+* [[Electronic dance music|EDM]]
+* [[K-pop]]
+| length       = 43:49
+| language     = {{hlist|Korean|English}}
+| label        = [[JYP Entertainment|JYP]]
+| producer     =
+* [[3Racha]]
+* Armadillo
+* [[DallasK]] There so hot
+* Earattack
+* Eniac
+* Glory Face
+* [[Giriboy]]
+* Gwon Yeong-chan
+* HotSauce
+* Jake K
+* Peter Keusch
+* KZ
+* Larmook
+* Lee Hae-sol
+* [[MNDR]]
+* Mike Daley
+* Minit
+* MosPick
+* Mitchell Owens
+* Rangga
+* Andreas Ringblom
+* $un
+* Tae Bong-ee
+* Ung Kim
+* Versachoi
+| prev_title   = [[SKZ2020]]
+| prev_year    = 2020
+| next_title   = [[All In (EP)|All In]]
+| next_year    = 2020
+| misc         = {{Singles
+| name         = Go Live
+| type         = studio
+| single1      = [[God's Menu]]
+| single1date  = June 17, 2020
+ }}{{Extra album cover
+ | header  = Reissue album cover
+ | type    = studio
+ | cover   = In Life 2020.jpg
+ | caption = Digital cover
+}}
+{{Singles
+ | name        = In Life
+ | type        = studio
+ | single1     = Back Door
+ | single1date = September 14, 2020
+}}
+}}
+
+'''''Go Live''''' (stylized in [[all caps]]; {{Korean|GO生||Gosaeng}}) is the debut [[studio album]] by South Korean boy group [[Stray Kids]]. It was released by [[JYP Entertainment]] on June 17, 2020, and distributed through [[Dreamus]]. The [[lead single]], "[[God's Menu]]", was released the same day. The reissue edition of the album, titled '''''In Life''''' (stylized in all caps; {{Korean|IN生||Insaeng}}) was released on September 14, 2020, along with eight new tracks, including lead single "Back Door".
+
+== Background and release ==
+On May 27, 2020, the group announced the upcoming release of ''Go Live'', their first full-length album for June 17, 2020, on their official Twitter account. Members Bang Chan, Changbin, and Han were heavily involved in the writing and production of the album as the collective "[[3Racha]]".
+
+The title of the album, pronounced ''gosaeng'' ({{Korean|고생|{{lang|ko|苦生}}}}) in Korean, translates to hardship, relating to one of the core themes of the album. The English title of the album references the group's desire to continue moving forward and living without inhibition.<ref>{{cite web |last=Bell|first=Crystal|title=Stray Kids Members on GO LIVE and Making the Music They Want to Make |url=https://www.teenvogue.com/story/stray-kids-members-go-live-interview-2020 |website=Teen Vogue |date=July 10, 2020|access-date=September 2, 2020}}</ref> Members of the group stated that this project involved experimentation with a variety of genres ranging from [[Trap music|trap]], hip hop, [[Acoustic music|acoustic rock]], and EDM.
+
+== Commercial performance ==
+''Go Live'' debuted atop the weekly [[Gaon Album Chart]], and also at number five on the monthly chart with 243,462 copies sold,<ref>{{Cite web|title=2020년 06월 Album Chart|url=http://gaonchart.co.kr/main/section/chart/album.gaon?nationGbn=T&serviceGbn=&targetTime=06&hitYear=2020&termGbn=month|website=Gaon|language=ko}}</ref> becoming Stray Kids' best-selling album at the time. As of August 2020, the album was certified Platinum by the Gaon Chart (sales of 250,000 copies),<ref>{{Cite web|title=가온 인증(Gaon Certification)|url=http://gaonchart.co.kr/main/section/certification/list.gaon?serviceGbn=ALBUM|website=Gaon|language=ko}}</ref> becoming the group's first album to do so.
+
+The single "God's Menu" debuted at number 144 on the Gaon Weekly Download Chart,<ref name=godsmenugaon>{{cite web|url=http://gaonchart.co.kr/main/section/chart/online.gaon?nationGbn=T&serviceGbn=S1020&targetTime=25&hitYear=2020&termGbn=week|title=2020년 25주차 Download Chart|trans-title=25th week of 2020 Download Chart|website=Gaon Music Chart|language=ko|access-date=June 28, 2020}}</ref> becoming the group's first single to appear on the chart, and also their first single to appear on the main digital chart of Gaon (combining all digital forms of music consumption).
+
+== Accolades ==
+The repackage ''In Life'' received a nomination for Album Bonsang at the [[35th Golden Disc Awards]], but did not win.<ref>{{Cite web |title=Curaprox Golden Disc Most Popular Artist Award Nomination |url=http://www.curaprox-gda.co.kr/en |url-status=live |archive-url=https://web.archive.org/web/20201210051223/https://curaprox-gda.co.kr/en |archive-date=December 10, 2020 |access-date=December 15, 2020 |website=curaprox-gda.co.kr |language=en}}</ref> ''Go Live'' was named the 10th best K-pop album of 2020 by ''[[Billboard (magazine)|Billboard]]'',<ref>{{cite magazine |date=December 23, 2020 |title=The 10 Best K-Pop Albums of 2020: Critics' Picks |url=https://www.billboard.com/articles/news/list/9504245/best-kpop-albums-2020-top-10 |magazine=[[Billboard (magazine)|Billboard]] |access-date=December 24, 2020}}</ref> while the repackage was named one of the best K-pop albums of the year by several publications including ''[[Rolling Stone|Rolling Stone India]]'' (6th),<ref>{{cite magazine |last=Chakraborty |first=Riddhi |date=December 29, 2020 |title=10 Best K-pop Albums of 2020 |url=https://rollingstoneindia.com/10-best-k-pop-albums-of-2020/ |magazine=[[Rolling Stone|Rolling Stone India]] |access-date=December 30, 2020}}</ref> ''[[South China Morning Post#SCMP Group|Young Post]]'' (10th),<ref>{{cite web |date=December 21, 2020 |title=The 15 best K-pop albums of 2020, from BTS and Twice to NCT 127's near-perfect offering |url=https://www.scmp.com/yp/discover/entertainment/music/article/3114468/15-best-k-pop-albums-2020-bts-and-twice-nct-127s |access-date=December 27, 2020 |work=[[South China Morning Post#SCMP Group|Young Post]]}}</ref> ''[[South China Morning Post]]'',<ref>{{cite web |last=Herman |first=Tamar |date=December 15, 2020 |title=The top 15 K-pop albums of 2020: BTS, Twice, NCT 127, Monsta X, Super M, Gfriend and many more |url=https://www.scmp.com/lifestyle/k-pop/bands/article/3113963/top-15-k-pop-albums-2020-bts-twice-nct-127-monsta-x-super-m |access-date=December 17, 2020 |work=[[South China Morning Post]]}}</ref> and ''[[Time (magazine)|Time]].''<ref>{{cite magazine |last=Moon |first=Kat |date=December 11, 2020 |title=The Songs and Albums That Defined K-Pop's Monumental Year in 2020 |url=https://time.com/5920059/best-kpop-2020/ |magazine=[[Time (magazine)|Time]] |access-date=December 12, 2020}}</ref>
+
+The single "Back Door" won two music program awards on the September 23 episode of ''[[Show Champion]]'' and September 24, 2020, episode of ''[[M Countdown]]''.<ref>{{Cite web |last=Go |first=Beom-jun |date=September 23, 2020 |title=스트레이 키즈, '쇼챔피언' 1위…컴백 무대서 정상 |url=https://newsis.com/view/?id=NISX20200923_0001177302 |website=[[The Korea Economic Daily]] |language=ko}}</ref><ref>{{Cite web |last=Go |first=Beom-jun |date=September 24, 2020 |title="JYP 감사"…'엠카' 스트레이 키즈 1위, 더보이즈·에버글로우·업텐션 컴백(종합) |url=https://newsen.com/news_view.php?uid=202009241758440410 |website=Newsen |language=ko}}</ref> It appeared on several publications' year-end lists of the best K-pop songs of 2020 including ''Billboard'' (10th),<ref>{{cite magazine |date=December 23, 2020 |title=The 20 Best K-Pop Songs of 2020: Critics' Picks |url=https://www.billboard.com/articles/news/list/9504174/best-kpop-songs-2020-top-20 |magazine=[[Billboard (magazine)|Billboard]] |access-date=December 24, 2020}}</ref> ''[[Dazed]]'' (5th),<ref>{{cite web |last=Glasby |first=Taylor |date=December 19, 2020 |title=The 40 best K-pop songs of 2020 |url=https://www.dazeddigital.com/music/article/51406/1/the-40-best-k-pop-songs-of-2020 |access-date=December 19, 2020 |work=[[Dazed]]}}</ref> ''[[Paper (magazine)|Paper]]'' (2nd),<ref>{{cite web |last=Bell |first=Crystal |date=December 19, 2020 |title=The 40 Best K-pop Songs of 2020 |url=https://www.papermag.com/the-40-best-k-pop-songs-of-2020-2649534433.html |access-date=December 19, 2020 |work=[[Paper (magazine)|Paper]]}}</ref> ''Time'' (8th),<ref>{{cite magazine |last1=Bruner |first1=Raisa |last2=Chow |first2=Andrew |date=November 23, 2020 |title=The 10 Best Songs of 2020 |url=https://time.com/5914984/best-songs-2020/ |magazine=[[Time (magazine)|Time]] |access-date=November 24, 2020 |archive-date=November 23, 2020 |archive-url=https://web.archive.org/web/20201123191553/https://time.com/5914984/best-songs-2020/ |url-status=dead }}</ref> while the track "Any" ranked 7th on ''[[MTV News]]'' list of the best K-pop B-sides of the year.<ref>{{cite web |last=de Luna |first=Elizabeth |date=December 29, 2020 |title=The Best K-Pop B-Sides of 2020 |url=https://www.mtv.com/news/3173138/best-k-pop-b-sides-taemin-boa-bts-list/ |archive-url=https://web.archive.org/web/20201229163147/http://www.mtv.com/news/3173138/best-k-pop-b-sides-taemin-boa-bts-list/ |url-status=dead |archive-date=December 29, 2020 |access-date=December 30, 2020 |work=[[MTV News]]}}</ref>
+
+== Track listing ==
+
+{{Track listing
+| headline = ''Go Live'' track listing
+| extra_column = Arrangement
+| title1 = Go Live
+| note1 = {{lang|ko|GO生}}
+| lyrics1 = {{hlist|Bang Chan ([[3Racha]])|Changbin (3Racha)|Han (3Racha)}}
+| music1 = {{hlist|Bang Chan|Changbin|Han|[[MNDR|Amanda MNDR Warner]]|Peter Wade Keusch}}
+| extra1 = {{hlist|Amanda MNDR Warner|Peter Wade Keusch}}
+| length1 = 1:51
+| title2 = [[God's Menu]]
+| note2 = {{lang|ko|神메뉴}}
+| lyrics2 = {{hlist|Bang Chan|Changbin|Han}}
+| music2 = {{hlist|Bang Chan|Changbin|Han|Versachoi}}
+| extra2 = Versachoi
+| length2 = 2:48
+| title3 = Easy
+| lyrics3 = {{hlist|Bang Chan|Changbin|Han}}
+| music3 = {{hlist|Bang Chan|Changbin|Han|Michael Daley|Mike J|Henry Oyekanmi|Mitchell Owens}}
+| extra3 = {{hlist|Michael Daley|Mitchell Owens}}
+| length3 = 3:03
+| title4 = Pacemaker
+| lyrics4 = {{hlist|Bang Chan|Changbin|Han|Jinri (Full8loom)}}
+| music4 = {{hlist|Bang Chan|Changbin|Han|Jinri|Glory Face (Full8loom)|Jake K (Artiffect}}
+| extra4 = {{hlist|Glory Face|Jake K}}
+| length4 = 3:11
+| title5 = Airplane
+| note5 = {{lang|ko|비행기}}
+| lyrics5 = {{hlist|MosPick|$un|Young Chance|Bang Chan|Changbin}}
+| music5 = {{hlist|MosPick|$un|Young Chance|Bang Chan|Changbin}}
+| extra5 = {{hlist|MosPick|$un}}
+| length5 = 3:35
+| title6 = Another Day
+| note6 = {{lang|ko|일상}}
+| lyrics6 = Han
+| music6 = {{hlist|Han|Bang Chan}}
+| extra6 = Bang Chan
+| length6 = 2:47
+| title7 = Phobia
+| lyrics7 = {{hlist|Bang Chan|Changbin|Han|Versachoi}}
+| music7 = {{hlist|Versachoi|Albin Nordqvist}}
+| extra7 = Versachoi
+| length7 = 3:33
+| title8 = Blueprint
+| note8 = {{lang|ko|청사진}}
+| lyrics8 = {{hlist|Lee Seu-ran|Earattack|Bang Chan|Changbin|Han}}
+| music8 = {{hlist|Earattack|Eniac}}
+| extra8 = {{hlist|Earattack|Eniac}}
+| length8 = 4:11
+| title9 = Ta
+| note9 = {{lang|ko|타}}
+| lyrics9 = {{hlist|Bang Chan|Changbin|Han}}
+| music9 = {{hlist|Bang Chan|Changbin|Han|Lee Hae-sol}}
+| extra9 = Lee Hae-sol
+| length9 = 3:29
+| title10 = Haven
+| lyrics10 = Bang Chan
+| music10 = {{hlist|Bang Chan|Versachoi}}
+| extra10 = {{hlist|Bang Chan|Versachoi}}
+| length10 = 3:20
+| title11 = [[Top (Stray Kids song)|Top]]
+| note11 = ''[[Tower of God]]'' OP
+| lyrics11 = {{hlist|Armadillo|Bang Chan|Changbin|Han}}
+| music11 = {{hlist|Armadillo|Bang Chan|Changbin|Han|Rangga|Gwon Yeong-chan}}
+| extra11 = {{hlist|Armadillo|Bang Chan|Rangga|Gwon Yeong-chan}}
+| length11 = 3:06
+| title12 = Slump
+| note12 = ''Tower of God'' ED
+| lyrics12 = Han
+| music12 = {{hlist|Han|Bang Chan}}
+| extra12 = Bang Chan
+| length12 = 2:12
+| title13 = Mixtape: Gone Days
+| lyrics13 = Bang Chan
+| music13 = {{hlist|Bang Chan|Trippy}}
+| extra13 = {{hlist|[[Giriboy]]|Minit}}
+| length13 = 3:15
+| title14 = Mixtape: On Track
+| note14 = {{lang|ko|바보라도 알아}}
+| lyrics14 = {{hlist|Changbin|KZ|B.O.}}
+| music14 = {{hlist|Changbin|KZ|Tae Bong-ee|B.O.}}
+| extra14 = {{hlist|KZ|Tae Bong-ee}}
+| length14 = 3:28
+| total_length = 43:49
+}}
+
+{{Track listing
+| headline = ''In Life'' bonus tracks
+| extra_column = Arrangement
+| title1 = The Tortoise and the Hare
+| note1 = {{lang|ko|토끼와 거북이}}
+| lyrics1 = {{hlist|Bang Chan|Changbin|Han}}
+| music1 = {{hlist|Bang Chan|Changbin|Han|Amanda MNDR Warner|Peter Wade Keusch}}
+| extra1 = {{hlist|Amanda MNDR Warner|Peter Wade Keusch}}
+| length1 = 3:44
+| title2 = Back Door
+| lyrics2 = {{hlist|Bang Chan|Changbin|Han}}
+| music2 = {{hlist|Bang Chan|Changbin|Han|HotSauce}}
+| extra2 = {{hlist|HotSauce|Bang Chan}}
+| length2 = 3:09
+| title3 = B Me
+| lyrics3 = {{hlist|Bang Chan|Changbin|Han|Earattack}}
+| music3 = {{hlist|Bang Chan|Changbin|Han|Earattack}}
+| extra3 = {{hlist|Earattack|Larmook}}
+| length3 = 3:25
+| title4 = Any
+| note4 = {{lang|ko|아니}}
+| lyrics4 = {{hlist|Bang Chan|Changbin|Han}}
+| music4 = {{hlist|Bang Chan|Changbin|Han|Matluck|Tele}}
+| extra4 = {{hlist|Tele|Bang Chan}}
+| length4 = 2:49
+| title5 = Ex
+| note5 = {{lang|ko|미친 놈}}
+| lyrics5 = {{hlist|Bang Chan|Changbin}}
+| music5 = {{hlist|Bang Chan|Changbin|HotSauce}}
+| extra5 = HotSauce
+| length5 = 3:37
+| title6 = We Go
+| note6 = Bang Chan, Changbin, Han
+| lyrics6 = {{hlist|Bang Chan|Changbin|Han}}
+| music6 = {{hlist|Bang Chan|Nick Furlong|[[DallasK|Dallas Koehlke]]}}
+| extra6 = {{hlist|DallasK|Bang Chan}}
+| length6 = 2:38
+| title7 = Wow
+| note7 = Lee Know, Hyunjin, Felix
+| lyrics7 = {{hlist|Lee Know|Hyunjin|Felix|Kass}}
+| music7 = {{hlist|Christopher Worthly|Massimo Del Gaudio|Andreas Ringblom}}
+| extra7 = Andreas Ringblom
+| length7 = 3:14
+| title8 = My Universe
+| note8 = Seungmin, I.N featuring Changbin
+| lyrics8 = {{hlist|Iggy|Ung Kim|Changbin|Seungmin|I.N}}
+| music8 = {{hlist|Iggy|Ung Kim}}
+| extra8 = Ung Kim
+| length8 = 3:23
+| total_length = 55:56
+}}
+
+'''Notes'''
+* "Go Live" and "Ta" are stylized in all caps.
+* Pronunciation and translation of Korean track titles:
+** "{{lang|ko|GO生}}" pronounces ''Gosaeng''.
+** "{{lang|ko|神메뉴}}" pronounces ''Shinme-nyu''.
+** "{{lang|ko|비행기}}" pronounces ''Bihaenggi''.
+** "{{lang|ko|일상}}" (''Ilsang'') means "daily life".
+** "{{lang|ko|청사진}}" pronounces ''Cheongsajin''.
+** "{{lang|ko|바보라도 알아}}" (''Baborado ara'') means "even a fool knows".
+** "{{lang|ko|토끼와 거북이}}" pronounces ''[[The Tortoise and the Hare|Tokkiwa Geobugi]]''.
+** "{{lang|ko|아니}}" (''Ani'') means "no".
+** "{{lang|ko|미친놈}}" (''Michin nom'') means "crazy person" (insult word in Korean).
+* After ''In Life''{{'}}s bonus tracks, ''Go Live''{{'}}s songs directly start with "God's Menu" and end on "Haven", omitting tracks 1 and 11–14.
+
+==Credits and personnel==
+
+Credits adapted from Melon.<ref name=golivetrack>{{cite web|title=GO生|url=https://www.melon.com/album/detail.htm?albumId=10445940|website=[[Melon (online music service)|Melon]]|access-date=September 1, 2020}}</ref><ref name=inlifetrack>{{cite web|title=IN生|url=https://www.melon.com/album/detail.htm?albumId=10490109|website=[[Melon (online music service)|Melon]]|access-date=October 6, 2020}}</ref>
+
+===''Go Live''===
+
+{{columns-list|colwidth=35em|
+* Bang Chan (3Racha) – vocalist, background vocalist {{small|(track 3, 4, 7, 11, 12, 13)}}, lyricist {{small|(all tracks except 6, 12, 14)}}, composer {{small|(all tracks except 7, 8, 14)}}, arranger {{small|(track 6, 10, 11, 12)}}, computer programmer {{small|(track 6, 11, 12)}}, guitarist {{small|(track 10)}}
+* Changbin (3Racha) – vocalist, background vocalist {{small|(track 11)}}, chorus {{small|(track 14)}}, lyricist {{small|(all tracks except 6, 10, 12, 13)}}, composer {{small|(all tracks except 6, 7, 8, 10, 12, 13)}}
+* Han (3Racha) – vocalist, background vocalist {{small|(track 6, 11, 12)}}, lyricist {{small|(all tracks except 5, 10, 13, 14)}}, composer {{small|(all tracks except 5, 7, 8, 10, 13, 14)}}
+* Lee Know – vocalist
+* Hyunjin – vocalist
+* Felix – vocalist
+* Seungmin – vocalist, background vocalist {{small|(track 7)}}, chorus {{small|(track 14)}}
+* I.N – vocalist
+* [[MNDR|Amanda MNDR Warner]] – composer {{small|(track 1)}}, arranger {{small|(track 1)}}, computer programmer {{small|(track 1)}}
+* [[Peter Wade Keusch]] – composer {{small|(track 1)}}, arranger {{small|(track 1)}}, computer programmer {{small|(track 1)}}
+* Versachoi – lyricist {{small|(track 7)}}, composer {{small|(track 2, 7, 10)}}, arranger {{small|(track 2, 7, 10)}}, computer programmer {{small|(track 2, 7, 10)}}, drummer {{small|(track 2, 7, 10)}}, keyboardist {{small|(track 7, 10)}}, guitarist {{small|(track 7)}}, bassist {{small|(track 7, 10)}}
+* Mike Daley – composer {{small|(track 3)}}, arranger {{small|(track 3)}}, instrumentalist {{small|(track 3)}}, computer programmer {{small|(track 3)}}
+* Mike J – composer {{small|(track 3)}}, background vocalist {{small|(track 3)}}
+* Henry Oyekanmi – composer {{small|(track 3)}}
+* Mitchell Owens – composer {{small|(track 3)}}, arranger {{small|(track 3)}}, instrumentalist {{small|(track 3)}}, computer programmer {{small|(track 3)}}
+* Jinri (Full8loom) – lyricist {{small|(track 4)}}, composer {{small|(track 4)}}, background vocalist {{small|(track 4)}}, 
+* Glory Face (Full8loom) – composer {{small|(track 4)}}, arranger {{small|(track 4)}}
+* Jake K (ARTiffect) – composer {{small|(track 4)}}, arranger {{small|(track 4)}}, instrumentalist {{small|(track 4)}}, computer programmer {{small|(track 4)}}
+* MosPick – lyricist {{small|(track 5)}}, composer {{small|(track 5)}}, arranger {{small|(track 5)}}
+* $un – lyricist {{small|(track 5)}}, composer {{small|(track 5)}}, arranger {{small|(track 5)}}
+* Young Chance – lyricist {{small|(track 5)}}, composer {{small|(track 5)}}, chorus {{small|(track 5)}}
+* Albin Nordqvist – composer {{small|(track 7)}}
+* Lee Seu-ran – lyricist {{small|(track 8)}}
+* earattack – lyricist {{small|(track 8)}}, composer {{small|(track 8)}}, arranger {{small|(track 8)}}, computer programmer {{small|(track 8)}}, background vocalist {{small|(track 8)}}
+* Eniac – composer {{small|(track 8)}}, arranger {{small|(track 8)}}, computer programmer {{small|(track 8)}}
+* Lee Hae-sol – composer {{small|(track 9)}}, arranger {{small|(track 9)}}, synthesist {{small|(track 9)}}, keyboardist {{small|(track 9)}}, drum programmer {{small|(track 9)}}, vocal editor {{small|(track 9)}}
+* Armadillo – lyricist {{small|(track 11)}}, composer {{small|(track 11)}}, arranger {{small|(track 11)}}, computer programmer {{small|(track 11)}}
+* Rangga – composer {{small|(track 11)}}, arranger {{small|(track 11)}}, computer programmer {{small|(track 11)}}
+* Gwon Yeong-chan – composer {{small|(track 11)}}, arranger {{small|(track 11)}}
+* Trippy – composer {{small|(track 13)}}
+* [[Giriboy]] – arranger {{small|(track 13)}}, instrumentalist {{small|(track 13)}}, computer programmer {{small|(track 13)}}
+* Minit – arranger {{small|(track 13)}}, instrumentalist {{small|(track 13)}}, computer programmer {{small|(track 13)}}
+* KZ – lyricist {{small|(track 14)}}, composer {{small|(track 14)}}, arranger {{small|(track 14)}}, MIDI programmer {{small|(track 14)}}, pianist {{small|(track 14)}}, electronic pianist {{small|(track 14)}}, drummer {{small|(track 14)}}, bassist {{small|(track 14)}}, chorus {{small|(track 14)}}
+* B.O. – lyricist {{small|(track 14)}}, composer {{small|(track 14)}}, chorus {{small|(track 14)}}
+* Tae Bongee – composer {{small|(track 14)}}, arranger {{small|(track 14)}}, MIDI programmer {{small|(track 14)}}, guitarist {{small|(track 14)}}, electronic pianist {{small|(track 14)}}, drummer {{small|(track 14)}}
+* PLZY – background vocalist {{small|(track 11)}}
+* Kang Dong-ha – piano {{small|(track 5)}}
+* Jukjae – guitarist {{small|(track 6)}}, background vocal producer {{small|(track 6)}}
+* Kim Jong-sung – guitarist {{small|(track 8)}}
+* Kim Jwa-young – bassist {{small|(track 8)}}
+* Jang Jun-ho – instrumentalist {{small|(track 4)}}, computer programmer {{small|(track 4)}}
+* Uhm Se-hee – recorder {{small|(track 1, 3, 4, 6, 10, 14)}}
+* Lee Sang-yeob – recorder {{small|(track 2)}}
+* Choi Hye-jin – recorder {{small|(track 5, 7, 8, 9)}}
+* EJO IM (Imagine Muzik) – recorder {{small|(track 11, 12)}}
+* Seoko IM – recorder {{small|(track 12)}}, digital editor {{small|(track 12)}}
+* Kim Min-hee – recorder {{small|(track 13)}}
+* Lee Kyung-won – vocalist editor {{small|(track 2,7)}}
+* Jang Han-soo – vocalist editor {{small|(track 6, 9)}}, mixer {{small|(track 1)}}
+* YUE – vocalist editor {{small|(track 3)}}
+* Who's H – vocalist editor {{small|(track 14)}}
+* Jung Yu-ra – digital editor {{small|(track 8, 11)}}
+* Manny Marroquin – mixer {{small|(track 2)}}
+* Im Hong-jin – mixer {{small|(track 3, 5, 9, 10)}}
+* Lee Tae-seob – mixer {{small|(track 4, 6, 8, 11)}}
+* Jay-p Gu – mixer {{small|(track 7)}}
+* Shin Bong-won – mixer {{small|(track 12)}}
+* Bae Jae-han – mixer {{small|(track 13)}}, masterer {{small|(track 13)}}
+* Phil Tan – mixer {{small|(track 14)}}
+* Chris Galland – mix engineer {{small|(track 2)}}
+* Robin Florent – mix engineer assistant {{small|(track 2)}}
+* Bill Zimmerman – additional engineer {{small|(track 14)}}
+* Park Jeong-eon – masterer {{small|(all tracks expect 2, 11, 12, 13, 14)}}
+* Chris Gehringer – masterer {{small|(track 2, 14)}}
+* Will Quinnell – masterer assistant {{small|(track 2, 14)}}
+* Kwon Nam-woo – masterer {{small|(track 11, 12)}}
+}}
+
+===''In Life''===
+
+'''Note''': Only new tracks (1–8)
+
+{{columns-list|colwidth=35em|
+* Bang Chan (3Racha) – vocalist {{small|(all track expect 7, 8)}}, lyricist {{small|(all track expect 7, 8)}}, composer {{small|(all track expect 7, 8)}}, arranger {{small|(track 2, 4, 6)}}, computer programmer {{small|(track 2, 4)}}, background vocalist {{small|(track 2, 4, 5)}}, instrumentalist {{small|(track 4)}}
+* Changbin (3Racha) – vocalist {{small|(all track expect 7)}}, lyricist {{small|(all track expect 7)}}, composer {{small|(all track expect 7, 8)}}, background vocalist {{small|(track 2, 5)}}
+* Han (3Racha) – vocalist {{small|(all track expect 7, 8)}}, lyricist {{small|(all track expect 5, 7, 8)}}, composer {{small|(all track expect 5, 7, 8)}}, background vocalist {{small|(track 2)}}
+* Lee Know – vocalist {{small|(all track expect 6, 8)}}, lyricist {{small|(track 7)}}
+* Hyunjin – vocalist {{small|(all track expect 6, 8)}}, lyricist {{small|(track 7)}}
+* Felix – vocalist {{small|(all track expect 6, 8)}}, lyricist {{small|(track 7)}}
+* Seungmin – vocalist {{small|(all track expect 6, 7)}}, lyricist {{small|(track 8)}}, background vocalist {{small|(track 2, 5, 8)}}
+* I.N – vocalist {{small|(all track expect 6, 7)}}, lyricist {{small|(track 8)}}
+* Amanda MNDR Warner – composer {{small|(track 1)}}, arranger {{small|(track 1)}}, computer programmer {{small|(track 1)}}
+* Peter Wade Keusch – composer {{small|(track 1)}}, arranger {{small|(track 1)}}, computer programmer {{small|(track 1)}}
+* HotSauce – composer {{small|(track 2, 5)}}, arranger {{small|(track 2, 5)}}, computer programmer {{small|(track 2, 5)}}, guitarist {{small|(track 2, 5)}}, keyboardist {{small|(track 2, 5)}}, drum programmer {{small|(track 2, 5)}}
+* earattack – lyricist {{small|(track 3)}}, composer {{small|(track 3)}}, arranger {{small|(track 3)}}, computer programmer {{small|(track 3)}}, background vocalist {{small|(track 3)}}
+* Matluck – composer {{small|(track 4)}}
+* Tele – composer {{small|(track 4)}}, arranger {{small|(track 4)}}, computer programmer {{small|(track 4)}}, instrumentalist {{small|(track 4)}}
+* Nick Furlong – composer {{small|(track 6)}}, instrumentalist {{small|(track 6)}}
+* DallasK – composer {{small|(track 6)}}, arranger {{small|(track 6)}}, instrumentalist {{small|(track 6)}}
+* Kass – lyricist {{small|(track 7)}}
+* Christopher Wortley – composer {{small|(track 7)}}
+* Massimo Del Gaudio – composer {{small|(track 7)}}
+* Andreas Ringblom – composer {{small|(track 7)}}, arranger {{small|(track 7)}}, computer programmer {{small|(track 7)}}, vocal samples {{small|(track 7)}}
+* Iggy – lyricist {{small|(track 8)}}, composer {{small|(track 8)}}
+* Ung Kim – lyricist {{small|(track 8)}}, composer {{small|(track 8)}}, arranger {{small|(track 8)}}, bassist {{small|(track 8)}}, synthesist {{small|(track 8)}}, pianist {{small|(track 8)}}, 
+* Kim Ji-sang – guitarist {{small|(track 8)}}
+* Yoon Do-hyun – background vocalist {{small|(track 8)}}
+* Lee Kyung-won – vocalist editor {{small|(track 2, 4, 5)}}
+* Uhm Se-hee – recorder {{small|(track 1, 2, 4)}}
+* Park Eun-jung – recorder {{small|(track 3)}}, mixer {{small|(track 4)}}
+* Choi Hye-jin – recorder {{small|(track 5)}}
+* Jeremy Simoneaux – recorder {{small|(track 6)}}
+* Jung Eun-kyung – recorder {{small|(track 6, 8)}}
+* Kim Eun-cheol – recorder {{small|(track 7)}}
+* Jung Yu-ra – digital editor {{small|(track 3)}}
+* Jang Han-soo – mixer {{small|(track 1)}}
+* Manny Marroquin – mixer {{small|(track 2)}}
+* Lee Tae-seob – mixer {{small|(track 3, 6, 8)}}
+* Ko Hyun-jung – mixer {{small|(track 5)}}
+* Im Hong-jin – mixer {{small|(track 7)}}
+* Chris Galland – mix engineer {{small|(track 2)}}
+* Robin Florent – mix engineer assistant {{small|(track 2)}}
+* Park Jeong-eon – masterer {{small|(all tracks expect 2)}}
+* Chris Gehringer – masterer {{small|(track 2)}}
+}}
+
+== Charts ==
+
+{{col-begin}}
+{{col-2}}
+
+===Weekly charts===
+
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+|+ Weekly chart performance of ''Go Live''
+! scope="col"| Chart (2020–2022)
+! scope="col"| Peak<br />position
+|-
+{{album chart|Austria|27|artist=Stray Kids|album=Go Live|rowheader=true|accessdate=September 14, 2020}}
+|-
+{{album chart|Flanders|42|artist=Stray Kids|album=Go Live|rowheader=true|accessdate=September 14, 2020}}
+|-
+{{album chart|Wallonia|69|artist=Stray Kids|album=Go Live|rowheader=true|accessdate=September 14, 2020}} 
+|-
+! scope="row"| Croatian International Albums ([[Top of the Shops|HDU]])<ref>{{cite web|url=http://www.top-lista.hr/www/lista-prodaje-strano-45-tjedan-2022/|title=Maxident – Week 45, 2022|date=November 15, 2022 |publisher=[[Top of the Shops|HDU]]|language=hr|access-date=November 16, 2022}}</ref>
+| 29
+|-
+{{album chart|Denmark|38|artist=Stray Kids|album=Vol. 1 (Go)|rowheader=true|accessdate=October 7, 2020}}
+|-
+{{album chart|Finland|38|artist=Stray Kids|album=Golive|rowheader=true|accessdate=September 16, 2020}}
+|-
+{{album chart|France|54|artist=Stray Kids|album=Go Live|rowheader=true|accessdate=September 14, 2020}}
+|-
+{{album chart|Germany|13|id=484279|artist=Stray Kids|album=Go Live|rowheader=true|accessdate=September 14, 2020}}
+|-
+{{album chart|Hungary|10|year=2020|week=26|rowheader=true|accessdate=September 14, 2020}}
+|-
+{{album chart|Oricon|6|date=2020-07-06|rowheader=true|accessdate=September 2, 2020}}
+|-
+! scope="row"| Japanese Download Albums ([[Billboard (magazine)|''Billboard'']])<ref>{{cite web|url=http://www.billboard-japan.com/charts/detail?a=dlalbums&year=2020&month=06&day=29|title=Download Albums [ 2020/06/29 付け ]|website=Billboard Japan|language=ja|accessdate=November 4, 2020}}</ref>
+|40
+|-
+{{album chart|Poland|5|id=1293|rowheader=true|access-date=September 14, 2020}}
+|-
+! scope="row"| South Korean Albums ([[Gaon Album Chart|Gaon]])<ref>{{cite web |title=2020년 25주차 Album Chart|url=http://gaonchart.co.kr/main/section/chart/album.gaon?nationGbn=T&serviceGbn=&targetTime=25&hitYear=2020&termGbn=week|website=Gaon|access-date=September 1, 2020}}</ref>
+|1
+|-
+{{album chart|Spain|43|artist=Stray Kids|album=Go Live|rowheader=true|accessdate=November 16, 2020}}
+|-
+{{album chart|Switzerland|43|artist=Stray Kids|album=Go Live|rowheader=true|accessdate=September 14, 2020}}
+|-
+{{album chart|UKDigital|69|date=20200619|rowheader=true|accessdate=August 2, 2020}}
+|-
+{{album chart|BillboardHeatseekers|3|artist=Stray Kids|rowheader=true|access-date=July 16, 2023}}
+|-
+{{album chart|BillboardIndependent|29|artist=Stray Kids|rowheader=true|access-date=July 16, 2023}}
+|-
+{{album chart|BillboardAlbumSales|26|artist=Stray Kids|rowheader=true|access-date=July 16, 2023}}
+|-
+{{album chart|BillboardCurrentAlbums|22|artist=Stray Kids|rowheader=true|access-date=July 16, 2023}}
+|-
+{{album chart|BillboardWorld|4|artist=Stray Kids|rowheader=true|access-date=July 16, 2023}}
+|}
+
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+|+ Weekly chart performance of ''In Life''
+! scope="col"| Chart (2020–2022)
+! scope="col"| Peak<br />position
+|-
+{{album chart|Flanders|36|artist=Stray Kids|album=The 1st Album Repackage|rowheader=true|accessdate=February 21, 2021|refname=inlifefl}}
+|-
+{{album chart|Wallonia|53|artist=Stray Kids|album=The 1st Album Repackage|rowheader=true|accessdate=August 22, 2021|refname=inlifewl}} 
+|-
+! scope="row"| Croatian International Albums ([[Top of the Shops|HDU]])<ref>{{cite web|url=http://www.top-lista.hr/www/lista-prodaje-strano-45-tjedan-2022/|title=Maxident – Week 45, 2022|date=November 15, 2022 |publisher=[[Top of the Shops|HDU]]|language=hr|access-date=November 16, 2022}}</ref>
+| 30
+|-
+{{album chart|Czech|98|year=2020|week=40|rowheader=true|accessdate=October 5, 2020}}
+|-
+{{album chart|Denmark|27|artist=Stray Kids|album=In Life|rowheader=true|accessdate=February 21, 2021|refname=inlifeda}}
+|-
+{{album chart|Netherlands|78|artist=Stray Kids|album=The 1st Album Repackage|rowheader=true|accessdate=October 7, 2020}} 
+|-
+{{album chart|Finland|39|artist=Stray Kids|album=Inlife|rowheader=true|accessdate=October 17, 2020|refname=inlifefi}}
+|-
+{{album chart|Hungary|5|year=2020|week=41|rowheader=true|accessdate=October 15, 2020|refname=inlifehu}}
+|-
+! scope="row"| Japanese Hot Albums (''[[Billboard Japan]]'')<ref>{{cite web|url=http://www.billboard-japan.com/charts/detail?a=hot_albums&year=2020&month=09&day=28|title=Hot Albums [ 2020/09/28 付け ]|website=Billboard Japan|language=ja|accessdate=September 23, 2020}}</ref>
+|45
+|-
+{{album chart|Poland|8|id=1314|rowheader=true|access-date=October 8, 2020|refname=inlifepl}}
+|-
+! scope="row"| South Korean Albums ([[Gaon Album Chart|Gaon]])<ref>{{cite web |title=2020년 38주차 Album Chart|url=http://gaonchart.co.kr/main/section/chart/album.gaon?nationGbn=T&serviceGbn=&targetTime=38&hitYear=2020&termGbn=week|website=Gaon|access-date=October 3, 2020}}</ref>
+|1
+|-
+{{album chart|UKDigital|53|date=20200918|rowheader=true|accessdate=October 27, 2020|refname=inlifeuk}}
+|-
+! scope="row"| [[UK Independent Singles and Album Breakers Charts|UK Independent Album Breakers]] ([[Official Charts Company|OCC]])<ref>{{cite web |title=Official Independent Album Breakers Chart Top 20 |url=https://www.officialcharts.com/charts/independent-albums-breakers-chart/20200924/255 |publisher=[[Official Charts Company]] |access-date=August 12, 2023}}</ref>
+| 20
+|-
+{{album chart|BillboardHeatseekers|4|artist=Stray Kids|rowheader=true|access-date=July 16, 2023|refname=inlifeheat}}
+|-
+{{album chart|BillboardIndependent|50|artist=Stray Kids|rowheader=true|access-date=July 16, 2023|refname=inlifeindie}}
+|-
+{{album chart|BillboardCurrentAlbums|100|artist=Stray Kids|rowheader=true|access-date=July 16, 2023|refname=inlifecurrent}}
+|-
+{{album chart|BillboardWorld|4|artist=Stray Kids|rowheader=true|access-date=July 16, 2023|refname=inlifeworld}}
+|}
+{{col-2}}
+
+===Year-end charts===
+{| class="wikitable plainrowheaders" style="text-align:center"
+|+ Year-end chart performance of ''Go Live''
+! scope="col"| Chart (2020)
+! scope="col"| Position
+|-
+! scope="row" | Japanese Albums (Oricon)<ref>{{Cite web|url=https://www.oricon.co.jp/rank/ja/y/2020/p/9/|title=2020 Oricon Yearly Album Chart|work=Oricon|language=ja|access-date=December 26, 2020|archive-date=December 25, 2020|archive-url=https://web.archive.org/web/20201225071800/https://www.oricon.co.jp/rank/ja/y/2020/p/9/|url-status=live}}</ref>
+| 85
+|-
+! scope="row" | South Korean Albums (Gaon)<ref name=yearendgaon>{{cite web|url=http://www.gaonchart.co.kr/main/section/chart/album.gaon?nationGbn=T&serviceGbn=&targetTime=2020&hitYear=2020&termGbn=year&year_time=3|title=2020년 Album Chart|website=[[Gaon Music Chart|Gaon Chart]]|language=ko|access-date=January 11, 2021|archive-date=January 8, 2021|archive-url=https://web.archive.org/web/20210108035820/http://www.gaonchart.co.kr/main/section/chart/album.gaon?nationGbn=T&serviceGbn=&targetTime=2020&hitYear=2020&termGbn=year&year_time=3|url-status=live}}</ref>
+| 27
+|-
+! scope="col"| Chart (2021)
+! scope="col"| Position
+|-
+! scope="row" | South Korean Albums (Gaon)<ref name=yearend2021>{{cite web |title=Gaon Album Chart – 2021  |url=http://gaonchart.co.kr/main/section/chart/album.gaon?nationGbn=T&serviceGbn=&termGbn=year&hitYear=2021&year_time=3 |website=[[Gaon Music Chart]] |access-date=January 7, 2022 |language=ko}}</ref>
+| 95
+|}
+
+{| class="wikitable plainrowheaders" style="text-align:center"
+|+ Year-end chart performance of ''In Life''
+! scope="col"| Chart (2020)
+! scope="col"| Position
+|-
+! scope="row" | Hungarian Albums (MAHASZ)<ref>{{cite web |title=Összesített album- és válogatáslemez-lista - eladási darabszám alapján |url=https://slagerlistak.hu/archivum/eves-osszesitett-listak/album_db/2020 |publisher=[[Association of Hungarian Record Companies|MAHASZ]] |access-date=September 19, 2021 |language=hu}}</ref>
+| 65
+|-
+! scope="row" | South Korean Albums (Gaon)<ref name=yearendgaon/>
+| 22
+|-
+! scope="col"| Chart (2021)
+! scope="col"| Position
+|-
+! scope="row" | Hungarian Albums (MAHASZ)<ref>{{cite web |title=Összesített album- és válogatáslemez-lista - eladási darabszám alapján - 2021 |url=https://slagerlistak.hu/archivum/eves-osszesitett-listak/album_db/2021 |publisher=[[Association of Hungarian Record Companies|MAHASZ]] |access-date=February 1, 2022 |language=hu}}</ref>
+| 86
+|-
+! scope="row" | South Korean Albums (Gaon)<ref name=yearend2021/>
+| 84
+|-
+! scope="col"| Chart (2022)
+! scope="col"| Position
+|-
+! scope="row" | Hungarian Albums (MAHASZ)<ref>{{cite web |title=Összesített album- és válogatáslemez-lista - eladási darabszám alapján - 2022 |url=https://slagerlistak.hu/archivum/eves-osszesitett-listak/album_db/2022 |publisher=[[Association of Hungarian Record Companies|MAHASZ]] |access-date=February 3, 2023 |language=hu}}</ref>
+| 85
+|}
+{{col-end}}
+
+=== Single charts ===
+
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+|+ Chart performance of "Back Door"
+! scope="col"| Chart (2020)
+! scope="col"| Peak<br>position
+|-
+{{single chart|Billboardglobal200|169|artist=Stray Kids|rowheader=true|access-date=July 16, 2023}}
+|-
+{{single chart|Hungarysingle|36|year=2020|week=38|rowheader=true|accessdate=May 18, 2021}}
+|-
+! scope="row"| New Zealand Hot Singles ([[Recorded Music NZ|RMNZ]])<ref>{{cite web|url=https://aotearoamusiccharts.co.nz/archive/hot-singles/2020-09-18|title=Hot 40 Singles |website=The Official NZ Music Charts|access-date=February 4, 2020}}</ref>
+| 23
+|-
+! scope="row"| Singapore ([[Recording Industry Association Singapore|RIAS]])<ref name="RIAS">{{cite web|url=https://www.rias.org.sg/rias-top-charts/|title=RIAS International Top Charts Week 39|work=RIAS |publisher=Recording Industry Association (Singapore)|archive-url=https://web.archive.org/web/20200930010441/https://www.rias.org.sg/rias-top-charts/|archive-date=September 30, 2020}}</ref>
+| 22
+|-
+! scope="row"| South Korea Download ([[Gaon Digital Chart|Gaon]])<ref>{{cite web|url=http://gaonchart.co.kr/main/section/chart/online.gaon?nationGbn=T&serviceGbn=S1020&targetTime=38&hitYear=2020&termGbn=week|title=2020년 38주차 Download Chart|trans-title=38th week of 2020 Download Chart|website=Gaon Music Chart|language=ko|access-date=September 24, 2020}}</ref>
+| 11
+|-
+! scope="row"| South Korea ([[K-Pop Hot 100|K-Pop 100]])<ref>{{cite magazine|url=https://www.billboard.com/artist/stray-kids/chart-history/kpo/|title=Stray Kids Chart History (Billboard K-Pop 100)|magazine=[[Billboard (magazine)|Billboard]]|access-date=July 16, 2023}}</ref>
+| 79
+|-
+! scope="row"| US [[World Digital Song Sales]] (''[[Billboard (magazine)|Billboard]]'')<ref>{{cite magazine|url=https://www.billboard.com/artist/stray-kids/chart-history/wdt/|title=Stray Kids Chart History (World Digital Song Sales)|magazine=[[Billboard (magazine)|Billboard]]|access-date=July 16, 2023}}</ref>
+| 2
+|}
+
+==Certifications==
+{{Certification Table Top|caption=Certifications for ''Go Live''}}
+{{Certification Table Entry|region=South Korea|type=album|title=GO生|artist=Stray Kids|award=Platinum|number=3|relyear=2020|certyear=2024|certmonth=4|accessdate=April 11, 2024}}
+{{Certification Table Bottom|nosales=true}}
+{{Certification Table Top|caption=Certifications for ''In Life''}}
+{{Certification Table Entry|region=South Korea|type=album|title=IN生|artist=Stray Kids|award=Platinum|number=3|relyear=2020|certyear=2023|certmonth=7|access-date=July 6, 2023}}
+{{Certification Table Bottom|nosales=true}}
+
+==Release history==
+{| class="wikitable plainrowheaders"
+|+Release history and formats for ''Go Live'' and ''In Life''
+! scope="col"| Country
+! scope="col"| Date
+! scope="col"| Format
+! scope="col"| Work
+! scope="col"| Label
+|-
+! scope="row"| Various
+| rowspan=2 | June 17, 2020
+| {{hlist|[[Music download|Digital download]]|[[Streaming media|streaming]]}}
+| rowspan=2 | ''Go Live''
+| rowspan=4 | {{hlist|[[JYP Entertainment|JYP]]|[[Iriver Inc|Dreamus]]}}
+|-
+! scope="row"| South Korea
+| [[Compact disc|CD]]
+|-
+! scope="row"| Various
+| rowspan=2 | September 14, 2020
+| {{hlist|Digital download|streaming}}
+| rowspan=2 | ''In Life''
+|-
+! scope="row"| South Korea
+| CD
+|}
+
+== Notes ==
+{{notelist}}
+
+== References ==
+{{reflist}}
+
+{{Stray Kids}}
+
+{{Authority control}}
+
+[[Category:2020 debut albums]]
+[[Category:IRiver albums]]
+[[Category:JYP Entertainment albums]]
+[[Category:2020s Korean-language albums]]
+[[Category:Stray Kids albums]]

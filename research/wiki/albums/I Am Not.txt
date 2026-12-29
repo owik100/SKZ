@@ -1,0 +1,165 @@
+{{About|the Stray Kids EP|the rock band|iamnot}}
+{{Infobox album
+| name         = I Am Not
+| type         = EP
+| artist       = [[Stray Kids]]
+| cover        = Stray Kids Debut Album.jpg
+| border       = yes
+| alt          = 
+| released     = {{Start date|2018|03|26}}
+| recorded     = 2018
+| studio       = {{flatlist|
+* Ji-sang's Studio
+* In Grid Studio
+* JYPE Studios
+* The Vibe Studio
+}}
+| genre        = 
+* [[K-pop]]
+* [[hip-hop]]
+| length       = 26:58
+| language     = {{hlist|[[Korean language|Korean]]|English}}
+| label        = {{hlist|[[JYP Entertainment|JYP]]|[[Dreamus|Iriver]]}}
+| producer     =
+* [[Stray Kids|3Racha]]
+* Kim Chella
+* Collapsedone
+* Fredro
+* Glory Face
+* Hong Ji-sang
+* This N That
+* Trippy
+| prev_title   = [[Mixtape (Stray Kids EP)|Mixtape]]
+| prev_year    = 2018
+| next_title   = [[I Am Who]]
+| next_year    = 2018
+| misc         = {{Singles
+ | name        = I Am Not
+ | type        = EP
+ | single1     = District 9
+ | single1date = March 26, 2018
+ | single2     = Mirror
+ | single2date = April 22, 2018
+}}
+}}
+
+'''''I Am Not''''' (stylized as '''''I am NOT''''') is the debut [[extended play]] (EP) by South Korean boy group [[Stray Kids]]. The EP was released digitally and physically on March 26, 2018 by [[JYP Entertainment]] and distributed through [[iriver Inc|Iriver]].<ref>{{cite web|title=STRAY KIDS(스트레이키즈) - I AM NOT [미니 1집]|url=http://www.hottracks.co.kr/ht/record/detail/8809440338078|website=Hottracks|accessdate=March 8, 2018|language=ko}}</ref> A debut showcase titled ''Stray Kids Unveil: Op. 01: I Am Not'' was held the day before.<ref>{{cite news|author1=Yoon Min-sik|title=JYP's Stray Kids to officially debut on March 25|url=http://www.kpopherald.com/view.php?ud=201803061205372235266_2|accessdate=March 8, 2018|work=Kpop Herald|date=March 6, 2018}}</ref> The album sold 54,733 physical copies for the month of March.<ref>{{Cite web|url=http://gaonchart.co.kr/main/section/chart/album.gaon?nationGbn=T&serviceGbn=&targetTime=03&hitYear=2018&termGbn=month|title=국내 대표 음악 차트 가온차트!|website=gaonchart.co.kr|access-date=2018-11-30}}</ref>
+
+The album was released in two versions physically''—''an “I am” version and a “NOT” version.
+
+==Track listing==
+Credits adapted from [[Melon (online music service)|Melon]]<ref>{{cite web|title=I am NOT|url=https://www.melon.com/album/detail.htm?albumId=10151429|website=Melon|accessdate=14 November 2018|language=ko}}</ref>
+{{Track listing
+| headline = ''I Am Not'' — {{nobold|Digital EP}}
+| extra_column = Arrangement
+| title1 = NOT!
+| note1 = 
+| length1 = 1:22
+| lyrics1 = Bang Chan (3Racha)
+| music1 = {{hlist|Bang Chan (3Racha)|Hong Ji-sang}}
+| extra1 = Hong Ji-sang
+| title2 = District 9
+| note2 = 
+| length2 = 3:31
+| lyrics2 = {{hlist|3Racha{{efn|Normally in track's credit, 3Racha is separated as Bang Chan (3Racha), Changbin (3Racha), and Han (3Racha).}}}}
+| music2 = {{hlist|3Racha|Trippy}}
+| extra2 = {{hlist|Trippy|Bang Chan (3Racha)}}
+| title3 = Mirror
+| note3 = 
+| length3 = 3:40
+| lyrics3 = {{hlist|3Racha}}
+| music3 = {{hlist|3Racha|Lee Woo-min 'collapsedone'|Fredrik Ödesjö}}
+| extra3 = {{hlist|Lee Woo-min 'collapsedone'|Fredro}}
+| title4 = Awaken
+| note4 = 
+| length4 = 3:13
+| lyrics4 = {{hlist|3Racha}}
+| music4 = {{hlist|3Racha|Kim Park Chella}}
+| extra4 = {{hlist|Kim Park Chella|Bang Chan (3Racha)}}
+| title5 = Rock
+| note5 = 돌{{efn|Pronounced ''Dol''}}
+| length5 = 3:13
+| lyrics5 = {{hlist|3Racha}}
+| music5 = {{hlist|3Racha|Glory Face (Full8loom)}}
+| extra5 = Glory Face (Full8loom)
+| title6 = Grow Up
+| note6 = 잘 하고 있어{{efn|''Jal hago isseo'' {{abbreviation|lit.|literally}} "You're doing good"}}
+| length6 = 3:30
+| lyrics6 = {{hlist|3Racha}}
+| music6 = {{hlist|3Racha|Trippy}}
+| extra6 = {{hlist|Trippy|Bang Chan (3Racha)}}
+| title7 = 3rd Eye
+| note7 = 
+| length7 = 4:03
+| lyrics7 = {{hlist|3Racha}}
+| music7 = {{hlist|3Racha|This N That}}
+| extra7 = This N That
+| total_length = 22:40
+}}
+{{Track listing
+| headline = ''I Am Not''&nbsp;— {{nobold|Physical EP bonus track}}
+| extra_column = Arrangement
+| total_length = 27:00
+| title8 = Mixtape #1
+| lyrics8 = Stray Kids
+| music8 = {{hlist|3Racha}}
+| extra8 = Lee Woo-min 'collapsedone'
+| length8 = 4:19
+}}
+
+==Charts==
+{{col-begin}}
+{{col-2}}
+
+===Weekly charts===
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+! scope="col"| Chart (2018–2023)
+! scope="col"| Peak<br /> position
+|-
+! scope="row"| Croatian International Albums ([[Top of the Shops|HDU]])<ref>{{cite web|url=https://www.top-lista.hr/www/lista-prodaje-strano-26-tjedan-2023/|title=5-Star – Week 26, 2023|date=June 19–25, 2023 |publisher=[[Top of the Shops|HDU]]|language=hr|access-date=July 7, 2023}}</ref>
+| 29
+|-
+! scope="row"| New Zealand Heatseeker Albums ([[Recorded Music NZ|RMNZ]])<ref>{{cite web|url=https://aotearoamusiccharts.co.nz/archive/albums/2018-03-30|title=NZ Heatseeker Albums Chart|publisher=[[Recorded Music NZ]]|date=April 2, 2018|access-date=March 30, 2018}}</ref>
+| 9
+|-
+! scope="row"| South Korean Albums ([[Gaon Album Chart|Gaon]])<ref>{{cite web|url=http://gaonchart.co.kr/main/section/chart/album.gaon?nationGbn=T&serviceGbn=&targetTime=13&hitYear=2018&termGbn=week|title=Gaon Album Chart – Week 13, 2018|website=[[Gaon Music Chart|Gaon Chart]] |language=ko |accessdate=April 5, 2018}}</ref>
+| 4
+|-
+{{album chart|BillboardHeatseekers|23|artist=Stray Kids|rowheader=true|access-date=July 16, 2023}}
+|-
+{{album chart|BillboardWorld|5|artist=Stray Kids|rowheader=true|access-date=July 16, 2023}}
+|}
+{{col-2}}
+
+===Year-end charts===
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+|-
+! scope="col" | Chart (2018)
+! scope="col" | Position
+|-
+! scope="row"| South Korean Albums (Gaon)<ref>{{cite web|url=http://gaonchart.co.kr/main/section/chart/album.gaon?nationGbn=T&serviceGbn=&targetTime=2018&hitYear=2018&termGbn=year|title=2018년 Album Chart|website=Gaon|access-date=December 21, 2020}}</ref>
+| 54
+|}
+
+{{col-end}}
+
+==Certifications==
+
+{{Certification Table Top|caption=Certifications and sales figures for ''I Am Not''}}
+{{Certification Table Entry|region=South Korea|type=album|title=I Am Not|artist=Stray Kids|award=Platinum|relyear=2018|certyear=2022|access-date=September 8, 2022}}
+{{Certification Table Bottom|nosales=true}}
+
+==Notes==
+{{notelist}}
+
+==References==
+{{Reflist|30em}}
+
+{{Stray Kids}}
+{{Authority control}}
+
+[[Category:2018 debut EPs]]
+[[Category:JYP Entertainment EPs]]
+[[Category:Korean-language EPs]]
+[[Category:Stray Kids EPs]]
+[[Category:IRiver EPs]]

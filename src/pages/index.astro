@@ -1,0 +1,75 @@
+---
+import { getImage } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import ReleaseCard from '../components/ReleaseCard.astro';
+import Credit from '../components/Credit.astro';
+import { members, mainReleases, songs, photoSrc, typeName, plural, cover, datePl } from '../lib/data';
+const src = photoSrc('group-1');
+const sizes = [900, 1400, 2000, 2800];
+const imgs = await Promise.all(sizes.map((w) => getImage({ src, width: w, format: 'webp', quality: 78 })));
+const order = [...members].sort((a, b) => a.hero - b.hero);
+// granice kolumn (w % szerokości zdjęcia): połowa odległości między sąsiednimi głowami
+const edges = [0, 17.9, 32.1, 45.4, 55.4, 65.8, 76.7, 87.7, 100];
+const latest = [...mainReleases].reverse().slice(0, 4);
+const height: Record<string, number> = { studio: 100, reedycja: 98, kompilacja: 94, ep: 90, mixtape: 88, singleAlbum: 78, singiel: 68, ost: 62 };
+const years = [...new Set(mainReleases.map((r) => r.date.slice(0, 4)))];
+const pool = songs.filter((s) => s.desc && s.pl).map((s) => ({ t: s.title, p: s.pl, d: s.desc, u: `/piosenki/${s.slug}/`, c: s.color, i: s.ink, n: s.native }));
+const first = pool.find((p) => p.t === 'Thunderous') ?? pool[0];
+---
+<Base title="SKZ Archiwum">
+  <section class="hero">
+    <h1>Stray Kids</h1>
+    <div class="lineup" tabindex="-1">
+      <div class="lineup-in">
+        <img src={imgs[1].src} srcset={imgs.map((im, i) => `${im.src} ${sizes[i]}w`).join(', ')} sizes="(max-width: 760px) 960px, 100vw" width={src.width} height={src.height} alt="Ośmiu członków Stray Kids w czarnych garniturach na gali Golden Disc Awards w 2026 roku" fetchpriority="high" />
+        {order.map((m, i) => (
+          <a href={`/czlonkowie/${m.slug}/`} style={`left:${edges[i]}%;width:${edges[i + 1] - edges[i]}%`}>
+            <span lang="ko" aria-hidden="true">{m.hangul}</span><strong>{m.name}</strong>
+          </a>
+        ))}
+      </div>
+    </div>
+    <div class="hero-b">
+      <p>Ośmiu ludzi, {plural(mainReleases.length, 'wydanie', 'wydania', 'wydań')} i {plural(songs.length, 'piosenka', 'piosenki', 'piosenek')}. Całość po polsku.</p>
+      <Credit id="group-1" />
+    </div>
+  </section>
+
+  <section class="wrap shelf-s">
+    <div class="head"><h2>Cała półka</h2><p>Każdy grzbiet to jedno wydanie, od „Hellevator” z 2017 roku. Kolory pochodzą z okładek.</p></div>
+    <div class="shelf-w" tabindex="0" role="region" aria-label="Półka z wydaniami, przewijana w poziomie">
+      <div class="shelf">
+        {years.map((y) => (
+          <div class="yr" style={`flex-grow:${mainReleases.filter((r) => r.date.startsWith(y)).length}`}>
+            <div class="spines">
+              {mainReleases.filter((r) => r.date.startsWith(y)).map((r) => (
+                <a href={`/wydania/${r.slug}/`} style={`--c:${r.color};--i:${r.ink};--h:${height[r.type]}%`} aria-label={`${r.title}, ${typeName[r.type]}, ${r.date.slice(0, 4)}`} data-peek={cover(r.art, 400)} data-info={`${typeName[r.type]}, ${datePl(r.date)}`}><span>{r.title}</span></a>
+              ))}
+            </div>
+            <b>{y}</b>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <div class="peek" id="peek" aria-hidden="true"><img alt="" width="200" height="200" crossorigin="anonymous" /><b></b><span></span></div>
+
+  <section class="wrap">
+    <div class="head"><h2>Najnowsze</h2><a class="more" href="/wydania/">Wszystkie wydania</a></div>
+    <div class="grid four">{latest.map((r) => <ReleaseCard r={r} />)}</div>
+  </section>
+
+  <section class="draw" id="draw" style={`--tint:${first.c};--tint-ink:${first.i}`}>
+    <div class="wrap">
+      <p class="draw-n" lang="ko" data-n aria-hidden="true">{first.n}</p>
+      <div>
+        <h2><a href={first.u} data-t>{first.t}</a></h2>
+        <p class="draw-p" data-p>{first.p}</p>
+        <p data-d>{first.d}</p>
+        <button type="button" class="btn" data-draw>Wylosuj inną piosenkę</button>
+      </div>
+    </div>
+    <script type="application/json" id="pool" set:html={JSON.stringify(pool).replace(/</g, '\\u003c')} />
+  </section>
+</Base>
