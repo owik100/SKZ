@@ -76,10 +76,10 @@ const releases = albums.map((a) => {
   const r = REL[a.collectionId] || {}; if (!r.type) console.log('BRAK TYPU:', a.collectionId, a.collectionName);
   const title = r.title || versionName(a.collectionName);
   const list = tracks.filter((t) => t.collectionId === a.collectionId).sort((x, y) => x.discNumber - y.discNumber || x.trackNumber - y.trackNumber);
-  return { id: String(a.collectionId), title, type: r.type, market: r.market || '', date: r.date || a.releaseDate.slice(0, 10), blurb: r.blurb || '', artist: a.artistName, art: a.artworkUrl100, apple: a.collectionViewUrl.replace(/[?&]uo=4/, ''), peaks: peaks[r.wiki] || null, wikiKey: r.wiki || '',
+  return { id: String(a.collectionId), title, name: a.collectionName.replace(/ - (Single|EP)$/, ''), type: r.type, market: r.market || '', date: r.date || a.releaseDate.slice(0, 10), blurb: r.blurb || '', artist: a.artistName, art: a.artworkUrl100, apple: a.collectionViewUrl.replace(/[?&]uo=4/, ''), peaks: peaks[r.wiki] || null, wikiKey: r.wiki || '',
     tracks: list.map((t) => { const s = find(t.trackName); if (!s) unmatched.push(`${a.collectionName} → ${t.trackName}`);
       return { n: t.trackNumber, d: t.discNumber, name: t.trackName, song: s?.slug || '', ver: s && s.title.toLowerCase() === t.trackName.toLowerCase() ? '' : version(t.trackName), ms: t.trackTimeMillis, prev: t.previewUrl || '', apple: (t.trackViewUrl || '').replace(/[?&]uo=4/, '') }; }) };
-}).concat(extra.map((e) => ({ id: e.id, title: e.title, type: e.type, market: e.market, date: e.date, blurb: e.blurb, artist: 'Różni wykonawcy', art: '', apple: '', peaks: null, wikiKey: '', tracks: e.songs.map((n, i) => ({ n: i + 1, d: 1, name: n, song: byTitle.get(n).slug, ver: '', ms: 0, prev: '', apple: '' })) })));
+}).concat(extra.map((e) => ({ id: e.id, title: e.title, name: '', type: e.type, market: e.market, date: e.date, blurb: e.blurb, artist: 'Różni wykonawcy', art: '', apple: '', peaks: null, wikiKey: '', tracks: e.songs.map((n, i) => ({ n: i + 1, d: 1, name: n, song: byTitle.get(n).slug, ver: '', ms: 0, prev: '', apple: '' })) })));
 releases.sort((a, b) => a.date.localeCompare(b.date) || (a.type === 'wersja') - (b.type === 'wersja'));
 for (const r of [...releases].sort((a, b) => (a.type === 'wersja') - (b.type === 'wersja'))) r.slug = unique(usedR, slugify(r.title));
 if (unmatched.length) console.log('NIEDOPASOWANE:\n ' + unmatched.join('\n '));

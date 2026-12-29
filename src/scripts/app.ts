@@ -176,9 +176,10 @@ const setupNote = () => {
 };
 
 type P = { t: string; p: string; d: string; u: string; c: string; i: string; n: string };
-const draw = () => {
+// Losuje piosenkę na stronie głównej: raz przy każdym wejściu (first) i po naciśnięciu przycisku, wtedy zawsze inną.
+const draw = (first = false) => {
   const box = $('#draw')!, pool = JSON.parse($('#pool')!.textContent!) as P[]; const now = $('[data-t]', box)!.textContent;
-  let x = pool[0]; do x = pool[Math.floor(Math.random() * pool.length)]; while (x.t === now);
+  let x = pool[0]; do x = pool[Math.floor(Math.random() * pool.length)]; while (!first && x.t === now);
   const t = $<HTMLAnchorElement>('[data-t]', box)!; t.textContent = x.t; t.href = x.u;
   $('[data-p]', box)!.textContent = x.p; $('[data-d]', box)!.textContent = x.d; $('[data-n]', box)!.textContent = x.n;
   box.style.setProperty('--tint', x.c); box.style.setProperty('--tint-ink', x.i);
@@ -214,6 +215,7 @@ document.addEventListener('scroll', () => $('#peek')?.classList.remove('show'), 
 
 let bound = false;
 document.addEventListener('astro:page-load', () => {
+  if ($('#draw')) draw(true);
   if (!bound) {
     bound = true; const a = audio();
     for (const ev of ['play', 'pause', 'ended']) a.addEventListener(ev, sync);

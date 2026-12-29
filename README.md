@@ -118,6 +118,10 @@ Zdjęcia w `src/assets/photos/` pochodzą z Wikimedia Commons. Zostały zmniejsz
 
 [Archivo](https://github.com/Omnibus-Type/Archivo) i [Black Han Sans](https://github.com/zesstype/Black-Han-Sans), oba na licencji SIL Open Font License 1.1.
 
+### Znaki serwisów
+
+Ikony Apple Music, Spotify i YouTube pochodzą z [Simple Icons](https://simpleicons.org/) (CC0 1.0). Same znaki należą do tych firm i służą tylko do oznaczenia odnośników.
+
 ### Kod
 
 Kod strony i skryptów jest dostępny na licencji [MIT](LICENSE). Nie obejmuje ona treści z Wikipedii i opartych na nich streszczeń, danych i okładek z Apple Music, zdjęć ani krojów pisma: dla nich obowiązują zasady podane wyżej.

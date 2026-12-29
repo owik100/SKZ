@@ -6,7 +6,8 @@ const all = fs.readdirSync(dist, { recursive: true, withFileTypes: true }).filte
 const set = new Set(all.map((f) => '/' + path.relative(dist, f).replaceAll('\\', '/')));
 const pages = all.filter((f) => f.endsWith('.html')); const err = []; let links = 0; const ids = new Map();
 const html = new Map(pages.map((f) => ['/' + path.relative(dist, f).replaceAll('\\', '/'), fs.readFileSync(f, 'utf8')]));
-for (const [p, h] of html) ids.set(p, new Set([...h.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1])));
+const svg = all.filter((f) => f.endsWith('.svg')).map((f) => ['/' + path.relative(dist, f).replaceAll('\\', '/'), fs.readFileSync(f, 'utf8')]);
+for (const [p, h] of [...html, ...svg]) ids.set(p, new Set([...h.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1])));
 for (const [p, h] of html) {
   const refs = [...h.matchAll(/\s(?:href|src)="([^"]+)"/g)].map((m) => m[1]).concat([...h.matchAll(/srcset="([^"]+)"/g)].flatMap((m) => m[1].split(', ').map((x) => x.split(' ')[0])));
   for (const r of refs) {

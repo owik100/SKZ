@@ -1,0 +1,6 @@
+---
+// Znaki serwisów z Simple Icons (CC0), wszystkie w public/serwisy.svg. Przyjmują kolor przycisku.
+import { to } from '../lib/url';
+interface Props { name: 'apple' | 'spotify' | 'youtube'; }
+---
+<svg class="svc" viewBox="0 0 24 24" aria-hidden="true"><use href={`${to('/serwisy.svg')}#${Astro.props.name}`} /></svg>

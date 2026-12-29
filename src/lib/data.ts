@@ -15,7 +15,7 @@ export type Song = {
 export type Track = { n: number; d: number; name: string; song: string; ver: string; ms: number; prev: string; apple: string };
 export type ReleaseType = 'studio' | 'reedycja' | 'kompilacja' | 'ep' | 'mixtape' | 'singleAlbum' | 'singiel' | 'ost' | 'wersja';
 export type Release = {
-  id: string; slug: string; title: string; type: ReleaseType; market: string; date: string; blurb: string; artist: string; art: string; apple: string;
+  id: string; slug: string; title: string; name: string; type: ReleaseType; market: string; date: string; blurb: string; artist: string; art: string; apple: string;
   peaks: Record<'KR' | 'JP' | 'US' | 'UK' | 'DE', string> | null; tracks: Track[]; color: string; ink: string;
 };
 export type Member = {
@@ -78,3 +78,7 @@ export const artistLine = (s: Song) => s.artists.join(', ') + (s.guests.length ?
 export const performers = (s: Song) => (s.kind === 'group' ? artistLine(s) : s.members.length && s.artists[0] === 'Stray Kids' ? s.members.map((m) => memberBy.get(m)!.name).join(', ') : artistLine(s));
 export const fold = (s: string) => s.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/ł/gi, 'l').replace(/[’‘']/g, '').normalize('NFKC').toLowerCase();
 export const q = (s: Song) => encodeURIComponent(`${s.artists[0]} ${s.title}`);
+// Spotify: wyszukiwanie, więc nowe piosenki i płyty dostają odnośnik same. Wydania szukamy pod oryginalną nazwą (name).
+// Dwóch tytułów Spotify nie znajduje pod nazwą z naszej listy.
+const spotifyName: Record<string, string> = { 'You.': 'You. 2018', 'Neverending Story': '끝나지 않을 이야기' };
+export const spotify = (name: string, kind: 'tracks' | 'albums') => `https://open.spotify.com/search/${encodeURIComponent(`Stray Kids ${spotifyName[name] ?? name}`)}/${kind}`;

@@ -35,6 +35,7 @@ h3 { font-weight: 750; font-stretch: 88%; font-size: 1.3rem; line-height: 1.2; }
 .lead { font-size: 1.24rem; line-height: 1.5; }
 .credit { display: block; font-size: .78rem; color: var(--dim); padding-top: 6px; }
 .btn { display: inline-flex; align-items: center; min-height: 46px; padding: 8px 20px; border: 1.5px solid var(--ink); background: var(--ink); color: #fff; font-weight: 600; text-decoration: none; transition: background .15s, color .15s; }
+.svc { width: 19px; height: 19px; flex: none; margin-right: 10px; fill: currentColor; }
 .btn:hover { background: var(--accent); border-color: var(--accent); color: var(--ink); }
 .btn.line { background: none; color: inherit; border-color: currentColor; }
 .btn.line:hover { background: var(--ink); border-color: var(--ink); color: #fff; }

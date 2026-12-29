@@ -5,7 +5,8 @@ import Cover from '../../components/Cover.astro';
 import Fav from '../../components/Fav.astro';
 import Stars from '../../components/Stars.astro';
 import Play from '../../components/Play.astro';
-import { songs, releaseBy, memberBy, members, performers, datePl, time, typeName, q, type Song } from '../../lib/data';
+import Service from '../../components/Service.astro';
+import { songs, releaseBy, memberBy, members, performers, datePl, time, typeName, q, spotify, type Song } from '../../lib/data';
 export function getStaticPaths() { return songs.map((s, i) => ({ params: { slug: s.slug }, props: { s, prev: songs[(i + songs.length - 1) % songs.length], next: songs[(i + 1) % songs.length] } })); }
 const { s, prev, next } = Astro.props as { s: Song; prev: Song; next: Song };
 const by = performers(s);
@@ -42,8 +43,12 @@ const credits: [string, string[]][] = ([['Słowa', s.lyr], ['Muzyka', s.comp], [
         <p class="links">
           <a class="btn" href={`https://www.tekstowo.pl/szukaj/${q(s)}`} target="_blank" rel="noopener">Tekstowo.pl, po polsku</a>
           <a class="btn line" href={`https://genius.com/search?q=${q(s)}`} target="_blank" rel="noopener">Genius, po angielsku</a>
-          <a class="btn line" href={`https://www.youtube.com/results?search_query=${q(s)}`} target="_blank" rel="noopener">YouTube</a>
-          {s.apple && <a class="btn line" href={s.apple} target="_blank" rel="noopener">Apple Music</a>}
+        </p>
+        <h2>Cała piosenka</h2>
+        <p class="links">
+          {s.apple && <a class="btn line" href={s.apple} target="_blank" rel="noopener"><Service name="apple" />Apple Music</a>}
+          <a class="btn line" href={spotify(s.title, 'tracks')} target="_blank" rel="noopener"><Service name="spotify" />Szukaj w Spotify</a>
+          <a class="btn line" href={`https://www.youtube.com/results?search_query=${q(s)}`} target="_blank" rel="noopener"><Service name="youtube" />Szukaj w YouTube</a>
         </p>
         <h2><label for="note">Moje notatki</label></h2>
         <textarea id="note" data-note={s.slug} rows="4" placeholder="Własne tłumaczenie, ulubiony moment, cokolwiek"></textarea>
