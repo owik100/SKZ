@@ -6,7 +6,7 @@ import Play from '../components/Play.astro';
 import { members, songs, solo, photoSrc } from '../lib/data';
 const data = members.map((m) => ({ m, own: songs.filter((s) => s.kind === 'solo' && s.members[0] === m.slug).sort((a, b) => b.date.localeCompare(a.date)), out: [...(solo[m.slug] ?? [])].reverse() }));
 ---
-<Base title="Solowe projekty">
+<Base title="Solowe projekty członków Stray Kids" description="Solowe piosenki Bang Chana, Lee Know, Changbina, Hyunjina, Hana, Felixa, Seungmina i I.N: SKZ-Replay, single, występy gościnne i utwory do seriali." crumbs={[['Solo', '/solo/']]}>
   <div class="wrap">
     <header class="title"><h1>Solo</h1><p class="sub">Solowe piosenki z płyt i cyklu SKZ-Replay, a obok nich single, występy gościnne i utwory do seriali poza zespołem.</p></header>
     <nav class="chips jump" aria-label="Przejdź do członka">{members.map((m) => <a href={`#${m.slug}`}>{m.name}</a>)}</nav>

@@ -5,14 +5,16 @@ import Base from '../../layouts/Base.astro';
 import Fav from '../../components/Fav.astro';
 import Credit from '../../components/Credit.astro';
 import SongRow from '../../components/SongRow.astro';
+import { memberSeo, share } from '../../lib/seo';
 import { members, songs, solo, photoSrc, datePl, plural, type Member } from '../../lib/data';
 export function getStaticPaths() { return members.map((m, i) => ({ params: { slug: m.slug }, props: { m, prev: members[(i + 7) % 8], next: members[(i + 1) % 8] } })); }
 const { m, prev, next } = Astro.props as { m: Member; prev: Member; next: Member };
+const seo = memberSeo(m);
 const own = songs.filter((s) => s.kind === 'solo' && s.members.includes(m.slug)).sort((a, b) => b.date.localeCompare(a.date));
 const shared = songs.filter((s) => s.kind === 'sub' && s.members.includes(m.slug)).sort((a, b) => b.date.localeCompare(a.date));
 const credits = songs.filter((s) => s.lyr.includes(m.name) || s.comp.includes(m.name)).length;
 ---
-<Base title={m.name} description={m.lead}>
+<Base title={seo.title} description={seo.description} ld={seo.ld} image={await share(m.photos[0], true)} crumbs={[['Członkowie', '/czlonkowie/'], [m.name, `/czlonkowie/${m.slug}/`]]}>
   <article>
     <header class="mh wrap">
       <figure><Image src={photoSrc(m.photos[0])} widths={[500, 900, 1300]} sizes="(max-width: 900px) 100vw, 46vw" loading="eager" alt={`Portret: ${m.name}`} /><Credit id={m.photos[0]} /></figure>

@@ -4,9 +4,16 @@ import '@fontsource-variable/archivo/wdth.css';
 import '@fontsource/black-han-sans/400.css';
 import '../styles/global.css';
 import { ClientRouter } from 'astro:transitions';
-interface Props { title: string; description?: string; tint?: string; tintInk?: string; }
-const { title, description = 'Nieoficjalne centrum informacji o Stray Kids po polsku: członkowie, solowe projekty, wydania i piosenki z tłumaczeniami tytułów i omówieniem treści.', tint, tintInk } = Astro.props;
+import { config } from '../lib/site';
+import { abs, share, type Crumb, type Json } from '../lib/seo';
+// image: adres obrazka podglądu linku; ld: dane strukturalne; crumbs: ścieżka do strony; noindex: strona poza Google
+interface Props { title: string; description?: string; tint?: string; tintInk?: string; image?: string; ld?: Json[]; crumbs?: Crumb[]; noindex?: boolean; }
+const { title, image, ld = [], crumbs = [], noindex = false, description = 'Nieoficjalne centrum informacji o Stray Kids po polsku: członkowie, solowe projekty, wydania i piosenki z tłumaczeniami tytułów i omówieniem treści.', tint, tintInk } = Astro.props;
 const path = Astro.url.pathname;
+const full = title.includes('SKZ Centrum') ? title : `${title} · SKZ Centrum`;
+const url = new URL(path, Astro.site).href;
+const pic = image ?? await share();
+const graph = [...ld, ...(crumbs.length ? [{ '@type': 'BreadcrumbList', itemListElement: [['SKZ Centrum', '/'] as Crumb, ...crumbs].map(([name, p], i) => ({ '@type': 'ListItem', position: i + 1, name, item: abs(p) })) }] : [])];
 const nav: [string, string, string][] = [
   ['/aktualnosci/', 'Aktualności', 'M4 5h12v14H6a2 2 0 0 1-2-2ZM16 9h4v8a2 2 0 0 1-2 2h-2M7 9h6M7 12.5h6M7 16h4'],
   ['/zespol/', 'Zespół', 'M4 20V9m4 11V5m4 15V8m4 12V4m4 16V10'],
@@ -21,8 +28,19 @@ const nav: [string, string, string][] = [
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <title>{title === 'SKZ Centrum' ? 'SKZ Centrum: Stray Kids po polsku' : `${title} · SKZ Centrum`}</title>
+    <title>{full}</title>
     <meta name="description" content={description} />
+    {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={url} />}
+    {config.googleVerification && <meta name="google-site-verification" content={config.googleVerification} />}
+    <meta property="og:site_name" content="SKZ Centrum" />
+    <meta property="og:locale" content="pl_PL" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={url} />
+    <meta property="og:image" content={pic} />
+    <meta name="twitter:card" content={image ? 'summary' : 'summary_large_image'} />
+    {graph.length > 0 && <script is:inline type="application/ld+json" set:html={JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c')} />}
     <meta name="theme-color" content={tint ?? '#e9ebef'} />
     <link rel="manifest" href={to('/manifest.webmanifest')} />
     <link rel="icon" href={to('/icon.svg')} type="image/svg+xml" />

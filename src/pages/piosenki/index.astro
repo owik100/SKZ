@@ -3,7 +3,7 @@ import Base from '../../layouts/Base.astro';
 import SongRow from '../../components/SongRow.astro';
 import { songs, members } from '../../lib/data';
 ---
-<Base title="Piosenki">
+<Base title="Piosenki Stray Kids: tytuły po polsku i znaczenie" description={`${songs.length} piosenek Stray Kids z tytułami po polsku. Sprawdź, o czym są, kto je napisał i na której płycie się ukazały. Wyszukiwarka i filtry.`} crumbs={[['Piosenki', '/piosenki/']]}>
   <div class="wrap" data-filter="songs">
     <header class="title"><h1>Piosenki</h1><p class="sub">Tytuły po polsku, omówienie treści, autorzy i odnośniki do pełnych tekstów.</p></header>
     <div class="tools">

@@ -6,9 +6,11 @@ import Fav from '../../components/Fav.astro';
 import Stars from '../../components/Stars.astro';
 import Play from '../../components/Play.astro';
 import Service from '../../components/Service.astro';
+import { songSeo, shareCover } from '../../lib/seo';
 import { songs, releaseBy, memberBy, members, performers, datePl, time, typeName, q, spotify, type Song } from '../../lib/data';
 export function getStaticPaths() { return songs.map((s, i) => ({ params: { slug: s.slug }, props: { s, prev: songs[(i + songs.length - 1) % songs.length], next: songs[(i + 1) % songs.length] } })); }
 const { s, prev, next } = Astro.props as { s: Song; prev: Song; next: Song };
+const seo = songSeo(s);
 const by = performers(s);
 const byName = new Map(members.map((m) => [m.name, m.slug]));
 const seen = new Set<string>();
@@ -16,7 +18,7 @@ const on = s.on.map((o) => ({ ...o, rel: releaseBy.get(o.r)! })).filter((o) => {
 const lang = /[\u3040-\u30ff]/.test(s.native) ? 'ja' : 'ko';
 const credits: [string, string[]][] = ([['Słowa', s.lyr], ['Muzyka', s.comp], ['Aranżacja', s.arr]] as [string, string[]][]).filter(([, l]) => l.length);
 ---
-<Base title={s.title} description={s.desc || `${s.title}: polski tytuł, autorzy i wydania.`} tint={s.color} tintInk={s.ink}>
+<Base title={seo.title} description={seo.description} ld={seo.ld} image={shareCover(s.art)} crumbs={[['Piosenki', '/piosenki/'], [s.title, `/piosenki/${s.slug}/`]]} tint={s.color} tintInk={s.ink}>
   <article>
     <header class="band song-h"><div class="wrap">
       <Cover art={s.art} title={s.title} color={s.color} ink={s.ink} size={600} lazy={false} />

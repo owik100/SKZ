@@ -4,7 +4,7 @@ import { photos, songs, datePl } from '../lib/data';
 import state from '../data/state.json';
 const n = (k: string) => songs.filter((s) => s.src === k).length;
 ---
-<Base title="Źródła">
+<Base title="Źródła i prawa autorskie" description="Skąd pochodzą informacje, okładki i zdjęcia na SKZ Centrum, kto jest ich autorem i jak strona traktuje prywatność.">
   <article class="wrap">
     <header class="title"><h1>Źródła</h1></header>
     <div class="prose">
@@ -16,6 +16,8 @@ const n = (k: string) => songs.filter((s) => s.src === k).length;
       <p>Opisy {n('w')} piosenek powstały na podstawie Wikipedii. {n('k')} to opisy redakcyjne bez wskazanego źródła i tak są oznaczone. Przy {n('')} piosenkach jest tylko polski tytuł, bo nie znaleźliśmy pewnych informacji o treści. Polskie tytuły to nasze propozycje, nie oficjalne przekłady.</p>
       <h2>Teksty piosenek</h2>
       <p>Słowa i ich pełne tłumaczenia są chronione prawem autorskim, dlatego zamiast nich są omówienia i odnośniki do serwisów z tekstami.</p>
+      <h2>Prywatność</h2>
+      <p>Ulubione, oceny i notatki zapisują się tylko w Twojej przeglądarce. Strona nie zapisuje ciasteczek.</p>
       <h2>Zdjęcia</h2>
       <p>Wszystkie pochodzą z Wikimedia Commons. Zostały zmniejszone i miejscami przycięte.</p>
     </div>

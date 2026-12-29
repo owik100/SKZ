@@ -51,6 +51,12 @@ Po każdym pushu do gałęzi `main` GitHub sprawdza stronę, buduje ją i publik
 
 Adres i podfolder ustawiają zmienne `SITE_URL` i `BASE_PATH` w tym pliku. Bez nich strona działa lokalnie pod zwykłym adresem `/`. Po zmianie nazwy repozytorium trzeba poprawić `BASE_PATH`.
 
+## Google
+
+Każda strona ma własny tytuł i opis, obrazek podglądu dla komunikatorów, dane strukturalne i adres kanoniczny. Mapa strony (`sitemap.xml`) powstaje przy budowaniu, więc nowe piosenki i wydania trafiają do niej same. `npm test` pilnuje, żeby niczego nie brakowało.
+
+Ustawienie `googleVerification` w `src/lib/site.ts` to kod z [Google Search Console](https://search.google.com/search-console) (metoda „Tag HTML”). Po potwierdzeniu strony trzeba tam raz zgłosić `sitemap.xml`.
+
 ## Foldery
 
 | Folder | Zawartość |

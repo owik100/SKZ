@@ -7,7 +7,7 @@ import MemberCard from '../components/MemberCard.astro';
 import { songs, releases, members } from '../lib/data';
 // Strona zawiera wszystko, ale ukryte. Skrypt odsłania to, co zapisano w tej przeglądarce.
 ---
-<Base title="Moje" description="Twoje ulubione piosenki, wydania i członkowie Stray Kids oraz oceny.">
+<Base title="Moje" noindex description="Twoje ulubione piosenki, wydania i członkowie Stray Kids oraz oceny.">
   <div data-mine>
     <div class="wrap"><header class="title"><h1>Moje</h1><p class="sub">Ulubione, oceny i notatki. Zapisują się tylko w tej przeglądarce, nikt poza Tobą ich nie widzi.</p></header>
       <div data-mine-empty hidden>

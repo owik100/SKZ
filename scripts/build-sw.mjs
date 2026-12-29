@@ -9,6 +9,8 @@ for (const f of files) {
   // Zdjęcia: do pamięci trafia wersja średnia, duże pliki wczytują się przy okazji.
   if (/\.(webp|jpg)$/.test(rel) && b.length > 260_000) continue;
   if (/\.woff$/.test(rel)) continue;
+  // Obrazki podglądu linków (JPG) i mapa strony są tylko dla innych serwisów.
+  if (/\.jpg$/.test(rel) || rel === 'sitemap.xml') continue;
   hash.update(rel).update(b); size += b.length;
   urls.push(BASE + '/' + rel.replace(/(^|\/)index\.html$/, '$1'));
 }

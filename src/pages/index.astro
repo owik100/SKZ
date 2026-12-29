@@ -2,6 +2,7 @@
 import { to } from '../lib/url';
 import { getImage } from 'astro:assets';
 import Base from '../layouts/Base.astro';
+import { homeLd } from '../lib/seo';
 import ReleaseCard from '../components/ReleaseCard.astro';
 import Credit from '../components/Credit.astro';
 import { news } from '../lib/news';
@@ -25,7 +26,7 @@ const years = [...new Set(mainReleases.map((r) => r.date.slice(0, 4)))];
 const pool = songs.filter((s) => s.desc && s.pl).map((s) => ({ t: s.title, p: s.pl, d: s.desc, u: to(`/piosenki/${s.slug}/`), c: s.color, i: s.ink, n: s.native }));
 const first = pool.find((p) => p.t === 'Thunderous') ?? pool[0];
 ---
-<Base title="SKZ Centrum">
+<Base title="SKZ Centrum: Stray Kids po polsku" ld={homeLd()}>
   <section class="hero">
     <h1>Stray Kids</h1>
     <div class="lineup" tabindex="-1">

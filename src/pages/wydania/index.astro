@@ -5,7 +5,7 @@ import { releases, mainReleases, datePl } from '../../lib/data';
 const years = [...new Set(releases.map((r) => r.date.slice(0, 4)))].reverse();
 const opts: [string, string][] = [['main', 'Wszystkie'], ['albumy', 'Albumy i EP-ki'], ['single', 'Single i ścieżki dźwiękowe'], ['kompilacje', 'Kompilacje'], ['jp', 'Japońskie'], ['wersje', 'Wersje i remiksy'], ['fav', 'Ulubione']];
 ---
-<Base title="Wydania">
+<Base title="Dyskografia Stray Kids: albumy, EP i single" description={`Wszystkie wydania Stray Kids po kolei: ${mainReleases.length} albumów, EP, singli i ścieżek dźwiękowych z datami i listami utworów, a osobno remiksy i wersje językowe.`} crumbs={[['Wydania', '/wydania/']]}>
   <div class="wrap" data-filter="releases">
     <header class="title"><h1>Wydania</h1><p class="sub">Od przeddebiutanckiego singla po {datePl(mainReleases.map((r) => r.date).sort().at(-1)!.slice(0, 7))}. Osobno zebrane są remiksy i wersje językowe.</p></header>
     <div class="tools">

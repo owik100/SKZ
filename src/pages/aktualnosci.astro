@@ -8,7 +8,7 @@ import { news } from '../lib/news';
 import { datePl, photoSrc, releaseBy } from '../lib/data';
 const feed = new URL(to('/rss.xml'), Astro.site).href;
 ---
-<Base title="Aktualności" description="Najważniejsze wiadomości o Stray Kids po polsku: premiery, koncerty i solowe projekty, zawsze z linkiem do źródła.">
+<Base title="Stray Kids: aktualności po polsku" crumbs={[['Aktualności', '/aktualnosci/']]} description="Najważniejsze wiadomości o Stray Kids po polsku: premiery, koncerty i solowe projekty, zawsze z linkiem do źródła.">
   <div class="wrap">
     <header class="title">
       <h1>Aktualności</h1>

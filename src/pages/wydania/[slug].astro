@@ -5,9 +5,11 @@ import Cover from '../../components/Cover.astro';
 import Fav from '../../components/Fav.astro';
 import Play from '../../components/Play.astro';
 import Service from '../../components/Service.astro';
+import { releaseSeo, shareCover } from '../../lib/seo';
 import { releases, mainReleases, songBy, typeName, datePl, time, plural, spotify, type Release } from '../../lib/data';
 export function getStaticPaths() { return releases.map((r) => ({ params: { slug: r.slug }, props: { r } })); }
 const { r } = Astro.props as { r: Release };
+const seo = releaseSeo(r);
 const i = mainReleases.indexOf(r);
 const prev = i > 0 ? mainReleases[i - 1] : undefined, next = i >= 0 ? mainReleases[i + 1] : undefined;
 const names = { KR: 'Korea', JP: 'Japonia', US: 'USA (Billboard 200)', UK: 'Wielka Brytania', DE: 'Niemcy' } as const;
@@ -15,7 +17,7 @@ const peaks = r.peaks ? (Object.keys(names) as (keyof typeof names)[]).filter((k
 const total = r.tracks.reduce((a, t) => a + t.ms, 0);
 const discs = new Set(r.tracks.map((t) => t.d)).size > 1;
 ---
-<Base title={r.title} description={r.blurb || undefined} tint={r.color} tintInk={r.ink}>
+<Base title={seo.title} description={seo.description} ld={seo.ld} image={shareCover(r.art)} crumbs={[['Wydania', '/wydania/'], [r.title, `/wydania/${r.slug}/`]]} tint={r.color} tintInk={r.ink}>
   <article>
     <header class="band"><div class="wrap">
       <Cover art={r.art} title={r.title} color={r.color} ink={r.ink} size={600} lazy={false} />

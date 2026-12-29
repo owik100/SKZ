@@ -2,6 +2,7 @@
 import { to } from '../lib/url';
 import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
+import { groupLd } from '../lib/seo';
 import Credit from '../components/Credit.astro';
 import { band, memberBy, releaseBy, releases, datePl, photoSrc } from '../lib/data';
 const rel = (t: string) => releases.find((r) => r.title === t && r.type !== 'wersja');
@@ -13,7 +14,7 @@ const pics: Record<string, [string, string]> = {
 };
 void releaseBy;
 ---
-<Base title="Zespół">
+<Base title="Stray Kids: historia zespołu, trasy i nagrody" description="Kim są Stray Kids? Historia zespołu od 2017 roku, podgrupy, trasy koncertowe, płyty na szczycie polskiej listy, najważniejsze liczby i daty. Wszystko po polsku." ld={groupLd()} crumbs={[['Zespół', '/zespol/']]}>
   <article class="wrap">
     <header class="title"><h1>Zespół</h1><p class="big-ko" lang="ko" aria-hidden="true">스트레이 키즈</p></header>
     <div class="split">
