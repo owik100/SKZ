@@ -190,6 +190,7 @@ document.addEventListener('click', (e) => {
   if (t.closest('[data-toggle]')) { if (audio().paused) void start(); else audio().pause(); }
   if (t.closest('[data-close]')) { audio().pause(); current = ''; player().hidden = true; sync(); }
   if (t.closest('[data-draw]')) draw();
+  const cp = t.closest<El>('[data-copy]')?.dataset.copy; if (cp) navigator.clipboard.writeText(cp).then(() => toast('Adres skopiowany.'), () => toast(`Skopiuj ręcznie: ${cp}`));
   if (t.closest('[data-save]')) saveBackup();
   if (t.closest('[data-load]')) $('[data-file]')!.click();
   const f = t.closest<El>('[data-fav]')?.dataset.fav; if (f) change(FAV, f, load(FAV)[f] ? 0 : Date.now());

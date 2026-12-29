@@ -1,5 +1,5 @@
 // Sprawdza zbudowaną stronę: odnośniki, kotwice, zasoby, liczby, podstawy dostępności.
-import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url'; import { BASE } from './base.mjs';
+import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url'; import { BASE } from './base.mjs'; import news from '../content/news.mjs';
 const dist = fileURLToPath(new URL('../dist/', import.meta.url));
 const songs = JSON.parse(fs.readFileSync(new URL('../src/data/songs.json', import.meta.url))), rels = JSON.parse(fs.readFileSync(new URL('../src/data/releases.json', import.meta.url)));
 const all = fs.readdirSync(dist, { recursive: true, withFileTypes: true }).filter((d) => d.isFile()).map((d) => path.join(d.parentPath, d.name));
@@ -21,6 +21,11 @@ for (const [p, h] of html) {
 for (const s of songs) if (!set.has(`/piosenki/${s.slug}/index.html`)) err.push(`piosenka ${s.slug}`);
 for (const r of rels) if (!set.has(`/wydania/${r.slug}/index.html`)) err.push(`wydanie ${r.slug}`);
 const rows = html.get('/piosenki/index.html').match(/<li class="song"/g).length; if (rows !== songs.length) err.push(`lista piosenek: ${rows}`);
+// Kanał RSS: tyle wpisów, ile w content/news.mjs, każdy z adresem istniejącej kotwicy i niepowtarzalnym id.
+const rss = set.has('/rss.xml') ? fs.readFileSync(path.join(dist, 'rss.xml'), 'utf8') : ''; const guids = [...rss.matchAll(/<guid[^>]*>([^<]+)<\/guid>/g)].map((m) => new URL(m[1]));
+if (guids.length !== news.length || new Set(guids.map(String)).size !== news.length) err.push(`rss: ${guids.length} wpisów, powinno być ${news.length}`);
+for (const g of guids) if (g.pathname !== `${BASE}/aktualnosci/` || !ids.get('/aktualnosci/index.html')?.has(g.hash.slice(1))) err.push(`rss: ${g}`);
+if (/undefined|\[object Object\]|NaN|Invalid Date/.test(rss)) err.push('rss: undefined/NaN w treści');
 const sw = fs.readFileSync(path.join(dist, 'sw.js'), 'utf8');
 for (const u of [...JSON.parse(sw.match(/CORE=(\[.*?\])/)[1]), ...JSON.parse(sw.match(/REST=(\[.*?\])/)[1])]) { const t = u.startsWith(BASE + '/') ? u.slice(BASE.length) : ''; if (!set.has(t.endsWith('/') ? t + 'index.html' : t)) err.push(`sw: ${u}`); }
 console.log(`${pages.length} stron, ${links} odnośników, ${err.length} błędów`); if (err.length) { console.log(err.slice(0, 30).join('\n')); process.exitCode = 1; }

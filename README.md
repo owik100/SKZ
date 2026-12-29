@@ -12,6 +12,7 @@ Polskie centrum informacji o zespole Stray Kids: członkowie, solowe projekty, w
 - **Solo:** solowe projekty członków
 - **Wydania:** 62 wydania oraz osobno 68 wersji i remiksów
 - **Piosenki:** 263 utwory z polskim tytułem, wyszukiwarką i filtrami, a przy większości także z opisem treści
+- **Aktualności:** krótkie wiadomości ze źródłami i własny [kanał RSS](https://owik100.github.io/SKZ/rss.xml)
 - **Dodatki:** 30-sekundowe fragmenty, losowanie piosenki oraz ulubione, oceny i notatki zapisywane w przeglądarce (strona „Moje”, z kopią do pliku)
 
 Stan danych: grudzień 2026.
@@ -42,7 +43,7 @@ Strona będzie dostępna pod adresem <http://localhost:4380/>. W systemie Window
 | `npm run data` | składa `src/data/` z `content/` i `research/`; brakujące okładki pobiera z internetu |
 | `npm run news` | szuka nowych wydań i piosenek w Apple Music i Wikipedii; niczego nie zmienia |
 
-Po zmianach w `content/` uruchom najpierw `npm run data`, a potem `npm run build`. Jak dopisać nowe wydanie, opisuje [docs/aktualizacja.md](docs/aktualizacja.md).
+Po zmianach w `content/` uruchom najpierw `npm run data`, a potem `npm run build`. Aktualności z `content/news.mjs` nie wymagają `npm run data`. Jak dopisać wiadomość albo nowe wydanie, opisuje [docs/aktualizacja.md](docs/aktualizacja.md).
 
 ## Publikacja
 

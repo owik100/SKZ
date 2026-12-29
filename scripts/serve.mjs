@@ -1,7 +1,7 @@
 // Lokalny serwer gotowej strony. Dostępny tylko z tego komputera.
 import http from 'node:http'; import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url'; import { spawn } from 'node:child_process'; import { BASE } from './base.mjs';
 const dist = fileURLToPath(new URL('../dist/', import.meta.url)), port = Number(process.env.PORT) || 4380, url = `http://localhost:${port}${BASE}/`;
-const T = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.woff2': 'font/woff2', '.woff': 'font/woff', '.webmanifest': 'application/manifest+json; charset=utf-8', '.json': 'application/json' };
+const T = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.woff2': 'font/woff2', '.woff': 'font/woff', '.webmanifest': 'application/manifest+json; charset=utf-8', '.json': 'application/json', '.xml': 'application/xml; charset=utf-8' };
 const open = () => { if (process.argv.includes('--open')) spawn('cmd', ['/c', 'start', '', url], { detached: true, stdio: 'ignore' }).unref(); };
 if (!fs.existsSync(path.join(dist, 'index.html'))) { console.error('Brak folderu dist. Uruchom najpierw: npm run build'); process.exit(1); }
 const server = http.createServer((q, s) => {

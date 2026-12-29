@@ -4,6 +4,7 @@ import { getImage } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import ReleaseCard from '../components/ReleaseCard.astro';
 import Credit from '../components/Credit.astro';
+import { news } from '../lib/news';
 import { members, mainReleases, songs, photoSrc, typeName, plural, cover, datePl } from '../lib/data';
 const src = photoSrc('group-1');
 const sizes = [900, 1400, 2000, 2800];
@@ -68,7 +69,12 @@ const first = pool.find((p) => p.t === 'Thunderous') ?? pool[0];
   <div class="peek" id="peek" aria-hidden="true"><img alt="" width="200" height="200" crossorigin="anonymous" /><b></b><span></span></div>
 
   <section class="wrap">
-    <div class="head"><h2>Najnowsze</h2><a class="more" href={to('/wydania/')}>Wszystkie wydania</a></div>
+    <div class="head"><h2>Aktualności</h2><a class="more" href={to('/aktualnosci/')}>Wszystkie aktualności</a></div>
+    <ul class="news3">{news.slice(0, 3).map((n) => <li><time datetime={n.date}>{datePl(n.date)}</time><h3><a href={to(`/aktualnosci/#${n.id}`)}>{n.title}</a></h3><p>{n.text}</p></li>)}</ul>
+  </section>
+
+  <section class="wrap">
+    <div class="head"><h2>Najnowsze wydania</h2><a class="more" href={to('/wydania/')}>Wszystkie wydania</a></div>
     <div class="grid four">{latest.map((r) => <ReleaseCard r={r} />)}</div>
   </section>
 

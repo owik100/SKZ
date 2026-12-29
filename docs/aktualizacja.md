@@ -28,7 +28,7 @@ Co znaczą komunikaty:
 | Komunikat | Co zrobić |
 | --- | --- |
 | `NOWE` | nowe wydanie, przejdź do kroku 3 |
-| `ZAPOWIEDŹ` | jeszcze nie wyszło, tylko o tym napisz |
+| `ZAPOWIEDŹ` | jeszcze nie wyszło; gdy zapowiedź jest oficjalna, dopisz ją tylko do Aktualności (krok 4) |
 | `NIEPEŁNE` | sklep nie podaje wszystkich utworów, poczekaj do następnego razu |
 | `NOWA PIOSENKA` | nowa pozycja na liście w Wikipedii, przejdź do kroku 3 |
 | `ZNIKŁA LUB ZMIENIŁA TYTUŁ` | sprawdź, czy nowa piosenka nie jest starą pod innym tytułem; wtedy usuń zdublowany wpis z `research/wikisongs.json` |
@@ -50,13 +50,24 @@ Gdy nie ma niczego ważnego, zakończ bez zapisywania.
 5. Uruchom `npm run data` ponownie. Wszystkie braki powinny zniknąć.
 6. Popraw w `README.md` liczbę wydań, wersji i piosenek oraz „Stan danych”.
 
-## 4. Sprawdzenie
+## 4. Aktualności i RSS
+
+Wpisy są w `content/news.mjs`. Z tego jednego pliku powstają strona „Aktualności”, trzy najnowsze wpisy na stronie głównej i kanał `rss.xml`. Nie trzeba uruchamiać `npm run data`.
+
+1. Dopisuj tylko ważne i potwierdzone wiadomości: premiery, oficjalne zapowiedzi, koncerty, trasy, duże nagrody i zmiany w zespole. Pomijaj plotki, sprawy prywatne, choroby i plebiscyty popularności. Zwykle wystarczą najwyżej 3 wpisy na tydzień.
+2. Otwórz artykuł źródłowy i sprawdź w nim fakty. Sam wynik wyszukiwania nie wystarczy.
+3. Dodaj wpis na początku listy, według wzoru na górze pliku: tytuł, od jednego do trzech zdań własnymi słowami i co najmniej jedno źródło. Nie tłumacz artykułu zdanie po zdaniu.
+4. Pisz pełne daty („19 stycznia 2027”), bo wpis zostaje na stronie na długo.
+5. Nie zmieniaj `id` opublikowanych wpisów, bo czytniki RSS pokażą je drugi raz. Gdy termin się zmieni, popraw treść starego wpisu i dodaj nowy o zmianie.
+6. Błędna data, powtórzone `id` albo brak źródła zatrzymają `npm run build`.
+
+## 5. Sprawdzenie
 
 1. Przejrzyj `git diff`. Nic starego nie powinno zniknąć.
 2. `npm run check`, `npm run build`, `npm test`.
 3. To samo dla GitHub Pages: `npm run build` i `npm test` ze zmienną `BASE_PATH=SKZ`. Na koniec zbuduj stronę jeszcze raz bez tej zmiennej.
 4. Obejrzyj w przeglądarce stronę nowego wydania i jednej nowej piosenki (`npm start`), a potem zatrzymaj serwer.
 
-## 5. Publikacja
+## 6. Publikacja
 
 Opisz właścicielowi zmiany i podaj treść commita po angielsku. Dopiero po zgodzie zrób commit i `git push`, a potem sprawdź, czy publikacja na GitHubie się udała.

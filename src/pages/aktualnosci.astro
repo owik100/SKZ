@@ -1,0 +1,42 @@
+---
+import { to } from '../lib/url';
+import { Image } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import Cover from '../components/Cover.astro';
+import Credit from '../components/Credit.astro';
+import { news } from '../lib/news';
+import { datePl, photoSrc, releaseBy } from '../lib/data';
+const feed = new URL(to('/rss.xml'), Astro.site).href;
+---
+<Base title="Aktualności" description="Najważniejsze wiadomości o Stray Kids po polsku: premiery, koncerty i solowe projekty, zawsze z linkiem do źródła.">
+  <div class="wrap">
+    <header class="title">
+      <h1>Aktualności</h1>
+      <p class="sub">Premiery, koncerty i ważne wiadomości o zespole. Krótko, po polsku i zawsze z linkiem do źródła.</p>
+      <div class="rss">
+        <div class="links"><button type="button" class="btn" data-copy={feed}>Kopiuj adres RSS</button><a class="btn line" href={to('/rss.xml')} data-astro-reload>Otwórz kanał</a></div>
+        <p>Wklej ten adres w czytniku RSS, na przykład <a href="https://feedly.com/" target="_blank" rel="noopener">Feedly</a>. Nowe wpisy będą się tam pojawiać same.</p>
+        <p>Możesz też użyć <a href="https://github.com/owik100/DeskDash" target="_blank" rel="noopener">DeskDash</a>, darmowego programu na komputer i Androida.</p>
+      </div>
+    </header>
+    <ol class="news">
+      {news.map((n) => {
+        const r = n.release ? releaseBy.get(n.release)! : null;
+        return (
+          <li id={n.id}>
+            <time datetime={n.date}>{datePl(n.date)}</time>
+            <div class="news-b">
+              <h2>{n.title}</h2>
+              <p>{n.text}</p>
+              {n.list && <ul class="plain">{n.list.map(([a, b]) => <li><b>{a}</b><span>{b}</span></li>)}</ul>}
+              {n.links && <p class="news-l">{n.links.map(([t, h]) => <a href={to(h)}>{t}</a>)}</p>}
+              <p class="src">Źródło: {n.sources.map(([t, u], i) => <>{i > 0 && ', '}<a href={u} target="_blank" rel="noopener">{t}</a></>)}</p>
+            </div>
+            {r && <a class="news-i" href={to(`/wydania/${r.slug}/`)} aria-label={`Wydanie: ${r.title}`}><Cover art={r.art} title={r.title} color={r.color} ink={r.ink} /></a>}
+            {n.photo && <figure class="news-i"><Image src={photoSrc(n.photo)} widths={[320, 640]} sizes="(max-width: 760px) 60vw, 260px" alt="" /><Credit id={n.photo} /></figure>}
+          </li>
+        );
+      })}
+    </ol>
+  </div>
+</Base>

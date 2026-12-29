@@ -8,6 +8,7 @@ interface Props { title: string; description?: string; tint?: string; tintInk?: 
 const { title, description = 'Nieoficjalne centrum informacji o Stray Kids po polsku: członkowie, solowe projekty, wydania i piosenki z tłumaczeniami tytułów i omówieniem treści.', tint, tintInk } = Astro.props;
 const path = Astro.url.pathname;
 const nav: [string, string, string][] = [
+  ['/aktualnosci/', 'Aktualności', 'M4 5h12v14H6a2 2 0 0 1-2-2ZM16 9h4v8a2 2 0 0 1-2 2h-2M7 9h6M7 12.5h6M7 16h4'],
   ['/zespol/', 'Zespół', 'M4 20V9m4 11V5m4 15V8m4 12V4m4 16V10'],
   ['/czlonkowie/', 'Członkowie', 'M12 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm-8 10c0-4.4 3.6-7 8-7s8 2.6 8 7'],
   ['/solo/', 'Solo', 'M12 15a4 4 0 0 0 4-4V6a4 4 0 0 0-8 0v5a4 4 0 0 0 4 4Zm-7-4a7 7 0 0 0 14 0M12 18v4'],
@@ -26,6 +27,7 @@ const nav: [string, string, string][] = [
     <link rel="manifest" href={to('/manifest.webmanifest')} />
     <link rel="icon" href={to('/icon.svg')} type="image/svg+xml" />
     <link rel="apple-touch-icon" href={to('/icon-192.png')} />
+    <link rel="alternate" type="application/rss+xml" title="SKZ Centrum: aktualności" href={to('/rss.xml')} />
     <link rel="preconnect" href="https://is1-ssl.mzstatic.com" />
     <ClientRouter />
   </head>
