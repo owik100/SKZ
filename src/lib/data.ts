@@ -83,5 +83,6 @@ export const fold = (s: string) => s.normalize('NFKD').replace(/[\u0300-\u036f]/
 export const q = (s: Song) => encodeURIComponent(`${s.artists[0]} ${s.title}`);
 // Spotify: wyszukiwanie, więc nowe piosenki i płyty dostają odnośnik same. Wydania szukamy pod oryginalną nazwą (name).
 // Dwóch tytułów Spotify nie znajduje pod nazwą z naszej listy.
+// Bez końcówki /tracks lub /albums: aplikacja na Androida szuka wtedy słowa „tracks” zamiast tytułu.
 const spotifyName: Record<string, string> = { 'You.': 'You. 2018', 'Neverending Story': '끝나지 않을 이야기' };
-export const spotify = (name: string, kind: 'tracks' | 'albums') => `https://open.spotify.com/search/${encodeURIComponent(`Stray Kids ${spotifyName[name] ?? name}`)}/${kind}`;
+export const spotify = (name: string) => `https://open.spotify.com/search/${encodeURIComponent(`Stray Kids ${spotifyName[name] ?? name}`)}`;

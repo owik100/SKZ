@@ -49,7 +49,7 @@ const credits: [string, string[]][] = ([['Słowa', s.lyr], ['Muzyka', s.comp], [
         <h2>Cała piosenka</h2>
         <p class="links">
           {s.apple && <a class="btn line" href={s.apple} target="_blank" rel="noopener"><Service name="apple" />Apple Music</a>}
-          <a class="btn line" href={spotify(s.title, 'tracks')} target="_blank" rel="noopener"><Service name="spotify" />Szukaj w Spotify</a>
+          <a class="btn line" href={spotify(s.title)} target="_blank" rel="noopener"><Service name="spotify" />Szukaj w Spotify</a>
           <a class="btn line" href={`https://www.youtube.com/results?search_query=${q(s)}`} target="_blank" rel="noopener"><Service name="youtube" />Szukaj w YouTube</a>
         </p>
         <h2><label for="note">Moje notatki</label></h2>

@@ -25,7 +25,7 @@ const discs = new Set(r.tracks.map((t) => t.d)).size > 1;
         <h1 class:list={{ long: r.title.length > 16 }}>{r.title}</h1>
         <p class="band-m">{typeName[r.type]}{r.market === 'JP' && ' na rynek japoński'}, {datePl(r.date)}{r.artist !== 'Stray Kids' && <><br />{r.artist}</>}</p>
         {r.blurb && <p class="band-b">{r.blurb}</p>}
-        <div class="acts"><Fav kind="release" slug={r.slug} title={r.title} wide />{r.apple && <a class="btn line" href={r.apple} target="_blank" rel="noopener"><Service name="apple" />Posłuchaj w Apple Music</a>}{r.name && <a class="btn line" href={spotify(r.name, 'albums')} target="_blank" rel="noopener"><Service name="spotify" />Szukaj w Spotify</a>}</div>
+        <div class="acts"><Fav kind="release" slug={r.slug} title={r.title} wide />{r.apple && <a class="btn line" href={r.apple} target="_blank" rel="noopener"><Service name="apple" />Posłuchaj w Apple Music</a>}{r.name && <a class="btn line" href={spotify(r.name)} target="_blank" rel="noopener"><Service name="spotify" />Szukaj w Spotify</a>}</div>
       </div>
     </div></header>
     <div class="wrap rel-b">
