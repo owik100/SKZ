@@ -46,6 +46,9 @@ for (const [p, h] of html) {
 const locs = new Set([...fs.readFileSync(path.join(dist, 'sitemap.xml'), 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]));
 for (const u of index) if (!locs.has(u)) err.push(`mapa strony: brak ${u}`);
 for (const u of locs) if (!index.has(u)) err.push(`mapa strony: zbędny ${u}`);
+// Fonty: każdy koreański znak na stronie musi być w wyciętym foncie.
+const fonts = new Set([...fs.readFileSync(new URL('../src/styles/fonts.css', import.meta.url), 'utf8').matchAll(/U\+([0-9A-F]+)/g)].map((m) => String.fromCodePoint(parseInt(m[1], 16))));
+const noFont = [...new Set([...html.values()].join('').match(/\p{Script=Hangul}/gu))].filter((c) => !fonts.has(c)); if (noFont.length) err.push(`font: brak znaków ${noFont.join('')}`);
 const sw = fs.readFileSync(path.join(dist, 'sw.js'), 'utf8');
 for (const u of [...JSON.parse(sw.match(/CORE=(\[.*?\])/)[1]), ...JSON.parse(sw.match(/REST=(\[.*?\])/)[1])]) { const t = u.startsWith(BASE + '/') ? u.slice(BASE.length) : ''; if (!set.has(t.endsWith('/') ? t + 'index.html' : t)) err.push(`sw: ${u}`); }
 console.log(`${pages.length} stron, ${links} odnośników, ${err.length} błędów`); if (err.length) { console.log(err.slice(0, 30).join('\n')); process.exitCode = 1; }

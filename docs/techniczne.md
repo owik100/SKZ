@@ -17,7 +17,7 @@ Strona będzie dostępna pod adresem <http://localhost:4380/>. W systemie Window
 | Polecenie | Co robi |
 | --- | --- |
 | `npm run dev` | podgląd na żywo podczas pracy (bez trybu offline) |
-| `npm run build` | buduje stronę do `dist/` i tworzy plik trybu offline |
+| `npm run build` | przygotowuje fonty, buduje stronę do `dist/` i tworzy plik trybu offline |
 | `npm start` | uruchamia zbudowaną stronę na tym komputerze |
 | `npm run check` | sprawdza typy |
 | `npm test` | sprawdza zbudowaną stronę, w tym odnośniki wewnętrzne |
@@ -25,6 +25,8 @@ Strona będzie dostępna pod adresem <http://localhost:4380/>. W systemie Window
 | `npm run news` | szuka nowych wydań i piosenek w Apple Music i Wikipedii; niczego nie zmienia |
 
 Po zmianach w `content/` uruchom najpierw `npm run data`, a potem `npm run build`. Aktualności z `content/news.mjs` nie wymagają `npm run data`. Jak dopisać wiadomość albo nowe wydanie, opisuje [aktualizacja.md](aktualizacja.md).
+
+`npm run dev` i `npm run build` zaczynają od `scripts/fonts.mjs`. Skrypt zostawia w fontach tylko znaki użyte w `content/` i `src/`, a wynik zapisuje w `src/assets/fonts/` i `src/styles/fonts.css`. Te pliki trzeba commitować. `npm test` zgłosi błąd, jeśli na stronie pojawi się koreański znak, którego nie ma w foncie.
 
 ## Publikacja
 

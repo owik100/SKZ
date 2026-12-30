@@ -70,12 +70,13 @@ h2 + .links { margin-top: 20px; }
 }
 .lineup-in a:hover span, .lineup-in a:focus-visible span { opacity: 1; transform: none; }
 
-.shelf-w { overflow-x: auto; scrollbar-width: thin; }
-.shelf { display: flex; min-width: 1220px; }
-.yr { flex: 1 1 0; min-width: 40px; }
+/* Grzbiet ma co najmniej 24px, żeby dało się w niego trafić palcem. Na szerokich ekranach półka wychodzi poza kolumnę. */
+.shelf-w { overflow-x: auto; scrollbar-width: thin; margin-inline: calc(-1 * clamp(0px, (100vw - 1500px) / 2, 180px)); }
+.shelf { display: flex; }
+.yr { flex: 1 1 0; }
 .yr b { display: block; padding: 8px 2px 14px; font-weight: 650; font-size: .9rem; font-variant-numeric: tabular-nums; }
 .spines { display: flex; align-items: flex-end; gap: 1px; height: clamp(300px, 30vw, 420px); padding-right: 7px; border-bottom: 7px solid var(--ink); }
-.spines a { flex: 1 1 0; min-width: 0; max-width: 60px; height: var(--h); background: var(--c); color: var(--i); text-decoration: none; display: flex; padding: 14px 0; overflow: hidden; box-shadow: inset 0 0 0 1px rgb(23 22 31 / .16); transition: flex-grow .28s cubic-bezier(.2, .7, .2, 1), transform .28s, filter .3s, opacity .3s; }
+.spines a { flex: 1 1 0; min-width: 24px; max-width: 60px; height: var(--h); background: var(--c); color: var(--i); text-decoration: none; display: flex; padding: 14px 0; overflow: hidden; box-shadow: inset 0 0 0 1px rgb(23 22 31 / .16); transition: flex-grow .28s cubic-bezier(.2, .7, .2, 1), transform .28s, filter .3s, opacity .3s; }
 .spines a.off:not(:hover, :focus-visible) { filter: grayscale(1); opacity: .2; }
 .kinds { margin-bottom: 28px; } .kinds button { word-spacing: .1em; display: inline-flex; align-items: center; gap: 8px; } .kinds i { width: 6px; background: currentColor; } .kinds small { font-size: .84rem; opacity: .65; font-variant-numeric: tabular-nums; }
 .spines span { writing-mode: vertical-rl; margin: 0 auto; max-height: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 700; font-stretch: 78%; font-size: .86rem; line-height: 1; }
@@ -250,7 +251,7 @@ textarea { width: 100%; padding: 14px 16px; border: 1.5px solid var(--ink); bord
   .lineup { overflow-x: auto; scrollbar-width: none; } .lineup-in { width: 960px; } .lineup-in img { height: 476px; }
   .lineup-in a { background: linear-gradient(transparent 66%, rgb(14 13 20 / .75)); }
   .lineup-in strong { font-size: 1.35rem; }
-  .spines { height: 300px; } .shelf { min-width: 1500px; }
+  .spines { height: 300px; }
   .draw .wrap { grid-template-columns: 1fr; gap: 20px; min-height: 0; }
   .units, .news3 { grid-template-columns: 1fr; } .news > li { grid-template-columns: 1fr; gap: 10px; padding: 22px 0 28px; } .news-i { max-width: 240px; margin-top: 8px; }
   .news .plain li { display: grid; gap: 0; }

@@ -8,7 +8,7 @@ import Credit from '../components/Credit.astro';
 import { news } from '../lib/news';
 import { members, mainReleases, songs, photoSrc, typeName, plural, cover, datePl } from '../lib/data';
 const src = photoSrc('group-1');
-const sizes = [900, 1400, 2000, 2800];
+const sizes = [900, 1400, 1700, 2000, 2400, 2800];
 const imgs = await Promise.all(sizes.map((w) => getImage({ src, width: w, format: 'webp', quality: 78 })));
 const order = [...members].sort((a, b) => a.hero - b.hero);
 // granice kolumn (w % szerokości zdjęcia): połowa odległości między sąsiednimi głowami

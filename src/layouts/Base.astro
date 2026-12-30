@@ -1,7 +1,6 @@
 ---
 import { to } from '../lib/url';
-import '@fontsource-variable/archivo/wdth.css';
-import '@fontsource/black-han-sans/400.css';
+import '../styles/fonts.css';
 import '../styles/global.css';
 import { ClientRouter } from 'astro:transitions';
 import { config } from '../lib/site';
@@ -74,7 +73,7 @@ const nav: [string, string, string][] = [
       <button type="button" class="p-toggle" data-toggle aria-label="Pauza"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M7 4l13 8-13 8z" /><path class="i-pause" d="M6 4h4v16H6zM14 4h4v16h-4z" /></svg></button>
       <div class="p-info"><a data-p-title href={to('/piosenki/')}></a><span data-p-by></span></div>
       <div class="p-bar" aria-hidden="true"><i data-p-bar></i></div>
-      <a class="p-store" data-p-store target="_blank" rel="noopener">30 s z Apple Music</a>
+      <a class="p-store" data-p-store href="https://music.apple.com/pl/artist/1304823362" target="_blank" rel="noopener">30 s z Apple Music</a>
       <button type="button" class="p-close" data-close aria-label="Zamknij odtwarzacz"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" /></svg></button>
       <audio preload="none"></audio>
     </div>
