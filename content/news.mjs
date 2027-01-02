@@ -5,6 +5,18 @@
 // Opcjonalnie: list [[etykieta, wartość]], links [[tekst, adres na stronie]] oraz obrazek: release (slug wydania) albo photo (id z photos.json).
 export default [
   {
+    id: 'step-out-2027', date: '2027-01-01', title: 'Trzy albumy w planach na 2027 rok',
+    text: 'W wideo „STEP OUT 2027” zespół zapowiedział trzy wydawnictwa. Pierwszym będzie solowy album Lee Know „KNOW”, który ukaże się 19 stycznia 2027. Później mają się pojawić album nagrany przez część członków oraz nowy album całej grupy, oba bez podanych jeszcze terminów.',
+    sources: [['Stray Kids (YouTube)', 'https://www.youtube.com/watch?v=At47fE_R3jY'], ['SBS News', 'https://news.sbs.co.kr/english/article.do?news_id=N1008919467'], ['Chosunbiz', 'https://biz.chosun.com/en/en-entertainment/2027/01/01/6CSI3JPOHJBKPJEIXQEWZYTQDU/']],
+    links: [['Lee Know', '/czlonkowie/lee-know/']],
+  },
+  {
+    id: 'cnn-slash', date: '2027-01-01', title: 'Stray Kids zagrali „SLASH” w sylwestrowym programie CNN',
+    text: 'W programie „New Year’s Eve Live: Around the World” zespół wystąpił w sylwestrową noc 31 grudnia czasu USA. Cała ósemka wykonała specjalny występ z „SLASH”, piosenką ze ścieżki dźwiękowej filmu „Deadpool & Wolverine”.',
+    sources: [['SBS News', 'https://news.sbs.co.kr/english/article.do?news_id=N1008919467'], ['Sports Kyunghyang', 'https://sports.khan.co.kr/en/article/202701011042007']],
+    links: [['O „SLASH”', '/piosenki/slash/']],
+  },
+  {
     id: 'know-lista-utworow', date: '2026-12-27', title: 'Znamy listę utworów z „KNOW”',
     text: 'Na solowej płycie Lee Know będzie pięć piosenek, a główną jest „You or Nothing”. W „Rolling Paper (Love Letter)” gościnnie wystąpi Han. „Phone Me” z raperem PENOMECO ukaże się wcześniej, 12 stycznia 2027.',
     sources: [['Sports Kyunghyang', 'https://sports.khan.co.kr/en/article/202612270953007']],
